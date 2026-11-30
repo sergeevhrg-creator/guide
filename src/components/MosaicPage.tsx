@@ -1,5 +1,5 @@
 import { Link } from "@tanstack/react-router";
-import { useState, type FormEvent } from "react";
+import { useState } from "react";
 import { ArrowLeft, Check, ExternalLink, Send } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
@@ -13,9 +13,8 @@ import { mosaicContent } from "@/lib/mosaic-content";
 import { pageContent } from "@/lib/page-content";
 import { pavelImages } from "@/lib/poster-assets";
 import { contactUrl } from "@/lib/contacts";
-import { buildInquiryMessage, openWhatsAppLabel } from "@/lib/inquiry-message";
-import { openMessenger } from "@/lib/messenger";
-import { readAttribution, sourceSummary } from "@/lib/tracking";
+
+import { SalesInquiryForm } from "@/components/SalesInquiryForm";
 
 const heroColors = {
   silence: "bg-mosaic-leaf",
@@ -46,35 +45,6 @@ export function MosaicPage({
     ru: "Неделя тишины: уточните даты, цену, проживание и состав услуг.",
   }[lang];
   const [formActive, setFormActive] = useState(false);
-  const [selectedOptions, setSelectedOptions] = useState<string[]>([]);
-
-  function toggleOption(option: string) {
-    setSelectedOptions((prev) =>
-      prev.includes(option) ? prev.filter((item) => item !== option) : [...prev, option],
-    );
-  }
-
-  function submit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    const data = new FormData(event.currentTarget);
-    const message = buildInquiryMessage({
-      topic: page.ctaTitle,
-      lang,
-      name: String(data.get("name") ?? ""),
-      contact: String(data.get("contact") ?? ""),
-      details: [
-        ["Options / Варианты", selectedOptions.join(", ")],
-        ["Question / Вопрос", String(data.get("note") ?? "")],
-      ],
-    });
-    openMessenger(contactUrl("whatsapp", message), "generate_lead", {
-      form_location: "mosaic_page",
-      lang,
-      channel: "whatsapp",
-      lead_source: sourceSummary(readAttribution()) || "direct",
-    });
-  }
-
   function focusForm() {
     setFormActive(true);
     document.getElementById("inquiry")?.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -146,7 +116,9 @@ export function MosaicPage({
         </section>
 
         <section className="bg-background py-16 sm:py-24">
-          <div className={`mx-auto grid max-w-7xl gap-6 px-4 sm:px-6 md:grid-cols-2 lg:px-8 ${pageKey === "silence" ? "lg:grid-cols-3" : ""}`}>
+          <div
+            className={`mx-auto grid max-w-7xl gap-6 px-4 sm:px-6 md:grid-cols-2 lg:px-8 ${pageKey === "silence" ? "lg:grid-cols-3" : ""}`}
+          >
             {page.sections.map((section, index) => (
               <article
                 key={section.title}
@@ -154,7 +126,18 @@ export function MosaicPage({
               >
                 <span className={`h-1.5 w-14 rounded ${accents[index % accents.length]}`} />
                 {pageKey === "silence" && index === 0 && (
-                  <img src={pavelImages.portrait} alt={{ en: "Portrait of retreat host Pavel Sergeev", be: "Партрэт вядучага рэтрыту Паўла Сяргеева", uk: "Портрет ведучого ретриту Павла Сергеєва", ru: "Портрет ведущего ретрита Павла Сергеева" }[lang]} className="mt-5 aspect-[4/3] w-full rounded-md object-cover object-top" />
+                  <img
+                    src={pavelImages.portrait}
+                    alt={
+                      {
+                        en: "Portrait of retreat host Pavel Sergeev",
+                        be: "Партрэт вядучага рэтрыту Паўла Сяргеева",
+                        uk: "Портрет ведучого ретриту Павла Сергеєва",
+                        ru: "Портрет ведущего ретрита Павла Сергеева",
+                      }[lang]
+                    }
+                    className="mt-5 aspect-[4/3] w-full rounded-md object-cover object-top"
+                  />
                 )}
                 <h2 className="mt-5 font-display text-2xl font-extrabold leading-snug text-mosaic-deep">
                   {section.title}
@@ -201,78 +184,46 @@ export function MosaicPage({
             <div className="rounded-md bg-card p-6 shadow-lg sm:p-8">
               {pageKey === "silence" ? (
                 <div className="grid gap-4">
-                  <h3 className="font-display text-xl font-extrabold text-mosaic-deep">{page.ctaTitle}</h3>
+                  <h3 className="font-display text-xl font-extrabold text-mosaic-deep">
+                    {page.ctaTitle}
+                  </h3>
                   <p className="text-sm leading-6 text-muted-foreground">{page.ctaText}</p>
                   <Button asChild className="bg-mosaic-leaf font-extrabold hover:bg-mosaic-deep">
-                    <a href="https://retreat.orthodoxmadeira.com" target="_blank" rel="noopener noreferrer">
+                    <a
+                      href="https://retreat.orthodoxmadeira.com"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
                       {retreatSiteLabel[lang]} <ExternalLink aria-hidden />
                     </a>
                   </Button>
                   <Button asChild className="bg-mosaic-deep font-extrabold hover:bg-mosaic-ocean">
-                    <a href={contactUrl("whatsapp", retreatMessage)} target="_blank" rel="noopener noreferrer">WhatsApp <Send aria-hidden /></a>
+                    <a
+                      href={contactUrl("whatsapp", retreatMessage)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      WhatsApp <Send aria-hidden />
+                    </a>
                   </Button>
-                  <Button asChild variant="outline" className="border-mosaic-ocean font-extrabold text-mosaic-ocean">
-                    <a href={contactUrl("telegram", retreatMessage)} target="_blank" rel="noopener noreferrer">Telegram <Send aria-hidden /></a>
+                  <Button
+                    asChild
+                    variant="outline"
+                    className="border-mosaic-ocean font-extrabold text-mosaic-ocean"
+                  >
+                    <a
+                      href={contactUrl("telegram", retreatMessage)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Telegram <Send aria-hidden />
+                    </a>
                   </Button>
                 </div>
               ) : (
-                <form onSubmit={submit} onFocus={() => setFormActive(true)} className="grid gap-4">
-                  <input
-                    name="name"
-                    required
-                    aria-label={t.name}
-                    placeholder={t.name}
-                    className="h-12 rounded-md border border-input bg-background px-4 outline-none focus:border-mosaic-ocean focus:ring-2 focus:ring-mosaic-ocean/15"
-                  />
-                  <input
-                    name="contact"
-                    required
-                    aria-label={t.contact}
-                    placeholder={t.contact}
-                    className="h-12 rounded-md border border-input bg-background px-4 outline-none focus:border-mosaic-ocean focus:ring-2 focus:ring-mosaic-ocean/15"
-                  />
-                  {page.formOptions && (
-                    <fieldset className="grid gap-2 rounded-md border border-input p-4">
-                      <legend className="px-1 text-sm font-bold text-mosaic-deep">
-                        {page.ctaTitle}
-                      </legend>
-                      {page.formOptions.map((option) => (
-                        <label
-                          key={option}
-                          className="flex items-center gap-2.5 text-sm font-semibold text-foreground/80"
-                        >
-                          <input
-                            type="checkbox"
-                            checked={selectedOptions.includes(option)}
-                            onChange={() => toggleOption(option)}
-                            className="h-4 w-4 rounded border-input accent-mosaic-ocean"
-                          />
-                          {option}
-                        </label>
-                      ))}
-                      {page.formNote && (
-                        <p className="mt-1 text-xs leading-5 text-muted-foreground">
-                          {page.formNote}
-                        </p>
-                      )}
-                    </fieldset>
-                  )}
-                  <textarea
-                    name="note"
-                    aria-label={page.formQuestion}
-                    placeholder={page.formQuestion}
-                    rows={4}
-                    className="rounded-md border border-input bg-background p-4 outline-none focus:border-mosaic-ocean focus:ring-2 focus:ring-mosaic-ocean/15"
-                  />
-                  <Button
-                    type="submit"
-                    size="lg"
-                    className="bg-mosaic-deep font-extrabold hover:bg-mosaic-ocean"
-                  >
-                    {openWhatsAppLabel[lang]}
-                    <Send />
-                  </Button>
-                </form>
+                <div onFocus={() => setFormActive(true)}>
+                  <SalesInquiryForm selected={page.ctaTitle} location="mosaic_page" hideIntro />
+                </div>
               )}
             </div>
           </div>

@@ -9,15 +9,13 @@ import {
   Languages,
   MapPin,
   Mountain,
-  Send,
   ShieldCheck,
   Sparkles,
   Users,
   Waves,
 } from "lucide-react";
-import { useState, type FormEvent } from "react";
+import { useState } from "react";
 
-import { Button } from "@/components/ui/button";
 import { MosaicLogo } from "@/components/MosaicLogo";
 import { MosaicCta } from "@/components/MosaicCta";
 import { LocationPhotoSlot } from "@/components/LocationPhotoSlot";
@@ -25,11 +23,9 @@ import { PhotoCreditsLink } from "@/components/PhotoCreditsLink";
 import { returnImageIds } from "@/lib/image-credits";
 import { returnContent } from "@/lib/return-content";
 import { LanguageSwitcher, useLang } from "@/lib/i18n/lang";
-import { contactUrl } from "@/lib/contacts";
-import { buildInquiryMessage, openWhatsAppLabel } from "@/lib/inquiry-message";
+
 import { localizedSeoLinks, validateLangSearch } from "@/lib/seo";
-import { openMessenger } from "@/lib/messenger";
-import { readAttribution, sourceSummary } from "@/lib/tracking";
+import { SalesInquiryForm } from "@/components/SalesInquiryForm";
 
 const dayWord = { en: "Day", be: "Дзень", uk: "День", ru: "День" } as const;
 
@@ -38,10 +34,22 @@ export const Route = createFileRoute("/return-to-what-matters")({
   head: ({ match }) => {
     const lang = match.search.lang ?? "en";
     const seo = {
-      en: ["Madeira: A Return to What Matters — 7-Day Family Journey", "A seven-day family journey through Madeira’s ocean, mountains, Laurissilva forest, villages and vineyards, shaped around your family’s pace."],
-      ru: ["Мадейра: вернуться к главному — семейное путешествие на 7 дней", "Семидневное семейное путешествие по Мадейре: океан, горы, лавровый лес, деревни и виноградники в комфортном для семьи темпе."],
-      uk: ["Мадейра: повернутися до головного — сімейна подорож на 7 днів", "Семиденна сімейна подорож Мадейрою: океан, гори, лавровий ліс, села та виноградники у комфортному для родини темпі."],
-      be: ["Мадэйра: вярнуцца да галоўнага — сямейнае падарожжа на 7 дзён", "Сямідзённае сямейнае падарожжа па Мадэйры: акіян, горы, лаўровы лес, вёскі і вінаграднікі ў камфортным для сям’і тэмпе."],
+      en: [
+        "Madeira: A Return to What Matters — 7-Day Family Journey",
+        "A seven-day family journey through Madeira’s ocean, mountains, Laurissilva forest, villages and vineyards, shaped around your family’s pace.",
+      ],
+      ru: [
+        "Мадейра: вернуться к главному — семейное путешествие на 7 дней",
+        "Семидневное семейное путешествие по Мадейре: океан, горы, лавровый лес, деревни и виноградники в комфортном для семьи темпе.",
+      ],
+      uk: [
+        "Мадейра: повернутися до головного — сімейна подорож на 7 днів",
+        "Семиденна сімейна подорож Мадейрою: океан, гори, лавровий ліс, села та виноградники у комфортному для родини темпі.",
+      ],
+      be: [
+        "Мадэйра: вярнуцца да галоўнага — сямейнае падарожжа на 7 дзён",
+        "Сямідзённае сямейнае падарожжа па Мадэйры: акіян, горы, лаўровы лес, вёскі і вінаграднікі ў камфортным для сям’і тэмпе.",
+      ],
     }[lang];
     return {
       meta: [
@@ -50,7 +58,10 @@ export const Route = createFileRoute("/return-to-what-matters")({
         { property: "og:title", content: seo[0] },
         { property: "og:description", content: seo[1] },
         { property: "og:type", content: "website" },
-        { property: "og:url", content: `https://guide.orthodoxmadeira.com/return-to-what-matters?lang=${lang}` },
+        {
+          property: "og:url",
+          content: `https://guide.orthodoxmadeira.com/return-to-what-matters?lang=${lang}`,
+        },
         { name: "twitter:card", content: "summary_large_image" },
       ],
       links: localizedSeoLinks("/return-to-what-matters", lang),
@@ -60,8 +71,6 @@ export const Route = createFileRoute("/return-to-what-matters")({
 });
 
 const dayIcons = [MapPin, Waves, Compass, Sparkles, Mountain, Heart, BookOpen];
-const inputClass =
-  "mt-2 w-full rounded-md border border-mosaic-deep/15 bg-background px-4 py-3.5 text-sm text-foreground outline-none transition focus:border-mosaic-ocean focus:ring-2 focus:ring-mosaic-ocean/15 placeholder:text-muted-foreground";
 
 function ReturnJourneyPage() {
   const { lang } = useLang();
@@ -73,28 +82,6 @@ function ReturnJourneyPage() {
   const scrollToInquiry = () => {
     setFormActive(true);
     document.getElementById("inquiry")?.scrollIntoView({ behavior: "smooth" });
-  };
-
-  const submit = (event: FormEvent<HTMLFormElement>) => {
-    event.preventDefault();
-    const data = new FormData(event.currentTarget);
-    const message = buildInquiryMessage({
-      topic: t.form.title,
-      lang,
-      name: String(data.get("name") ?? ""),
-      contact: String(data.get("contact") ?? ""),
-      details: [
-        ["Dates / Даты", String(data.get("dates") ?? "")],
-        ["Guests / Гости", String(data.get("guests") ?? "")],
-        ["Comment / Комментарий", String(data.get("note") ?? "")],
-      ],
-    });
-    openMessenger(contactUrl("whatsapp", message), "generate_lead", {
-      form_location: "return_to_what_matters",
-      lang,
-      channel: "whatsapp",
-      lead_source: sourceSummary(readAttribution()) || "direct",
-    });
   };
 
   return (
@@ -408,44 +395,13 @@ function ReturnJourneyPage() {
               <p className="mt-6 max-w-md text-lg leading-8 text-foreground/75">{t.form.intro}</p>
             </div>
             <div className="rounded-md bg-background p-6 shadow-lg shadow-mosaic-deep/10 sm:p-10">
-              <form
-                  onSubmit={submit}
-                  onFocus={() => setFormActive(true)}
-                  className="grid gap-5 sm:grid-cols-2"
-                >
-                  <Field label={t.form.fields.name}>
-                    <input name="name" required className={inputClass} placeholder={t.form.placeholders.name} />
-                  </Field>
-                  <Field label={t.form.fields.contact}>
-                    <input
-                      name="contact"
-                      required
-                      className={inputClass}
-                      placeholder={t.form.placeholders.contact}
-                    />
-                  </Field>
-                  <Field label={t.form.fields.dates}>
-                    <input name="dates" className={inputClass} placeholder={t.form.placeholders.dates} />
-                  </Field>
-                  <Field label={t.form.fields.guests}>
-                    <input name="guests" className={inputClass} placeholder={t.form.placeholders.guests} />
-                  </Field>
-                  <Field label={t.form.fields.note} wide>
-                    <textarea
-                      name="note"
-                      rows={5}
-                      className={`${inputClass} resize-none`}
-                      placeholder={t.form.placeholders.note}
-                    />
-                  </Field>
-                  <button
-                    type="submit"
-                    className="inline-flex items-center justify-center gap-3 rounded-md bg-mosaic-deep px-6 py-4 text-sm font-bold text-primary-foreground transition hover:bg-mosaic-ocean sm:col-span-2"
-                  >
-                    {openWhatsAppLabel[lang]}
-                    <Send className="h-4 w-4" aria-hidden />
-                  </button>
-              </form>
+              <div onFocus={() => setFormActive(true)}>
+                <SalesInquiryForm
+                  selected={t.form.title}
+                  location="return_to_what_matters"
+                  hideIntro
+                />
+              </div>
             </div>
           </div>
         </section>
@@ -473,24 +429,5 @@ function Eyebrow({ children, light = false }: { children: React.ReactNode; light
     >
       {children}
     </p>
-  );
-}
-
-function Field({
-  label,
-  wide = false,
-  children,
-}: {
-  label: string;
-  wide?: boolean;
-  children: React.ReactNode;
-}) {
-  return (
-    <label
-      className={`block text-xs font-bold uppercase tracking-[0.12em] text-mosaic-deep ${wide ? "sm:col-span-2" : ""}`}
-    >
-      {label}
-      {children}
-    </label>
   );
 }
