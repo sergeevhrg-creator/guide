@@ -1,7 +1,14 @@
 import { useEffect, useState } from "react";
 import { Quote } from "lucide-react";
 import type { Lang } from "@/lib/i18n/lang";
-import { REVIEWS, initials, reviewsCopy, reviewsForLang, type Review } from "@/lib/reviews";
+import {
+  REVIEWS,
+  initials,
+  localizeReview,
+  reviewsCopy,
+  reviewsForLang,
+  type Review,
+} from "@/lib/reviews";
 
 const langLabel: Record<Lang, string> = { ru: "RU", en: "EN", be: "BE", uk: "UK" };
 
@@ -46,6 +53,7 @@ function Card({
   lang: Lang;
   demoLabel?: string | undefined;
 }) {
+  const view = localizeReview(review, lang);
   return (
     <figure
       className={`flex h-full flex-col rounded-2xl border bg-card p-6 ${
@@ -58,25 +66,30 @@ function Card({
         </p>
       )}
       <Quote className="h-6 w-6 text-mosaic-flower" aria-hidden />
-      <blockquote lang={review.lang} className="mt-3 flex-1 leading-7 text-foreground">
-        {review.text}
+      <blockquote lang={view.textLang} className="mt-3 flex-1 leading-7 text-foreground">
+        {view.text}
       </blockquote>
       <figcaption className="mt-5 flex items-center gap-3">
         <Avatar review={review} />
         <span className="min-w-0">
-          <span className="block font-bold text-mosaic-deep">{review.name}</span>
-          {(review.from || review.trip) && (
+          <span className="block font-bold text-mosaic-deep">{view.name}</span>
+          {(view.from || view.trip) && (
             <span className="block text-sm text-muted-foreground">
-              {[review.from, review.trip].filter(Boolean).join(" · ")}
+              {[view.from, view.trip].filter(Boolean).join(" · ")}
             </span>
           )}
         </span>
-        {review.lang !== lang && (
+        {view.textLang !== lang && (
           <span className="ml-auto rounded bg-mosaic-mist px-2 py-0.5 text-xs font-bold text-mosaic-deep">
-            {langLabel[review.lang]}
+            {langLabel[view.textLang]}
           </span>
         )}
       </figcaption>
+      {view.translatedFrom && (
+        <p className="mt-3 text-xs text-muted-foreground">
+          {reviewsCopy[lang].translated} · {langLabel[view.translatedFrom]}
+        </p>
+      )}
     </figure>
   );
 }

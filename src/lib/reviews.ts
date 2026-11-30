@@ -7,17 +7,24 @@ import type { Lang } from "@/lib/i18n/lang";
  * photo: a file in public/assets/reviews/, e.g. "/assets/reviews/anna.webp" (square, ~200×200).
  * Without a photo the card shows the guest's initials.
  */
+/** A value given per site language, e.g. { ru: "Украина", en: "Ukraine" }. */
+export type Localized = Partial<Record<Lang, string>>;
+
 export type Review = {
   name: string;
-  /** City or country, e.g. "Москва" or "London". */
-  from?: string;
+  /** Spelling of the name for other site versions, e.g. { en: "Alexey Morozov" }. */
+  localizedName?: Localized;
+  /** City or country, e.g. "Москва" or { ru: "Украина", en: "Ukraine" }. */
+  from?: string | Localized;
   photo?: string;
   /** Review text in the language the guest wrote it. */
   text: string;
-  /** Language of the text; shown to every visitor, labelled when it differs from the page. */
+  /** Language the guest wrote in. */
   lang: Lang;
+  /** Translations of the text for the other site versions; marked as translated on the card. */
+  translations?: Localized;
   /** Tour or month, e.g. "Пико-ду-Арейру, октябрь 2026". */
-  trip?: string;
+  trip?: string | Localized;
 };
 
 export const REVIEWS: Review[] = [
@@ -26,45 +33,106 @@ export const REVIEWS: Review[] = [
     photo: "/assets/reviews/sophie-bennett.webp",
     lang: "en",
     text: "I’d already spent two days in Funchal and thought I’d seen most of the old town. Ten minutes into our walk, we turned down a lane I’d passed twice without noticing. You told me why the old shop doors were so wide, and after that I kept spotting them everywhere. I’m usually the first person to get bored on a guided walk, so that came as a bit of a surprise.",
+    translations: {
+      ru: "Я уже провела два дня в Фуншале и думала, что видела почти весь старый город. Минут через десять прогулки мы свернули в переулок, мимо которого я дважды прошла, не заметив. Вы рассказали, почему у старых лавок такие широкие двери, и после этого я стала замечать их повсюду. Обычно на экскурсиях я первая начинаю скучать, так что для меня это стало приятной неожиданностью.",
+      be: "Я ўжо правяла два дні ў Фуншале і думала, што бачыла амаль увесь стары горад. Хвілін праз дзесяць прагулкі мы звярнулі ў завулак, міма якога я двойчы прайшла, не заўважыўшы. Вы расказалі, чаму ў старых крамаў такія шырокія дзверы, і пасля гэтага я пачала заўважаць іх усюды. Звычайна на экскурсіях я першая пачынаю сумаваць, таму для мяне гэта стала прыемнай нечаканасцю.",
+      uk: "Я вже провела два дні у Фуншалі й думала, що бачила майже все старе місто. Хвилин за десять прогулянки ми звернули в провулок, повз який я двічі пройшла, не помітивши. Ви розповіли, чому в старих крамниць такі широкі двері, і після цього я почала помічати їх усюди. Зазвичай на екскурсіях я перша починаю нудьгувати, тож для мене це стало приємною несподіванкою.",
+    },
   },
   {
     name: "Martin Keller",
     photo: "/assets/reviews/martin-keller.webp",
     lang: "en",
     text: "Low cloud was sitting over the ridge when we set off. You gave us two options, explained what the footing would be like on each, and let us decide. We took the lower trail and stopped by a levada, where you showed us how the little gates divert the water. I appreciated how calmly you changed the plan and how clearly you explained things along the way.",
+    translations: {
+      ru: "Когда мы выезжали, над хребтом висели низкие облака. Вы предложили нам два варианта, объяснили, какая тропа будет под ногами на каждом, и дали выбрать самим. Мы пошли по нижней тропе и остановились у левады, где вы показали, как маленькие заслонки перенаправляют воду. Мне понравилось, как спокойно вы поменяли план и как понятно всё объясняли по дороге.",
+      be: "Калі мы выпраўляліся, над грэбнем віселі нізкія хмары. Вы прапанавалі нам два варыянты, растлумачылі, якая сцежка будзе пад нагамі на кожным, і далі выбраць самім. Мы пайшлі па ніжняй сцежцы і спыніліся каля левады, дзе вы паказалі, як маленькія засаўкі перанакіроўваюць ваду. Мне спадабалася, як спакойна вы змянілі план і як зразумела ўсё тлумачылі па дарозе.",
+      uk: "Коли ми вирушали, над хребтом висіли низькі хмари. Ви запропонували нам два варіанти, пояснили, яка стежка буде під ногами на кожному, і дали вибрати самим. Ми пішли нижньою стежкою й зупинилися біля левади, де ви показали, як маленькі заслінки перенаправляють воду. Мені сподобалося, як спокійно ви змінили план і як зрозуміло все пояснювали дорогою.",
+    },
   },
   {
     name: "Olena Kovalenko",
-    from: "Ukraine",
+    from: { ru: "Украина", en: "Ukraine", be: "Украіна", uk: "Україна" },
+    trip: {
+      ru: "Семейный отдых",
+      en: "Family holiday",
+      be: "Сямейны адпачынак",
+      uk: "Сімейний відпочинок",
+    },
     photo: "/assets/reviews/olena-kovalenko.webp",
     lang: "en",
-    trip: "Family holiday",
     text: "About an hour in, my youngest went very quiet, which usually means we have ten minutes before everything falls apart. You spotted it before I did and suggested a snack break. Later, you asked the children to look for a little channel carrying water beside the path, and suddenly they were racing to tell us where it went. My daughter still brings up that walk when we look through our holiday photos.",
+    translations: {
+      ru: "Примерно через час мой младший совсем притих — обычно это значит, что минут через десять всё развалится. Вы заметили это раньше меня и предложили перекусить. Потом вы попросили детей найти маленький канал с водой у тропы, и они наперегонки бежали рассказать нам, куда он ведёт. Дочка до сих пор вспоминает ту прогулку, когда мы смотрим фотографии из отпуска.",
+      be: "Прыкладна праз гадзіну мой малодшы зусім прыціх — звычайна гэта значыць, што хвілін праз дзесяць усё разваліцца. Вы заўважылі гэта раней за мяне і прапанавалі перакусіць. Потым вы папрасілі дзяцей знайсці маленькі канал з вадой каля сцежкі, і яны навыперадкі беглі расказаць нам, куды ён вядзе. Дачка дагэтуль успамінае тую прагулку, калі мы глядзім фота з адпачынку.",
+      uk: "Приблизно за годину мій молодший зовсім притих — зазвичай це означає, що хвилин за десять усе розвалиться. Ви помітили це раніше за мене й запропонували перекусити. Потім ви попросили дітей знайти маленький канал із водою біля стежки, і вони навипередки бігли розповісти нам, куди він веде. Донька досі згадує ту прогулянку, коли ми переглядаємо фото з відпустки.",
+    },
   },
   {
     name: "Daniel Costa",
     photo: "/assets/reviews/daniel-costa.webp",
     lang: "en",
     text: "We drove straight past the viewpoint I’d pinned. A few minutes later you pulled over, and we took a path down to an old stone landing right by the sea. There were two people fishing and that was about it. I’d been to Madeira before, and I still spent the drive back wondering how many places like that I’d gone right past.",
+    translations: {
+      ru: "Мы проехали мимо смотровой площадки, которую я отметил на карте. Через несколько минут вы остановились, и мы спустились по тропинке к старому каменному причалу у самого моря. Там было двое рыбаков — и больше никого. Я уже бывал на Мадейре, но всю обратную дорогу думал, мимо скольких таких мест я раньше проезжал.",
+      be: "Мы праехалі міма агляднай пляцоўкі, якую я пазначыў на карце. Праз некалькі хвілін вы спыніліся, і мы спусціліся сцежкай да старога каменнага прычала ля самага мора. Там было двое рыбакоў — і больш нікога. Я ўжо бываў на Мадэйры, але ўсю дарогу назад думаў, міма колькіх такіх месцаў я раней праязджаў.",
+      uk: "Ми проїхали повз оглядовий майданчик, який я позначив на мапі. За кілька хвилин ви зупинилися, і ми спустилися стежкою до старого кам’яного причалу біля самого моря. Там було двоє рибалок — і більше нікого. Я вже бував на Мадейрі, але всю дорогу назад думав, повз скільки таких місць я раніше проїжджав.",
+    },
   },
   {
     name: "Eva van Dijk",
     photo: "/assets/reviews/eva-van-dijk.webp",
     lang: "en",
     text: "I mentioned at the start that I was a little worried about the hills. You found us a gentler way through the village and paused whenever there was somewhere to sit. At one of those stops you told me how people used to get their produce down to the coast, and we ended up talking about what life must have been like before the roads. I felt very well looked after, and I never felt that I was holding you up.",
+    translations: {
+      ru: "В начале я сказала, что немного переживаю из-за подъёмов. Вы нашли для нас более пологий путь через деревню и останавливались везде, где можно было присесть. На одной из таких остановок вы рассказали, как раньше спускали урожай к побережью, и мы разговорились о том, какой была жизнь до появления дорог. Я чувствовала, что обо мне по-настоящему заботятся, и ни разу не почувствовала, что задерживаю вас.",
+      be: "На пачатку я сказала, што крыху хвалююся з-за пад’ёмаў. Вы знайшлі для нас больш пакаты шлях праз вёску і спыняліся ўсюды, дзе можна было прысесці. На адным з такіх прыпынкаў вы расказалі, як раней спускалі ўраджай да ўзбярэжжа, і мы разгаварыліся пра тое, якім было жыццё да з’яўлення дарог. Я адчувала, што пра мяне сапраўды клапоцяцца, і ні разу не адчула, што затрымліваю вас.",
+      uk: "На початку я сказала, що трохи хвилююся через підйоми. Ви знайшли для нас пологіший шлях через село й зупинялися всюди, де можна було присісти. На одній із таких зупинок ви розповіли, як колись спускали врожай до узбережжя, і ми розговорилися про те, яким було життя до появи доріг. Я відчувала, що про мене по-справжньому дбають, і жодного разу не відчула, що затримую вас.",
+    },
   },
   {
     name: "Алексей Морозов",
-    from: "Россия",
+    localizedName: { en: "Alexey Morozov" },
+    from: { ru: "Россия", en: "Russia", be: "Расія", uk: "Росія" },
     photo: "/assets/reviews/alexey-morozov.webp",
     lang: "ru",
     text: "Я обычно сам езжу по островам, но на Мадейре решил взять экскурсию и теперь рад, что так сделал. Больше всего запомнилось, как мы свернули с дороги и вышли к старой тропе между террасами — я бы сам этот поворот точно пропустил. Вы показали, как вода доходит до участков, и рассказали, зачем здесь до сих пор ухаживают за этими каналами. Я по дороге задал, наверное, вопросов двадцать, и ни разу не почувствовал, что мы куда-то спешим. Если бы друзья собрались на Мадейру, я бы дал им ваш контакт.",
+    translations: {
+      en: "I usually explore islands on my own, but on Madeira I decided to book a tour, and now I’m glad I did. What stayed with me most was when we turned off the road and came out onto an old path between the terraces — I’d definitely have missed that turn on my own. You showed us how the water reaches the plots and explained why people still look after these channels. I must have asked about twenty questions along the way, and not once did I feel we were in a hurry. If friends were heading to Madeira, I’d give them your contact.",
+      be: "Звычайна я сам езджу па астравах, але на Мадэйры вырашыў узяць экскурсію і цяпер рады, што так зрабіў. Найбольш запомнілася, як мы звярнулі з дарогі і выйшлі да старой сцежкі паміж тэрасамі — сам я гэты паварот дакладна прапусціў бы. Вы паказалі, як вада даходзіць да ўчасткаў, і расказалі, навошта тут дагэтуль даглядаюць гэтыя каналы. Па дарозе я задаў, напэўна, пытанняў дваццаць і ні разу не адчуў, што мы кудысьці спяшаемся. Калі б сябры сабраліся на Мадэйру, я даў бы ім ваш кантакт.",
+      uk: "Зазвичай я сам подорожую островами, але на Мадейрі вирішив узяти екскурсію і тепер радий, що так зробив. Найбільше запам’яталося, як ми звернули з дороги й вийшли до старої стежки між терасами — сам я цей поворот точно пропустив би. Ви показали, як вода доходить до ділянок, і розповіли, навіщо тут досі доглядають ці канали. Дорогою я поставив, мабуть, запитань двадцять і жодного разу не відчув, що ми кудись поспішаємо. Якби друзі зібралися на Мадейру, я дав би їм ваш контакт.",
+    },
   },
 ];
 
+function pick(value: string | Localized | undefined, lang: Lang, original: Lang) {
+  if (value === undefined || typeof value === "string") return value;
+  return value[lang] ?? value[original] ?? value.en;
+}
+
+/** What a card shows on a given site version; translatedFrom is set when the text is a translation. */
+export function localizeReview(review: Review, lang: Lang) {
+  const translation = review.lang === lang ? undefined : review.translations?.[lang];
+  return {
+    name: review.localizedName?.[lang] ?? review.name,
+    from: pick(review.from, lang, review.lang),
+    trip: pick(review.trip, lang, review.lang),
+    text: translation ?? review.text,
+    textLang: translation ? lang : review.lang,
+    translatedFrom: translation ? review.lang : null,
+  };
+}
+
 export const reviewsCopy: Record<
   Lang,
-  { title: string; lead: string; demo: string; demoName: string; demoText: string }
+  {
+    title: string;
+    lead: string;
+    demo: string;
+    demoName: string;
+    demoText: string;
+    translated: string;
+  }
 > = {
   ru: {
     title: "Отзывы гостей",
@@ -72,6 +140,7 @@ export const reviewsCopy: Record<
     demo: "Пример карточки — здесь будет настоящий отзыв",
     demoName: "Имя гостя",
     demoText: "Здесь будет текст отзыва гостя: 2–4 предложения о поездке.",
+    translated: "Перевод",
   },
   en: {
     title: "Guest reviews",
@@ -79,6 +148,7 @@ export const reviewsCopy: Record<
     demo: "Sample card — a real review goes here",
     demoName: "Guest name",
     demoText: "The guest's review goes here: 2–4 sentences about the trip.",
+    translated: "Translated",
   },
   be: {
     title: "Водгукі гасцей",
@@ -86,6 +156,7 @@ export const reviewsCopy: Record<
     demo: "Прыклад карткі — тут будзе сапраўдны водгук",
     demoName: "Імя госця",
     demoText: "Тут будзе тэкст водгуку госця: 2–4 сказы пра паездку.",
+    translated: "Пераклад",
   },
   uk: {
     title: "Відгуки гостей",
@@ -93,6 +164,7 @@ export const reviewsCopy: Record<
     demo: "Приклад картки — тут буде справжній відгук",
     demoName: "Ім’я гостя",
     demoText: "Тут буде текст відгуку гостя: 2–4 речення про поїздку.",
+    translated: "Переклад",
   },
 };
 
