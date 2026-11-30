@@ -1,5 +1,5 @@
-import { Car } from "lucide-react";
 import type { Lang } from "@/lib/i18n/lang";
+import { imageCredits } from "@/lib/image-credits";
 import {
   bookingSteps,
   bookingTitle,
@@ -115,21 +115,18 @@ export function PriceIncludes({ lang }: { lang: Lang }) {
 
 export function CarBlock({ lang }: { lang: Lang }) {
   const t = carBlock;
+  const car = imageCredits["vw-t-cross"];
   return (
     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" data-car-block>
-      <div className="grid gap-6 rounded-2xl border border-border bg-card p-6 sm:p-8 md:grid-cols-[auto_1fr] md:items-start">
-        {t.photo ? (
-          <img
-            src={t.photo}
-            alt="Volkswagen T-Cross"
-            loading="lazy"
-            className="h-40 w-full rounded-xl object-cover md:h-44 md:w-72"
-          />
-        ) : (
-          <span className="grid h-16 w-16 place-items-center rounded-full bg-mosaic-mist text-mosaic-ocean">
-            <Car className="h-8 w-8" aria-hidden />
-          </span>
-        )}
+      <div className="grid gap-6 rounded-2xl border border-border bg-card p-6 sm:p-8 md:grid-cols-[auto_1fr] md:items-center">
+        <img
+          src={car.src}
+          alt={car.alt[lang]}
+          loading="lazy"
+          width={1200}
+          height={661}
+          className="h-auto w-full max-w-sm md:w-80"
+        />
         <div>
           <h2 className="font-display text-2xl font-extrabold text-mosaic-deep sm:text-3xl">
             {t.title[lang]}

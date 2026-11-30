@@ -56,7 +56,8 @@ export type ImageId =
   | "church-camara"
   | "church-sao-jorge"
   | "blandys-wine-lodge"
-  | "cabo-girao";
+  | "cabo-girao"
+  | "vw-t-cross";
 
 export type ImageCredit = {
   id: ImageId;
@@ -676,6 +677,28 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       be: "Від са скайвока Cabo Girão уніз на акіян і тэрасы ля падножжа скалы",
       uk: "Вид зі скайвоку Cabo Girão вниз на океан і тераси біля підніжжя скелі",
       ru: "Вид со скайвока Cabo Girão вниз на океан и террасы у подножия скалы",
+    },
+  },
+  "vw-t-cross": {
+    id: "vw-t-cross",
+    slot: {
+      en: "Volkswagen T-Cross in the “Your car for the day” block (background removed)",
+      be: "Volkswagen T-Cross у блоку «Ваша машына на дзень» (фон выдалены)",
+      uk: "Volkswagen T-Cross у блоці «Ваше авто на день» (фон видалено)",
+      ru: "Volkswagen T-Cross в блоке «Ваша машина на день» (фон удалён)",
+    },
+    localPath: "public/assets/vw-t-cross.webp",
+    src: "/assets/vw-t-cross.webp",
+    author: "M 93",
+    license: "CC BY-SA 3.0 DE",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:VW_T-Cross_R-Line_(Facelift)_%E2%80%93_f_11102025.jpg",
+    alt: {
+      en: "Light blue Volkswagen T-Cross",
+      be: "Блакітны Volkswagen T-Cross",
+      uk: "Блакитний Volkswagen T-Cross",
+      ru: "Голубой Volkswagen T-Cross",
     },
   },
 };

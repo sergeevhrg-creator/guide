@@ -324,7 +324,7 @@ export const priceIncludes: {
 };
 
 /** Pavel's car, confirmed by Pavel on 30 Nov 2026: new blue VW T-Cross, free child seat, free water. */
-export const carBlock: { title: Text; lead: Text; points: Text[]; photo?: string } = {
+export const carBlock: { title: Text; lead: Text; points: Text[] } = {
   title: {
     en: "Your car for the day",
     be: "Ваша машына на дзень",
