@@ -1,0 +1,112 @@
+import { useEffect, useState } from "react";
+import { Quote } from "lucide-react";
+import type { Lang } from "@/lib/i18n/lang";
+import { REVIEWS, initials, reviewsCopy, reviewsForLang, type Review } from "@/lib/reviews";
+
+const langLabel: Record<Lang, string> = { ru: "RU", en: "EN", be: "BE", uk: "UK" };
+
+/** ?reviews=demo shows empty sample cards so the layout can be checked before real reviews exist. */
+function useDemo() {
+  const [demo, setDemo] = useState(false);
+  useEffect(() => {
+    setDemo(new URLSearchParams(window.location.search).get("reviews") === "demo");
+  }, []);
+  return demo;
+}
+
+function Avatar({ review }: { review: Review }) {
+  if (review.photo) {
+    return (
+      <img
+        src={review.photo}
+        alt={review.name}
+        width={56}
+        height={56}
+        loading="lazy"
+        className="h-14 w-14 shrink-0 rounded-full object-cover"
+      />
+    );
+  }
+  return (
+    <span
+      aria-hidden
+      className="grid h-14 w-14 shrink-0 place-items-center rounded-full bg-mosaic-flower font-display text-lg font-extrabold text-mosaic-deep"
+    >
+      {initials(review.name)}
+    </span>
+  );
+}
+
+function Card({
+  review,
+  lang,
+  demoLabel,
+}: {
+  review: Review;
+  lang: Lang;
+  demoLabel?: string | undefined;
+}) {
+  return (
+    <figure
+      className={`flex h-full flex-col rounded-2xl border bg-card p-6 ${
+        demoLabel ? "border-dashed border-mosaic-ocean/40" : "border-border"
+      }`}
+    >
+      {demoLabel && (
+        <p className="mb-3 text-xs font-bold uppercase tracking-wide text-mosaic-ocean">
+          {demoLabel}
+        </p>
+      )}
+      <Quote className="h-6 w-6 text-mosaic-flower" aria-hidden />
+      <blockquote lang={review.lang} className="mt-3 flex-1 leading-7 text-foreground">
+        {review.text}
+      </blockquote>
+      <figcaption className="mt-5 flex items-center gap-3">
+        <Avatar review={review} />
+        <span className="min-w-0">
+          <span className="block font-bold text-mosaic-deep">{review.name}</span>
+          {(review.from || review.trip) && (
+            <span className="block text-sm text-muted-foreground">
+              {[review.from, review.trip].filter(Boolean).join(" · ")}
+            </span>
+          )}
+        </span>
+        {review.lang !== lang && (
+          <span className="ml-auto rounded bg-mosaic-mist px-2 py-0.5 text-xs font-bold text-mosaic-deep">
+            {langLabel[review.lang]}
+          </span>
+        )}
+      </figcaption>
+    </figure>
+  );
+}
+
+/** Guest reviews; renders nothing until real reviews are added to src/lib/reviews.ts. */
+export function Reviews({ lang }: { lang: Lang }) {
+  const demo = useDemo();
+  const t = reviewsCopy[lang];
+  const real = reviewsForLang(REVIEWS, lang);
+  if (real.length === 0 && !demo) return null;
+
+  const sample: Review = { name: t.demoName, text: t.demoText, lang };
+  const cards = real.length > 0 ? real : [sample, sample, sample];
+
+  return (
+    <section id="reviews" className="scroll-mt-40 bg-background py-16 sm:py-20" data-reviews>
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <h2 className="font-display text-3xl font-extrabold text-mosaic-deep">{t.title}</h2>
+        <p className="mt-3 max-w-2xl leading-7 text-muted-foreground">{t.lead}</p>
+        <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          {cards.map((review, i) => (
+            <Card
+              key={`${review.name}-${i}`}
+              review={review}
+              lang={lang}
+              demoLabel={real.length === 0 ? t.demo : undefined}
+            />
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

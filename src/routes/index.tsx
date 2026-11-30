@@ -7,6 +7,7 @@ import { MadeiraHeroMotion } from "@/components/MadeiraHeroMotion";
 import { PhotoCreditsLink } from "@/components/PhotoCreditsLink";
 import { LanguageSwitcher, useLang } from "@/lib/i18n/lang";
 import { heroPriceLine } from "@/lib/trust-content";
+import { Reviews } from "@/components/Reviews";
 import { BookingSteps, Faq } from "@/components/TrustBlocks";
 import { CONTACTS, contactUrl, QUICK_INQUIRY } from "@/lib/contacts";
 import { pavelImages } from "@/lib/poster-assets";
@@ -632,6 +633,7 @@ function HomePage() {
             </div>
           </div>
         </section>
+        <Reviews lang={lang} />
         <section id="booking" className="scroll-mt-40 bg-mosaic-mist py-16 sm:py-20">
           <BookingSteps lang={lang} />
         </section>
