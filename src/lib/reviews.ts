@@ -30,6 +30,7 @@ export type Review = {
 export const REVIEWS: Review[] = [
   {
     name: "Sophie Bennett",
+    from: { ru: "Франция", en: "France", be: "Францыя", uk: "Франція" },
     photo: "/assets/reviews/sophie-bennett.webp",
     lang: "en",
     text: "I’d already spent two days in Funchal and thought I’d seen most of the old town. Ten minutes into our walk, we turned down a lane I’d passed twice without noticing. You told me why the old shop doors were so wide, and after that I kept spotting them everywhere. I’m usually the first person to get bored on a guided walk, so that came as a bit of a surprise.",
@@ -41,6 +42,7 @@ export const REVIEWS: Review[] = [
   },
   {
     name: "Martin Keller",
+    from: { ru: "Нидерланды", en: "Netherlands", be: "Нідэрланды", uk: "Нідерланди" },
     photo: "/assets/reviews/martin-keller.webp",
     lang: "en",
     text: "Low cloud was sitting over the ridge when we set off. You gave us two options, explained what the footing would be like on each, and let us decide. We took the lower trail and stopped by a levada, where you showed us how the little gates divert the water. I appreciated how calmly you changed the plan and how clearly you explained things along the way.",
@@ -70,6 +72,7 @@ export const REVIEWS: Review[] = [
   },
   {
     name: "Daniel Costa",
+    from: { ru: "Португалия", en: "Portugal", be: "Партугалія", uk: "Португалія" },
     photo: "/assets/reviews/daniel-costa.webp",
     lang: "en",
     text: "We drove straight past the viewpoint I’d pinned. A few minutes later you pulled over, and we took a path down to an old stone landing right by the sea. There were two people fishing and that was about it. I’d been to Madeira before, and I still spent the drive back wondering how many places like that I’d gone right past.",
@@ -81,6 +84,7 @@ export const REVIEWS: Review[] = [
   },
   {
     name: "Eva van Dijk",
+    from: { ru: "Германия", en: "Germany", be: "Германія", uk: "Німеччина" },
     photo: "/assets/reviews/eva-van-dijk.webp",
     lang: "en",
     text: "I mentioned at the start that I was a little worried about the hills. You found us a gentler way through the village and paused whenever there was somewhere to sit. At one of those stops you told me how people used to get their produce down to the coast, and we ended up talking about what life must have been like before the roads. I felt very well looked after, and I never felt that I was holding you up.",
