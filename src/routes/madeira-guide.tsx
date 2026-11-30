@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { useMemo, useState, type FormEvent } from "react";
+import { useMemo, useState } from "react";
 import {
   AlertTriangle,
   ArrowLeft,
@@ -20,12 +20,10 @@ import { PhotoCreditsLink } from "@/components/PhotoCreditsLink";
 import { LanguageSwitcher, useLang } from "@/lib/i18n/lang";
 import { mosaicContent } from "@/lib/mosaic-content";
 import { guideTabs, type GuideCard } from "@/lib/guide-content";
-import { contactUrl } from "@/lib/contacts";
-import { buildInquiryMessage, openWhatsAppLabel } from "@/lib/inquiry-message";
+
 import { isIndexableGuideCategory } from "@/lib/guide-categories";
 import { localizedSeoLinks, titleWithBrand, validateLangSearch } from "@/lib/seo";
-import { openMessenger } from "@/lib/messenger";
-import { readAttribution, sourceSummary } from "@/lib/tracking";
+import { SalesInquiryForm } from "@/components/SalesInquiryForm";
 
 const pageStrings = {
   en: {
@@ -215,24 +213,6 @@ function MadeiraGuidePage() {
 
   const healthTab = useMemo(() => guideTabs.find((tab) => tab.id === "health"), []);
 
-  function submit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault();
-    const data = new FormData(event.currentTarget);
-    const message = buildInquiryMessage({
-      topic: page.formTitle,
-      lang,
-      name: String(data.get("name") ?? ""),
-      contact: String(data.get("contact") ?? ""),
-      details: [["Question / Вопрос", String(data.get("question") ?? "")]],
-    });
-    openMessenger(contactUrl("whatsapp", message), "generate_lead", {
-      form_location: "madeira_guide",
-      lang,
-      channel: "whatsapp",
-      lead_source: sourceSummary(readAttribution()) || "direct",
-    });
-  }
-
   function focusForm() {
     setFormActive(true);
     document.getElementById("inquiry")?.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -362,10 +342,12 @@ function MadeiraGuidePage() {
                       </div>
                     ) : null}
                     {isIndexableGuideCategory(tab.id) ? (
-                      <Button asChild variant="outline" className="mt-5 h-auto min-h-11 whitespace-normal py-3 font-bold">
-                        <a href={`/madeira-guide/${tab.id}?lang=${lang}`}>
-                          {page.openSection}
-                        </a>
+                      <Button
+                        asChild
+                        variant="outline"
+                        className="mt-5 h-auto min-h-11 whitespace-normal py-3 font-bold"
+                      >
+                        <a href={`/madeira-guide/${tab.id}?lang=${lang}`}>{page.openSection}</a>
                       </Button>
                     ) : null}
                   </div>
@@ -408,37 +390,9 @@ function MadeiraGuidePage() {
               </Button>
             </div>
             <div className="rounded-md bg-card p-6 shadow-lg sm:p-8">
-              <form onSubmit={submit} onFocus={() => setFormActive(true)} className="grid gap-4">
-                  <input
-                    name="name"
-                    required
-                    aria-label={t.name}
-                    placeholder={t.name}
-                    className="h-12 rounded-md border border-input bg-background px-4 outline-none focus:border-mosaic-ocean focus:ring-2 focus:ring-mosaic-ocean/15"
-                  />
-                  <input
-                    name="contact"
-                    required
-                    aria-label={t.contact}
-                    placeholder={t.contact}
-                    className="h-12 rounded-md border border-input bg-background px-4 outline-none focus:border-mosaic-ocean focus:ring-2 focus:ring-mosaic-ocean/15"
-                  />
-                  <textarea
-                    name="question"
-                    aria-label={page.formQuestion}
-                    placeholder={page.formQuestion}
-                    rows={4}
-                    className="rounded-md border border-input bg-background p-4 outline-none focus:border-mosaic-ocean focus:ring-2 focus:ring-mosaic-ocean/15"
-                  />
-                  <Button
-                    type="submit"
-                    size="lg"
-                    className="bg-mosaic-deep font-extrabold hover:bg-mosaic-ocean"
-                  >
-                    {openWhatsAppLabel[lang]}
-                    <Send />
-                  </Button>
-              </form>
+              <div onFocus={() => setFormActive(true)}>
+                <SalesInquiryForm selected={page.formTitle} location="madeira_guide" hideIntro />
+              </div>
             </div>
           </div>
         </section>
@@ -465,7 +419,8 @@ function MadeiraGuidePage() {
       >
         <DialogContent className="max-h-[90vh] max-w-2xl overflow-y-auto">
           <DialogTitle className="pr-8 font-display text-2xl font-extrabold text-mosaic-deep">
-            {selectedCard && (typeof selectedCard.name === "string" ? selectedCard.name : selectedCard.name[lang])}
+            {selectedCard &&
+              (typeof selectedCard.name === "string" ? selectedCard.name : selectedCard.name[lang])}
           </DialogTitle>
           <DialogDescription className="flex items-center gap-2">
             <MapPin className="h-4 w-4" />
