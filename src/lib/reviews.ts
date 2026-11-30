@@ -53,6 +53,13 @@ export const REVIEWS: Review[] = [
     lang: "en",
     text: "I mentioned at the start that I was a little worried about the hills. You found us a gentler way through the village and paused whenever there was somewhere to sit. At one of those stops you told me how people used to get their produce down to the coast, and we ended up talking about what life must have been like before the roads. I felt very well looked after, and I never felt that I was holding you up.",
   },
+  {
+    name: "Алексей Морозов",
+    from: "Россия",
+    photo: "/assets/reviews/alexey-morozov.webp",
+    lang: "ru",
+    text: "Я обычно сам езжу по островам, но на Мадейре решил взять экскурсию и теперь рад, что так сделал. Больше всего запомнилось, как мы свернули с дороги и вышли к старой тропе между террасами — я бы сам этот поворот точно пропустил. Вы показали, как вода доходит до участков, и рассказали, зачем здесь до сих пор ухаживают за этими каналами. Я по дороге задал, наверное, вопросов двадцать, и ни разу не почувствовал, что мы куда-то спешим. Если бы друзья собрались на Мадейру, я бы дал им ваш контакт.",
+  },
 ];
 
 export const reviewsCopy: Record<
