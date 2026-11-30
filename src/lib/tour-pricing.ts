@@ -37,6 +37,10 @@ export const TOUR_HOURS: Record<string, number> = {
   "cruise-one": 5,
   "cruise-two": 14,
   "photo-tour": 6,
+  "levada-25-fontes": 7,
+  "pico-ruivo": 8,
+  "caldeirao-verde": 7,
+  "whole-island": 10,
 };
 
 // Extra fee on top of the hourly rate (photographer's work for the photo tour).

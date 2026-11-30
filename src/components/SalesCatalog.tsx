@@ -13,6 +13,7 @@ import { salesEditorialEn } from "@/lib/sales-editorial-en";
 import { getTourPageSlug } from "@/lib/tour-pages";
 import { publicTourParagraphs, tourExtrasNote } from "@/lib/tour-pricing";
 import { TourPrice } from "@/components/TourPrice";
+import { trailFeeNote } from "@/lib/trail-fees";
 import { generatedTourCovers } from "@/lib/generated-tour-covers";
 import photoTourCover from "@/assets/sales/31-photo-tour-madeira-textless-v1.webp";
 
@@ -91,6 +92,11 @@ export function SalesTourCard({
         <p data-tour-extras className="mt-1 text-xs leading-5 text-muted-foreground">
           {tourExtrasNote[lang]}
         </p>
+        {trailFeeNote(tour.id, lang) && (
+          <p data-trail-fee className="mt-2 text-xs font-semibold leading-5 text-mosaic-deep">
+            {trailFeeNote(tour.id, lang)}
+          </p>
+        )}
         <p data-child-seat className="mt-3 text-sm font-bold leading-6 text-mosaic-leaf">
           {salesCopy.childSeat[lang]}
         </p>
@@ -172,6 +178,11 @@ export function TourDetailsDialog({
               {tourDuration(tour, lang)} · <TourPrice id={tour.id} lang={lang} />
             </p>
             <p className="text-sm leading-6 text-muted-foreground">{tourExtrasNote[lang]}</p>
+            {trailFeeNote(tour.id, lang) && (
+              <p data-trail-fee className="text-sm font-semibold leading-6 text-mosaic-deep">
+                {trailFeeNote(tour.id, lang)}
+              </p>
+            )}
             <p className="text-sm leading-6">{salesCopy.checks[lang]}</p>
             <Button
               onClick={() => onDiscuss(tourTitle(tour, lang))}
@@ -204,6 +215,10 @@ const neutralPhotos: Record<string, ImageId> = {
   "cruise-one": "cabo-girao",
   "cruise-two": "porto-moniz",
   "photo-tour": "sao-lourenco",
+  "levada-25-fontes": "levada",
+  "pico-ruivo": "pico-arieiro",
+  "caldeirao-verde": "balcoes",
+  "whole-island": "home-coast",
 };
 const photoTourArtCopy: Record<
   Lang,
