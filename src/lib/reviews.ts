@@ -20,7 +20,14 @@ export type Review = {
   trip?: string;
 };
 
-export const REVIEWS: Review[] = [];
+export const REVIEWS: Review[] = [
+  {
+    name: "Sophie Bennett",
+    photo: "/assets/reviews/sophie-bennett.webp",
+    lang: "en",
+    text: "I’d already spent two days in Funchal and thought I’d seen most of the old town. Ten minutes into our walk, we turned down a lane I’d passed twice without noticing. You told me why the old shop doors were so wide, and after that I kept spotting them everywhere. I’m usually the first person to get bored on a guided walk, so that came as a bit of a surprise.",
+  },
+];
 
 export const reviewsCopy: Record<
   Lang,
