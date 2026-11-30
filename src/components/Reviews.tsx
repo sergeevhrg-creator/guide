@@ -37,7 +37,15 @@ function Avatar({ review }: { review: Review }) {
   );
 }
 
-function Card({ review, lang, demoLabel }: { review: Review; lang: Lang; demoLabel?: string }) {
+function Card({
+  review,
+  lang,
+  demoLabel,
+}: {
+  review: Review;
+  lang: Lang;
+  demoLabel?: string | undefined;
+}) {
   return (
     <figure
       className={`flex h-full flex-col rounded-2xl border bg-card p-6 ${
