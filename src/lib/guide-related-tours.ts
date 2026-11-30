@@ -6,8 +6,8 @@ import type { IndexableGuideCategoryId } from "@/lib/guide-categories";
 /** Tours that visit the places described in each indexable guide section (internal links for readers and search). */
 export const guideRelatedTourIds: Record<IndexableGuideCategoryId, readonly string[]> = {
   beaches: ["family-west", "camara", "east-north", "cruise-two"],
-  levadas: ["screen-free", "balcoes", "fanal", "east-north"],
-  mountains: ["sunrise", "curral", "fanal", "balcoes"],
+  levadas: ["levada-25-fontes", "caldeirao-verde", "balcoes", "screen-free"],
+  mountains: ["sunrise", "pico-ruivo", "curral", "fanal"],
   churches: ["funchal", "east-north", "camara", "cruise-one"],
 };
 

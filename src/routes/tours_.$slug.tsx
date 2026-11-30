@@ -35,6 +35,7 @@ import {
   tourPriceEur,
 } from "@/lib/tour-pricing";
 import { TourPrice } from "@/components/TourPrice";
+import { trailFeeNote } from "@/lib/trail-fees";
 import { Reviews } from "@/components/Reviews";
 import {
   BookingSteps,
@@ -535,6 +536,14 @@ function TourPage() {
                   <span className="mt-1 block text-xs font-normal leading-5 text-muted-foreground">
                     {tourExtrasNote[lang]}
                   </span>
+                  {trailFeeNote(page.tourId, lang) && (
+                    <span
+                      data-trail-fee
+                      className="mt-1 block text-xs font-semibold leading-5 text-mosaic-deep"
+                    >
+                      {trailFeeNote(page.tourId, lang)}
+                    </span>
+                  )}
                 </>
               }
             />

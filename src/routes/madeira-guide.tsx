@@ -1,4 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { articles, articlesHeading } from "@/lib/articles";
+import { imageCredits } from "@/lib/image-credits";
 import { useMemo, useState } from "react";
 import {
   AlertTriangle,
@@ -366,6 +368,43 @@ function MadeiraGuidePage() {
             </Tabs>
           </div>
         </section>
+
+        <nav
+          aria-label={articlesHeading[lang]}
+          data-guide-articles
+          className="bg-background px-4 pb-12 sm:px-6 sm:pb-16 lg:px-8"
+        >
+          <div className="mx-auto max-w-7xl">
+            <h2 className="font-display text-2xl font-extrabold text-mosaic-deep sm:text-3xl">
+              {articlesHeading[lang]}
+            </h2>
+            <ul className="mt-6 grid gap-4 md:grid-cols-3">
+              {articles.map((article) => (
+                <li key={article.slug}>
+                  <a
+                    href={`/articles/${article.slug}?lang=${lang}`}
+                    className="flex h-full flex-col overflow-hidden rounded-xl border border-border bg-card transition-colors hover:border-mosaic-ocean"
+                  >
+                    <img
+                      src={imageCredits[article.imageId].src}
+                      alt=""
+                      loading="lazy"
+                      className="aspect-[16/9] w-full object-cover"
+                    />
+                    <span className="p-5">
+                      <span className="block font-display text-lg font-extrabold leading-snug text-mosaic-deep">
+                        {article.copy[lang].title}
+                      </span>
+                      <span className="mt-2 block text-sm leading-6 text-muted-foreground">
+                        {article.copy[lang].description}
+                      </span>
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </nav>
 
         <section id="inquiry" className="scroll-mt-20 bg-mosaic-mist py-16 sm:py-24">
           <div className="mx-auto grid max-w-5xl gap-8 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">

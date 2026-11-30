@@ -19,7 +19,11 @@ export type TourPageId =
   | "blandys"
   | "cruise-one"
   | "cruise-two"
-  | "photo-tour";
+  | "photo-tour"
+  | "levada-25-fontes"
+  | "pico-ruivo"
+  | "caldeirao-verde"
+  | "whole-island";
 
 export type TourPageConfig = {
   tourId: TourPageId;
@@ -319,6 +323,74 @@ export const tourPages = [
     keywords: {
       en: "Madeira photo tour, Madeira photoshoot locations, private Madeira scenic tour",
       ru: "фотосессия на Мадейре, красивые места Мадейры, фототур Мадейра",
+    },
+  },
+  {
+    tourId: "levada-25-fontes",
+    slug: "levada-25-fontes-risco",
+    imageId: "levada",
+    h1: {
+      en: "Levada das 25 Fontes Private Guided Walk",
+      ru: "Левада 25 источников — прогулка с гидом",
+    },
+    seoTitle: {
+      en: "Levada das 25 Fontes & Risco Private Walk",
+      ru: "Левада 25 источников — экскурсия на русском",
+    },
+    keywords: {
+      en: "25 Fontes levada walk, Rabacal levada tour, Risco waterfall Madeira",
+      ru: "левада 25 источников, Рабасал экскурсия, водопад Риску Мадейра",
+    },
+  },
+  {
+    tourId: "pico-ruivo",
+    slug: "pico-areeiro-pico-ruivo-hike",
+    imageId: "pico-arieiro",
+    h1: {
+      en: "Pico do Areeiro to Pico Ruivo Guided Hike",
+      ru: "Поход с Пику-ду-Арейру на Пику-Руйву с гидом",
+    },
+    seoTitle: {
+      en: "Pico do Areeiro to Pico Ruivo Hike (PR1) with a Guide",
+      ru: "Пику-ду-Арейру — Пику-Руйву: поход с русским гидом",
+    },
+    keywords: {
+      en: "Pico do Areeiro to Pico Ruivo hike, PR1 Madeira guide, Madeira mountain hike",
+      ru: "поход Пику-ду-Арейру Пику-Руйву, тропа PR1 Мадейра, восхождение на Пику-Руйву",
+    },
+  },
+  {
+    tourId: "caldeirao-verde",
+    slug: "levada-caldeirao-verde",
+    imageId: "balcoes",
+    h1: {
+      en: "Levada do Caldeirão Verde Private Guided Walk",
+      ru: "Левада Калдейран-Верде — прогулка с гидом",
+    },
+    seoTitle: {
+      en: "Caldeirão Verde Levada Walk (PR9) with a Guide",
+      ru: "Левада Калдейран-Верде — экскурсия на русском",
+    },
+    keywords: {
+      en: "Caldeirao Verde levada walk, PR9 Madeira, Queimadas Santana levada",
+      ru: "левада Калдейран-Верде, тропа PR9 Мадейра, Кеймадаш Сантана",
+    },
+  },
+  {
+    tourId: "whole-island",
+    slug: "whole-madeira-in-one-day",
+    imageId: "home-coast",
+    h1: {
+      en: "The Whole of Madeira in One Day — Private Island Tour",
+      ru: "Вся Мадейра за один день — индивидуальная экскурсия",
+    },
+    seoTitle: {
+      en: "Whole Madeira Island Tour in One Day",
+      ru: "Вся Мадейра за один день — экскурсия на русском",
+    },
+    keywords: {
+      en: "Madeira island tour one day, whole Madeira tour, Madeira full day private tour",
+      ru: "вся Мадейра за один день, экскурсия вокруг Мадейры, обзорная экскурсия Мадейра",
     },
   },
 ] as const satisfies readonly TourPageConfig[];

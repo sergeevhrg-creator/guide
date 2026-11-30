@@ -227,6 +227,10 @@ export const tourChurches: Record<string, [ChurchId, ...ChurchId[]]> = {
   "cruise-one": ["santa-catarina", "camara-sebastiao"],
   "cruise-two": ["seixal", "machico-matriz"],
   "photo-tour": ["machico-matriz"],
+  "levada-25-fontes": ["sao-vicente"],
+  "pico-ruivo": ["monte"],
+  "caldeirao-verde": ["porto-da-cruz"],
+  "whole-island": ["porto-moniz", "machico-matriz"],
 };
 
 /** Localized name with the original Portuguese name in parentheses, e.g. for Google Maps. */
