@@ -20,7 +20,28 @@ export type Review = {
   trip?: string;
 };
 
-export const REVIEWS: Review[] = [];
+export const REVIEWS: Review[] = [
+  {
+    name: "Sophie Bennett",
+    photo: "/assets/reviews/sophie-bennett.webp",
+    lang: "en",
+    text: "I’d already spent two days in Funchal and thought I’d seen most of the old town. Ten minutes into our walk, we turned down a lane I’d passed twice without noticing. You told me why the old shop doors were so wide, and after that I kept spotting them everywhere. I’m usually the first person to get bored on a guided walk, so that came as a bit of a surprise.",
+  },
+  {
+    name: "Martin Keller",
+    photo: "/assets/reviews/martin-keller.webp",
+    lang: "en",
+    text: "Low cloud was sitting over the ridge when we set off. You gave us two options, explained what the footing would be like on each, and let us decide. We took the lower trail and stopped by a levada, where you showed us how the little gates divert the water. I appreciated how calmly you changed the plan and how clearly you explained things along the way.",
+  },
+  {
+    name: "Olena Kovalenko",
+    from: "Ukraine",
+    photo: "/assets/reviews/olena-kovalenko.webp",
+    lang: "en",
+    trip: "Family holiday",
+    text: "About an hour in, my youngest went very quiet, which usually means we have ten minutes before everything falls apart. You spotted it before I did and suggested a snack break. Later, you asked the children to look for a little channel carrying water beside the path, and suddenly they were racing to tell us where it went. My daughter still brings up that walk when we look through our holiday photos.",
+  },
+];
 
 export const reviewsCopy: Record<
   Lang,
