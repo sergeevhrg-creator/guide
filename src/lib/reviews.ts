@@ -41,6 +41,12 @@ export const REVIEWS: Review[] = [
     trip: "Family holiday",
     text: "About an hour in, my youngest went very quiet, which usually means we have ten minutes before everything falls apart. You spotted it before I did and suggested a snack break. Later, you asked the children to look for a little channel carrying water beside the path, and suddenly they were racing to tell us where it went. My daughter still brings up that walk when we look through our holiday photos.",
   },
+  {
+    name: "Daniel Costa",
+    photo: "/assets/reviews/daniel-costa.webp",
+    lang: "en",
+    text: "We drove straight past the viewpoint I’d pinned. A few minutes later you pulled over, and we took a path down to an old stone landing right by the sea. There were two people fishing and that was about it. I’d been to Madeira before, and I still spent the drive back wondering how many places like that I’d gone right past.",
+  },
 ];
 
 export const reviewsCopy: Record<
