@@ -245,3 +245,74 @@ export function faqJsonLd(lang: Lang) {
     })),
   };
 }
+
+/** Shown next to request buttons; keep in line with the thanks page. */
+export const replyPromise: Text = {
+  en: "Pavel usually replies within an hour.",
+  be: "Павел звычайна адказвае на працягу гадзіны.",
+  uk: "Павло зазвичай відповідає протягом години.",
+  ru: "Павел обычно отвечает в течение часа.",
+};
+
+export const priceIncludes: {
+  title: Text;
+  includedTitle: Text;
+  excludedTitle: Text;
+  included: Text[];
+  excluded: Text[];
+} = {
+  title: {
+    en: "What the price includes",
+    be: "Што ўваходзіць у кошт",
+    uk: "Що входить у вартість",
+    ru: "Что входит в стоимость",
+  },
+  includedTitle: { en: "Included", be: "Уваходзіць", uk: "Входить", ru: "Входит" },
+  excludedTitle: {
+    en: "Paid separately",
+    be: "Аплачваецца асобна",
+    uk: "Оплачується окремо",
+    ru: "Оплачивается отдельно",
+  },
+  included: [
+    {
+      en: "Car for up to 4 guests, with Pavel as driver and guide",
+      be: "Машына да 4 чалавек, Павел — кіроўца і гід",
+      uk: "Авто до 4 осіб, Павло — водій і гід",
+      ru: "Машина до 4 человек, Павел — водитель и гид",
+    },
+    {
+      en: "Fuel and insurance",
+      be: "Паліва і страхоўка",
+      uk: "Пальне та страховка",
+      ru: "Топливо и страховка",
+    },
+    {
+      en: "Pick-up from your hotel anywhere on Madeira and drop-off back",
+      be: "Забіраем ад гатэля ў любым месцы Мадэйры і прывозім назад",
+      uk: "Забираємо від готелю будь-де на Мадейрі й привозимо назад",
+      ru: "Забираем от отеля в любой точке Мадейры и привозим обратно",
+    },
+    {
+      en: "Child seat, free of charge",
+      be: "Дзіцячае крэсла — бясплатна",
+      uk: "Дитяче крісло — безкоштовно",
+      ru: "Детское кресло — бесплатно",
+    },
+  ],
+  excluded: [
+    {
+      en: "Entrance tickets, museums and trail fees",
+      be: "Уваходныя білеты, музеі і зборы на сцежках",
+      uk: "Вхідні квитки, музеї та збори на стежках",
+      ru: "Входные билеты, музеи и сборы на тропах",
+    },
+    { en: "Tastings", be: "Дэгустацыі", uk: "Дегустації", ru: "Дегустации" },
+    {
+      en: "Lunch and drinks",
+      be: "Абед і напоі",
+      uk: "Обід і напої",
+      ru: "Обед и напитки",
+    },
+  ],
+};
