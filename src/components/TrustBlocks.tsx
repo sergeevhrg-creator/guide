@@ -1,3 +1,4 @@
+import { Car } from "lucide-react";
 import type { Lang } from "@/lib/i18n/lang";
 import {
   bookingSteps,
@@ -7,6 +8,7 @@ import {
   faqJsonLd,
   faqTitle,
   priceIncludes,
+  carBlock,
 } from "@/lib/trust-content";
 
 export function BookingSteps({ lang }: { lang: Lang }) {
@@ -106,6 +108,44 @@ export function PriceIncludes({ lang }: { lang: Lang }) {
       <div className="mt-6 grid gap-5 md:grid-cols-2">
         {list(t.includedTitle[lang], t.included, "✓", "text-mosaic-leaf")}
         {list(t.excludedTitle[lang], t.excluded, "–", "text-muted-foreground")}
+      </div>
+    </div>
+  );
+}
+
+export function CarBlock({ lang }: { lang: Lang }) {
+  const t = carBlock;
+  return (
+    <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" data-car-block>
+      <div className="grid gap-6 rounded-2xl border border-border bg-card p-6 sm:p-8 md:grid-cols-[auto_1fr] md:items-start">
+        {t.photo ? (
+          <img
+            src={t.photo}
+            alt="Volkswagen T-Cross"
+            loading="lazy"
+            className="h-40 w-full rounded-xl object-cover md:h-44 md:w-72"
+          />
+        ) : (
+          <span className="grid h-16 w-16 place-items-center rounded-full bg-mosaic-mist text-mosaic-ocean">
+            <Car className="h-8 w-8" aria-hidden />
+          </span>
+        )}
+        <div>
+          <h2 className="font-display text-2xl font-extrabold text-mosaic-deep sm:text-3xl">
+            {t.title[lang]}
+          </h2>
+          <p className="mt-3 max-w-3xl leading-7 text-muted-foreground">{t.lead[lang]}</p>
+          <ul className="mt-5 grid gap-2 sm:grid-cols-2">
+            {t.points.map((point, i) => (
+              <li key={i} className="flex gap-2 leading-6">
+                <span aria-hidden className="shrink-0 font-extrabold text-mosaic-leaf">
+                  ✓
+                </span>
+                <span>{point[lang]}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </div>
   );

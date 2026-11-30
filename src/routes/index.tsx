@@ -8,7 +8,7 @@ import { PhotoCreditsLink } from "@/components/PhotoCreditsLink";
 import { LanguageSwitcher, useLang } from "@/lib/i18n/lang";
 import { heroPriceLine, replyPromise } from "@/lib/trust-content";
 import { Reviews } from "@/components/Reviews";
-import { BookingSteps, Faq, PriceIncludes } from "@/components/TrustBlocks";
+import { BookingSteps, Faq, PriceIncludes, CarBlock } from "@/components/TrustBlocks";
 import { CONTACTS, contactUrl, QUICK_INQUIRY } from "@/lib/contacts";
 import { pavelImages } from "@/lib/poster-assets";
 import { imageCredits } from "@/lib/image-credits";
@@ -674,6 +674,9 @@ function HomePage() {
           <BookingSteps lang={lang} />
           <div className="mt-12">
             <PriceIncludes lang={lang} />
+          </div>
+          <div className="mt-12">
+            <CarBlock lang={lang} />
           </div>
         </section>
         <section id="faq" className="scroll-mt-40 bg-background py-16 sm:py-20">

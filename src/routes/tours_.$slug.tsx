@@ -36,7 +36,13 @@ import {
 } from "@/lib/tour-pricing";
 import { TourPrice } from "@/components/TourPrice";
 import { Reviews } from "@/components/Reviews";
-import { BookingSteps, CruiseGuarantee, Faq, PriceIncludes } from "@/components/TrustBlocks";
+import {
+  BookingSteps,
+  CruiseGuarantee,
+  Faq,
+  PriceIncludes,
+  CarBlock,
+} from "@/components/TrustBlocks";
 import { getTourPageBySlug, tourPages, type TourPageLang } from "@/lib/tour-pages";
 import { churchCopy, churchesForTour, churchLabel } from "@/lib/tour-churches";
 import type { TourPageConfig } from "@/lib/tour-pages";
@@ -655,6 +661,9 @@ function TourPage() {
           <BookingSteps lang={lang} />
           <div className="mt-12">
             <PriceIncludes lang={lang} />
+          </div>
+          <div className="mt-12">
+            <CarBlock lang={lang} />
           </div>
         </section>
         <section className="bg-background py-14 sm:py-20">

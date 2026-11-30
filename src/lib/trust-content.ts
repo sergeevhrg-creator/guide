@@ -294,6 +294,12 @@ export const priceIncludes: {
       ru: "Забираем от отеля в любой точке Мадейры и привозим обратно",
     },
     {
+      en: "Bottled water in the car",
+      be: "Вада ў машыне",
+      uk: "Вода в машині",
+      ru: "Вода в машине",
+    },
+    {
       en: "Child seat, free of charge",
       be: "Дзіцячае крэсла — бясплатна",
       uk: "Дитяче крісло — безкоштовно",
@@ -313,6 +319,48 @@ export const priceIncludes: {
       be: "Абед і напоі",
       uk: "Обід і напої",
       ru: "Обед и напитки",
+    },
+  ],
+};
+
+/** Pavel's car, confirmed by Pavel on 30 Nov 2026: new blue VW T-Cross, free child seat, free water. */
+export const carBlock: { title: Text; lead: Text; points: Text[]; photo?: string } = {
+  title: {
+    en: "Your car for the day",
+    be: "Ваша машына на дзень",
+    uk: "Ваше авто на день",
+    ru: "Ваша машина на день",
+  },
+  lead: {
+    en: "A new Volkswagen T-Cross: a compact crossover that handles Madeira’s steep, narrow mountain roads comfortably.",
+    be: "Новы Volkswagen T-Cross — кампактны кросовер, на якім зручна ехаць па стромкіх і вузкіх горных дарогах Мадэйры.",
+    uk: "Новий Volkswagen T-Cross — компактний кросовер, у якому комфортно на крутих і вузьких гірських дорогах Мадейри.",
+    ru: "Новый Volkswagen T-Cross — компактный кроссовер, в котором удобно на крутых и узких горных дорогах Мадейры.",
+  },
+  points: [
+    {
+      en: "Up to 4 guests, private: no other tourists in the car",
+      be: "Да 4 гасцей і толькі вашая кампанія ў машыне",
+      uk: "До 4 гостей, лише ваша компанія в машині",
+      ru: "До 4 гостей, в машине только ваша компания",
+    },
+    {
+      en: "Child seat free of charge — tell Pavel the child’s age",
+      be: "Дзіцячае крэсла бясплатна — скажыце Паўлу ўзрост дзіцяці",
+      uk: "Дитяче крісло безкоштовно — повідомте Павлу вік дитини",
+      ru: "Детское кресло бесплатно — сообщите Павлу возраст ребёнка",
+    },
+    {
+      en: "Free bottled water on board",
+      be: "Бясплатная вада ў машыне",
+      uk: "Безкоштовна вода в машині",
+      ru: "Бесплатная вода в машине",
+    },
+    {
+      en: "Pick-up at your hotel, drop-off back after the tour",
+      be: "Забіраем ад гатэля і прывозім назад пасля экскурсіі",
+      uk: "Забираємо від готелю й привозимо назад після екскурсії",
+      ru: "Забираем от отеля и привозим обратно после экскурсии",
     },
   ],
 };
