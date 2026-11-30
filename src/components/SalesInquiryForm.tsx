@@ -25,12 +25,10 @@ const copy = {
     tour: "Тур",
     name: "Имя",
     phone: "Телефон (WhatsApp / Telegram)",
-    email: "Email (необязательно)",
     submit: "Отправить заявку",
     sending: "Отправляем…",
     errorName: "Напишите, как к вам обращаться.",
     errorPhone: "Введите номер с кодом страны, например +351 912 345 678",
-    errorEmail: "Проверьте email или оставьте поле пустым.",
     sendError: "Не удалось отправить заявку. Попробуйте ещё раз или напишите в WhatsApp.",
     or: "Или напишите Павлу сами:",
     qr: "Удобнее с телефона? Наведите камеру на код — откроется WhatsApp с Павлом.",
@@ -42,12 +40,10 @@ const copy = {
     tour: "Tour",
     name: "Name",
     phone: "Phone (WhatsApp / Telegram)",
-    email: "Email (optional)",
     submit: "Send request",
     sending: "Sending…",
     errorName: "Please tell us your name.",
     errorPhone: "Enter the number with the country code, e.g. +44 7700 900123",
-    errorEmail: "Check the email or leave it empty.",
     sendError: "The request could not be sent. Please try again or write on WhatsApp.",
     or: "Or message Pavel directly:",
     qr: "Prefer your phone? Scan the code to open WhatsApp with Pavel.",
@@ -59,12 +55,10 @@ const copy = {
     tour: "Тур",
     name: "Імя",
     phone: "Тэлефон (WhatsApp / Telegram)",
-    email: "Email (неабавязкова)",
     submit: "Адправіць заяўку",
     sending: "Адпраўляем…",
     errorName: "Напішыце, як да вас звяртацца.",
     errorPhone: "Увядзіце нумар з кодам краіны, напрыклад +375 29 123 45 67",
-    errorEmail: "Праверце email або пакіньце поле пустым.",
     sendError: "Не ўдалося адправіць заяўку. Паспрабуйце яшчэ раз або напішыце ў WhatsApp.",
     or: "Або напішыце Паўлу самі:",
     qr: "Зручней з тэлефона? Навядзіце камеру на код — адкрыецца WhatsApp з Паўлам.",
@@ -76,12 +70,10 @@ const copy = {
     tour: "Тур",
     name: "Ім’я",
     phone: "Телефон (WhatsApp / Telegram)",
-    email: "Email (необов’язково)",
     submit: "Надіслати заявку",
     sending: "Надсилаємо…",
     errorName: "Напишіть, як до вас звертатися.",
     errorPhone: "Введіть номер із кодом країни, наприклад +380 67 123 45 67",
-    errorEmail: "Перевірте email або залиште поле порожнім.",
     sendError: "Не вдалося надіслати заявку. Спробуйте ще раз або напишіть у WhatsApp.",
     or: "Або напишіть Павлу самі:",
     qr: "Зручніше з телефона? Наведіть камеру на код — відкриється WhatsApp з Павлом.",
@@ -89,9 +81,9 @@ const copy = {
   },
 };
 
-type FieldError = "name" | "phone" | "email" | null;
+type FieldError = "name" | "phone" | null;
 
-/** Short request form: name, phone with country code, optional email. Goes to Pavel by email. */
+/** Short request form: name and phone with country code. Goes to Pavel by email. */
 export function SalesInquiryForm({
   selected,
   location = "page",
@@ -127,10 +119,8 @@ export function SalesInquiryForm({
     const form = new FormData(event.currentTarget);
     const name = String(form.get("name") ?? "").trim();
     const phone = normalizePhone(String(form.get("phone") ?? ""));
-    const email = String(form.get("email") ?? "").trim();
     if (!name) return setError("name");
     if (!phone) return setError("phone");
-    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return setError("email");
     setError(null);
 
     const source = sourceLine(lang);
@@ -138,7 +128,6 @@ export function SalesInquiryForm({
       "Madeira Mosaic",
       `${t.name}: ${name}`,
       `${t.phone}: ${phone}`,
-      `Email: ${email || "—"}`,
       `${t.tour}: ${product}`,
       `Language: ${lang.toUpperCase()}`,
       source,
@@ -165,7 +154,7 @@ export function SalesInquiryForm({
     setSendError(false);
     const ok = await sendLeadEmail({
       name,
-      contact: email ? `${phone} · ${email}` : phone,
+      contact: phone,
       channel: "Phone",
       product,
       message,
@@ -231,21 +220,9 @@ export function SalesInquiryForm({
             className={`${field} ${error === "phone" ? invalid : ""}`}
           />
         </label>
-        <label className="text-sm font-bold">
-          {t.email}
-          <input
-            name="email"
-            type="email"
-            inputMode="email"
-            autoComplete="email"
-            maxLength={150}
-            aria-invalid={error === "email"}
-            className={`${field} ${error === "email" ? invalid : ""}`}
-          />
-        </label>
         {error && (
           <p role="alert" className="text-destructive">
-            {error === "name" ? t.errorName : error === "phone" ? t.errorPhone : t.errorEmail}
+            {error === "name" ? t.errorName : t.errorPhone}
           </p>
         )}
         {sendError && (
