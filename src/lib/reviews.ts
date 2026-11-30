@@ -47,6 +47,12 @@ export const REVIEWS: Review[] = [
     lang: "en",
     text: "We drove straight past the viewpoint I’d pinned. A few minutes later you pulled over, and we took a path down to an old stone landing right by the sea. There were two people fishing and that was about it. I’d been to Madeira before, and I still spent the drive back wondering how many places like that I’d gone right past.",
   },
+  {
+    name: "Eva van Dijk",
+    photo: "/assets/reviews/eva-van-dijk.webp",
+    lang: "en",
+    text: "I mentioned at the start that I was a little worried about the hills. You found us a gentler way through the village and paused whenever there was somewhere to sit. At one of those stops you told me how people used to get their produce down to the coast, and we ended up talking about what life must have been like before the roads. I felt very well looked after, and I never felt that I was holding you up.",
+  },
 ];
 
 export const reviewsCopy: Record<
