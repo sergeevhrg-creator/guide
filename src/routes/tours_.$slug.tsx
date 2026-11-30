@@ -35,6 +35,7 @@ import {
   tourPriceEur,
 } from "@/lib/tour-pricing";
 import { TourPrice } from "@/components/TourPrice";
+import { Reviews } from "@/components/Reviews";
 import { BookingSteps, CruiseGuarantee, Faq } from "@/components/TrustBlocks";
 import { getTourPageBySlug, tourPages, type TourPageLang } from "@/lib/tour-pages";
 import { churchCopy, churchesForTour, churchLabel } from "@/lib/tour-churches";
@@ -649,6 +650,7 @@ function TourPage() {
           </div>
         </section>
 
+        <Reviews lang={lang} />
         <section className="bg-mosaic-mist py-14 sm:py-20">
           <BookingSteps lang={lang} />
         </section>
