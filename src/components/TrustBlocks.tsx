@@ -6,6 +6,7 @@ import {
   faqItems,
   faqJsonLd,
   faqTitle,
+  priceIncludes,
 } from "@/lib/trust-content";
 
 export function BookingSteps({ lang }: { lang: Lang }) {
@@ -76,6 +77,36 @@ export function Faq({ lang }: { lang: Lang }) {
         // eslint-disable-next-line react/no-danger
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd(lang)) }}
       />
+    </div>
+  );
+}
+
+export function PriceIncludes({ lang }: { lang: Lang }) {
+  const t = priceIncludes;
+  const list = (title: string, items: typeof t.included, mark: string, tone: string) => (
+    <div className="rounded-xl border border-border bg-card p-5">
+      <h3 className="font-display text-lg font-extrabold text-mosaic-deep">{title}</h3>
+      <ul className="mt-3 grid gap-2">
+        {items.map((item, i) => (
+          <li key={i} className="flex gap-2 leading-6">
+            <span aria-hidden className={`shrink-0 font-extrabold ${tone}`}>
+              {mark}
+            </span>
+            <span>{item[lang]}</span>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+  return (
+    <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" data-price-includes>
+      <h2 className="font-display text-2xl font-extrabold text-mosaic-deep sm:text-3xl">
+        {t.title[lang]}
+      </h2>
+      <div className="mt-6 grid gap-5 md:grid-cols-2">
+        {list(t.includedTitle[lang], t.included, "✓", "text-mosaic-leaf")}
+        {list(t.excludedTitle[lang], t.excluded, "–", "text-muted-foreground")}
+      </div>
     </div>
   );
 }

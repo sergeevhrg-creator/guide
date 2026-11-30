@@ -86,7 +86,7 @@ export const requestCopy: Record<
     noLead: "Чтобы написать Павлу, заполните форму заявки.",
     emailThanksTitle: "Спасибо! Заявка отправлена",
     emailThanksText:
-      "Павел получил вашу заявку на почту и ответит лично по указанному контакту — обычно в течение дня.",
+      "Павел получил вашу заявку на почту и ответит лично по указанному контакту — обычно в течение часа.",
   },
   en: {
     seoTitle: "Request a private Madeira tour — Madeira Mosaic",
@@ -112,7 +112,7 @@ export const requestCopy: Record<
     noLead: "To message Pavel, please fill in the request form.",
     emailThanksTitle: "Thank you! Your request is sent",
     emailThanksText:
-      "Pavel has received your request by email and will reply personally to the contact you gave, usually within a day.",
+      "Pavel has received your request by email and will reply personally to the contact you gave, usually within an hour.",
   },
   be: {
     seoTitle: "Заяўка на экскурсію па Мадэйры — Madeira Mosaic",
@@ -138,7 +138,7 @@ export const requestCopy: Record<
     noLead: "Каб напісаць Паўлу, запоўніце форму заяўкі.",
     emailThanksTitle: "Дзякуй! Заяўка адпраўлена",
     emailThanksText:
-      "Павел атрымаў вашу заяўку на пошту і адкажа асабіста па пазначаным кантакце — звычайна на працягу дня.",
+      "Павел атрымаў вашу заяўку на пошту і адкажа асабіста па пазначаным кантакце — звычайна на працягу гадзіны.",
   },
   uk: {
     seoTitle: "Заявка на екскурсію Мадейрою — Madeira Mosaic",
@@ -164,6 +164,6 @@ export const requestCopy: Record<
     noLead: "Щоб написати Павлу, заповніть форму заявки.",
     emailThanksTitle: "Дякуємо! Заявку надіслано",
     emailThanksText:
-      "Павло отримав вашу заявку на пошту й відповість особисто за вказаним контактом — зазвичай протягом дня.",
+      "Павло отримав вашу заявку на пошту й відповість особисто за вказаним контактом — зазвичай протягом години.",
   },
 };

@@ -14,6 +14,7 @@ import {
   trackThen,
 } from "@/lib/tracking";
 import { leadEmailEnabled, sendLeadEmail } from "@/lib/lead-email";
+import { replyPromise } from "@/lib/trust-content";
 import { openMessenger } from "@/lib/messenger";
 
 export type InquiryMode = "standard" | "cruise" | "cruise-two" | "photo";
@@ -239,6 +240,9 @@ export function SalesInquiryForm({
           <Mail />
           {sending ? t.sending : t.submit}
         </Button>
+        <p className="-mt-1 text-center text-sm font-semibold text-mosaic-deep">
+          {replyPromise[lang]}
+        </p>
         <div>
           <p className="text-sm text-muted-foreground">{t.or}</p>
           <div className="mt-2 flex flex-wrap gap-3">

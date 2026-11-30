@@ -6,9 +6,9 @@ import { MosaicLogo } from "@/components/MosaicLogo";
 import { MadeiraHeroMotion } from "@/components/MadeiraHeroMotion";
 import { PhotoCreditsLink } from "@/components/PhotoCreditsLink";
 import { LanguageSwitcher, useLang } from "@/lib/i18n/lang";
-import { heroPriceLine } from "@/lib/trust-content";
+import { heroPriceLine, replyPromise } from "@/lib/trust-content";
 import { Reviews } from "@/components/Reviews";
-import { BookingSteps, Faq } from "@/components/TrustBlocks";
+import { BookingSteps, Faq, PriceIncludes } from "@/components/TrustBlocks";
 import { CONTACTS, contactUrl, QUICK_INQUIRY } from "@/lib/contacts";
 import { pavelImages } from "@/lib/poster-assets";
 import { imageCredits } from "@/lib/image-credits";
@@ -323,6 +323,41 @@ function HomePage() {
           <div className="absolute inset-0 bg-gradient-to-r from-mosaic-deep/90 via-mosaic-deep/45 to-transparent" />
           <div className="relative mx-auto flex min-h-[min(680px,80svh)] max-w-7xl items-end px-4 pb-12 pt-20 sm:px-6 lg:px-8">
             <div className="max-w-4xl">
+              <a
+                href="#pavel"
+                data-hero-guide
+                className="mb-6 inline-flex items-center gap-3 rounded-full bg-mosaic-deep/55 py-1.5 pl-1.5 pr-4 backdrop-blur-sm hover:bg-mosaic-deep/75"
+              >
+                <img
+                  src={pavelImages.portrait}
+                  alt=""
+                  width={48}
+                  height={48}
+                  className="h-12 w-12 rounded-full object-cover object-top"
+                />
+                <span className="text-left text-sm leading-5">
+                  <span className="block font-extrabold">
+                    {
+                      {
+                        en: "Hi, I’m Pavel — your guide",
+                        be: "Прывітанне, я Павел — ваш гід",
+                        uk: "Вітаю, я Павло — ваш гід",
+                        ru: "Здравствуйте, я Павел — ваш гид",
+                      }[lang]
+                    }
+                  </span>
+                  <span className="block text-primary-foreground/80">
+                    {
+                      {
+                        en: "I live on Madeira and show guests around the island myself",
+                        be: "Жыву на Мадэйры і сам вазію гасцей па востраве",
+                        uk: "Живу на Мадейрі й сам вожу гостей островом",
+                        ru: "Живу на Мадейре и сам вожу гостей по острову",
+                      }[lang]
+                    }
+                  </span>
+                </span>
+              </a>
               <div className="mb-6 flex items-center gap-3">
                 <span className="h-1 w-12 bg-mosaic-flower" />
                 <span className="text-sm font-extrabold uppercase text-primary-foreground/90">
@@ -381,7 +416,8 @@ function HomePage() {
                     uk: "Розкажіть Павлу, що хочете побачити, — він особисто запропонує відповідний маршрут.",
                     ru: "Расскажите Павлу, что хотите увидеть, — он лично предложит подходящий маршрут.",
                   }[lang]
-                }
+                }{" "}
+                {replyPromise[lang]}
               </p>
             </div>
           </div>
@@ -636,6 +672,9 @@ function HomePage() {
         <Reviews lang={lang} />
         <section id="booking" className="scroll-mt-40 bg-mosaic-mist py-16 sm:py-20">
           <BookingSteps lang={lang} />
+          <div className="mt-12">
+            <PriceIncludes lang={lang} />
+          </div>
         </section>
         <section id="faq" className="scroll-mt-40 bg-background py-16 sm:py-20">
           <Faq lang={lang} />
