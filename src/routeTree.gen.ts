@@ -19,6 +19,7 @@ import { Route as RequestRouteImport } from './routes/request'
 import { Route as ReturnToWhatMattersRouteImport } from './routes/return-to-what-matters'
 import { Route as ToursRouteImport } from './routes/tours'
 import { Route as WeekOfSilenceRouteImport } from './routes/week-of-silence'
+import { Route as ArticlesSlugRouteImport } from './routes/articles.$slug'
 import { Route as MadeiraGuideCategoryRouteImport } from './routes/madeira-guide_.$category'
 import { Route as RequestThanksRouteImport } from './routes/request_.thanks'
 import { Route as ToursSlugRouteImport } from './routes/tours_.$slug'
@@ -73,6 +74,11 @@ const WeekOfSilenceRoute = WeekOfSilenceRouteImport.update({
   path: '/week-of-silence',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ArticlesSlugRoute = ArticlesSlugRouteImport.update({
+  id: '/articles/$slug',
+  path: '/articles/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const MadeiraGuideCategoryRoute = MadeiraGuideCategoryRouteImport.update({
   id: '/madeira-guide_/$category',
   path: '/madeira-guide/$category',
@@ -100,6 +106,7 @@ export interface FileRoutesByFullPath {
   '/return-to-what-matters': typeof ReturnToWhatMattersRoute
   '/tours': typeof ToursRoute
   '/week-of-silence': typeof WeekOfSilenceRoute
+  '/articles/$slug': typeof ArticlesSlugRoute
   '/madeira-guide/$category': typeof MadeiraGuideCategoryRoute
   '/request/thanks': typeof RequestThanksRoute
   '/tours/$slug': typeof ToursSlugRoute
@@ -115,6 +122,7 @@ export interface FileRoutesByTo {
   '/return-to-what-matters': typeof ReturnToWhatMattersRoute
   '/tours': typeof ToursRoute
   '/week-of-silence': typeof WeekOfSilenceRoute
+  '/articles/$slug': typeof ArticlesSlugRoute
   '/madeira-guide/$category': typeof MadeiraGuideCategoryRoute
   '/request/thanks': typeof RequestThanksRoute
   '/tours/$slug': typeof ToursSlugRoute
@@ -131,6 +139,7 @@ export interface FileRoutesById {
   '/return-to-what-matters': typeof ReturnToWhatMattersRoute
   '/tours': typeof ToursRoute
   '/week-of-silence': typeof WeekOfSilenceRoute
+  '/articles/$slug': typeof ArticlesSlugRoute
   '/madeira-guide_/$category': typeof MadeiraGuideCategoryRoute
   '/request_/thanks': typeof RequestThanksRoute
   '/tours_/$slug': typeof ToursSlugRoute
@@ -148,6 +157,7 @@ export interface FileRouteTypes {
     | '/return-to-what-matters'
     | '/tours'
     | '/week-of-silence'
+    | '/articles/$slug'
     | '/madeira-guide/$category'
     | '/request/thanks'
     | '/tours/$slug'
@@ -163,6 +173,7 @@ export interface FileRouteTypes {
     | '/return-to-what-matters'
     | '/tours'
     | '/week-of-silence'
+    | '/articles/$slug'
     | '/madeira-guide/$category'
     | '/request/thanks'
     | '/tours/$slug'
@@ -178,6 +189,7 @@ export interface FileRouteTypes {
     | '/return-to-what-matters'
     | '/tours'
     | '/week-of-silence'
+    | '/articles/$slug'
     | '/madeira-guide_/$category'
     | '/request_/thanks'
     | '/tours_/$slug'
@@ -194,6 +206,7 @@ export interface RootRouteChildren {
   ReturnToWhatMattersRoute: typeof ReturnToWhatMattersRoute
   ToursRoute: typeof ToursRoute
   WeekOfSilenceRoute: typeof WeekOfSilenceRoute
+  ArticlesSlugRoute: typeof ArticlesSlugRoute
   MadeiraGuideCategoryRoute: typeof MadeiraGuideCategoryRoute
   RequestThanksRoute: typeof RequestThanksRoute
   ToursSlugRoute: typeof ToursSlugRoute
@@ -271,6 +284,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WeekOfSilenceRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/articles/$slug': {
+      id: '/articles/$slug'
+      path: '/articles/$slug'
+      fullPath: '/articles/$slug'
+      preLoaderRoute: typeof ArticlesSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/madeira-guide_/$category': {
       id: '/madeira-guide_/$category'
       path: '/madeira-guide/$category'
@@ -306,6 +326,7 @@ const rootRouteChildren: RootRouteChildren = {
   ReturnToWhatMattersRoute: ReturnToWhatMattersRoute,
   ToursRoute: ToursRoute,
   WeekOfSilenceRoute: WeekOfSilenceRoute,
+  ArticlesSlugRoute: ArticlesSlugRoute,
   MadeiraGuideCategoryRoute: MadeiraGuideCategoryRoute,
   RequestThanksRoute: RequestThanksRoute,
   ToursSlugRoute: ToursSlugRoute,

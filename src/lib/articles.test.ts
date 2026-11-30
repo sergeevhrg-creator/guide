@@ -1,0 +1,35 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+
+import { articles } from "./articles.ts";
+
+const languages = ["en", "be", "uk", "ru"] as const;
+
+test("every article is complete in all four languages with matching structure", () => {
+  assert.equal(articles.length, 3);
+  for (const article of articles) {
+    const sectionCount = article.copy.ru.sections.length;
+    for (const lang of languages) {
+      const copy = article.copy[lang];
+      for (const field of [copy.title, copy.seoTitle, copy.description, copy.lead, copy.cta]) {
+        assert.ok(field.trim(), `${article.slug}/${lang}: empty field`);
+      }
+      assert.equal(copy.sections.length, sectionCount, `${article.slug}/${lang}: section count`);
+      copy.sections.forEach((section, i) => {
+        assert.equal(
+          section.list?.length ?? 0,
+          article.copy.ru.sections[i]?.list?.length ?? 0,
+          `${article.slug}/${lang}: list length in section ${i}`,
+        );
+      });
+    }
+  }
+});
+
+test("trail fee article matches the official 2027 rates", () => {
+  const fees = articles.find((a) => a.slug === "madeira-trail-fees");
+  const text = JSON.stringify(fees?.copy.ru);
+  for (const value of ["4,50 €", "10,50 €", "7,50 €", "15 €", "18 €", "662/2026"]) {
+    assert.ok(text.includes(value), value);
+  }
+});
