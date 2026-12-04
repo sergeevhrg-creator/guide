@@ -15,7 +15,6 @@ import appCss from "../styles.css?url";
 import { LanguageProvider, langFromSearch } from "../lib/i18n/lang";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { CookieConsent } from "../components/CookieConsent";
-import { CallbackBanner } from "../components/CallbackBanner";
 import { LegalFooter } from "../components/LegalFooter";
 import {
   captureAttribution,
@@ -183,7 +182,7 @@ function RootShell({ children }: { children: ReactNode }) {
                   alternateName: "Павел Сергеев",
                   jobTitle: "Private tour guide on Madeira",
                   description:
-                    "Orthodox priest living on Madeira who personally hosts small private tours of the island.",
+                    "Private guide living in Machico, Madeira, who personally hosts small private tours of the island.",
                   homeLocation: { "@type": "Place", name: "Madeira, Portugal" },
                   knowsLanguage: ["ru", "en", "be"],
                   worksFor: { "@id": "https://guide.orthodoxmadeira.com/#organization" },
@@ -216,7 +215,6 @@ function RootComponent() {
         {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
         <Outlet />
         <LegalFooter />
-        <CallbackBanner />
         <CookieConsent />
       </LanguageProvider>
     </QueryClientProvider>
