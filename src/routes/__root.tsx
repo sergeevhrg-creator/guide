@@ -15,7 +15,6 @@ import appCss from "../styles.css?url";
 import { LanguageProvider, langFromSearch } from "../lib/i18n/lang";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { CookieConsent } from "../components/CookieConsent";
-import { CallbackBanner } from "../components/CallbackBanner";
 import { LegalFooter } from "../components/LegalFooter";
 import {
   captureAttribution,
@@ -172,7 +171,7 @@ function RootShell({ children }: { children: ReactNode }) {
                     availableLanguage: ["English", "Russian", "Belarusian"],
                   },
                   description:
-                    "Private Madeira tours in Russian, English and Belarusian for 1–4 guests, hosted by local guide Pavel Sergeev.",
+                    "Private Madeira tours in Russian, Belarusian, English, French and Portuguese for 1–4 guests, hosted by local guide Pavel Sergeev.",
                   founder: { "@id": "https://guide.orthodoxmadeira.com/#pavel" },
                   employee: { "@id": "https://guide.orthodoxmadeira.com/#pavel" },
                 },
@@ -183,9 +182,9 @@ function RootShell({ children }: { children: ReactNode }) {
                   alternateName: "Павел Сергеев",
                   jobTitle: "Private tour guide on Madeira",
                   description:
-                    "Orthodox priest living on Madeira who personally hosts small private tours of the island.",
+                    "Private guide living in Machico, Madeira, who personally hosts small private tours of the island.",
                   homeLocation: { "@type": "Place", name: "Madeira, Portugal" },
-                  knowsLanguage: ["ru", "en", "be"],
+                  knowsLanguage: ["ru", "be", "en", "fr", "pt"],
                   worksFor: { "@id": "https://guide.orthodoxmadeira.com/#organization" },
                   image: "https://guide.orthodoxmadeira.com/assets/pavel-original.jpg",
                 },
@@ -216,7 +215,6 @@ function RootComponent() {
         {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
         <Outlet />
         <LegalFooter />
-        <CallbackBanner />
         <CookieConsent />
       </LanguageProvider>
     </QueryClientProvider>

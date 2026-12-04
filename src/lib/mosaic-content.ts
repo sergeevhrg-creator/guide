@@ -756,9 +756,9 @@ export const mosaicContent: Record<
     aboutText: [
       "Pavel lives on Madeira and creates private routes himself, shaping each day around the weather and the people who came.",
       "Years of work in HR and international technology companies stand behind that: attention to people, detail and a well-organised day.",
-      "Languages: Russian, English, Belarusian.",
+      "Languages: Russian, Belarusian, English, French, Portuguese; understands Ukrainian.",
     ],
-    aboutPoints: ["RU · EN · BE", "Up to 4 guests", "Weather-led routes"],
+    aboutPoints: ["RU · BE · EN · FR · PT", "Up to 4 guests", "Weather-led routes"],
     formTitle: "Request a route",
     formText:
       "Share what you would like to see. Pavel will reply personally and help shape the route.",
@@ -852,9 +852,9 @@ export const mosaicContent: Record<
     aboutText: [
       "Павел жыве на Мадэйры і сам стварае прыватныя маршруты, падладжваючы дзень пад надвор'е і пад людзей, якія прыехалі.",
       "За гэтым — шматгадовы досвед у сферы HR і ў міжнародных тэхналагічных кампаніях: увага да людзей, дэталяў і арганізацыі дня.",
-      "Мовы: руская, англійская, беларуская.",
+      "Мовы: руская, беларуская, англійская, французская, партугальская; разумее ўкраінскую.",
     ],
-    aboutPoints: ["RU · EN · BE", "Да 4 гасцей", "Маршрут па надвор'і"],
+    aboutPoints: ["RU · BE · EN · FR · PT", "Да 4 гасцей", "Маршрут па надвор'і"],
     formTitle: "Запытаць маршрут",
     formText: "Раскажыце, што хочаце ўбачыць. Павел адкажа асабіста і дапаможа скласці маршрут.",
     formBadge: "Запыт маршруту",
@@ -947,9 +947,9 @@ export const mosaicContent: Record<
     aboutText: [
       "Павло живе на Мадейрі і сам створює приватні маршрути, підлаштовуючи день під погоду і під людей, які приїхали.",
       "За цим — багаторічний досвід у сфері HR і в міжнародних технологічних компаніях: увага до людей, деталей та організації дня.",
-      "Мови: російська, англійська, білоруська.",
+      "Мови: російська, білоруська, англійська, французька, португальська; розуміє українську.",
     ],
-    aboutPoints: ["RU · EN · BE", "До 4 гостей", "Маршрут за погодою"],
+    aboutPoints: ["RU · BE · EN · FR · PT", "До 4 гостей", "Маршрут за погодою"],
     formTitle: "Запитати маршрут",
     formText:
       "Розкажіть, що хочете побачити. Павло відповість особисто й допоможе скласти маршрут.",
@@ -1043,9 +1043,9 @@ export const mosaicContent: Record<
     aboutText: [
       "Павел живёт на Мадейре и сам создаёт частные маршруты, подстраивая день под погоду и под людей, которые приехали.",
       "За этим — многолетний опыт в сфере HR и в международных технологических компаниях: внимание к людям, деталям и организации дня.",
-      "Языки: русский, английский, белорусский.",
+      "Языки: русский, белорусский, английский, французский, португальский; понимает украинский.",
     ],
-    aboutPoints: ["RU · EN · BE", "До 4 гостей", "Маршрут по погоде"],
+    aboutPoints: ["RU · BE · EN · FR · PT", "До 4 гостей", "Маршрут по погоде"],
     formTitle: "Запросить маршрут",
     formText: "Расскажите, что хотите увидеть. Павел ответит лично и поможет составить маршрут.",
     formBadge: "Запрос маршрута",
