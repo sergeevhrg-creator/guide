@@ -683,6 +683,196 @@ export const articles: Article[] = [
       },
     },
   },
+  {
+    slug: "funchal-cruise-embarkation-day",
+    updated: "2026-12-04",
+    imageId: "machico",
+    relatedTours: ["cruise-one", "east-north", "camara", "funchal"],
+    sources: [
+      {
+        label: "Echo Boomer — MSC: 15 itinerários com embarque no Funchal, inverno 2026/2027",
+        url: "https://echoboomer.pt/msc-cruzeiros-15-itinerarios-embarque-funchal-inverno/",
+      },
+      {
+        label: "MSC Cruises — Cruise Embarkation",
+        url: "https://www.msccruises.com/manage-booking/before-you-go/embarkation",
+      },
+    ],
+    copy: {
+      ru: {
+        title: "Круиз начинается в Фуншале: как провести день посадки или высадки",
+        seoTitle: "Круиз из Фуншала: экскурсия в день посадки на лайнер",
+        description:
+          "Зимой MSC Fantasia по вторникам уходит из Фуншала на Канары. Как провести день до посадки или после высадки: из аэропорта с багажом к терминалу или от лайнера к самолёту.",
+        lead: "С 15 декабря 2026 по 23 марта 2027 года MSC Fantasia каждую неделю начинает и заканчивает в Фуншале семидневные круизы по Канарам. Многие прилетают на Мадейру утром, а регистрация на лайнер начинается только по времени из билета. Эти часы можно провести на острове, а не в ожидании у терминала.",
+        sections: [
+          {
+            heading: "Какие круизы стартуют в Фуншале",
+            paragraphs: [
+              "Этой зимой MSC Fantasia делает 15 семидневных рейсов из Фуншала: Лансароте, Гран-Канария, Ла-Пальма, Тенерифе, Фуэртевентура и обратно на Мадейру. Посадка и высадка проходят в один и тот же день — обычно во вторник. Точное время прихода и отхода судна указано в вашем билете и в приложении MSC for Me.",
+            ],
+          },
+          {
+            heading: "Сколько у вас времени",
+            paragraphs: [
+              "У MSC регистрация начинается в час, указанный в билете, а посадка закрывается за 2 часа до отхода лайнера. От аэропорта до круизного терминала около 20–25 минут по скоростной дороге. Я заранее считаю маршрут так, чтобы вы были у терминала к своему времени регистрации, без гонки в последний час.",
+            ],
+          },
+          {
+            heading: "Что успеть",
+            paragraphs: [],
+            list: [
+              "Прилетаете утром и садитесь на лайнер вечером — встречу в аэропорту. Я живу в Машику, это в нескольких минутах от аэропорта. Начнём с востока: смотровая Пику-ду-Фашу над Машику, бухта и жёлтая крепость 1706 года, затем Фуншал и терминал.",
+              "Сходите с лайнера и улетаете вечером — заберу у терминала. Камара-ди-Лобуш, стеклянная площадка Кабу-Жиран, панорама Эйра-ду-Серраду, а оттуда в аэропорт к вашему рейсу.",
+              "Прилетели накануне или остаётесь после круиза — можно выбрать любой маршрут на целый день: запад с лавовыми бассейнами Порту-Мониш, горы над облаками или левады.",
+            ],
+          },
+          {
+            heading: "Что с чемоданами",
+            paragraphs: [
+              "Чемоданы весь день едут в багажнике машины, к ним не нужно возвращаться. Напишите заранее, сколько у вас мест багажа, — я подтвержу, что всё помещается. На посадке MSC доставляет багаж прямо в каюту, но обычно уже ближе к вечеру, поэтому документы, лекарства и самое нужное держите в ручной клади.",
+            ],
+          },
+          {
+            heading: "Сколько стоит",
+            paragraphs: [
+              "Цена за машину, а не за человека: до 4 гостей, от 150 € за 5 часов, каждый следующий час +30 €. Входные билеты, дегустации и обед оплачиваются отдельно. Предоплата не нужна, детское кресло бесплатно.",
+            ],
+          },
+        ],
+        cta: "Напишите название лайнера, дату и время вашего рейса — Павел предложит маршрут от аэропорта до терминала (или от терминала до аэропорта) с запасом времени.",
+      },
+      uk: {
+        title: "Круїз починається у Фуншалі: як провести день посадки або висадки",
+        seoTitle: "Круїз із Фуншала: екскурсія в день посадки на лайнер",
+        description:
+          "Узимку MSC Fantasia щовівторка вирушає з Фуншала на Канари. Як провести день до посадки або після висадки: з аеропорту з багажем до терміналу чи від лайнера до літака.",
+        lead: "З 15 грудня 2026 по 23 березня 2027 року MSC Fantasia щотижня починає й закінчує у Фуншалі семиденні круїзи Канарами. Багато хто прилітає на Мадейру зранку, а реєстрація на лайнер починається лише за часом із квитка. Ці години можна провести на острові, а не в очікуванні біля терміналу.",
+        sections: [
+          {
+            heading: "Які круїзи стартують у Фуншалі",
+            paragraphs: [
+              "Цієї зими MSC Fantasia робить 15 семиденних рейсів із Фуншала: Лансароте, Гран-Канарія, Ла-Пальма, Тенерифе, Фуертевентура і назад на Мадейру. Посадка й висадка відбуваються в один і той самий день — зазвичай у вівторок. Точний час приходу й відходу судна вказано у вашому квитку та в застосунку MSC for Me.",
+            ],
+          },
+          {
+            heading: "Скільки у вас часу",
+            paragraphs: [
+              "У MSC реєстрація починається о годині, зазначеній у квитку, а посадка закривається за 2 години до відходу лайнера. Від аеропорту до круїзного терміналу близько 20–25 хвилин швидкісною дорогою. Я заздалегідь розраховую маршрут так, щоб ви були біля терміналу до свого часу реєстрації, без перегонів в останню годину.",
+            ],
+          },
+          {
+            heading: "Що встигнути",
+            paragraphs: [],
+            list: [
+              "Прилітаєте зранку й сідаєте на лайнер увечері — зустріну в аеропорту. Я живу в Машику, за кілька хвилин від аеропорту. Почнемо зі сходу: оглядова Піку-ду-Фашу над Машику, затока й жовта фортеця 1706 року, потім Фуншал і термінал.",
+              "Сходите з лайнера й відлітаєте ввечері — заберу біля терміналу. Камара-ді-Лобуш, скляний майданчик Кабу-Жиран, панорама Ейра-ду-Серраду, а звідти до аеропорту на ваш рейс.",
+              "Прилетіли напередодні або залишаєтеся після круїзу — можна обрати будь-який маршрут на цілий день: захід із лавовими басейнами Порту-Моніш, гори над хмарами чи левади.",
+            ],
+          },
+          {
+            heading: "Що з валізами",
+            paragraphs: [
+              "Валізи весь день їдуть у багажнику машини, до них не треба повертатися. Напишіть заздалегідь, скільки у вас місць багажу, — я підтверджу, що все поміститься. Під час посадки MSC доставляє багаж просто в каюту, але зазвичай ближче до вечора, тож документи, ліки й найнеобхідніше тримайте в ручній поклажі.",
+            ],
+          },
+          {
+            heading: "Скільки коштує",
+            paragraphs: [
+              "Ціна за машину, а не за людину: до 4 гостей, від 150 € за 5 годин, кожна наступна година +30 €. Вхідні квитки, дегустації та обід оплачуються окремо. Передоплата не потрібна, дитяче крісло безкоштовно.",
+            ],
+          },
+        ],
+        cta: "Напишіть назву лайнера, дату й час вашого рейсу — Павло запропонує маршрут від аеропорту до терміналу (або від терміналу до аеропорту) із запасом часу.",
+      },
+      be: {
+        title: "Круіз пачынаецца ў Фуншале: як правесці дзень пасадкі або высадкі",
+        seoTitle: "Круіз з Фуншала: экскурсія ў дзень пасадкі на лайнер",
+        description:
+          "Зімой MSC Fantasia па аўторках адыходзіць з Фуншала на Канары. Як правесці дзень да пасадкі або пасля высадкі: з аэрапорта з багажом да тэрмінала ці ад лайнера да самалёта.",
+        lead: "З 15 снежня 2026 па 23 сакавіка 2027 года MSC Fantasia кожны тыдзень пачынае і заканчвае ў Фуншале сямідзённыя круізы па Канарах. Шмат хто прылятае на Мадэйру раніцай, а рэгістрацыя на лайнер пачынаецца толькі ў час з білета. Гэтыя гадзіны можна правесці на востраве, а не ў чаканні каля тэрмінала.",
+        sections: [
+          {
+            heading: "Якія круізы стартуюць у Фуншале",
+            paragraphs: [
+              "Гэтай зімой MSC Fantasia робіць 15 сямідзённых рэйсаў з Фуншала: Лансаротэ, Гран-Канарыя, Ла-Пальма, Тэнэрыфэ, Фуэртэвентура і назад на Мадэйру. Пасадка і высадка праходзяць у адзін і той жа дзень — звычайна ў аўторак. Дакладны час прыходу і адыходу судна пазначаны ў вашым білеце і ў дадатку MSC for Me.",
+            ],
+          },
+          {
+            heading: "Колькі ў вас часу",
+            paragraphs: [
+              "У MSC рэгістрацыя пачынаецца ў час, пазначаны ў білеце, а пасадка закрываецца за 2 гадзіны да адыходу лайнера. Ад аэрапорта да круізнага тэрмінала каля 20–25 хвілін па хуткаснай дарозе. Я загадзя разлічваю маршрут так, каб вы былі каля тэрмінала да свайго часу рэгістрацыі, без гонкі ў апошнюю гадзіну.",
+            ],
+          },
+          {
+            heading: "Што паспець",
+            paragraphs: [],
+            list: [
+              "Прылятаеце раніцай і садзіцеся на лайнер увечары — сустрэну ў аэрапорце. Я жыву ў Машыку, гэта за некалькі хвілін ад аэрапорта. Пачнём з усходу: аглядная Піку-ду-Фашу над Машыку, бухта і жоўтая крэпасць 1706 года, потым Фуншал і тэрмінал.",
+              "Сыходзіце з лайнера і вылятаеце ўвечары — забяру каля тэрмінала. Камара-дзі-Лобуш, шкляная пляцоўка Кабу-Жыран, панарама Эйра-ду-Сераду, а адтуль у аэрапорт на ваш рэйс.",
+              "Прыляцелі напярэдадні або застаяцеся пасля круіза — можна выбраць любы маршрут на цэлы дзень: захад з лававымі басейнамі Порту-Моніш, горы над аблокамі ці левады.",
+            ],
+          },
+          {
+            heading: "Што з чамаданамі",
+            paragraphs: [
+              "Чамаданы ўвесь дзень едуць у багажніку машыны, да іх не трэба вяртацца. Напішыце загадзя, колькі ў вас месцаў багажу, — я пацверджу, што ўсё змяшчаецца. На пасадцы MSC дастаўляе багаж проста ў каюту, але звычайна бліжэй да вечара, таму дакументы, лекі і самае патрэбнае трымайце ў ручной паклажы.",
+            ],
+          },
+          {
+            heading: "Колькі каштуе",
+            paragraphs: [
+              "Цана за машыну, а не за чалавека: да 4 гасцей, ад 150 € за 5 гадзін, кожная наступная гадзіна +30 €. Уваходныя білеты, дэгустацыі і абед аплачваюцца асобна. Перадаплата не патрэбна, дзіцячае крэсла бясплатна.",
+            ],
+          },
+        ],
+        cta: "Напішыце назву лайнера, дату і час вашага рэйса — Павел прапануе маршрут ад аэрапорта да тэрмінала (або ад тэрмінала да аэрапорта) з запасам часу.",
+      },
+      en: {
+        title: "Your cruise starts in Funchal: how to spend embarkation or disembarkation day",
+        seoTitle: "Cruise from Funchal: a private tour on embarkation day",
+        description:
+          "This winter MSC Fantasia sails from Funchal to the Canaries every Tuesday. How to spend the day before boarding or after leaving the ship: from the airport with your luggage to the terminal, or from the ship to your flight.",
+        lead: "From 15 December 2026 to 23 March 2027, MSC Fantasia starts and ends seven-night Canary Islands cruises in Funchal every week. Many guests land on Madeira in the morning, but check-in only opens at the time on their ticket. You can spend those hours seeing the island instead of waiting outside the terminal.",
+        sections: [
+          {
+            heading: "Which cruises start in Funchal",
+            paragraphs: [
+              "This winter MSC Fantasia runs 15 seven-night cruises from Funchal: Lanzarote, Gran Canaria, La Palma, Tenerife, Fuerteventura and back to Madeira. Embarkation and disembarkation happen on the same day, usually a Tuesday. The ship’s exact arrival and departure times are on your ticket and in the MSC for Me app.",
+            ],
+          },
+          {
+            heading: "How much time you have",
+            paragraphs: [
+              "With MSC, check-in starts at the time printed on your ticket, and check-in and boarding close 2 hours before the ship departs. The airport is about 20–25 minutes from the cruise terminal on the expressway. I plan the route so you reach the terminal for your check-in slot, with no race in the last hour.",
+            ],
+          },
+          {
+            heading: "What fits into the day",
+            paragraphs: [],
+            list: [
+              "Landing in the morning and boarding in the evening — I meet you at the airport. I live in Machico, a few minutes away. We start in the east: the Pico do Facho viewpoint above Machico, the bay and its yellow 1706 fort, then Funchal and the terminal.",
+              "Leaving the ship and flying out in the evening — I pick you up at the terminal. Câmara de Lobos, the Cabo Girão glass platform, the Eira do Serrado viewpoint, then on to the airport for your flight.",
+              "Arriving the day before or staying on after the cruise — choose any full-day route: the west and the Porto Moniz lava pools, the mountains above the clouds, or a levada walk.",
+            ],
+          },
+          {
+            heading: "What about the luggage",
+            paragraphs: [
+              "Your suitcases stay in the car boot all day, so there is no need to go back for them. Tell me in advance how many bags you have and I will confirm they fit. At embarkation MSC delivers luggage to your cabin, usually from late afternoon, so keep documents, medicines and essentials in your hand luggage.",
+            ],
+          },
+          {
+            heading: "What it costs",
+            paragraphs: [
+              "The price is per car, not per person: up to 4 guests, from €150 for 5 hours and €30 for each extra hour. Entrance tickets, tastings and lunch are paid separately. No prepayment; a child seat is free.",
+            ],
+          },
+        ],
+        cta: "Send your ship’s name, the date and your flight time — Pavel will suggest a route from the airport to the terminal (or the other way round) with time to spare.",
+      },
+    },
+  },
 ];
 
 export function getArticle(slug: string) {
