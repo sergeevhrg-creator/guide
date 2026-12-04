@@ -12,8 +12,7 @@ export const content = {
     hero: {
       eyebrow: "Madeira, Portugal — by inquiry only",
       title: "Private Madeira journeys",
-      subtitle:
-        "Madeira at your pace. Nature without the rush. Conversations that matter.",
+      subtitle: "Madeira at your pace. Nature without the rush. Conversations that matter.",
       ctaPrimary: "Explore private experiences",
       ctaSecondary: "Ask Pavel",
     },
@@ -71,7 +70,7 @@ export const content = {
       ],
       points: [
         "Lives on Madeira year-round, drives the routes himself",
-        "Conversation in English, Russian or Belarusian",
+        "Conversation in Russian, Belarusian, English, French or Portuguese",
         "No sermons, no pressure, no scripted narration",
         "Small groups only — three or four guests",
       ],
@@ -82,7 +81,10 @@ export const content = {
       body: "The island most visitors photograph is not the island most visitors experience. These are the places we return to, usually early, usually alone.",
       places: [
         { name: "Machico", note: "The first landing, and still the calmest bay in the east." },
-        { name: "Porto da Cruz", note: "Black sand, old sugar mill, the north Atlantic at full volume." },
+        {
+          name: "Porto da Cruz",
+          note: "Black sand, old sugar mill, the north Atlantic at full volume.",
+        },
         { name: "Faial", note: "Eagle Rock from the side nobody stops at." },
         { name: "Ribeiro Frio", note: "Cold water, laurel shade, trout and steam." },
         { name: "Laurissilva", note: "A forest older than the country it belongs to." },
@@ -149,8 +151,7 @@ export const content = {
     hero: {
       eyebrow: "Мадейра, Португалия — только по запросу",
       title: "Частные путешествия по Мадейре",
-      subtitle:
-        "Мадейра в вашем ритме. Природа без суеты. Разговоры о важном.",
+      subtitle: "Мадейра в вашем ритме. Природа без суеты. Разговоры о важном.",
       ctaPrimary: "Выбрать путешествие",
       ctaSecondary: "Написать Павлу",
     },
@@ -208,7 +209,7 @@ export const content = {
       ],
       points: [
         "Живёт на Мадейре круглый год и сам ведёт машину по маршрутам",
-        "Разговор на английском, русском или белорусском",
+        "Разговор на русском, белорусском, английском, французском или португальском",
         "Никаких проповедей, давления и заученного экскурсионного текста",
         "Только маленькие группы — три-четыре гостя",
       ],
@@ -218,8 +219,14 @@ export const content = {
       title: "Мадейра без толпы",
       body: "Остров, который фотографируют, и остров, который проживают, — это не одно и то же. Вот места, куда мы возвращаемся: обычно рано утром и обычно в одиночестве.",
       places: [
-        { name: "Машику", note: "Первая высадка на острове и до сих пор самая спокойная бухта востока." },
-        { name: "Порту-да-Круш", note: "Чёрный песок, старая сахарная фабрика и Атлантика на полной громкости." },
+        {
+          name: "Машику",
+          note: "Первая высадка на острове и до сих пор самая спокойная бухта востока.",
+        },
+        {
+          name: "Порту-да-Круш",
+          note: "Чёрный песок, старая сахарная фабрика и Атлантика на полной громкости.",
+        },
         { name: "Фаял", note: "Орлиная скала с той стороны, где никто не останавливается." },
         { name: "Рибейру Фриу", note: "Холодная вода, лавровая тень, форель и пар над ущельем." },
         { name: "Лаурисилва", note: "Лес, который старше страны, которой принадлежит." },
@@ -231,8 +238,7 @@ export const content = {
     form: {
       label: "Контакт",
       title: "Отправить запрос",
-      intro:
-        "Расскажите Павлу немного о том, кто едет и чего вам хочется. Он отвечает лично.",
+      intro: "Расскажите Павлу немного о том, кто едет и чего вам хочется. Он отвечает лично.",
       fields: {
         name: "Имя",
         language: "Предпочитаемый язык",
