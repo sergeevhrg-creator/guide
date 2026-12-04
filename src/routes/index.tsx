@@ -439,8 +439,8 @@ function HomePage() {
                   }
                   className="block h-auto w-full rounded-xl object-contain"
                   loading="lazy"
-                  width="1280"
-                  height="960"
+                  width="1450"
+                  height="1085"
                 />
               </div>
               <div

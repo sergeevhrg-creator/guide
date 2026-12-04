@@ -186,7 +186,7 @@ function RootShell({ children }: { children: ReactNode }) {
                   homeLocation: { "@type": "Place", name: "Madeira, Portugal" },
                   knowsLanguage: ["ru", "be", "en", "fr", "pt"],
                   worksFor: { "@id": "https://guide.orthodoxmadeira.com/#organization" },
-                  image: "https://guide.orthodoxmadeira.com/assets/pavel-original.jpg",
+                  image: "https://guide.orthodoxmadeira.com/assets/pavel-carapuca.jpg",
                 },
               ],
             }),
