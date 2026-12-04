@@ -1,8 +1,7 @@
 import type { ImageId } from "@/lib/image-credits";
 import { imageCredits } from "@/lib/image-credits";
-import pavelPortrait from "@/assets/posters/pavel-original.jpg.asset.json";
 
-export const pavelImages = { portrait: pavelPortrait.url };
+export const pavelImages = { portrait: "/assets/pavel-carapuca.jpg" };
 
 // A photo must document an identifiable stop, not merely the island or a promotional collage.
 export const tourPhotoNeeds: Record<string, Record<"en" | "be" | "uk" | "ru", string>> = {
