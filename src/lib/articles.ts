@@ -873,6 +873,291 @@ export const articles: Article[] = [
       },
     },
   },
+  {
+    slug: "miradouro-do-guindaste",
+    updated: "2026-12-07",
+    imageId: "guindaste",
+    relatedTours: ["east-north", "sunrise", "whole-island", "cruise-one"],
+    sources: [
+      {
+        label: "Visit Madeira — Miradouro do Guindaste",
+        url: "https://visitmadeira.com/pt/onde-ir/madeira/costa-norte/santana/miradouro-do-guindaste/",
+      },
+      {
+        label: "DNOTICIAS — Miradouro do Guindaste encerra dois meses (2026)",
+        url: "https://www.dnoticias.pt/2026/1/19/478079-miradouro-do-guindaste-encerra-dois-meses/",
+      },
+      {
+        label: "RTP Madeira — Miradouro do Guindaste encerrado a partir de 2 de fevereiro",
+        url: "https://madeira.rtp.pt/sociedade/miradouro-do-guindaste-encerrado-a-partir-de-2-de-fevereiro-audio/",
+      },
+      {
+        label: "Madeira Web — Guindaste Viewpoint",
+        url: "https://www.madeira-web.com/en/places/santana/what-to-do/guindaste-viewpoint.html",
+      },
+    ],
+    copy: {
+      ru: {
+        title:
+          "Смотровая Гиндаште (Miradouro do Guindaste): стеклянные мостки над океаном на севере Мадейры",
+        seoTitle: "Смотровая Гиндаште на Мадейре: стеклянные мостки, рассвет, как добраться",
+        description:
+          "Miradouro do Guindaste в Файяле — стеклянные мостки над Атлантикой, вид от Пенья-д’Агиа до мыса Сан-Лоуренсу и один из лучших рассветов острова. Чем она отличается от Кабу-Жирана и как я вожу туда гостей.",
+        lead: "Если вам понравилась стеклянная площадка Кабу-Жиран, на северо-востоке острова есть её «младшая сестра» — смотровая Гиндаште в Файяле. Здесь стекло выходит прямо над океаном, а с площадки видно половину северного побережья. Рассказываю, что здесь смотреть, когда лучше приезжать и как я включаю это место в свои экскурсии.",
+        sections: [
+          {
+            heading: "Где это",
+            paragraphs: [
+              "Смотровая стоит на склоне у устья реки Рибейра-ду-Файял, в приходе Файял муниципалитета Сантана, рядом с пляжем Файяла. Отсюда видно северное побережье от Файяла до мыса Сан-Лоуренсу, скалу Пенья-д’Агиа, а в ясный день — даже остров Порту-Санту. По-английски её часто называют Crane Viewpoint: guindaste по-португальски — «подъёмный кран».",
+            ],
+          },
+          {
+            heading: "Стеклянные мостки",
+            paragraphs: [
+              "Смотровую закрывали на реконструкцию в 2021 году, а в конце августа 2022-го открыли уже с двумя стеклянными мостками, которые выходят над океаном. Под ногами — прозрачный пол и прибой, который разбивается о камни внизу.",
+            ],
+          },
+          {
+            heading: "Чем отличается от Кабу-Жирана",
+            paragraphs: [],
+            list: [
+              "Кабу-Жиран — на юге, между Фуншалом и Камара-ди-Лобуш. Там стеклянная платформа стоит над почти отвесным обрывом высотой около 580 метров: смотришь вниз на поля и океан с огромной высоты.",
+              "Гиндаште — на севере. Мостки висят невысоко над водой, зато прямо над прибоем, а в обе стороны открывается длинная линия зелёного северного берега.",
+              "На Кабу-Жиране обычно много туристических автобусов, на Гиндаште людей меньше — кроме рассвета.",
+              "Оба места легко совместить в один день по острову, но удобнее — в разные: Кабу-Жиран с югом и западом, Гиндаште — с востоком, Сантаной и лесом Кеймадаш.",
+            ],
+          },
+          {
+            heading: "Рассвет над океаном",
+            paragraphs: [
+              "Гиндаште смотрит на восток, поэтому это одно из лучших мест острова для встречи рассвета: солнце встаёт прямо из Атлантики за мысом Сан-Лоуренсу. По словам мэра Сантаны, желающие приезжают уже с семи утра. Зимой солнце встаёт позже, поэтому приезжать можно и к восьми.",
+            ],
+          },
+          {
+            heading: "Важно знать перед поездкой",
+            paragraphs: [
+              "Со 2 февраля по 2 апреля 2026 года смотровую закрывали на работы: строили бар и улучшали доступ для людей с ограниченной подвижностью, а на сайте Visit Madeira ещё долго висела отметка о закрытии. Старую площадку на краю обрыва рядом давно закрыли из соображений безопасности — не заходите за ограждения ради фото. Парковка небольшая, и мест часто не хватает. Перед каждой поездкой я уточняю, открыта ли площадка; если нет — покажу побережье Файяла с соседних смотровых.",
+            ],
+          },
+          {
+            heading: "Как я вожу сюда гостей",
+            paragraphs: [],
+            list: [
+              "Я живу в Машику, на востоке острова, — до Файяла недалеко, поэтому на рассвет могу привезти вас раньше большинства туристов.",
+              "Гиндаште входит в мой день по востоку и северу: Пику-ду-Фашу над Машику, Порту-да-Круш, Гиндаште, треугольные домики Сантаны и лес Кеймадаш.",
+              "Рассветный вариант: встречаем солнце над океаном и едем дальше по северному побережью.",
+              "Цена — за машину, а не за человека: до 4 гостей, от 150 € за 5 часов. Забираю из отеля или с лайнера.",
+            ],
+          },
+          {
+            heading: "Что взять с собой",
+            paragraphs: [],
+            list: [
+              "Ветровку: на северном мысе почти всегда дует",
+              "Тёплую кофту, если едете на рассвет",
+              "Обувь, в которой удобно на ступенях",
+              "Заряженный телефон — фото на стекле над прибоем того стоят",
+            ],
+          },
+        ],
+        cta: "Хотите увидеть Гиндаште на рассвете или вместе с востоком острова? Напишите даты — Павел проверит, открыта ли площадка, и предложит маршрут.",
+      },
+      uk: {
+        title:
+          "Оглядовий майданчик Гіндаште (Miradouro do Guindaste): скляні містки над океаном на півночі Мадейри",
+        seoTitle: "Оглядовий майданчик Гіндаште на Мадейрі: скляні містки, світанок, як дістатися",
+        description:
+          "Miradouro do Guindaste у Файялі — скляні містки над Атлантикою, вид від Пенья-д’Агіа до мису Сан-Лоуренсу й один із найкращих світанків острова. Чим він відрізняється від Кабу-Жирана і як я вожу туди гостей.",
+        lead: "Якщо вам сподобався скляний майданчик Кабу-Жиран, на північному сході острова є його «молодша сестра» — оглядовий майданчик Гіндаште у Файялі. Тут скло виходить просто над океаном, а з майданчика видно половину північного узбережжя. Розповідаю, що тут дивитися, коли краще приїжджати і як я включаю це місце у свої екскурсії.",
+        sections: [
+          {
+            heading: "Де це",
+            paragraphs: [
+              "Майданчик розташований на схилі біля гирла річки Рібейра-ду-Файял, у парафії Файял муніципалітету Сантана, поруч із пляжем Файяла. Звідси видно північне узбережжя від Файяла до мису Сан-Лоуренсу, скелю Пенья-д’Агіа, а в ясний день — навіть острів Порту-Санту. Англійською його часто називають Crane Viewpoint: guindaste португальською — «підйомний кран».",
+            ],
+          },
+          {
+            heading: "Скляні містки",
+            paragraphs: [
+              "Майданчик закривали на реконструкцію 2021 року, а наприкінці серпня 2022-го відкрили вже з двома скляними містками, що виходять над океаном. Під ногами — прозора підлога й прибій, що розбивається об каміння внизу.",
+            ],
+          },
+          {
+            heading: "Чим відрізняється від Кабу-Жирана",
+            paragraphs: [],
+            list: [
+              "Кабу-Жиран — на півдні, між Фуншалом і Камара-ді-Лобуш. Там скляна платформа стоїть над майже прямовисним урвищем заввишки близько 580 метрів: дивишся вниз на поля й океан з величезної висоти.",
+              "Гіндаште — на півночі. Містки висять невисоко над водою, зате просто над прибоєм, а в обидва боки відкривається довга лінія зеленого північного берега.",
+              "На Кабу-Жирані зазвичай багато туристичних автобусів, на Гіндаште людей менше — крім світанку.",
+              "Обидва місця легко поєднати в один день островом, але зручніше — в різні: Кабу-Жиран із півднем і заходом, Гіндаште — зі сходом, Сантаною й лісом Кеймадаш.",
+            ],
+          },
+          {
+            heading: "Світанок над океаном",
+            paragraphs: [
+              "Гіндаште дивиться на схід, тому це одне з найкращих місць острова, щоб зустріти світанок: сонце сходить просто з Атлантики за мисом Сан-Лоуренсу. За словами мера Сантани, охочі приїжджають уже з сьомої ранку. Узимку сонце сходить пізніше, тож приїжджати можна й на восьму.",
+            ],
+          },
+          {
+            heading: "Важливо знати перед поїздкою",
+            paragraphs: [
+              "З 2 лютого по 2 квітня 2026 року майданчик закривали на роботи: будували бар і покращували доступ для людей з обмеженою мобільністю, а на сайті Visit Madeira ще довго висіла позначка про закриття. Старий майданчик на краю урвища поруч давно закрили з міркувань безпеки — не заходьте за огорожі заради фото. Паркування невелике, і місць часто бракує. Перед кожною поїздкою я уточнюю, чи відкритий майданчик; якщо ні — покажу узбережжя Файяла з сусідніх оглядових.",
+            ],
+          },
+          {
+            heading: "Як я вожу сюди гостей",
+            paragraphs: [],
+            list: [
+              "Я живу в Машику, на сході острова, — до Файяла недалеко, тож на світанок можу привезти вас раніше за більшість туристів.",
+              "Гіндаште входить у мій день сходом і північчю: Піку-ду-Фашу над Машику, Порту-да-Круш, Гіндаште, трикутні будиночки Сантани й ліс Кеймадаш.",
+              "Світанковий варіант: зустрічаємо сонце над океаном і їдемо далі північним узбережжям.",
+              "Ціна — за машину, а не за людину: до 4 гостей, від 150 € за 5 годин. Забираю з готелю або з лайнера.",
+            ],
+          },
+          {
+            heading: "Що взяти з собою",
+            paragraphs: [],
+            list: [
+              "Вітровку: на північному мисі майже завжди дме",
+              "Теплу кофту, якщо їдете на світанок",
+              "Взуття, в якому зручно на сходах",
+              "Заряджений телефон — фото на склі над прибоєм того варті",
+            ],
+          },
+        ],
+        cta: "Хочете побачити Гіндаште на світанку або разом зі сходом острова? Напишіть дати — Павло перевірить, чи відкритий майданчик, і запропонує маршрут.",
+      },
+      be: {
+        title:
+          "Аглядная пляцоўка Гіндаштэ (Miradouro do Guindaste): шкляныя масткі над акіянам на поўначы Мадэйры",
+        seoTitle: "Аглядная Гіндаштэ на Мадэйры: шкляныя масткі, світанне, як дабрацца",
+        description:
+          "Miradouro do Guindaste у Фаяле — шкляныя масткі над Атлантыкай, від ад Пенья-д’Агія да мыса Сан-Лоўрэнсу і адно з лепшых світанняў выспы. Чым яна адрозніваецца ад Кабу-Жырана і як я вязу туды гасцей.",
+        lead: "Калі вам спадабалася шкляная пляцоўка Кабу-Жыран, на паўночным усходзе выспы ёсць яе «малодшая сястра» — аглядная Гіндаштэ ў Фаяле. Тут шкло выходзіць проста над акіянам, а з пляцоўкі відаць палову паўночнага ўзбярэжжа. Расказваю, што тут глядзець, калі лепш прыязджаць і як я ўключаю гэтае месца ў свае экскурсіі.",
+        sections: [
+          {
+            heading: "Дзе гэта",
+            paragraphs: [
+              "Аглядная стаіць на схіле каля вусця ракі Рыбейра-ду-Фаял, у парафіі Фаял муніцыпалітэта Сантана, побач з пляжам Фаяла. Адсюль відаць паўночнае ўзбярэжжа ад Фаяла да мыса Сан-Лоўрэнсу, скалу Пенья-д’Агія, а ў ясны дзень — нават востраў Порту-Санту. Па-англійску яе часта называюць Crane Viewpoint: guindaste па-партугальску — «пад’ёмны кран».",
+            ],
+          },
+          {
+            heading: "Шкляныя масткі",
+            paragraphs: [
+              "Аглядную закрывалі на рэканструкцыю ў 2021 годзе, а ў канцы жніўня 2022-га адкрылі ўжо з двума шклянымі масткамі, якія выходзяць над акіянам. Пад нагамі — празрыстая падлога і прыбой, які б’ецца аб камяні ўнізе.",
+            ],
+          },
+          {
+            heading: "Чым адрозніваецца ад Кабу-Жырана",
+            paragraphs: [],
+            list: [
+              "Кабу-Жыран — на поўдні, паміж Фуншалам і Камара-дзі-Лобуш. Там шкляная платформа стаіць над амаль прамавіснай скалой вышынёй каля 580 метраў: глядзіш уніз на палі і акіян з велізарнай вышыні.",
+              "Гіндаштэ — на поўначы. Масткі вісяць невысока над вадой, затое проста над прыбоем, а ў абодва бакі адкрываецца доўгая лінія зялёнага паўночнага берага.",
+              "На Кабу-Жыране звычайна шмат турыстычных аўтобусаў, на Гіндаштэ людзей менш — акрамя світання.",
+              "Абодва месцы лёгка аб’яднаць у адзін дзень па востраве, але зручней — у розныя: Кабу-Жыран з поўднем і захадам, Гіндаштэ — з усходам, Сантанай і лесам Кеймадаш.",
+            ],
+          },
+          {
+            heading: "Світанне над акіянам",
+            paragraphs: [
+              "Гіндаштэ глядзіць на ўсход, таму гэта адно з лепшых месцаў выспы, каб сустрэць світанне: сонца ўзыходзіць проста з Атлантыкі за мысам Сан-Лоўрэнсу. Па словах мэра Сантаны, ахвотныя прыязджаюць ужо з сямі раніцы. Зімой сонца ўзыходзіць пазней, таму прыязджаць можна і на восьмую.",
+            ],
+          },
+          {
+            heading: "Важна ведаць перад паездкай",
+            paragraphs: [
+              "З 2 лютага па 2 красавіка 2026 года аглядную закрывалі на работы: будавалі бар і паляпшалі доступ для людзей з абмежаванай рухомасцю, а на сайце Visit Madeira яшчэ доўга вісела адзнака пра закрыццё. Старую пляцоўку на краі абрыву побач даўно закрылі з меркаванняў бяспекі — не заходзьце за агароджы дзеля фота. Паркоўка невялікая, і месцаў часта не хапае. Перад кожнай паездкай я ўдакладняю, ці адкрыта пляцоўка; калі не — пакажу ўзбярэжжа Фаяла з суседніх аглядных.",
+            ],
+          },
+          {
+            heading: "Як я вязу сюды гасцей",
+            paragraphs: [],
+            list: [
+              "Я жыву ў Машыку, на ўсходзе выспы, — да Фаяла недалёка, таму на світанне магу прывезці вас раней за большасць турыстаў.",
+              "Гіндаштэ ўваходзіць у мой дзень па ўсходзе і поўначы: Піку-ду-Фашу над Машыку, Порту-да-Круш, Гіндаштэ, трохвугольныя домікі Сантаны і лес Кеймадаш.",
+              "Світальны варыянт: сустракаем сонца над акіянам і едзем далей па паўночным узбярэжжы.",
+              "Цана — за машыну, а не за чалавека: да 4 гасцей, ад 150 € за 5 гадзін. Забіраю з гатэля або з лайнера.",
+            ],
+          },
+          {
+            heading: "Што ўзяць з сабой",
+            paragraphs: [],
+            list: [
+              "Ветроўку: на паўночным мысе амаль заўсёды дзьме",
+              "Цёплую кофту, калі едзеце на світанне",
+              "Абутак, у якім зручна на прыступках",
+              "Зараджаны тэлефон — фота на шкле над прыбоем таго вартыя",
+            ],
+          },
+        ],
+        cta: "Хочаце ўбачыць Гіндаштэ на світанні або разам з усходам выспы? Напішыце даты — Павел праверыць, ці адкрыта пляцоўка, і прапануе маршрут.",
+      },
+      en: {
+        title: "Miradouro do Guindaste: glass walkways over the ocean on Madeira’s north coast",
+        seoTitle: "Miradouro do Guindaste, Madeira: glass walkways, sunrise, how to get there",
+        description:
+          "Miradouro do Guindaste in Faial: glass walkways over the Atlantic, a view from Penha d’Águia to the São Lourenço peninsula and one of the island’s best sunrises. How it differs from Cabo Girão and how I bring guests here.",
+        lead: "If you liked the Cabo Girão skywalk, the north-east of the island has its ‘little sister’: the Guindaste viewpoint in Faial. Here the glass reaches out right over the ocean, and the platform takes in half of the north coast. Here is what to see, when to come and how I include this spot in my tours.",
+        sections: [
+          {
+            heading: "Where it is",
+            paragraphs: [
+              "The viewpoint sits on a slope at the mouth of the Ribeira do Faial, in the parish of Faial in the municipality of Santana, next to Faial beach. From here you see the north coast from Faial to the São Lourenço peninsula, the Penha d’Águia rock and, on a clear day, even the island of Porto Santo. In English it is often called Crane Viewpoint — guindaste is Portuguese for ‘crane’.",
+            ],
+          },
+          {
+            heading: "The glass walkways",
+            paragraphs: [
+              "The viewpoint closed for renovation in 2021 and reopened at the end of August 2022 with two glass walkways that reach out over the ocean. Under your feet: a clear floor and the surf breaking on the rocks below.",
+            ],
+          },
+          {
+            heading: "How it differs from Cabo Girão",
+            paragraphs: [],
+            list: [
+              "Cabo Girão is in the south, between Funchal and Câmara de Lobos. Its glass platform stands above an almost sheer cliff of about 580 metres: you look down on fields and ocean from a great height.",
+              "Guindaste is in the north. The walkways hang low above the water but right over the surf, with a long line of green northern coast opening up on both sides.",
+              "Cabo Girão usually has plenty of tour coaches; Guindaste is quieter — except at sunrise.",
+              "Both fit into one day around the island, but they work better on separate days: Cabo Girão with the south and west, Guindaste with the east, Santana and the Queimadas forest.",
+            ],
+          },
+          {
+            heading: "Sunrise over the ocean",
+            paragraphs: [
+              "Guindaste faces east, which makes it one of the best places on the island for sunrise: the sun comes up straight out of the Atlantic behind the São Lourenço peninsula. According to the mayor of Santana, people start arriving from 7 a.m. In winter the sun rises later, so you can come closer to 8.",
+            ],
+          },
+          {
+            heading: "Good to know before you go",
+            paragraphs: [
+              "From 2 February to 2 April 2026 the viewpoint was closed for works — a support bar and better access for people with reduced mobility — and the Visit Madeira page kept a closure notice for a long time after. The old cliff-edge spot next to it has been closed for safety reasons for a while: don’t climb past the fences for a photo. The car park is small and often full. Before every trip I check whether the platform is open; if it isn’t, I show you the Faial coast from the nearby viewpoints.",
+            ],
+          },
+          {
+            heading: "How I bring guests here",
+            paragraphs: [],
+            list: [
+              "I live in Machico, in the east of the island, not far from Faial — so for sunrise I can get you there before most visitors.",
+              "Guindaste is part of my east-and-north day: Pico do Facho above Machico, Porto da Cruz, Guindaste, the triangular houses of Santana and the Queimadas forest.",
+              "The sunrise option: we watch the sun come up over the ocean, then carry on along the north coast.",
+              "The price is per car, not per person: up to 4 guests, from €150 for 5 hours. Pick-up from your hotel or cruise ship.",
+            ],
+          },
+          {
+            heading: "What to bring",
+            paragraphs: [],
+            list: [
+              "A windbreaker: the northern headland is almost always windy",
+              "A warm layer if you come for sunrise",
+              "Shoes that are comfortable on steps",
+              "A charged phone — photos on the glass above the surf are worth it",
+            ],
+          },
+        ],
+        cta: "Want to see Guindaste at sunrise or as part of a day in the east? Send your dates — Pavel will check that the platform is open and suggest a route.",
+      },
+    },
+  },
 ];
 
 export function getArticle(slug: string) {
