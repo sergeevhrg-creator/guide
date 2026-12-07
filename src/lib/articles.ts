@@ -906,7 +906,7 @@ export const articles: Article[] = [
     ],
     copy: {
       ru: {
-        title: "Пляжи и океанские бассейны Мадейры: 35 мест от Машику до Порту-Мониша",
+        title: "Пляжи и океанские бассейны Мадейры: 31 место от Машику до Порту-Мониша",
         seoTitle: "Пляжи Мадейры и природные бассейны: где купаться, цены 2026",
         description:
           "Все пляжи и бассейны с океанской водой Мадейры по районам: песок, галька, лавовые бассейны Порту-Мониша и Сейшала, комплексы Фуншала, цены на вход в 2026 году и где купаться с детьми.",
@@ -1015,7 +1015,7 @@ export const articles: Article[] = [
         cta: "Хотите искупаться в лавовых бассейнах Порту-Мониша или найти спокойный пляж для детей? Напишите даты — Павел составит маршрут под вашу компанию.",
       },
       en: {
-        title: "Madeira beaches and ocean pools: 35 spots from Machico to Porto Moniz",
+        title: "Madeira beaches and ocean pools: 31 spots from Machico to Porto Moniz",
         seoTitle: "Madeira beaches and natural pools: where to swim, 2026 prices",
         description:
           "Every Madeira beach and seawater pool by area: sand, pebbles, the lava pools of Porto Moniz and Seixal, Funchal’s bathing complexes, 2026 entry prices and where to swim with children.",
@@ -1124,7 +1124,7 @@ export const articles: Article[] = [
         cta: "Want to swim in the Porto Moniz lava pools or find a calm beach for the children? Send your dates — Pavel will plan a route for your group.",
       },
       be: {
-        title: "Пляжы і акіянскія басейны Мадэйры: 35 месцаў ад Машыку да Порту-Моніша",
+        title: "Пляжы і акіянскія басейны Мадэйры: 31 месца ад Машыку да Порту-Моніша",
         seoTitle: "Пляжы Мадэйры і прыродныя басейны: дзе купацца, цэны 2026",
         description:
           "Усе пляжы і басейны з акіянскай вадой Мадэйры па раёнах: пясок, галька, лававыя басейны Порту-Моніша і Сейшала, комплексы Фуншала, цэны на ўваход у 2026 годзе і дзе купацца з дзецьмі.",
@@ -1233,7 +1233,7 @@ export const articles: Article[] = [
         cta: "Хочаце пакупацца ў лававых басейнах Порту-Моніша або знайсці спакойны пляж для дзяцей? Напішыце даты — Павел складзе маршрут пад вашу кампанію.",
       },
       uk: {
-        title: "Пляжі та океанські басейни Мадейри: 35 місць від Машику до Порту-Моніша",
+        title: "Пляжі та океанські басейни Мадейри: 31 місце від Машику до Порту-Моніша",
         seoTitle: "Пляжі Мадейри та природні басейни: де купатися, ціни 2026",
         description:
           "Усі пляжі та басейни з океанською водою Мадейри за районами: пісок, галька, лавові басейни Порту-Моніша й Сейшала, комплекси Фуншала, ціни на вхід у 2026 році та де купатися з дітьми.",
