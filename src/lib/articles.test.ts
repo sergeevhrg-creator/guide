@@ -6,7 +6,7 @@ import { articles } from "./articles.ts";
 const languages = ["en", "be", "uk", "ru"] as const;
 
 test("every article is complete in all four languages with matching structure", () => {
-  assert.equal(articles.length, 7);
+  assert.equal(articles.length, 8);
   for (const article of articles) {
     const sectionCount = article.copy.ru.sections.length;
     for (const lang of languages) {

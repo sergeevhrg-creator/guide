@@ -192,7 +192,7 @@ function ArticlePage() {
           />
 
           <div className="mx-auto max-w-3xl px-4 py-10 sm:px-6 lg:px-8">
-            {copy.sections.map((section) => (
+            {copy.sections.map((section, index) => (
               <section key={section.heading} className="mt-10 first:mt-0">
                 <h2 className="font-display text-2xl font-extrabold text-mosaic-deep sm:text-3xl">
                   {section.heading}
@@ -214,6 +214,20 @@ function ArticlePage() {
                       </li>
                     ))}
                   </ul>
+                )}
+                {index === 0 && article.infographic && (
+                  <figure className="mt-8">
+                    <a href={article.infographic.src[lang]} target="_blank" rel="noopener">
+                      <img
+                        src={article.infographic.src[lang]}
+                        alt={article.infographic.alt[lang]}
+                        width={article.infographic.width}
+                        height={article.infographic.height}
+                        loading="lazy"
+                        className="w-full rounded-xl border border-border"
+                      />
+                    </a>
+                  </figure>
                 )}
               </section>
             ))}

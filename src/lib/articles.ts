@@ -17,6 +17,13 @@ export type Article = {
   imageId: ImageId;
   relatedTours: string[];
   sources: { label: string; url: string }[];
+  /** Optional infographic shown after the first section; src per language. */
+  infographic?: {
+    src: Record<Lang, string>;
+    alt: Record<Lang, string>;
+    width: number;
+    height: number;
+  };
   copy: Record<Lang, ArticleCopy>;
 };
 
@@ -1671,6 +1678,492 @@ export const articles: Article[] = [
           },
         ],
         cta: "Want to see the Santana houses, the Queimadas forest or take the children to the Theme Park? Send your dates — Pavel will plan a route for your group.",
+      },
+    },
+  },
+  {
+    slug: "madeira-beaches-ocean-pools",
+    updated: "2026-12-07",
+    imageId: "porto-moniz",
+    relatedTours: ["family-west", "east-north", "fanal", "whole-island"],
+    infographic: {
+      src: {
+        en: "/assets/madeira-beaches-map-en.webp",
+        ru: "/assets/madeira-beaches-map-ru.webp",
+        be: "/assets/madeira-beaches-map-ru.webp",
+        uk: "/assets/madeira-beaches-map-ru.webp",
+      },
+      alt: {
+        en: "Map of Madeira with 31 numbered beaches and ocean pools, coloured by type, with entry prices",
+        ru: "Карта Мадейры: 31 пляж и океанский бассейн, номера и цвета по типу, цены на вход",
+        be: "Карта Мадэйры: 31 пляж і акіянскі басейн, нумары і колеры па тыпе, цэны на ўваход",
+        uk: "Карта Мадейри: 31 пляж та океанський басейн, номери й кольори за типом, ціни на вхід",
+      },
+      width: 1980,
+      height: 1972,
+    },
+    sources: [
+      {
+        label: "Frente MarFunchal — tariff 2026",
+        url: "https://frentemarfunchal.pt/en/tariff/",
+      },
+      {
+        label: "Visit Funchal — beaches and bathing complexes",
+        url: "https://visit.funchal.pt/item/praia-formosa/?lang=en",
+      },
+      {
+        label: "Visit Madeira — Porto Moniz natural pools",
+        url: "https://visitmadeira.org/destinations/porto-moniz/",
+      },
+      {
+        label: "Visit Madeira — Seixal natural pools / Poças das Lesmas",
+        url: "https://visitmadeira.com/en/where-to-go/madeira/north-coast/porto-moniz/pocas-das-lesmas/",
+      },
+      {
+        label: "Visit Madeira — bathing complexes",
+        url: "https://visitmadeira.com/en/what-to-do/sea-lovers/bathing-complexes",
+      },
+      {
+        label: "Visit Madeira — Praia de Areia da Calheta",
+        url: "https://visitmadeira.com/pt/onde-ir/madeira/costa-oeste/calheta/praia-de-areia-da-calheta",
+      },
+    ],
+    copy: {
+      ru: {
+        title: "Пляжи и океанские бассейны Мадейры: 31 место от Машику до Порту-Мониша",
+        seoTitle: "Пляжи Мадейры и природные бассейны: где купаться, цены 2026",
+        description:
+          "Все пляжи и бассейны с океанской водой Мадейры по районам: песок, галька, лавовые бассейны Порту-Мониша и Сейшала, комплексы Фуншала, цены на вход в 2026 году и где купаться с детьми.",
+        lead: "Мадейра — вулканический остров, и привычных длинных песчаных пляжей здесь почти нет. Зато есть чёрный природный песок, галька, лавовые бассейны и комплексы с океанской водой, где купаться спокойно даже при волне. Я живу в Машику и в каждом из этих мест купался сам — от востока до севера. Рассказываю, где что, сколько стоит вход и куда ехать с детьми.",
+        sections: [
+          {
+            heading: "Что нужно знать о пляжах Мадейры",
+            paragraphs: [
+              "Большинство пляжей острова — галечные, из гладких тёмных камней. Природный песок здесь чёрный, вулканический: его можно найти в Сейшале, Прайне у Канисала и частично на Прая-Формоза. Золотой песок есть только на двух рукотворных пляжах — в Калете и Машику, его привезли из Марокко.",
+              "Вторая особенность — комплексы с бассейнами (complexos balneares). Это купальни прямо на берегу: бассейны с морской водой, лежаки, душевые и спуск в океан по лестнице. В шторм океан закрывают, а в бассейнах можно плавать. Спасатели на пляжах и в комплексах работают в купальный сезон, обычно с июня по сентябрь.",
+            ],
+          },
+          {
+            heading: "Восток: Машику, Канисал и Сан-Лоуренсу",
+            paragraphs: [],
+            list: [
+              "Prainha do Caniçal — маленькая бухта с природным чёрным песком у полуострова Сан-Лоуренсу. Спуск от парковки на обрыве, внизу кафе. В прилив песка почти не остаётся, поэтому лучше приезжать утром.",
+              "Praia da Ribeira de Natal — тихий пляж в Канисале в конце набережной от Музея китов. Очень прозрачная вода, есть лежаки, зонтики, бар и парковка.",
+              "Complexo Balnear do Caniçal — комплекс 2003 года: два бассейна с морской водой (взрослый и детский) и два спуска в океан. Вход платный.",
+              "Praia de Machico (Banda d’Além) — пляж с золотым песком из Марокко в бухте Машику. Волнорезы держат море спокойным, поэтому сюда едут семьи с детьми.",
+              "Praia de São Roque — галечный пляж в той же бухте, между устьем реки и часовней Сан-Роке 1489 года. Вход свободный, есть инфраструктура.",
+              "Praia de São Lourenço — дикий галечный пляж на северной стороне полуострова Сан-Лоуренсу, под тропой PR8. Спускаться пешком, удобств нет — воду и еду берите с собой. Отличное место искупаться после похода.",
+            ],
+          },
+          {
+            heading: "Санта-Круш и Канису",
+            paragraphs: [],
+            list: [
+              "Praia das Palmeiras в Санта-Круше — две зоны: бассейн и галечный пляж. С берега видно, как садятся самолёты в аэропорт.",
+              "Complexo Balnear da Ribeira da Boaventura — два бассейна, небольшая защищённая бухта с выходом в море, лежаки, раздевалки и терраса. Хороший вариант для семей.",
+              "Aquaparque Madeira — единственный аквапарк архипелага, рядом с тем же комплексом: горки, «чёрная дыра», ленивая река и детская зона. Работает только летом, цены лучше уточнить на сайте парка.",
+              "Praia dos Reis Magos в Канису — галечный пляж с прозрачной водой, спасателями, баром и прокатом лежаков. Рядом дайвинг-центр.",
+              "Lido Galomar — комплекс на вулканических скалах Канису-де-Байшу: бассейн с морской водой, детский бассейн, дайвинг-центр и панорамный лифт со скалы.",
+              "Пляж Гаражау — галечный пляж под статуей Христа в морском заповеднике Гаражау. Дорога вниз закрыта для туристов, спускаются на канатной дороге. Здесь отличный снорклинг.",
+            ],
+          },
+          {
+            heading: "Фуншал",
+            paragraphs: [
+              "Комплексами Фуншала управляет муниципальная компания Frente MarFunchal. В 2026 году вход в Лидо, Понта-Горду, Баррейринью и Дока-ду-Кавакаш стоит 6 € для взрослых, 2 € для детей 7–17 лет, до 6 лет — бесплатно. Лежак или зонтик — по 2,50 €. Пляжи Формоза, Горгулью и Алмиранте-Рейш — бесплатные.",
+            ],
+            list: [
+              "Complexo Balnear da Barreirinha — в Старом городе, с видом на порт. Солярии, удобный спуск в море, спасатели, Голубой флаг. Сезон — с июня по сентябрь.",
+              "Praia do Almirante Reis — галечный пляж в самом центре, между площадью Автономии и крепостью. Дно быстро уходит вниз.",
+              "Complexo Balnear do Lido — самый известный комплекс города: два бассейна с морской водой (для взрослых и детский с горками) и выход в океан. Плавать здесь можно круглый год.",
+              "Praia do Gorgulho — маленький бесплатный галечный пляж на променаде Лидо. Есть душ и туалет, спасателей нет.",
+              "Complexo Balnear da Ponta Gorda (Poças do Governador) — бассейны с морской водой для взрослых и детей, спуск в море, детская площадка. Для людей с ограниченной подвижностью есть подъёмник в бассейн.",
+              "Doca do Cavacas (Poças do Gomes) — лавовые бассейны и небольшой солярий с видом на мыс Кабу-Жиран. Через тоннель можно пройти на Прая-Формоза.",
+              "Praia Formosa — самый большой бесплатный пляж острова: около 2 км, четыре участка гальки и тёмного песка. Набережная ведёт отсюда до Камара-де-Лобуша.",
+            ],
+          },
+          {
+            heading: "Юго-запад: от Камара-де-Лобуша до Калеты",
+            paragraphs: [],
+            list: [
+              "Praia do Vigário — главный пляж Камара-де-Лобуша, бесплатный, к югу от центральной площади. Рядом кафе и рыбацкая гавань.",
+              "Fajã dos Padres — галечный пляж у подножия скалы, добраться можно только на канатной дороге или на лодке. Внизу ресторан, виноградники и органическая ферма. Канатная дорога платная.",
+              "Praia da Ribeira Brava — галька с чёрным песком на набережной. Рядом комплекс с бассейнами, детским бассейном, баром и выходом в море.",
+              "Praia da Ponta do Sol — галечный пляж в защищённой бухте самого солнечного городка острова. В воду ведёт лестница.",
+              "Praia da Madalena do Mar — галька и чёрный песок в тихой деревне среди банановых плантаций.",
+              "Praia da Calheta — первый рукотворный пляж Мадейры (2004 год), 100 метров песка из Марокко между двумя волнорезами. Вода спокойная и мелкая, хорошо для детей. Рядом галечный Praia do Calhau.",
+            ],
+          },
+          {
+            heading: "Север: Порту-Мониш, Сейшал, Сан-Висенте, Сантана",
+            paragraphs: [],
+            list: [
+              "Природные бассейны Порту-Мониша — главные лавовые бассейны острова, около 3800 м². В 2026 году вход 3 € для взрослых, есть спасатели, раздевалки и бар. Рядом бесплатные бассейны Cachalote, но без спасателей.",
+              "Природные бассейны Сейшала (Poças das Lesmas) — лавовые бассейны с каменной аркой. С 2024 года здесь работает спасатель, вход 2,50 €. Есть туалеты, душ и бар.",
+              "Praia do Porto do Seixal — пляж с природным чёрным песком у гавани Сейшала на фоне зелёных гор. Рядом небольшой водопад.",
+              "Piscinas Calamar в Сан-Висенте — природный бассейн среди скал у отеля Calamar. Купаться безопаснее в отлив: в прилив волны заходят в бассейн.",
+              "Complexo Balnear do Calhau de São Jorge — три бассейна и пресноводная лагуна глубиной до 5 метров в устье реки. Море здесь неспокойное, его любят сёрферы.",
+              "Praia do Faial — галечный пляж в устье реки Файял: детский бассейн с морской водой, площадка, медпункт. Над ним смотровая Гиндаште.",
+            ],
+          },
+          {
+            heading: "Как выбрать место",
+            paragraphs: [],
+            list: [
+              "С маленькими детьми — песок в Калете и Машику или детские бассейны в Лидо, Понта-Горде, Канисале и Ribeira da Boaventura.",
+              "Для снорклинга — заповедник Гаражау, Reis Magos и Ribeira de Natal: здесь самая прозрачная вода.",
+              "За красивыми видами — Сейшал, Прайня у Канисала и Fajã dos Padres.",
+              "Если на море волна — выбирайте бассейны. Северное побережье штормит чаще южного, и при большой волне бассейны Порту-Мониша и Сейшала могут закрыть.",
+            ],
+          },
+          {
+            heading: "Как я вожу гостей купаться",
+            paragraphs: [],
+            list: [
+              "Купание легко добавить в любой маршрут. На востоке — остановка в Прайне или в Машику, на северо-западе — лавовые бассейны Порту-Мониша и Сейшала.",
+              "С детьми выбираю места со спасателями и детскими бассейнами и подстраиваю время под прилив и погоду.",
+              "Цена за машину, а не за человека: до 4 гостей, от 150 € за 5 часов. Забираю из отеля или с круизного лайнера. Возьмите купальник и полотенце.",
+            ],
+          },
+          {
+            heading: "Полезно знать",
+            paragraphs: [],
+            list: [
+              "На галечные пляжи берите аквашузы — камни скользкие и неудобные",
+              "Спасатели работают в купальный сезон, обычно с июня по сентябрь; зимой многие комплексы закрыты или работают сокращённо",
+              "Следите за флагами и закрытием доступа к морю: при волне в океан не заходите",
+              "Цены на вход меняются каждый год — перед поездкой проверьте сайт комплекса",
+            ],
+          },
+        ],
+        cta: "Хотите искупаться в лавовых бассейнах Порту-Мониша или найти спокойный пляж для детей? Напишите даты — Павел составит маршрут под вашу компанию.",
+      },
+      en: {
+        title: "Madeira beaches and ocean pools: 31 spots from Machico to Porto Moniz",
+        seoTitle: "Madeira beaches and natural pools: where to swim, 2026 prices",
+        description:
+          "Every Madeira beach and seawater pool by area: sand, pebbles, the lava pools of Porto Moniz and Seixal, Funchal’s bathing complexes, 2026 entry prices and where to swim with children.",
+        lead: "Madeira is a volcanic island, so long sandy beaches are rare. Instead you get natural black sand, pebble beaches, lava pools and bathing complexes with ocean water where you can swim calmly even when the sea is rough. I live in Machico and I’ve swum at every one of these places myself, from the east to the north. Here’s what each one is like, what entry costs and where to go with children.",
+        sections: [
+          {
+            heading: "What to know about Madeira’s beaches",
+            paragraphs: [
+              "Most of the island’s beaches are pebble beaches of smooth dark stones. Natural sand here is black and volcanic: you’ll find it in Seixal, at Prainha near Caniçal and in parts of Praia Formosa. Golden sand exists only on two man-made beaches, in Calheta and Machico — it was shipped in from Morocco.",
+              "The other feature is the bathing complexes (complexos balneares). These are swimming areas right on the shore: seawater pools, sunbeds, showers and steps into the ocean. When the sea is rough, ocean access closes but you can still swim in the pools. Lifeguards work on beaches and in complexes during the bathing season, usually June to September.",
+            ],
+          },
+          {
+            heading: "The east: Machico, Caniçal and São Lourenço",
+            paragraphs: [],
+            list: [
+              "Prainha do Caniçal — a small cove of natural black sand by the São Lourenço peninsula. You walk down from the clifftop car park; there’s a café at the bottom. At high tide there’s almost no sand left, so come in the morning.",
+              "Praia da Ribeira de Natal — a quiet beach in Caniçal at the end of the promenade from the Whale Museum. Very clear water, sunbeds, umbrellas, a bar and parking.",
+              "Complexo Balnear do Caniçal — a complex opened in 2003: two seawater pools (adults and children) and two sets of steps into the ocean. Entry is paid.",
+              "Praia de Machico (Banda d’Além) — a beach of golden Moroccan sand in Machico bay. Breakwaters keep the sea calm, which is why families with children come here.",
+              "Praia de São Roque — a pebble beach in the same bay, between the river mouth and the São Roque chapel of 1489. Free entry, with facilities.",
+              "Praia de São Lourenço — a wild pebble beach on the north side of the São Lourenço peninsula, below the PR8 trail. You walk down on foot and there are no facilities, so bring water and food. A great place for a swim after the hike.",
+            ],
+          },
+          {
+            heading: "Santa Cruz and Caniço",
+            paragraphs: [],
+            list: [
+              "Praia das Palmeiras in Santa Cruz — two areas: a pool and a pebble beach. From the shore you can watch planes landing at the airport.",
+              "Complexo Balnear da Ribeira da Boaventura — two pools, a small sheltered bay with sea access, sunbeds, changing rooms and a terrace. A good choice for families.",
+              "Aquaparque Madeira — the archipelago’s only water park, next to the same complex: slides, a black hole, a lazy river and a kids’ area. Open in summer only; check prices on the park’s website.",
+              "Praia dos Reis Magos in Caniço — a pebble beach with clear water, lifeguards, a bar and sunbed hire. There’s a diving centre nearby.",
+              "Lido Galomar — a complex on the volcanic rocks of Caniço de Baixo: a seawater pool, a children’s pool, a diving centre and a panoramic lift down the cliff.",
+              "Garajau beach — a pebble beach below the Christ statue in the Garajau marine reserve. The road down is closed to visitors, so you take the cable car. Excellent snorkelling.",
+            ],
+          },
+          {
+            heading: "Funchal",
+            paragraphs: [
+              "Funchal’s complexes are run by the municipal company Frente MarFunchal. In 2026, entry to Lido, Ponta Gorda, Barreirinha and Doca do Cavacas costs €6 for adults, €2 for ages 7–17, and is free up to age 6. A sunbed or umbrella is €2.50 each. Praia Formosa, Gorgulho and Almirante Reis are free.",
+            ],
+            list: [
+              "Complexo Balnear da Barreirinha — in the Old Town, overlooking the port. Sun terraces, easy sea access, lifeguards and a Blue Flag. Season: June to September.",
+              "Praia do Almirante Reis — a pebble beach right in the centre, between Praça da Autonomia and the fort. The seabed drops quickly.",
+              "Complexo Balnear do Lido — the city’s best-known complex: two seawater pools (one for adults, one for children with slides) and ocean access. You can swim here all year round.",
+              "Praia do Gorgulho — a small free pebble beach on the Lido promenade. Showers and toilets, no lifeguard.",
+              "Complexo Balnear da Ponta Gorda (Poças do Governador) — seawater pools for adults and children, sea access and a playground. A pool hoist helps guests with reduced mobility.",
+              "Doca do Cavacas (Poças do Gomes) — lava pools and a small sun terrace looking out to Cabo Girão. A tunnel leads through to Praia Formosa.",
+              "Praia Formosa — the island’s largest free beach: about 2 km of four pebble-and-dark-sand sections. The promenade runs from here to Câmara de Lobos.",
+            ],
+          },
+          {
+            heading: "The south-west: from Câmara de Lobos to Calheta",
+            paragraphs: [],
+            list: [
+              "Praia do Vigário — Câmara de Lobos’ main beach, free, just south of the central square. Cafés and the fishing harbour are next to it.",
+              "Fajã dos Padres — a pebble beach at the foot of a cliff, reachable only by cable car or by boat. Below are a restaurant, vineyards and an organic farm. The cable car is paid.",
+              "Praia da Ribeira Brava — pebbles and black sand on the seafront. Next to it is a complex with pools, a children’s pool, a bar and sea access.",
+              "Praia da Ponta do Sol — a pebble beach in the sheltered bay of the island’s sunniest town. Steps lead into the water.",
+              "Praia da Madalena do Mar — pebbles and black sand in a quiet village among banana plantations.",
+              "Praia da Calheta — Madeira’s first man-made beach (2004): 100 metres of Moroccan sand between two breakwaters. Calm, shallow water, good for children. The pebbly Praia do Calhau is next door.",
+            ],
+          },
+          {
+            heading: "The north: Porto Moniz, Seixal, São Vicente, Santana",
+            paragraphs: [],
+            list: [
+              "Porto Moniz natural pools — the island’s main lava pools, about 3,800 m². In 2026 entry is €3 for adults, with lifeguards, changing rooms and a bar. The Cachalote pools nearby are free but have no lifeguard.",
+              "Seixal natural pools (Poças das Lesmas) — lava pools with a stone arch. A lifeguard has been on duty since 2024 and entry is €2.50. Toilets, showers and a bar.",
+              "Praia do Porto do Seixal — a natural black sand beach by Seixal harbour against green mountains, with a small waterfall nearby.",
+              "Piscinas Calamar in São Vicente — a natural pool among the rocks by the Calamar hotel. It’s safest at low tide; at high tide waves wash into the pool.",
+              "Complexo Balnear do Calhau de São Jorge — three pools and a freshwater lagoon up to 5 metres deep at the river mouth. The sea here is rough and popular with surfers.",
+              "Praia do Faial — a pebble beach at the mouth of the Faial river: a seawater children’s pool, a playground and a first-aid post. The Guindaste viewpoint is above it.",
+            ],
+          },
+          {
+            heading: "How to choose",
+            paragraphs: [],
+            list: [
+              "With small children — the sand at Calheta and Machico, or the children’s pools at Lido, Ponta Gorda, Caniçal and Ribeira da Boaventura.",
+              "For snorkelling — the Garajau reserve, Reis Magos and Ribeira de Natal, where the water is clearest.",
+              "For the views — Seixal, Prainha near Caniçal and Fajã dos Padres.",
+              "If the sea is rough, pick the pools. The north coast gets rough more often than the south, and in big waves the Porto Moniz and Seixal pools may close.",
+            ],
+          },
+          {
+            heading: "How I take guests swimming",
+            paragraphs: [],
+            list: [
+              "A swim fits into any route. In the east we stop at Prainha or in Machico; in the north-west, at the Porto Moniz and Seixal lava pools.",
+              "With children I pick places with lifeguards and children’s pools, and time the stop around the tide and the weather.",
+              "The price is per car, not per person: up to 4 guests, from €150 for 5 hours. Pick-up from your hotel or cruise ship. Bring a swimsuit and a towel.",
+            ],
+          },
+          {
+            heading: "Good to know",
+            paragraphs: [],
+            list: [
+              "Bring water shoes for pebble beaches — the stones are slippery and uncomfortable",
+              "Lifeguards work in the bathing season, usually June to September; in winter many complexes close or keep shorter hours",
+              "Watch the flags and closed sea access: don’t go into the ocean when the waves are up",
+              "Entry prices change every year — check the complex’s website before you go",
+            ],
+          },
+        ],
+        cta: "Want to swim in the Porto Moniz lava pools or find a calm beach for the children? Send your dates — Pavel will plan a route for your group.",
+      },
+      be: {
+        title: "Пляжы і акіянскія басейны Мадэйры: 31 месца ад Машыку да Порту-Моніша",
+        seoTitle: "Пляжы Мадэйры і прыродныя басейны: дзе купацца, цэны 2026",
+        description:
+          "Усе пляжы і басейны з акіянскай вадой Мадэйры па раёнах: пясок, галька, лававыя басейны Порту-Моніша і Сейшала, комплексы Фуншала, цэны на ўваход у 2026 годзе і дзе купацца з дзецьмі.",
+        lead: "Мадэйра — вулканічны востраў, і звыклых доўгіх пясчаных пляжаў тут амаль няма. Затое ёсць чорны прыродны пясок, галька, лававыя басейны і комплексы з акіянскай вадой, дзе купацца спакойна нават пры хвалі. Я жыву ў Машыку і ў кожным з гэтых месцаў купаўся сам — ад усходу да поўначы. Распавядаю, дзе што, колькі каштуе ўваход і куды ехаць з дзецьмі.",
+        sections: [
+          {
+            heading: "Што трэба ведаць пра пляжы Мадэйры",
+            paragraphs: [
+              "Большасць пляжаў выспы — галечныя, з гладкіх цёмных камянёў. Прыродны пясок тут чорны, вулканічны: яго можна знайсці ў Сейшале, Прайне каля Канісала і часткова на Прая-Фармоза. Залаты пясок ёсць толькі на двух штучных пляжах — у Калеце і Машыку, яго прывезлі з Марока.",
+              "Другая асаблівасць — комплексы з басейнамі (complexos balneares). Гэта купальні проста на беразе: басейны з марской вадой, ляжакі, душы і спуск у акіян па лесвіцы. У шторм акіян зачыняюць, а ў басейнах можна плаваць. Ратавальнікі на пляжах і ў комплексах працуюць у купальны сезон, звычайна з чэрвеня па верасень.",
+            ],
+          },
+          {
+            heading: "Усход: Машыку, Канісал і Сан-Лоурэнсу",
+            paragraphs: [],
+            list: [
+              "Prainha do Caniçal — маленькая бухта з прыродным чорным пяском каля паўвострава Сан-Лоурэнсу. Спуск ад паркоўкі на абрыве, унізе кавярня. У прыліў пяску амаль не застаецца, таму лепш прыязджаць раніцай.",
+              "Praia da Ribeira de Natal — ціхі пляж у Канісале ў канцы набярэжнай ад Музея кітоў. Вельмі празрыстая вада, ёсць ляжакі, парасоны, бар і паркоўка.",
+              "Complexo Balnear do Caniçal — комплекс 2003 года: два басейны з марской вадой (дарослы і дзіцячы) і два спускі ў акіян. Уваход платны.",
+              "Praia de Machico (Banda d’Além) — пляж з залатым пяском з Марока ў бухце Машыку. Хвалярэзы трымаюць мора спакойным, таму сюды едуць сем’і з дзецьмі.",
+              "Praia de São Roque — галечны пляж у той жа бухце, паміж вусцем ракі і капліцай Сан-Рокі 1489 года. Уваход вольны, ёсць інфраструктура.",
+              "Praia de São Lourenço — дзікі галечны пляж на паўночным баку паўвострава Сан-Лоурэнсу, пад сцежкай PR8. Спускацца пешшу, выгод няма — ваду і ежу бярыце з сабой. Выдатнае месца пакупацца пасля паходу.",
+            ],
+          },
+          {
+            heading: "Санта-Круш і Канісу",
+            paragraphs: [],
+            list: [
+              "Praia das Palmeiras у Санта-Крушы — дзве зоны: басейн і галечны пляж. З берага відаць, як садзяцца самалёты ў аэрапорт.",
+              "Complexo Balnear da Ribeira da Boaventura — два басейны, невялікая абароненая бухта з выхадам у мора, ляжакі, распранальні і тэраса. Добры варыянт для сем’яў.",
+              "Aquaparque Madeira — адзіны аквапарк архіпелага, побач з тым жа комплексам: горкі, «чорная дзірка», лянівая рака і дзіцячая зона. Працуе толькі летам, цэны лепш удакладніць на сайце парка.",
+              "Praia dos Reis Magos у Канісу — галечны пляж з празрыстай вадой, ратавальнікамі, барам і пракатам ляжакоў. Побач дайвінг-цэнтр.",
+              "Lido Galomar — комплекс на вулканічных скалах Канісу-дэ-Байшу: басейн з марской вадой, дзіцячы басейн, дайвінг-цэнтр і панарамны ліфт са скалы.",
+              "Пляж Гаражау — галечны пляж пад статуяй Хрыста ў марскім запаведніку Гаражау. Дарога ўніз зачынена для турыстаў, спускаюцца на канатнай дарозе. Тут выдатны снорклінг.",
+            ],
+          },
+          {
+            heading: "Фуншал",
+            paragraphs: [
+              "Комплексамі Фуншала кіруе муніцыпальная кампанія Frente MarFunchal. У 2026 годзе ўваход у Лідо, Понта-Горду, Барэйрынью і Дока-ду-Кавакаш каштуе 6 € для дарослых, 2 € для дзяцей 7–17 гадоў, да 6 гадоў — бясплатна. Ляжак або парасон — па 2,50 €. Пляжы Фармоза, Горгулью і Алміранці-Рэйш — бясплатныя.",
+            ],
+            list: [
+              "Complexo Balnear da Barreirinha — у Старым горадзе, з выглядам на порт. Салярыі, зручны спуск у мора, ратавальнікі, Блакітны сцяг. Сезон — з чэрвеня па верасень.",
+              "Praia do Almirante Reis — галечны пляж у самым цэнтры, паміж плошчай Аўтаноміі і крэпасцю. Дно хутка сыходзіць уніз.",
+              "Complexo Balnear do Lido — самы вядомы комплекс горада: два басейны з марской вадой (для дарослых і дзіцячы з горкамі) і выхад у акіян. Плаваць тут можна круглы год.",
+              "Praia do Gorgulho — маленькі бясплатны галечны пляж на прамэнадзе Лідо. Ёсць душ і туалет, ратавальнікаў няма.",
+              "Complexo Balnear da Ponta Gorda (Poças do Governador) — басейны з марской вадой для дарослых і дзяцей, спуск у мора, дзіцячая пляцоўка. Для людзей з абмежаванай рухомасцю ёсць пад’ёмнік у басейн.",
+              "Doca do Cavacas (Poças do Gomes) — лававыя басейны і невялікі салярый з выглядам на мыс Кабу-Жыран. Праз тунэль можна прайсці на Прая-Фармоза.",
+              "Praia Formosa — самы вялікі бясплатны пляж выспы: каля 2 км, чатыры ўчасткі галькі і цёмнага пяску. Набярэжная вядзе адсюль да Камара-дэ-Лобуша.",
+            ],
+          },
+          {
+            heading: "Паўднёвы захад: ад Камара-дэ-Лобуша да Калеты",
+            paragraphs: [],
+            list: [
+              "Praia do Vigário — галоўны пляж Камара-дэ-Лобуша, бясплатны, на поўдзень ад цэнтральнай плошчы. Побач кавярні і рыбацкая гавань.",
+              "Fajã dos Padres — галечны пляж ля падножжа скалы, дабрацца можна толькі на канатнай дарозе або на лодцы. Унізе рэстаран, вінаграднікі і арганічная ферма. Канатная дарога платная.",
+              "Praia da Ribeira Brava — галька з чорным пяском на набярэжнай. Побач комплекс з басейнамі, дзіцячым басейнам, барам і выхадам у мора.",
+              "Praia da Ponta do Sol — галечны пляж у абароненай бухце самага сонечнага гарадка выспы. У ваду вядзе лесвіца.",
+              "Praia da Madalena do Mar — галька і чорны пясок у ціхай вёсцы сярод бананавых плантацый.",
+              "Praia da Calheta — першы штучны пляж Мадэйры (2004 год), 100 метраў пяску з Марока паміж двума хвалярэзамі. Вада спакойная і мелкая, добра для дзяцей. Побач галечны Praia do Calhau.",
+            ],
+          },
+          {
+            heading: "Поўнач: Порту-Моніш, Сейшал, Сан-Вісэнтэ, Сантана",
+            paragraphs: [],
+            list: [
+              "Прыродныя басейны Порту-Моніша — галоўныя лававыя басейны выспы, каля 3800 м². У 2026 годзе ўваход 3 € для дарослых, ёсць ратавальнікі, распранальні і бар. Побач бясплатныя басейны Cachalote, але без ратавальнікаў.",
+              "Прыродныя басейны Сейшала (Poças das Lesmas) — лававыя басейны з каменнай аркай. З 2024 года тут працуе ратавальнік, уваход 2,50 €. Ёсць туалеты, душ і бар.",
+              "Praia do Porto do Seixal — пляж з прыродным чорным пяском каля гавані Сейшала на фоне зялёных гор. Побач невялікі вадаспад.",
+              "Piscinas Calamar у Сан-Вісэнтэ — прыродны басейн сярод скал каля гатэля Calamar. Купацца бяспечней у адліў: у прыліў хвалі заходзяць у басейн.",
+              "Complexo Balnear do Calhau de São Jorge — тры басейны і прэснаводная лагуна глыбінёй да 5 метраў у вусці ракі. Мора тут неспакойнае, яго любяць сёрферы.",
+              "Praia do Faial — галечны пляж у вусці ракі Файял: дзіцячы басейн з марской вадой, пляцоўка, медпункт. Над ім аглядная Гіндаштэ.",
+            ],
+          },
+          {
+            heading: "Як выбраць месца",
+            paragraphs: [],
+            list: [
+              "З маленькімі дзецьмі — пясок у Калеце і Машыку або дзіцячыя басейны ў Лідо, Понта-Гордзе, Канісале і Ribeira da Boaventura.",
+              "Для снорклінгу — запаведнік Гаражау, Reis Magos і Ribeira de Natal: тут самая празрыстая вада.",
+              "Дзеля прыгожых выглядаў — Сейшал, Прайня каля Канісала і Fajã dos Padres.",
+              "Калі на моры хваля — выбірайце басейны. Паўночнае ўзбярэжжа штарміць часцей за паўднёвае, і пры вялікай хвалі басейны Порту-Моніша і Сейшала могуць зачыніць.",
+            ],
+          },
+          {
+            heading: "Як я вязу гасцей купацца",
+            paragraphs: [],
+            list: [
+              "Купанне лёгка дадаць у любы маршрут. На ўсходзе — прыпынак у Прайне або ў Машыку, на паўночным захадзе — лававыя басейны Порту-Моніша і Сейшала.",
+              "З дзецьмі выбіраю месцы з ратавальнікамі і дзіцячымі басейнамі і падладжваю час пад прыліў і надвор’е.",
+              "Цана за машыну, а не за чалавека: да 4 гасцей, ад 150 € за 5 гадзін. Забіраю з гатэля або з круізнага лайнера. Вазьміце купальнік і ручнік.",
+            ],
+          },
+          {
+            heading: "Карысна ведаць",
+            paragraphs: [],
+            list: [
+              "На галечныя пляжы бярыце аквашузы — камяні слізкія і нязручныя",
+              "Ратавальнікі працуюць у купальны сезон, звычайна з чэрвеня па верасень; узімку многія комплексы зачыненыя або працуюць скарочана",
+              "Сачыце за сцягамі і закрыццём доступу да мора: пры хвалі ў акіян не заходзьце",
+              "Цэны на ўваход мяняюцца кожны год — перад паездкай праверце сайт комплексу",
+            ],
+          },
+        ],
+        cta: "Хочаце пакупацца ў лававых басейнах Порту-Моніша або знайсці спакойны пляж для дзяцей? Напішыце даты — Павел складзе маршрут пад вашу кампанію.",
+      },
+      uk: {
+        title: "Пляжі та океанські басейни Мадейри: 31 місце від Машику до Порту-Моніша",
+        seoTitle: "Пляжі Мадейри та природні басейни: де купатися, ціни 2026",
+        description:
+          "Усі пляжі та басейни з океанською водою Мадейри за районами: пісок, галька, лавові басейни Порту-Моніша й Сейшала, комплекси Фуншала, ціни на вхід у 2026 році та де купатися з дітьми.",
+        lead: "Мадейра — вулканічний острів, і звичних довгих піщаних пляжів тут майже немає. Натомість є чорний природний пісок, галька, лавові басейни й комплекси з океанською водою, де купатися спокійно навіть за хвилі. Я живу в Машику і в кожному з цих місць купався сам — від сходу до півночі. Розповідаю, де що, скільки коштує вхід і куди їхати з дітьми.",
+        sections: [
+          {
+            heading: "Що треба знати про пляжі Мадейри",
+            paragraphs: [
+              "Більшість пляжів острова — галькові, з гладкого темного каміння. Природний пісок тут чорний, вулканічний: його можна знайти в Сейшалі, Прайні біля Канісала та частково на Прая-Формоза. Золотий пісок є лише на двох штучних пляжах — у Калеті та Машику, його привезли з Марокко.",
+              "Друга особливість — комплекси з басейнами (complexos balneares). Це купальні просто на березі: басейни з морською водою, лежаки, душі та спуск в океан драбиною. У шторм океан закривають, а в басейнах можна плавати. Рятувальники на пляжах і в комплексах працюють у купальний сезон, зазвичай з червня по вересень.",
+            ],
+          },
+          {
+            heading: "Схід: Машику, Канісал і Сан-Лоуренсу",
+            paragraphs: [],
+            list: [
+              "Prainha do Caniçal — маленька бухта з природним чорним піском біля півострова Сан-Лоуренсу. Спуск від паркування на урвищі, внизу кафе. У приплив піску майже не лишається, тож краще приїжджати вранці.",
+              "Praia da Ribeira de Natal — тихий пляж у Канісалі в кінці набережної від Музею китів. Дуже прозора вода, є лежаки, парасолі, бар і паркування.",
+              "Complexo Balnear do Caniçal — комплекс 2003 року: два басейни з морською водою (дорослий і дитячий) і два спуски в океан. Вхід платний.",
+              "Praia de Machico (Banda d’Além) — пляж із золотим піском з Марокко в бухті Машику. Хвилерізи тримають море спокійним, тому сюди їдуть родини з дітьми.",
+              "Praia de São Roque — гальковий пляж у тій самій бухті, між гирлом річки та каплицею Сан-Роке 1489 року. Вхід вільний, є інфраструктура.",
+              "Praia de São Lourenço — дикий гальковий пляж на північному боці півострова Сан-Лоуренсу, під стежкою PR8. Спускатися пішки, зручностей немає — воду та їжу беріть із собою. Чудове місце скупатися після походу.",
+            ],
+          },
+          {
+            heading: "Санта-Круш і Канісу",
+            paragraphs: [],
+            list: [
+              "Praia das Palmeiras у Санта-Круші — дві зони: басейн і гальковий пляж. З берега видно, як сідають літаки в аеропорт.",
+              "Complexo Balnear da Ribeira da Boaventura — два басейни, невелика захищена бухта з виходом у море, лежаки, роздягальні й тераса. Гарний варіант для родин.",
+              "Aquaparque Madeira — єдиний аквапарк архіпелагу, поруч із тим самим комплексом: гірки, «чорна діра», лінива річка й дитяча зона. Працює лише влітку, ціни краще уточнити на сайті парку.",
+              "Praia dos Reis Magos у Канісу — гальковий пляж із прозорою водою, рятувальниками, баром і прокатом лежаків. Поруч дайвінг-центр.",
+              "Lido Galomar — комплекс на вулканічних скелях Канісу-де-Байшу: басейн із морською водою, дитячий басейн, дайвінг-центр і панорамний ліфт зі скелі.",
+              "Пляж Гаражау — гальковий пляж під статуєю Христа в морському заповіднику Гаражау. Дорога вниз закрита для туристів, спускаються канатною дорогою. Тут чудовий снорклінг.",
+            ],
+          },
+          {
+            heading: "Фуншал",
+            paragraphs: [
+              "Комплексами Фуншала керує муніципальна компанія Frente MarFunchal. У 2026 році вхід до Лідо, Понта-Горди, Баррейріньї та Дока-ду-Кавакаш коштує 6 € для дорослих, 2 € для дітей 7–17 років, до 6 років — безкоштовно. Лежак або парасоля — по 2,50 €. Пляжі Формоза, Горгулью й Алміранте-Рейш — безкоштовні.",
+            ],
+            list: [
+              "Complexo Balnear da Barreirinha — у Старому місті, з видом на порт. Солярії, зручний спуск у море, рятувальники, Блакитний прапор. Сезон — з червня по вересень.",
+              "Praia do Almirante Reis — гальковий пляж у самому центрі, між площею Автономії та фортецею. Дно швидко йде вниз.",
+              "Complexo Balnear do Lido — найвідоміший комплекс міста: два басейни з морською водою (для дорослих і дитячий з гірками) та вихід в океан. Плавати тут можна цілий рік.",
+              "Praia do Gorgulho — маленький безкоштовний гальковий пляж на променаді Лідо. Є душ і туалет, рятувальників немає.",
+              "Complexo Balnear da Ponta Gorda (Poças do Governador) — басейни з морською водою для дорослих і дітей, спуск у море, дитячий майданчик. Для людей з обмеженою рухливістю є підйомник у басейн.",
+              "Doca do Cavacas (Poças do Gomes) — лавові басейни й невеликий солярій з видом на мис Кабу-Жиран. Тунелем можна пройти на Прая-Формоза.",
+              "Praia Formosa — найбільший безкоштовний пляж острова: близько 2 км, чотири ділянки гальки й темного піску. Набережна веде звідси до Камара-де-Лобуша.",
+            ],
+          },
+          {
+            heading: "Південний захід: від Камара-де-Лобуша до Калети",
+            paragraphs: [],
+            list: [
+              "Praia do Vigário — головний пляж Камара-де-Лобуша, безкоштовний, на південь від центральної площі. Поруч кафе та рибальська гавань.",
+              "Fajã dos Padres — гальковий пляж біля підніжжя скелі, дістатися можна лише канатною дорогою або човном. Внизу ресторан, виноградники та органічна ферма. Канатна дорога платна.",
+              "Praia da Ribeira Brava — галька з чорним піском на набережній. Поруч комплекс із басейнами, дитячим басейном, баром і виходом у море.",
+              "Praia da Ponta do Sol — гальковий пляж у захищеній бухті найсонячнішого містечка острова. У воду веде драбина.",
+              "Praia da Madalena do Mar — галька й чорний пісок у тихому селі серед бананових плантацій.",
+              "Praia da Calheta — перший штучний пляж Мадейри (2004 рік), 100 метрів піску з Марокко між двома хвилерізами. Вода спокійна й мілка, добре для дітей. Поруч гальковий Praia do Calhau.",
+            ],
+          },
+          {
+            heading: "Північ: Порту-Моніш, Сейшал, Сан-Вісенте, Сантана",
+            paragraphs: [],
+            list: [
+              "Природні басейни Порту-Моніша — головні лавові басейни острова, близько 3800 м². У 2026 році вхід 3 € для дорослих, є рятувальники, роздягальні й бар. Поруч безкоштовні басейни Cachalote, але без рятувальників.",
+              "Природні басейни Сейшала (Poças das Lesmas) — лавові басейни з кам’яною аркою. З 2024 року тут працює рятувальник, вхід 2,50 €. Є туалети, душ і бар.",
+              "Praia do Porto do Seixal — пляж із природним чорним піском біля гавані Сейшала на тлі зелених гір. Поруч невеликий водоспад.",
+              "Piscinas Calamar у Сан-Вісенте — природний басейн серед скель біля готелю Calamar. Купатися безпечніше у відплив: у приплив хвилі заходять у басейн.",
+              "Complexo Balnear do Calhau de São Jorge — три басейни й прісноводна лагуна завглибшки до 5 метрів у гирлі річки. Море тут неспокійне, його люблять серфери.",
+              "Praia do Faial — гальковий пляж у гирлі річки Фаял: дитячий басейн із морською водою, майданчик, медпункт. Над ним оглядовий майданчик Гіндаште.",
+            ],
+          },
+          {
+            heading: "Як обрати місце",
+            paragraphs: [],
+            list: [
+              "З маленькими дітьми — пісок у Калеті та Машику або дитячі басейни в Лідо, Понта-Горді, Канісалі та Ribeira da Boaventura.",
+              "Для снорклінгу — заповідник Гаражау, Reis Magos і Ribeira de Natal: тут найпрозоріша вода.",
+              "Заради гарних краєвидів — Сейшал, Прайня біля Канісала та Fajã dos Padres.",
+              "Якщо на морі хвиля — обирайте басейни. Північне узбережжя штормить частіше за південне, і за великої хвилі басейни Порту-Моніша й Сейшала можуть закрити.",
+            ],
+          },
+          {
+            heading: "Як я вожу гостей купатися",
+            paragraphs: [],
+            list: [
+              "Купання легко додати до будь-якого маршруту. На сході — зупинка в Прайні або в Машику, на північному заході — лавові басейни Порту-Моніша й Сейшала.",
+              "З дітьми обираю місця з рятувальниками та дитячими басейнами й підлаштовую час під приплив і погоду.",
+              "Ціна за машину, а не за людину: до 4 гостей, від 150 € за 5 годин. Забираю з готелю або з круїзного лайнера. Візьміть купальник і рушник.",
+            ],
+          },
+          {
+            heading: "Корисно знати",
+            paragraphs: [],
+            list: [
+              "На галькові пляжі беріть аквашузи — каміння слизьке й незручне",
+              "Рятувальники працюють у купальний сезон, зазвичай з червня по вересень; узимку багато комплексів зачинені або працюють скорочено",
+              "Стежте за прапорами й закриттям доступу до моря: за хвилі в океан не заходьте",
+              "Ціни на вхід змінюються щороку — перед поїздкою перевірте сайт комплексу",
+            ],
+          },
+        ],
+        cta: "Хочете скупатися в лавових басейнах Порту-Моніша або знайти спокійний пляж для дітей? Напишіть дати — Павло складе маршрут під вашу компанію.",
       },
     },
   },
