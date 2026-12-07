@@ -17,6 +17,13 @@ export type Article = {
   imageId: ImageId;
   relatedTours: string[];
   sources: { label: string; url: string }[];
+  /** Optional infographic shown after the first section; src per language. */
+  infographic?: {
+    src: Record<Lang, string>;
+    alt: Record<Lang, string>;
+    width: number;
+    height: number;
+  };
   copy: Record<Lang, ArticleCopy>;
 };
 
@@ -878,6 +885,22 @@ export const articles: Article[] = [
     updated: "2026-12-07",
     imageId: "porto-moniz",
     relatedTours: ["family-west", "east-north", "fanal", "whole-island"],
+    infographic: {
+      src: {
+        en: "/assets/madeira-beaches-map-en.webp",
+        ru: "/assets/madeira-beaches-map-ru.webp",
+        be: "/assets/madeira-beaches-map-ru.webp",
+        uk: "/assets/madeira-beaches-map-ru.webp",
+      },
+      alt: {
+        en: "Map of Madeira with 31 numbered beaches and ocean pools, coloured by type, with entry prices",
+        ru: "Карта Мадейры: 31 пляж и океанский бассейн, номера и цвета по типу, цены на вход",
+        be: "Карта Мадэйры: 31 пляж і акіянскі басейн, нумары і колеры па тыпе, цэны на ўваход",
+        uk: "Карта Мадейри: 31 пляж та океанський басейн, номери й кольори за типом, ціни на вхід",
+      },
+      width: 1980,
+      height: 1972,
+    },
     sources: [
       {
         label: "Frente MarFunchal — tariff 2026",
