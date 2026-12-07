@@ -910,7 +910,7 @@ export const articles: Article[] = [
         seoTitle: "Пляжи Мадейры и природные бассейны: где купаться, цены 2026",
         description:
           "Все пляжи и бассейны с океанской водой Мадейры по районам: песок, галька, лавовые бассейны Порту-Мониша и Сейшала, комплексы Фуншала, цены на вход в 2026 году и где купаться с детьми.",
-        lead: "Мадейра — вулканический остров, и привычных длинных песчаных пляжей здесь почти нет. Зато есть чёрный природный песок, галька, лавовые бассейны и комплексы с океанской водой, где купаться спокойно даже при волне. Я живу в Машику и собрал места, которые сам отметил на карте, — от востока до севера. Рассказываю, где что, сколько стоит вход и куда ехать с детьми.",
+        lead: "Мадейра — вулканический остров, и привычных длинных песчаных пляжей здесь почти нет. Зато есть чёрный природный песок, галька, лавовые бассейны и комплексы с океанской водой, где купаться спокойно даже при волне. Я живу в Машику и в каждом из этих мест купался сам — от востока до севера. Рассказываю, где что, сколько стоит вход и куда ехать с детьми.",
         sections: [
           {
             heading: "Что нужно знать о пляжах Мадейры",
@@ -928,7 +928,7 @@ export const articles: Article[] = [
               "Complexo Balnear do Caniçal — комплекс 2003 года: два бассейна с морской водой (взрослый и детский) и два спуска в океан. Вход платный.",
               "Praia de Machico (Banda d’Além) — пляж с золотым песком из Марокко в бухте Машику. Волнорезы держат море спокойным, поэтому сюда едут семьи с детьми.",
               "Praia de São Roque — галечный пляж в той же бухте, между устьем реки и часовней Сан-Роке 1489 года. Вход свободный, есть инфраструктура.",
-              "Praia de São Lourenço — каменистый берег у причала Cais do Sardinha в конце тропы PR8 на мысе Сан-Лоуренсу. Здесь купаются после похода; удобств нет, вода только с собой.",
+              "Praia de São Lourenço — дикий галечный пляж на северной стороне полуострова Сан-Лоуренсу, под тропой PR8. Спускаться пешком, удобств нет — воду и еду берите с собой. Отличное место искупаться после похода.",
             ],
           },
           {
@@ -1019,7 +1019,7 @@ export const articles: Article[] = [
         seoTitle: "Madeira beaches and natural pools: where to swim, 2026 prices",
         description:
           "Every Madeira beach and seawater pool by area: sand, pebbles, the lava pools of Porto Moniz and Seixal, Funchal’s bathing complexes, 2026 entry prices and where to swim with children.",
-        lead: "Madeira is a volcanic island, so long sandy beaches are rare. Instead you get natural black sand, pebble beaches, lava pools and bathing complexes with ocean water where you can swim calmly even when the sea is rough. I live in Machico and pulled together the places I’ve marked on my map, from the east to the north. Here’s what each one is like, what entry costs and where to go with children.",
+        lead: "Madeira is a volcanic island, so long sandy beaches are rare. Instead you get natural black sand, pebble beaches, lava pools and bathing complexes with ocean water where you can swim calmly even when the sea is rough. I live in Machico and I’ve swum at every one of these places myself, from the east to the north. Here’s what each one is like, what entry costs and where to go with children.",
         sections: [
           {
             heading: "What to know about Madeira’s beaches",
@@ -1037,7 +1037,7 @@ export const articles: Article[] = [
               "Complexo Balnear do Caniçal — a complex opened in 2003: two seawater pools (adults and children) and two sets of steps into the ocean. Entry is paid.",
               "Praia de Machico (Banda d’Além) — a beach of golden Moroccan sand in Machico bay. Breakwaters keep the sea calm, which is why families with children come here.",
               "Praia de São Roque — a pebble beach in the same bay, between the river mouth and the São Roque chapel of 1489. Free entry, with facilities.",
-              "Praia de São Lourenço — a rocky shore by the Cais do Sardinha jetty at the end of the PR8 trail on the São Lourenço peninsula. People swim here after the hike; there are no facilities, so bring your own water.",
+              "Praia de São Lourenço — a wild pebble beach on the north side of the São Lourenço peninsula, below the PR8 trail. You walk down on foot and there are no facilities, so bring water and food. A great place for a swim after the hike.",
             ],
           },
           {
@@ -1128,7 +1128,7 @@ export const articles: Article[] = [
         seoTitle: "Пляжы Мадэйры і прыродныя басейны: дзе купацца, цэны 2026",
         description:
           "Усе пляжы і басейны з акіянскай вадой Мадэйры па раёнах: пясок, галька, лававыя басейны Порту-Моніша і Сейшала, комплексы Фуншала, цэны на ўваход у 2026 годзе і дзе купацца з дзецьмі.",
-        lead: "Мадэйра — вулканічны востраў, і звыклых доўгіх пясчаных пляжаў тут амаль няма. Затое ёсць чорны прыродны пясок, галька, лававыя басейны і комплексы з акіянскай вадой, дзе купацца спакойна нават пры хвалі. Я жыву ў Машыку і сабраў месцы, якія сам адзначыў на карце, — ад усходу да поўначы. Распавядаю, дзе што, колькі каштуе ўваход і куды ехаць з дзецьмі.",
+        lead: "Мадэйра — вулканічны востраў, і звыклых доўгіх пясчаных пляжаў тут амаль няма. Затое ёсць чорны прыродны пясок, галька, лававыя басейны і комплексы з акіянскай вадой, дзе купацца спакойна нават пры хвалі. Я жыву ў Машыку і ў кожным з гэтых месцаў купаўся сам — ад усходу да поўначы. Распавядаю, дзе што, колькі каштуе ўваход і куды ехаць з дзецьмі.",
         sections: [
           {
             heading: "Што трэба ведаць пра пляжы Мадэйры",
@@ -1146,7 +1146,7 @@ export const articles: Article[] = [
               "Complexo Balnear do Caniçal — комплекс 2003 года: два басейны з марской вадой (дарослы і дзіцячы) і два спускі ў акіян. Уваход платны.",
               "Praia de Machico (Banda d’Além) — пляж з залатым пяском з Марока ў бухце Машыку. Хвалярэзы трымаюць мора спакойным, таму сюды едуць сем’і з дзецьмі.",
               "Praia de São Roque — галечны пляж у той жа бухце, паміж вусцем ракі і капліцай Сан-Рокі 1489 года. Уваход вольны, ёсць інфраструктура.",
-              "Praia de São Lourenço — камяністы бераг каля прычала Cais do Sardinha ў канцы сцежкі PR8 на мысе Сан-Лоурэнсу. Тут купаюцца пасля паходу; выгод няма, ваду бярыце з сабой.",
+              "Praia de São Lourenço — дзікі галечны пляж на паўночным баку паўвострава Сан-Лоурэнсу, пад сцежкай PR8. Спускацца пешшу, выгод няма — ваду і ежу бярыце з сабой. Выдатнае месца пакупацца пасля паходу.",
             ],
           },
           {
@@ -1237,7 +1237,7 @@ export const articles: Article[] = [
         seoTitle: "Пляжі Мадейри та природні басейни: де купатися, ціни 2026",
         description:
           "Усі пляжі та басейни з океанською водою Мадейри за районами: пісок, галька, лавові басейни Порту-Моніша й Сейшала, комплекси Фуншала, ціни на вхід у 2026 році та де купатися з дітьми.",
-        lead: "Мадейра — вулканічний острів, і звичних довгих піщаних пляжів тут майже немає. Натомість є чорний природний пісок, галька, лавові басейни й комплекси з океанською водою, де купатися спокійно навіть за хвилі. Я живу в Машику і зібрав місця, які сам позначив на карті, — від сходу до півночі. Розповідаю, де що, скільки коштує вхід і куди їхати з дітьми.",
+        lead: "Мадейра — вулканічний острів, і звичних довгих піщаних пляжів тут майже немає. Натомість є чорний природний пісок, галька, лавові басейни й комплекси з океанською водою, де купатися спокійно навіть за хвилі. Я живу в Машику і в кожному з цих місць купався сам — від сходу до півночі. Розповідаю, де що, скільки коштує вхід і куди їхати з дітьми.",
         sections: [
           {
             heading: "Що треба знати про пляжі Мадейри",
@@ -1255,7 +1255,7 @@ export const articles: Article[] = [
               "Complexo Balnear do Caniçal — комплекс 2003 року: два басейни з морською водою (дорослий і дитячий) і два спуски в океан. Вхід платний.",
               "Praia de Machico (Banda d’Além) — пляж із золотим піском з Марокко в бухті Машику. Хвилерізи тримають море спокійним, тому сюди їдуть родини з дітьми.",
               "Praia de São Roque — гальковий пляж у тій самій бухті, між гирлом річки та каплицею Сан-Роке 1489 року. Вхід вільний, є інфраструктура.",
-              "Praia de São Lourenço — кам’янистий берег біля причалу Cais do Sardinha в кінці стежки PR8 на мисі Сан-Лоуренсу. Тут купаються після походу; зручностей немає, воду беріть із собою.",
+              "Praia de São Lourenço — дикий гальковий пляж на північному боці півострова Сан-Лоуренсу, під стежкою PR8. Спускатися пішки, зручностей немає — воду та їжу беріть із собою. Чудове місце скупатися після походу.",
             ],
           },
           {
