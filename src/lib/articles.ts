@@ -873,6 +873,264 @@ export const articles: Article[] = [
       },
     },
   },
+  {
+    slug: "queimadas-forest-park",
+    updated: "2026-12-07",
+    imageId: "santana",
+    relatedTours: ["caldeirao-verde", "east-north", "levada-25-fontes", "whole-island"],
+    sources: [
+      {
+        label: "Visit Madeira — Queimadas Forest Park",
+        url: "https://www.visitmadeira.com/en/what-to-do/nature-seekers/laurissilva-forest/queimadas-forest-park",
+      },
+      {
+        label: "Visit Madeira — PR 9 Levada do Caldeirão Verde",
+        url: "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-9-levada-do-caldeirao-verde/",
+      },
+      {
+        label: "Visit Madeira — PR 9.1 Levada do Caldeirão Verde, um caminho para todos",
+        url: "https://www.visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-91-levada-do-caldeirao-verde-um-caminho-para-todos",
+      },
+      {
+        label: "IFCN Madeira — Árvores e bosques singulares: Parque Florestal das Queimadas",
+        url: "https://ifcn.madeira.gov.pt/images/FotosArtigos/Florestas/ASMAC/ASMAC97.pdf",
+      },
+    ],
+    copy: {
+      ru: {
+        title:
+          "Лесной парк Кеймадаш (Parque Florestal das Queimadas): лавровый лес, домик с соломенной крышей и начало левады Калдейран-Верде",
+        seoTitle: "Парк Кеймадаш на Мадейре: левада Калдейран-Верде, билеты, как добраться",
+        description:
+          "Лесной парк Кеймадаш над Сантаной: реликтовый лавровый лес, традиционный домик с соломенной крышей, тропы PR9 и PR9.1, цены на билеты и парковку, и как я провожу здесь экскурсии.",
+        lead: "Кеймадаш — лесной парк в горах над Сантаной, на северном побережье Мадейры. Отсюда начинается одна из самых красивых левад острова, к водопаду Калдейран-Верде, а рядом с парковкой стоит треугольный домик с соломенной крышей. Рассказываю, что здесь посмотреть, какую тропу выбрать и как я вожу сюда гостей.",
+        sections: [
+          {
+            heading: "Что это за место",
+            paragraphs: [
+              "Парк находится в муниципалитете Сантана, на высоте около 900 метров. Вокруг — лавровый лес Лауриссилва, который ЮНЕСКО внесло в список Всемирного наследия в 1999 году. Здесь растут вековые лавры, тил и мадейрская черника, а в кронах часто слышно мадейрского королька и лаврового голубя.",
+              "Это одно из самых посещаемых лесных мест Мадейры: сюда приезжают и туристы, и местные — гулять, устраивать пикники и начинать походы.",
+            ],
+          },
+          {
+            heading: "Домик с соломенной крышей",
+            paragraphs: [
+              "У входа в парк стоит Casa das Queimadas — дом, построенный по образцу традиционных домиков Сантаны: треугольный, с крышей из соломы. Когда-то это был приют для путников и лесников, сейчас внутри «Дом мадейрских традиций» с коллекцией предметов старого крестьянского быта. Рядом — пруд с утками, столы для пикника и небольшое кафе.",
+            ],
+          },
+          {
+            heading: "Какие тропы начинаются в Кеймадаш",
+            paragraphs: [],
+            list: [
+              "PR9 — Левада Калдейран-Верде. Вдоль канала через лес и несколько тоннелей к «Зелёному котлу», где водопад падает в каменную чашу. До водопада около 6,5 км в одну сторону, весь маршрут до Калдейран-ду-Инферну — 8,7 км. Сложность средняя, высота 870–1020 м. Тропа местами узкая, с обрывами и мокрыми камнями.",
+              "PR9.1 — «Дорога для всех». Ровная широкая дорожка 1,9 км до парка Пику-дас-Педраш, около 45 минут. Без тоннелей и обрывов — подходит для детей, пожилых гостей и тех, кто хочет просто погулять по лесу.",
+            ],
+          },
+          {
+            heading: "Билеты и парковка",
+            paragraphs: [
+              "За вход на тропы PR9 и PR9.1 платят онлайн на портале SIMplifica: сейчас 4,50 € с человека старше 12 лет, дети до 12 лет бесплатно. С 1 апреля 2027 года сбор на PR9 вырастет до 15 €. Парковка у парка платная — 2 € в час. Дорога к ней узкая и крутая, с двусторонним движением и слепыми поворотами, а в середине дня мест часто не хватает.",
+            ],
+          },
+          {
+            heading: "Как я провожу экскурсии в Кеймадаш",
+            paragraphs: [],
+            list: [
+              "Полный день на леваде Калдейран-Верде — около 7 часов, 210 € за машину до 4 человек. Забираю из отеля, заранее оформляем билеты на тропу, а накануне я проверяю погоду и официальный статус тропы.",
+              "Лёгкая прогулка по PR9.1 — её можно добавить в день по востоку и северу острова, вместе с домиками Сантаны. Хороший вариант для семей с детьми и для тех, кто не готов к длинному походу.",
+              "Приезжаем пораньше — до основного потока машин. Утром в лесу тише, а туман между стволами выглядит особенно красиво.",
+              "Дорогу и парковку беру на себя: вам не нужно ехать по горному серпантину самим.",
+            ],
+          },
+          {
+            heading: "Что взять с собой",
+            paragraphs: [],
+            list: [
+              "Обувь с хорошей подошвой — камни у левады часто мокрые",
+              "Дождевик и тёплую кофту: на высоте 900 метров прохладнее, чем на побережье",
+              "Фонарик или налобный фонарь для тоннелей на PR9",
+              "Воду и перекус",
+            ],
+          },
+        ],
+        cta: "Хотите пройти леваду Калдейран-Верде или просто погулять по лесу Кеймадаш? Напишите даты — Павел подберёт день по погоде и оформит билеты на тропу.",
+      },
+      uk: {
+        title:
+          "Лісовий парк Кеймадаш (Parque Florestal das Queimadas): лавровий ліс, будиночок із солом’яним дахом і початок левади Калдейран-Верде",
+        seoTitle: "Парк Кеймадаш на Мадейрі: левада Калдейран-Верде, квитки, як дістатися",
+        description:
+          "Лісовий парк Кеймадаш над Сантаною: реліктовий лавровий ліс, традиційний будиночок із солом’яним дахом, стежки PR9 і PR9.1, ціни на квитки й паркування, і як я проводжу тут екскурсії.",
+        lead: "Кеймадаш — лісовий парк у горах над Сантаною, на північному узбережжі Мадейри. Звідси починається одна з найгарніших левад острова, до водоспаду Калдейран-Верде, а біля паркування стоїть трикутний будиночок із солом’яним дахом. Розповідаю, що тут подивитися, яку стежку обрати і як я вожу сюди гостей.",
+        sections: [
+          {
+            heading: "Що це за місце",
+            paragraphs: [
+              "Парк розташований у муніципалітеті Сантана, на висоті близько 900 метрів. Довкола — лавровий ліс Лаурісілва, який ЮНЕСКО внесло до списку Світової спадщини 1999 року. Тут ростуть столітні лаври, тіл і мадейрська чорниця, а в кронах часто чути мадейрського королька й лаврового голуба.",
+              "Це одне з найвідвідуваніших лісових місць Мадейри: сюди приїжджають і туристи, і місцеві — гуляти, влаштовувати пікніки й починати походи.",
+            ],
+          },
+          {
+            heading: "Будиночок із солом’яним дахом",
+            paragraphs: [
+              "Біля входу до парку стоїть Casa das Queimadas — будинок за зразком традиційних будиночків Сантани: трикутний, із дахом із соломи. Колись це був притулок для подорожніх і лісників, тепер усередині «Дім мадейрських традицій» із колекцією предметів старого селянського побуту. Поруч — ставок із качками, столи для пікніка й невелике кафе.",
+            ],
+          },
+          {
+            heading: "Які стежки починаються в Кеймадаш",
+            paragraphs: [],
+            list: [
+              "PR9 — Левада Калдейран-Верде. Уздовж каналу через ліс і кілька тунелів до «Зеленого котла», де водоспад падає в кам’яну чашу. До водоспаду близько 6,5 км в один бік, весь маршрут до Калдейран-ду-Інферну — 8,7 км. Складність середня, висота 870–1020 м. Стежка місцями вузька, з урвищами й мокрим камінням.",
+              "PR9.1 — «Дорога для всіх». Рівна широка доріжка 1,9 км до парку Піку-даш-Педраш, близько 45 хвилин. Без тунелів і урвищ — підходить для дітей, літніх гостей і тих, хто хоче просто погуляти лісом.",
+            ],
+          },
+          {
+            heading: "Квитки й паркування",
+            paragraphs: [
+              "За вхід на стежки PR9 і PR9.1 платять онлайн на порталі SIMplifica: зараз 4,50 € з особи старше 12 років, діти до 12 років безкоштовно. З 1 квітня 2027 року збір на PR9 зросте до 15 €. Паркування біля парку платне — 2 € на годину. Дорога до нього вузька й крута, із двостороннім рухом і сліпими поворотами, а в середині дня місць часто бракує.",
+            ],
+          },
+          {
+            heading: "Як я проводжу екскурсії в Кеймадаш",
+            paragraphs: [],
+            list: [
+              "Повний день на леваді Калдейран-Верде — близько 7 годин, 210 € за машину до 4 осіб. Забираю з готелю, заздалегідь оформлюємо квитки на стежку, а напередодні я перевіряю погоду й офіційний статус стежки.",
+              "Легка прогулянка PR9.1 — її можна додати до дня сходом і північчю острова, разом із будиночками Сантани. Добрий варіант для сімей із дітьми й для тих, хто не готовий до довгого походу.",
+              "Приїжджаємо раніше — до основного потоку машин. Зранку в лісі тихіше, а туман між стовбурами виглядає особливо гарно.",
+              "Дорогу й паркування беру на себе: вам не потрібно їхати гірським серпантином самим.",
+            ],
+          },
+          {
+            heading: "Що взяти з собою",
+            paragraphs: [],
+            list: [
+              "Взуття з добрим протектором — каміння біля левади часто мокре",
+              "Дощовик і теплу кофту: на висоті 900 метрів прохолодніше, ніж на узбережжі",
+              "Ліхтарик або налобний ліхтар для тунелів на PR9",
+              "Воду й перекус",
+            ],
+          },
+        ],
+        cta: "Хочете пройти леваду Калдейран-Верде або просто погуляти лісом Кеймадаш? Напишіть дати — Павло підбере день за погодою й оформить квитки на стежку.",
+      },
+      be: {
+        title:
+          "Лясны парк Кеймадаш (Parque Florestal das Queimadas): лаўровы лес, домік з саламяным дахам і пачатак левады Калдэйран-Вердэ",
+        seoTitle: "Парк Кеймадаш на Мадэйры: левада Калдэйран-Вердэ, білеты, як дабрацца",
+        description:
+          "Лясны парк Кеймадаш над Сантанай: рэліктавы лаўровы лес, традыцыйны домік з саламяным дахам, сцежкі PR9 і PR9.1, кошты білетаў і паркоўкі, і як я праводжу тут экскурсіі.",
+        lead: "Кеймадаш — лясны парк у гарах над Сантанай, на паўночным узбярэжжы Мадэйры. Адсюль пачынаецца адна з самых прыгожых левад выспы, да вадаспаду Калдэйран-Вердэ, а каля паркоўкі стаіць трохвугольны домік з саламяным дахам. Расказваю, што тут паглядзець, якую сцежку выбраць і як я вязу сюды гасцей.",
+        sections: [
+          {
+            heading: "Што гэта за месца",
+            paragraphs: [
+              "Парк знаходзіцца ў муніцыпалітэце Сантана, на вышыні каля 900 метраў. Вакол — лаўровы лес Лаўрысілва, які ЮНЕСКА ўнесла ў спіс Сусветнай спадчыны ў 1999 годзе. Тут растуць векавыя лаўры, тыл і мадэйрская чарніца, а ў кронах часта чуваць мадэйрскага каралька і лаўровага голуба.",
+              "Гэта адно з самых наведвальных лясных месцаў Мадэйры: сюды прыязджаюць і турысты, і мясцовыя — гуляць, ладзіць пікнікі і пачынаць паходы.",
+            ],
+          },
+          {
+            heading: "Домік з саламяным дахам",
+            paragraphs: [
+              "Каля ўваходу ў парк стаіць Casa das Queimadas — дом па ўзоры традыцыйных домікаў Сантаны: трохвугольны, з дахам з саломы. Калісьці гэта быў прытулак для падарожнікаў і ляснікоў, цяпер унутры «Дом мадэйрскіх традыцый» з калекцыяй рэчаў старога сялянскага побыту. Побач — сажалка з качкамі, сталы для пікніка і невялікая кавярня.",
+            ],
+          },
+          {
+            heading: "Якія сцежкі пачынаюцца ў Кеймадаш",
+            paragraphs: [],
+            list: [
+              "PR9 — Левада Калдэйран-Вердэ. Уздоўж канала праз лес і некалькі тунэляў да «Зялёнага катла», дзе вадаспад падае ў каменную чашу. Да вадаспаду каля 6,5 км у адзін бок, увесь маршрут да Калдэйран-ду-Інфэрну — 8,7 км. Складанасць сярэдняя, вышыня 870–1020 м. Сцежка месцамі вузкая, з абрывамі і мокрымі камянямі.",
+              "PR9.1 — «Дарога для ўсіх». Роўная шырокая дарожка 1,9 км да парку Піку-даш-Пэдраш, каля 45 хвілін. Без тунэляў і абрываў — падыходзіць для дзяцей, пажылых гасцей і тых, хто хоча проста пагуляць па лесе.",
+            ],
+          },
+          {
+            heading: "Білеты і паркоўка",
+            paragraphs: [
+              "За ўваход на сцежкі PR9 і PR9.1 плацяць анлайн на партале SIMplifica: цяпер 4,50 € з чалавека старэйшага за 12 гадоў, дзеці да 12 гадоў бясплатна. З 1 красавіка 2027 года збор на PR9 вырасце да 15 €. Паркоўка каля парку платная — 2 € за гадзіну. Дарога да яе вузкая і крутая, з двухбаковым рухам і сляпымі паваротамі, а ў сярэдзіне дня месцаў часта не хапае.",
+            ],
+          },
+          {
+            heading: "Як я праводжу экскурсіі ў Кеймадаш",
+            paragraphs: [],
+            list: [
+              "Поўны дзень на леваде Калдэйран-Вердэ — каля 7 гадзін, 210 € за машыну да 4 чалавек. Забіраю з гатэля, загадзя афармляем білеты на сцежку, а напярэдадні я правяраю надвор’е і афіцыйны статус сцежкі.",
+              "Лёгкая прагулка па PR9.1 — яе можна дадаць у дзень па ўсходзе і поўначы выспы, разам з домікамі Сантаны. Добры варыянт для сем’яў з дзецьмі і для тых, хто не гатовы да доўгага паходу.",
+              "Прыязджаем раней — да асноўнага патоку машын. Раніцай у лесе цішэй, а туман паміж стваламі выглядае асабліва прыгожа.",
+              "Дарогу і паркоўку бяру на сябе: вам не трэба ехаць па горным серпантыне самім.",
+            ],
+          },
+          {
+            heading: "Што ўзяць з сабой",
+            paragraphs: [],
+            list: [
+              "Абутак з добрай падэшвай — камяні каля левады часта мокрыя",
+              "Дажджавік і цёплую кофту: на вышыні 900 метраў халадней, чым на ўзбярэжжы",
+              "Ліхтарык або налобны ліхтар для тунэляў на PR9",
+              "Ваду і перакус",
+            ],
+          },
+        ],
+        cta: "Хочаце прайсці леваду Калдэйран-Вердэ ці проста пагуляць па лесе Кеймадаш? Напішыце даты — Павел падбярэ дзень па надвор’і і аформіць білеты на сцежку.",
+      },
+      en: {
+        title:
+          "Queimadas Forest Park (Parque Florestal das Queimadas): laurel forest, a thatched house and the start of the Caldeirão Verde levada",
+        seoTitle: "Queimadas Forest Park, Madeira: Caldeirão Verde levada, tickets, access",
+        description:
+          "Queimadas Forest Park above Santana: ancient laurel forest, a traditional thatched house, the PR9 and PR9.1 trails, ticket and parking prices, and how I run my tours here.",
+        lead: "Queimadas is a forest park in the hills above Santana, on Madeira’s north coast. One of the island’s most beautiful levadas starts here, leading to the Caldeirão Verde waterfall, and next to the car park stands a triangular house with a thatched roof. Here is what to see, which trail to choose and how I bring guests here.",
+        sections: [
+          {
+            heading: "What kind of place it is",
+            paragraphs: [
+              "The park lies in the municipality of Santana, at around 900 metres. It is surrounded by the Laurissilva laurel forest, a UNESCO World Heritage Site since 1999. Old laurels, til trees and Madeira blueberry grow here, and you can often hear the Madeira firecrest and the laurel pigeon in the canopy.",
+              "It is one of Madeira’s busiest forest spots: tourists and locals alike come here to walk, picnic and set off on hikes.",
+            ],
+          },
+          {
+            heading: "The thatched house",
+            paragraphs: [
+              "At the park entrance stands Casa das Queimadas, built like the traditional houses of Santana: triangular, with a thatched roof. It was once a shelter for travellers and foresters; today it is the House of Madeiran Traditions, with a collection of objects from old rural life. Next to it are a duck pond, picnic tables and a small café.",
+            ],
+          },
+          {
+            heading: "Trails that start at Queimadas",
+            paragraphs: [],
+            list: [
+              "PR9 — Levada do Caldeirão Verde. Along the channel through the forest and several tunnels to the ‘Green Cauldron’, where a waterfall drops into a rocky bowl. About 6.5 km one way to the waterfall; the full trail to Caldeirão do Inferno is 8.7 km. Moderate difficulty, altitude 870–1,020 m. In places the path is narrow, with drops and wet stones.",
+              "PR9.1 — ‘A path for everyone’. A flat, wide 1.9 km track to Pico das Pedras park, about 45 minutes. No tunnels or drops — good for children, older guests and anyone who just wants a forest walk.",
+            ],
+          },
+          {
+            heading: "Tickets and parking",
+            paragraphs: [
+              "Access to the PR9 and PR9.1 trails is paid online on the SIMplifica portal: currently €4.50 per person over 12, free for children up to 12. From 1 April 2027 the PR9 fee rises to €15. Parking at the park costs €2 per hour. The road up is narrow and steep, two-way with blind bends, and by midday spaces often run out.",
+            ],
+          },
+          {
+            heading: "How I run tours at Queimadas",
+            paragraphs: [],
+            list: [
+              "A full day on the Caldeirão Verde levada — about 7 hours, €210 per car for up to 4 guests. I pick you up at your hotel, we book the trail tickets in advance, and the day before I check the weather and the official trail status.",
+              "An easy walk on PR9.1 — it can be added to a day in the east and north of the island, together with the Santana houses. A good option for families with children and anyone not ready for a long hike.",
+              "We arrive early, before the main stream of cars. The forest is quieter in the morning, and mist between the trunks looks especially beautiful.",
+              "I handle the drive and the parking, so you don’t have to tackle the mountain road yourself.",
+            ],
+          },
+          {
+            heading: "What to bring",
+            paragraphs: [],
+            list: [
+              "Shoes with a good grip — the stones by the levada are often wet",
+              "A rain jacket and a warm layer: it is cooler at 900 metres than on the coast",
+              "A torch or headlamp for the tunnels on PR9",
+              "Water and a snack",
+            ],
+          },
+        ],
+        cta: "Want to walk the Caldeirão Verde levada or just stroll through the Queimadas forest? Send your dates — Pavel will pick a day by the forecast and book the trail tickets.",
+      },
+    },
+  },
 ];
 
 export function getArticle(slug: string) {
