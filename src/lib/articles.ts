@@ -873,6 +873,264 @@ export const articles: Article[] = [
       },
     },
   },
+  {
+    slug: "santana-houses-theme-park",
+    updated: "2026-12-07",
+    imageId: "santana",
+    relatedTours: ["east-north", "caldeirao-verde", "sunrise", "whole-island"],
+    sources: [
+      {
+        label: "Visit Madeira — Casas de Santana",
+        url: "https://visitmadeira.com/en/what-to-do/culture-passionates/heritage/monuments-and-architecture/casas-de-santana/",
+      },
+      {
+        label: "Visit Madeira — Miradouro do Núcleo de Casas Típicas",
+        url: "https://visitmadeira.com/pt/onde-ir/madeira/costa-norte/santana/miradouro-do-nucleo-de-casas-tipicas",
+      },
+      {
+        label: "Parque Temático da Madeira — horários e visita",
+        url: "https://www.parquetematicodamadeira.pt/en/visitar.php",
+      },
+      {
+        label: "Petit Futé — Parque Temático da Madeira",
+        url: "https://www.petitfute.co.uk/v39798-santana/c1173-visites-points-d-interet/c974-site-naturel/63752-parque-tematico-da-madeira.html",
+      },
+    ],
+    copy: {
+      ru: {
+        title: "Сантана: треугольные домики с соломенной крышей и Тематический парк Мадейры",
+        seoTitle: "Сантана на Мадейре: домики с соломенной крышей и Тематический парк",
+        description:
+          "Почему домики Сантаны треугольные, где посмотреть их бесплатно, что ждёт в Тематическом парке Мадейры, часы работы и как совместить Сантану с лесом Кеймадаш и смотровой Гиндаште.",
+        lead: "Сантана — городок на северном побережье Мадейры, а весь его муниципалитет ЮНЕСКО объявило биосферным заповедником. Главный символ — треугольные домики с соломенной крышей, которые давно стали визитной карточкой всего острова. Рядом с городом есть Тематический парк Мадейры, куда удобно приехать с детьми. Рассказываю, что посмотреть и как я вожу сюда гостей.",
+        sections: [
+          {
+            heading: "Почему домики треугольные",
+            paragraphs: [
+              "Такие дома строили со времён первых поселенцев. Каркас — из дерева: его здесь было много, и он хорошо держит тепло. Крышу крыли соломой от пшеницы и ржи, которые выращивали на соседних полях, а крутой скат быстро сбрасывал дождь. Внутри всё просто: внизу кухня и спальня, под крышей — чердак для урожая. Снаружи домики красили в яркие цвета — синий, красный и белый.",
+              "Такая архитектура — отражение изоляции Сантаны: долгое время сюда было трудно добраться и по суше, и по морю, и строили из того, что было под рукой.",
+            ],
+          },
+          {
+            heading: "Где посмотреть домики",
+            paragraphs: [
+              "Самое удобное место — Núcleo de Casas Típicas в центре, рядом с мэрией. Здесь собрано несколько домиков, внутри продают местные продукты и сувениры, а со смотровой открывается вид на зелёные поля Сантаны. Вход свободный. Отдельные домики встречаются и в округе, а домик-приют с соломенной крышей стоит в лесном парке Кеймадаш.",
+            ],
+          },
+          {
+            heading: "Тематический парк Мадейры",
+            paragraphs: [
+              "Parque Temático da Madeira занимает около 7 гектаров на окраине Сантаны и рассказывает об истории и традициях острова. Здесь есть деревня из домиков Сантаны, мастерские вышивки, плетения, шерсти и льна, мини-ферма с животными, сады, копия старого поезда Монте, озеро с лодками, мультимедийные павильоны, лабиринт и детская площадка.",
+              "Парк работает со вторника по воскресенье с 10:00 до 18:00, в понедельник закрыт. Парковка бесплатная. На визит обычно уходит 2–4 часа. Есть входной билет и полный билет с аттракционами; часть развлечений оплачивается отдельно — актуальные цены лучше смотреть на сайте парка перед поездкой. Больше всего парк понравится семьям с детьми, и это хороший вариант на случай дождя.",
+            ],
+          },
+          {
+            heading: "Что ещё рядом",
+            paragraphs: [],
+            list: [
+              "Лесной парк Кеймадаш — реликтовый лавровый лес и начало левады Калдейран-Верде, в горах над Сантаной, недалеко от центра.",
+              "Смотровая Гиндаште в Файяле — стеклянные мостки над океаном и один из лучших рассветов на острове.",
+              "Пику-ду-Арейру — третья по высоте вершина Мадейры; дорога туда идёт через горы над Сантаной.",
+            ],
+          },
+          {
+            heading: "Как я вожу гостей в Сантану",
+            paragraphs: [],
+            list: [
+              "Сантана входит в мой день по востоку и северу: Пику-ду-Фашу над Машику, Порту-да-Круш, Гиндаште, домики Сантаны и лес Кеймадаш.",
+              "Если вы с детьми, вместо долгой прогулки по лесу можно провести пару часов в Тематическом парке — я подстрою маршрут.",
+              "На домики обычно хватает 20–30 минут: фото, сувениры, вид на поля. Остальное время — на природу.",
+              "Цена — за машину, а не за человека: до 4 гостей, от 150 € за 5 часов. Забираю из отеля или с лайнера.",
+            ],
+          },
+          {
+            heading: "Полезно знать",
+            paragraphs: [],
+            list: [
+              "В понедельник Тематический парк закрыт — планируйте его на другой день",
+              "На севере погода меняется быстро: возьмите дождевик и тёплую кофту",
+              "К домикам в центре лучше приезжать утром, пока не подъехали туристические автобусы",
+            ],
+          },
+        ],
+        cta: "Хотите увидеть домики Сантаны, лес Кеймадаш или съездить в Тематический парк с детьми? Напишите даты — Павел составит маршрут под вашу компанию.",
+      },
+      uk: {
+        title: "Сантана: трикутні будиночки з солом’яним дахом і Тематичний парк Мадейри",
+        seoTitle: "Сантана на Мадейрі: будиночки з солом’яним дахом і Тематичний парк",
+        description:
+          "Чому будиночки Сантани трикутні, де подивитися їх безкоштовно, що чекає в Тематичному парку Мадейри, години роботи і як поєднати Сантану з лісом Кеймадаш і оглядовим майданчиком Гіндаште.",
+        lead: "Сантана — містечко на північному узбережжі Мадейри, а весь його муніципалітет ЮНЕСКО оголосило біосферним заповідником. Головний символ — трикутні будиночки з солом’яним дахом, які давно стали візитівкою всього острова. Поруч із містом є Тематичний парк Мадейри, куди зручно приїхати з дітьми. Розповідаю, що подивитися і як я вожу сюди гостей.",
+        sections: [
+          {
+            heading: "Чому будиночки трикутні",
+            paragraphs: [
+              "Такі будинки зводили ще з часів перших поселенців. Каркас — дерев’яний: дерева тут було багато, і воно добре тримає тепло. Дах крили соломою з пшениці й жита, які вирощували на сусідніх полях, а крутий схил швидко скидав дощ. Усередині все просто: внизу кухня й спальня, під дахом — горище для врожаю. Зовні будиночки фарбували в яскраві кольори — синій, червоний і білий.",
+              "Така архітектура — відображення ізоляції Сантани: довгий час сюди було важко дістатися і суходолом, і морем, тож будували з того, що було під рукою.",
+            ],
+          },
+          {
+            heading: "Де подивитися будиночки",
+            paragraphs: [
+              "Найзручніше місце — Núcleo de Casas Típicas у центрі, поруч із мерією. Тут зібрано кілька будиночків, усередині продають місцеві продукти й сувеніри, а з оглядового майданчика відкривається вид на зелені поля Сантани. Вхід вільний. Окремі будиночки трапляються й в околицях, а будиночок-притулок із солом’яним дахом стоїть у лісовому парку Кеймадаш.",
+            ],
+          },
+          {
+            heading: "Тематичний парк Мадейри",
+            paragraphs: [
+              "Parque Temático da Madeira займає близько 7 гектарів на околиці Сантани й розповідає про історію та традиції острова. Тут є селище з будиночків Сантани, майстерні вишивки, плетіння, вовни й льону, міні-ферма з тваринами, сади, копія старого потяга Монте, озеро з човнами, мультимедійні павільйони, лабіринт і дитячий майданчик.",
+              "Парк працює з вівторка по неділю з 10:00 до 18:00, у понеділок зачинений. Паркування безкоштовне. На відвідування зазвичай іде 2–4 години. Є вхідний квиток і повний квиток з атракціонами; частина розваг оплачується окремо — актуальні ціни краще дивитися на сайті парку перед поїздкою. Найбільше парк сподобається сім’ям із дітьми, і це добрий варіант на випадок дощу.",
+            ],
+          },
+          {
+            heading: "Що ще поруч",
+            paragraphs: [],
+            list: [
+              "Лісовий парк Кеймадаш — реліктовий лавровий ліс і початок левади Калдейран-Верде, у горах над Сантаною, недалеко від центру.",
+              "Оглядовий майданчик Гіндаште у Файялі — скляні містки над океаном і один із найкращих світанків на острові.",
+              "Піку-ду-Арейру — третя за висотою вершина Мадейри; дорога туди йде через гори над Сантаною.",
+            ],
+          },
+          {
+            heading: "Як я вожу гостей до Сантани",
+            paragraphs: [],
+            list: [
+              "Сантана входить у мій день сходом і північчю: Піку-ду-Фашу над Машику, Порту-да-Круш, Гіндаште, будиночки Сантани й ліс Кеймадаш.",
+              "Якщо ви з дітьми, замість довгої прогулянки лісом можна провести кілька годин у Тематичному парку — я підлаштую маршрут.",
+              "На будиночки зазвичай вистачає 20–30 хвилин: фото, сувеніри, вид на поля. Решта часу — на природу.",
+              "Ціна — за машину, а не за людину: до 4 гостей, від 150 € за 5 годин. Забираю з готелю або з лайнера.",
+            ],
+          },
+          {
+            heading: "Корисно знати",
+            paragraphs: [],
+            list: [
+              "У понеділок Тематичний парк зачинений — плануйте його на інший день",
+              "На півночі погода змінюється швидко: візьміть дощовик і теплу кофту",
+              "До будиночків у центрі краще приїжджати зранку, поки не під’їхали туристичні автобуси",
+            ],
+          },
+        ],
+        cta: "Хочете побачити будиночки Сантани, ліс Кеймадаш або з’їздити до Тематичного парку з дітьми? Напишіть дати — Павло складе маршрут під вашу компанію.",
+      },
+      be: {
+        title: "Сантана: трохвугольныя домікі з саламяным дахам і Тэматычны парк Мадэйры",
+        seoTitle: "Сантана на Мадэйры: домікі з саламяным дахам і Тэматычны парк",
+        description:
+          "Чаму домікі Сантаны трохвугольныя, дзе паглядзець іх бясплатна, што чакае ў Тэматычным парку Мадэйры, гадзіны працы і як аб’яднаць Сантану з лесам Кеймадаш і аглядной Гіндаштэ.",
+        lead: "Сантана — гарадок на паўночным узбярэжжы Мадэйры, а ўвесь яго муніцыпалітэт ЮНЕСКА абвясціла біясферным запаведнікам. Галоўны сімвал — трохвугольныя домікі з саламяным дахам, якія даўно сталі візітнай карткай усёй выспы. Побач з горадам ёсць Тэматычны парк Мадэйры, куды зручна прыехаць з дзецьмі. Расказваю, што паглядзець і як я вязу сюды гасцей.",
+        sections: [
+          {
+            heading: "Чаму домікі трохвугольныя",
+            paragraphs: [
+              "Такія дамы будавалі яшчэ з часоў першых пасяленцаў. Каркас — драўляны: дрэва тут было шмат, і яно добра трымае цяпло. Дах крылі саломай з пшаніцы і жыта, якія вырошчвалі на суседніх палях, а круты схіл хутка скідваў дождж. Унутры ўсё проста: унізе кухня і спальня, пад дахам — гарышча для ўраджаю. Звонку домікі фарбавалі ў яркія колеры — сіні, чырвоны і белы.",
+              "Такая архітэктура — адлюстраванне ізаляцыі Сантаны: доўгі час сюды было цяжка дабрацца і па сушы, і па моры, таму будавалі з таго, што было пад рукой.",
+            ],
+          },
+          {
+            heading: "Дзе паглядзець домікі",
+            paragraphs: [
+              "Самае зручнае месца — Núcleo de Casas Típicas у цэнтры, побач з мэрыяй. Тут сабрана некалькі домікаў, унутры прадаюць мясцовыя прадукты і сувеніры, а з аглядной адкрываецца від на зялёныя палі Сантаны. Уваход вольны. Асобныя домікі трапляюцца і ў ваколіцах, а домік-прытулак з саламяным дахам стаіць у лясным парку Кеймадаш.",
+            ],
+          },
+          {
+            heading: "Тэматычны парк Мадэйры",
+            paragraphs: [
+              "Parque Temático da Madeira займае каля 7 гектараў на ўскраіне Сантаны і расказвае пра гісторыю і традыцыі выспы. Тут ёсць вёска з домікаў Сантаны, майстэрні вышыўкі, пляцення, воўны і лёну, міні-ферма з жывёламі, сады, копія старога цягніка Монтэ, возера з лодкамі, мультымедыйныя павільёны, лабірынт і дзіцячая пляцоўка.",
+              "Парк працуе з аўторка па нядзелю з 10:00 да 18:00, у панядзелак зачынены. Паркоўка бясплатная. На візіт звычайна сыходзіць 2–4 гадзіны. Ёсць уваходны білет і поўны білет з атракцыёнамі; частка забаў аплачваецца асобна — актуальныя кошты лепш глядзець на сайце парку перад паездкай. Найбольш парк спадабаецца сем’ям з дзецьмі, і гэта добры варыянт на выпадак дажджу.",
+            ],
+          },
+          {
+            heading: "Што яшчэ побач",
+            paragraphs: [],
+            list: [
+              "Лясны парк Кеймадаш — рэліктавы лаўровы лес і пачатак левады Калдэйран-Вердэ, у гарах над Сантанай, недалёка ад цэнтра.",
+              "Аглядная Гіндаштэ ў Фаяле — шкляныя масткі над акіянам і адно з лепшых світанняў на востраве.",
+              "Піку-ду-Арэйру — трэцяя па вышыні вяршыня Мадэйры; дарога туды ідзе праз горы над Сантанай.",
+            ],
+          },
+          {
+            heading: "Як я вязу гасцей у Сантану",
+            paragraphs: [],
+            list: [
+              "Сантана ўваходзіць у мой дзень па ўсходзе і поўначы: Піку-ду-Фашу над Машыку, Порту-да-Круш, Гіндаштэ, домікі Сантаны і лес Кеймадаш.",
+              "Калі вы з дзецьмі, замест доўгай прагулкі па лесе можна правесці пару гадзін у Тэматычным парку — я падладжу маршрут.",
+              "На домікі звычайна хапае 20–30 хвілін: фота, сувеніры, від на палі. Астатні час — на прыроду.",
+              "Цана — за машыну, а не за чалавека: да 4 гасцей, ад 150 € за 5 гадзін. Забіраю з гатэля або з лайнера.",
+            ],
+          },
+          {
+            heading: "Карысна ведаць",
+            paragraphs: [],
+            list: [
+              "У панядзелак Тэматычны парк зачынены — плануйце яго на іншы дзень",
+              "На поўначы надвор’е мяняецца хутка: вазьміце дажджавік і цёплую кофту",
+              "Да домікаў у цэнтры лепш прыязджаць раніцай, пакуль не пад’ехалі турыстычныя аўтобусы",
+            ],
+          },
+        ],
+        cta: "Хочаце ўбачыць домікі Сантаны, лес Кеймадаш або з’ездзіць у Тэматычны парк з дзецьмі? Напішыце даты — Павел складзе маршрут пад вашу кампанію.",
+      },
+      en: {
+        title: "Santana: triangular thatched houses and the Madeira Theme Park",
+        seoTitle: "Santana, Madeira: thatched houses and the Madeira Theme Park",
+        description:
+          "Why Santana’s houses are triangular, where to see them for free, what to expect at the Madeira Theme Park, opening hours, and how to combine Santana with the Queimadas forest and the Guindaste viewpoint.",
+        lead: "Santana is a small town on Madeira’s north coast, and its whole municipality is a UNESCO Biosphere Reserve. Its symbol is the triangular thatched house, long since a calling card for the entire island. Just outside town is the Madeira Theme Park, an easy outing with children. Here is what to see and how I bring guests here.",
+        sections: [
+          {
+            heading: "Why the houses are triangular",
+            paragraphs: [
+              "Houses like these were built from the days of the first settlers. The frame is wooden — wood was plentiful here and keeps the warmth in. The roof was thatched with straw from the wheat and rye grown in nearby fields, and the steep pitch shed the rain quickly. Inside it was simple: a kitchen and bedroom downstairs, an attic under the roof for the harvest. Outside, the houses were painted in bright colours — blue, red and white.",
+              "This architecture reflects Santana’s isolation: for a long time it was hard to reach by land or by sea, so people built with what they had at hand.",
+            ],
+          },
+          {
+            heading: "Where to see the houses",
+            paragraphs: [
+              "The easiest place is the Núcleo de Casas Típicas in the centre, next to the town hall. Several houses stand together here, local produce and souvenirs are sold inside, and the viewpoint looks out over Santana’s green fields. Entry is free. You will also spot single houses around the area, and a thatched shelter house stands in the Queimadas forest park.",
+            ],
+          },
+          {
+            heading: "The Madeira Theme Park",
+            paragraphs: [
+              "Parque Temático da Madeira covers about 7 hectares on the edge of Santana and tells the story of the island’s history and traditions. There is a village of Santana houses, embroidery, basketry, wool and linen workshops, a small farm with animals, gardens, a replica of the old Monte train, a lake with boats, multimedia pavilions, a maze and a playground.",
+              "The park is open Tuesday to Sunday, 10:00–18:00, and closed on Mondays. Parking is free. A visit usually takes 2–4 hours. There is a basic entry ticket and a full ticket with attractions; some activities are paid separately, so check current prices on the park’s website before you go. It suits families with children best and makes a good rainy-day option.",
+            ],
+          },
+          {
+            heading: "What else is nearby",
+            paragraphs: [],
+            list: [
+              "Queimadas Forest Park — ancient laurel forest and the start of the Caldeirão Verde levada, in the hills above Santana, a short drive from the centre.",
+              "The Guindaste viewpoint in Faial — glass walkways over the ocean and one of the island’s best sunrises.",
+              "Pico do Arieiro — Madeira’s third-highest peak; the road up runs through the mountains above Santana.",
+            ],
+          },
+          {
+            heading: "How I bring guests to Santana",
+            paragraphs: [],
+            list: [
+              "Santana is part of my east-and-north day: Pico do Facho above Machico, Porto da Cruz, Guindaste, the Santana houses and the Queimadas forest.",
+              "If you are travelling with children, we can swap the long forest walk for a couple of hours in the Theme Park — I’ll adjust the route.",
+              "The houses usually take 20–30 minutes: photos, souvenirs, the view over the fields. The rest of the day goes to nature.",
+              "The price is per car, not per person: up to 4 guests, from €150 for 5 hours. Pick-up from your hotel or cruise ship.",
+            ],
+          },
+          {
+            heading: "Good to know",
+            paragraphs: [],
+            list: [
+              "The Theme Park is closed on Mondays — plan it for another day",
+              "Weather in the north changes fast: bring a rain jacket and a warm layer",
+              "Come to the houses in the centre in the morning, before the tour coaches arrive",
+            ],
+          },
+        ],
+        cta: "Want to see the Santana houses, the Queimadas forest or take the children to the Theme Park? Send your dates — Pavel will plan a route for your group.",
+      },
+    },
+  },
 ];
 
 export function getArticle(slug: string) {
