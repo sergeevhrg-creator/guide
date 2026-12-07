@@ -27,6 +27,7 @@ import churchCamaraAsset from "@/assets/images/church-camara.webp.asset.json";
 import churchSaoJorgeAsset from "@/assets/images/church-sao-jorge.webp.asset.json";
 import blandysWineLodgeAsset from "@/assets/images/blandys-wine-lodge.webp.asset.json";
 import caboGiraoAsset from "@/assets/images/cabo-girao.webp.asset.json";
+import guindasteAsset from "@/assets/images/guindaste.webp.asset.json";
 
 export type ImageId =
   | "home-coast"
@@ -57,6 +58,7 @@ export type ImageId =
   | "church-sao-jorge"
   | "blandys-wine-lodge"
   | "cabo-girao"
+  | "guindaste"
   | "vw-t-cross";
 
 export type ImageCredit = {
@@ -655,6 +657,28 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       be: "Унутраны дворык Blandy’s Wine Lodge у Фуншале з бочкамі мадэры і старым вінным прэсам",
       uk: "Внутрішній дворик Blandy’s Wine Lodge у Фуншалі з бочками мадери та старим винним пресом",
       ru: "Внутренний дворик Blandy’s Wine Lodge в Фуншале с бочками мадеры и старым винным прессом",
+    },
+  },
+  guindaste: {
+    id: "guindaste",
+    slot: {
+      en: "Ponta do Guindaste and Faial beach on Madeira’s north-east coast",
+      be: "Мыс Гіндаштэ і пляж Фаяла на паўночна-ўсходнім узбярэжжы Мадэйры",
+      uk: "Мис Гіндаште й пляж Файяла на північно-східному узбережжі Мадейри",
+      ru: "Мыс Гиндаште и пляж Файяла на северо-восточном побережье Мадейры",
+    },
+    localPath: "src/assets/images/guindaste.webp.asset.json",
+    src: guindasteAsset.url,
+    author: "Mark (Flickr)",
+    license: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Ponta_do_Guindaste_e_praia_do_Faial_em_2015_(24351851144).jpg",
+    alt: {
+      en: "Ponta do Guindaste and Faial beach on Madeira’s north-east coast",
+      be: "Мыс Гіндаштэ і пляж Фаяла на паўночна-ўсходнім узбярэжжы Мадэйры",
+      uk: "Мис Гіндаште й пляж Файяла на північно-східному узбережжі Мадейри",
+      ru: "Мыс Гиндаште и пляж Файяла на северо-восточном побережье Мадейры",
     },
   },
   "cabo-girao": {
