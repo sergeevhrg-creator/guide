@@ -874,6 +874,549 @@ export const articles: Article[] = [
     },
   },
   {
+    slug: "queimadas-forest-park",
+    updated: "2026-12-07",
+    imageId: "santana",
+    relatedTours: ["caldeirao-verde", "east-north", "levada-25-fontes", "whole-island"],
+    sources: [
+      {
+        label: "Visit Madeira — Queimadas Forest Park",
+        url: "https://www.visitmadeira.com/en/what-to-do/nature-seekers/laurissilva-forest/queimadas-forest-park",
+      },
+      {
+        label: "Visit Madeira — PR 9 Levada do Caldeirão Verde",
+        url: "https://visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-9-levada-do-caldeirao-verde/",
+      },
+      {
+        label: "Visit Madeira — PR 9.1 Levada do Caldeirão Verde, um caminho para todos",
+        url: "https://www.visitmadeira.com/en/what-to-do/nature-seekers/activities/hiking/pr-91-levada-do-caldeirao-verde-um-caminho-para-todos",
+      },
+      {
+        label: "IFCN Madeira — Árvores e bosques singulares: Parque Florestal das Queimadas",
+        url: "https://ifcn.madeira.gov.pt/images/FotosArtigos/Florestas/ASMAC/ASMAC97.pdf",
+      },
+    ],
+    copy: {
+      ru: {
+        title:
+          "Лесной парк Кеймадаш (Parque Florestal das Queimadas): лавровый лес, домик с соломенной крышей и начало левады Калдейран-Верде",
+        seoTitle: "Парк Кеймадаш на Мадейре: левада Калдейран-Верде, билеты, как добраться",
+        description:
+          "Лесной парк Кеймадаш над Сантаной: реликтовый лавровый лес, традиционный домик с соломенной крышей, тропы PR9 и PR9.1, цены на билеты и парковку, и как я провожу здесь экскурсии.",
+        lead: "Кеймадаш — лесной парк в горах над Сантаной, на северном побережье Мадейры. Отсюда начинается одна из самых красивых левад острова, к водопаду Калдейран-Верде, а рядом с парковкой стоит треугольный домик с соломенной крышей. Рассказываю, что здесь посмотреть, какую тропу выбрать и как я вожу сюда гостей.",
+        sections: [
+          {
+            heading: "Что это за место",
+            paragraphs: [
+              "Парк находится в муниципалитете Сантана, на высоте около 900 метров. Вокруг — лавровый лес Лауриссилва, который ЮНЕСКО внесло в список Всемирного наследия в 1999 году. Здесь растут вековые лавры, тил и мадейрская черника, а в кронах часто слышно мадейрского королька и лаврового голубя.",
+              "Это одно из самых посещаемых лесных мест Мадейры: сюда приезжают и туристы, и местные — гулять, устраивать пикники и начинать походы.",
+            ],
+          },
+          {
+            heading: "Домик с соломенной крышей",
+            paragraphs: [
+              "У входа в парк стоит Casa das Queimadas — дом, построенный по образцу традиционных домиков Сантаны: треугольный, с крышей из соломы. Когда-то это был приют для путников и лесников, сейчас внутри «Дом мадейрских традиций» с коллекцией предметов старого крестьянского быта. Рядом — пруд с утками, столы для пикника и небольшое кафе.",
+            ],
+          },
+          {
+            heading: "Какие тропы начинаются в Кеймадаш",
+            paragraphs: [],
+            list: [
+              "PR9 — Левада Калдейран-Верде. Вдоль канала через лес и несколько тоннелей к «Зелёному котлу», где водопад падает в каменную чашу. До водопада около 6,5 км в одну сторону, весь маршрут до Калдейран-ду-Инферну — 8,7 км. Сложность средняя, высота 870–1020 м. Тропа местами узкая, с обрывами и мокрыми камнями.",
+              "PR9.1 — «Дорога для всех». Ровная широкая дорожка 1,9 км до парка Пику-дас-Педраш, около 45 минут. Без тоннелей и обрывов — подходит для детей, пожилых гостей и тех, кто хочет просто погулять по лесу.",
+            ],
+          },
+          {
+            heading: "Билеты и парковка",
+            paragraphs: [
+              "За вход на тропы PR9 и PR9.1 платят онлайн на портале SIMplifica: сейчас 4,50 € с человека старше 12 лет, дети до 12 лет бесплатно. С 1 апреля 2027 года сбор на PR9 вырастет до 15 €. Парковка у парка платная — 2 € в час. Дорога к ней узкая и крутая, с двусторонним движением и слепыми поворотами, а в середине дня мест часто не хватает.",
+            ],
+          },
+          {
+            heading: "Как я провожу экскурсии в Кеймадаш",
+            paragraphs: [],
+            list: [
+              "Полный день на леваде Калдейран-Верде — около 7 часов, 210 € за машину до 4 человек. Забираю из отеля, заранее оформляем билеты на тропу, а накануне я проверяю погоду и официальный статус тропы.",
+              "Лёгкая прогулка по PR9.1 — её можно добавить в день по востоку и северу острова, вместе с домиками Сантаны. Хороший вариант для семей с детьми и для тех, кто не готов к длинному походу.",
+              "Приезжаем пораньше — до основного потока машин. Утром в лесу тише, а туман между стволами выглядит особенно красиво.",
+              "Дорогу и парковку беру на себя: вам не нужно ехать по горному серпантину самим.",
+            ],
+          },
+          {
+            heading: "Что взять с собой",
+            paragraphs: [],
+            list: [
+              "Обувь с хорошей подошвой — камни у левады часто мокрые",
+              "Дождевик и тёплую кофту: на высоте 900 метров прохладнее, чем на побережье",
+              "Фонарик или налобный фонарь для тоннелей на PR9",
+              "Воду и перекус",
+            ],
+          },
+        ],
+        cta: "Хотите пройти леваду Калдейран-Верде или просто погулять по лесу Кеймадаш? Напишите даты — Павел подберёт день по погоде и оформит билеты на тропу.",
+      },
+      uk: {
+        title:
+          "Лісовий парк Кеймадаш (Parque Florestal das Queimadas): лавровий ліс, будиночок із солом’яним дахом і початок левади Калдейран-Верде",
+        seoTitle: "Парк Кеймадаш на Мадейрі: левада Калдейран-Верде, квитки, як дістатися",
+        description:
+          "Лісовий парк Кеймадаш над Сантаною: реліктовий лавровий ліс, традиційний будиночок із солом’яним дахом, стежки PR9 і PR9.1, ціни на квитки й паркування, і як я проводжу тут екскурсії.",
+        lead: "Кеймадаш — лісовий парк у горах над Сантаною, на північному узбережжі Мадейри. Звідси починається одна з найгарніших левад острова, до водоспаду Калдейран-Верде, а біля паркування стоїть трикутний будиночок із солом’яним дахом. Розповідаю, що тут подивитися, яку стежку обрати і як я вожу сюди гостей.",
+        sections: [
+          {
+            heading: "Що це за місце",
+            paragraphs: [
+              "Парк розташований у муніципалітеті Сантана, на висоті близько 900 метрів. Довкола — лавровий ліс Лаурісілва, який ЮНЕСКО внесло до списку Світової спадщини 1999 року. Тут ростуть столітні лаври, тіл і мадейрська чорниця, а в кронах часто чути мадейрського королька й лаврового голуба.",
+              "Це одне з найвідвідуваніших лісових місць Мадейри: сюди приїжджають і туристи, і місцеві — гуляти, влаштовувати пікніки й починати походи.",
+            ],
+          },
+          {
+            heading: "Будиночок із солом’яним дахом",
+            paragraphs: [
+              "Біля входу до парку стоїть Casa das Queimadas — будинок за зразком традиційних будиночків Сантани: трикутний, із дахом із соломи. Колись це був притулок для подорожніх і лісників, тепер усередині «Дім мадейрських традицій» із колекцією предметів старого селянського побуту. Поруч — ставок із качками, столи для пікніка й невелике кафе.",
+            ],
+          },
+          {
+            heading: "Які стежки починаються в Кеймадаш",
+            paragraphs: [],
+            list: [
+              "PR9 — Левада Калдейран-Верде. Уздовж каналу через ліс і кілька тунелів до «Зеленого котла», де водоспад падає в кам’яну чашу. До водоспаду близько 6,5 км в один бік, весь маршрут до Калдейран-ду-Інферну — 8,7 км. Складність середня, висота 870–1020 м. Стежка місцями вузька, з урвищами й мокрим камінням.",
+              "PR9.1 — «Дорога для всіх». Рівна широка доріжка 1,9 км до парку Піку-даш-Педраш, близько 45 хвилин. Без тунелів і урвищ — підходить для дітей, літніх гостей і тих, хто хоче просто погуляти лісом.",
+            ],
+          },
+          {
+            heading: "Квитки й паркування",
+            paragraphs: [
+              "За вхід на стежки PR9 і PR9.1 платять онлайн на порталі SIMplifica: зараз 4,50 € з особи старше 12 років, діти до 12 років безкоштовно. З 1 квітня 2027 року збір на PR9 зросте до 15 €. Паркування біля парку платне — 2 € на годину. Дорога до нього вузька й крута, із двостороннім рухом і сліпими поворотами, а в середині дня місць часто бракує.",
+            ],
+          },
+          {
+            heading: "Як я проводжу екскурсії в Кеймадаш",
+            paragraphs: [],
+            list: [
+              "Повний день на леваді Калдейран-Верде — близько 7 годин, 210 € за машину до 4 осіб. Забираю з готелю, заздалегідь оформлюємо квитки на стежку, а напередодні я перевіряю погоду й офіційний статус стежки.",
+              "Легка прогулянка PR9.1 — її можна додати до дня сходом і північчю острова, разом із будиночками Сантани. Добрий варіант для сімей із дітьми й для тих, хто не готовий до довгого походу.",
+              "Приїжджаємо раніше — до основного потоку машин. Зранку в лісі тихіше, а туман між стовбурами виглядає особливо гарно.",
+              "Дорогу й паркування беру на себе: вам не потрібно їхати гірським серпантином самим.",
+            ],
+          },
+          {
+            heading: "Що взяти з собою",
+            paragraphs: [],
+            list: [
+              "Взуття з добрим протектором — каміння біля левади часто мокре",
+              "Дощовик і теплу кофту: на висоті 900 метрів прохолодніше, ніж на узбережжі",
+              "Ліхтарик або налобний ліхтар для тунелів на PR9",
+              "Воду й перекус",
+            ],
+          },
+        ],
+        cta: "Хочете пройти леваду Калдейран-Верде або просто погуляти лісом Кеймадаш? Напишіть дати — Павло підбере день за погодою й оформить квитки на стежку.",
+      },
+      be: {
+        title:
+          "Лясны парк Кеймадаш (Parque Florestal das Queimadas): лаўровы лес, домік з саламяным дахам і пачатак левады Калдэйран-Вердэ",
+        seoTitle: "Парк Кеймадаш на Мадэйры: левада Калдэйран-Вердэ, білеты, як дабрацца",
+        description:
+          "Лясны парк Кеймадаш над Сантанай: рэліктавы лаўровы лес, традыцыйны домік з саламяным дахам, сцежкі PR9 і PR9.1, кошты білетаў і паркоўкі, і як я праводжу тут экскурсіі.",
+        lead: "Кеймадаш — лясны парк у гарах над Сантанай, на паўночным узбярэжжы Мадэйры. Адсюль пачынаецца адна з самых прыгожых левад выспы, да вадаспаду Калдэйран-Вердэ, а каля паркоўкі стаіць трохвугольны домік з саламяным дахам. Расказваю, што тут паглядзець, якую сцежку выбраць і як я вязу сюды гасцей.",
+        sections: [
+          {
+            heading: "Што гэта за месца",
+            paragraphs: [
+              "Парк знаходзіцца ў муніцыпалітэце Сантана, на вышыні каля 900 метраў. Вакол — лаўровы лес Лаўрысілва, які ЮНЕСКА ўнесла ў спіс Сусветнай спадчыны ў 1999 годзе. Тут растуць векавыя лаўры, тыл і мадэйрская чарніца, а ў кронах часта чуваць мадэйрскага каралька і лаўровага голуба.",
+              "Гэта адно з самых наведвальных лясных месцаў Мадэйры: сюды прыязджаюць і турысты, і мясцовыя — гуляць, ладзіць пікнікі і пачынаць паходы.",
+            ],
+          },
+          {
+            heading: "Домік з саламяным дахам",
+            paragraphs: [
+              "Каля ўваходу ў парк стаіць Casa das Queimadas — дом па ўзоры традыцыйных домікаў Сантаны: трохвугольны, з дахам з саломы. Калісьці гэта быў прытулак для падарожнікаў і ляснікоў, цяпер унутры «Дом мадэйрскіх традыцый» з калекцыяй рэчаў старога сялянскага побыту. Побач — сажалка з качкамі, сталы для пікніка і невялікая кавярня.",
+            ],
+          },
+          {
+            heading: "Якія сцежкі пачынаюцца ў Кеймадаш",
+            paragraphs: [],
+            list: [
+              "PR9 — Левада Калдэйран-Вердэ. Уздоўж канала праз лес і некалькі тунэляў да «Зялёнага катла», дзе вадаспад падае ў каменную чашу. Да вадаспаду каля 6,5 км у адзін бок, увесь маршрут да Калдэйран-ду-Інфэрну — 8,7 км. Складанасць сярэдняя, вышыня 870–1020 м. Сцежка месцамі вузкая, з абрывамі і мокрымі камянямі.",
+              "PR9.1 — «Дарога для ўсіх». Роўная шырокая дарожка 1,9 км да парку Піку-даш-Пэдраш, каля 45 хвілін. Без тунэляў і абрываў — падыходзіць для дзяцей, пажылых гасцей і тых, хто хоча проста пагуляць па лесе.",
+            ],
+          },
+          {
+            heading: "Білеты і паркоўка",
+            paragraphs: [
+              "За ўваход на сцежкі PR9 і PR9.1 плацяць анлайн на партале SIMplifica: цяпер 4,50 € з чалавека старэйшага за 12 гадоў, дзеці да 12 гадоў бясплатна. З 1 красавіка 2027 года збор на PR9 вырасце да 15 €. Паркоўка каля парку платная — 2 € за гадзіну. Дарога да яе вузкая і крутая, з двухбаковым рухам і сляпымі паваротамі, а ў сярэдзіне дня месцаў часта не хапае.",
+            ],
+          },
+          {
+            heading: "Як я праводжу экскурсіі ў Кеймадаш",
+            paragraphs: [],
+            list: [
+              "Поўны дзень на леваде Калдэйран-Вердэ — каля 7 гадзін, 210 € за машыну да 4 чалавек. Забіраю з гатэля, загадзя афармляем білеты на сцежку, а напярэдадні я правяраю надвор’е і афіцыйны статус сцежкі.",
+              "Лёгкая прагулка па PR9.1 — яе можна дадаць у дзень па ўсходзе і поўначы выспы, разам з домікамі Сантаны. Добры варыянт для сем’яў з дзецьмі і для тых, хто не гатовы да доўгага паходу.",
+              "Прыязджаем раней — да асноўнага патоку машын. Раніцай у лесе цішэй, а туман паміж стваламі выглядае асабліва прыгожа.",
+              "Дарогу і паркоўку бяру на сябе: вам не трэба ехаць па горным серпантыне самім.",
+            ],
+          },
+          {
+            heading: "Што ўзяць з сабой",
+            paragraphs: [],
+            list: [
+              "Абутак з добрай падэшвай — камяні каля левады часта мокрыя",
+              "Дажджавік і цёплую кофту: на вышыні 900 метраў халадней, чым на ўзбярэжжы",
+              "Ліхтарык або налобны ліхтар для тунэляў на PR9",
+              "Ваду і перакус",
+            ],
+          },
+        ],
+        cta: "Хочаце прайсці леваду Калдэйран-Вердэ ці проста пагуляць па лесе Кеймадаш? Напішыце даты — Павел падбярэ дзень па надвор’і і аформіць білеты на сцежку.",
+      },
+      en: {
+        title:
+          "Queimadas Forest Park (Parque Florestal das Queimadas): laurel forest, a thatched house and the start of the Caldeirão Verde levada",
+        seoTitle: "Queimadas Forest Park, Madeira: Caldeirão Verde levada, tickets, access",
+        description:
+          "Queimadas Forest Park above Santana: ancient laurel forest, a traditional thatched house, the PR9 and PR9.1 trails, ticket and parking prices, and how I run my tours here.",
+        lead: "Queimadas is a forest park in the hills above Santana, on Madeira’s north coast. One of the island’s most beautiful levadas starts here, leading to the Caldeirão Verde waterfall, and next to the car park stands a triangular house with a thatched roof. Here is what to see, which trail to choose and how I bring guests here.",
+        sections: [
+          {
+            heading: "What kind of place it is",
+            paragraphs: [
+              "The park lies in the municipality of Santana, at around 900 metres. It is surrounded by the Laurissilva laurel forest, a UNESCO World Heritage Site since 1999. Old laurels, til trees and Madeira blueberry grow here, and you can often hear the Madeira firecrest and the laurel pigeon in the canopy.",
+              "It is one of Madeira’s busiest forest spots: tourists and locals alike come here to walk, picnic and set off on hikes.",
+            ],
+          },
+          {
+            heading: "The thatched house",
+            paragraphs: [
+              "At the park entrance stands Casa das Queimadas, built like the traditional houses of Santana: triangular, with a thatched roof. It was once a shelter for travellers and foresters; today it is the House of Madeiran Traditions, with a collection of objects from old rural life. Next to it are a duck pond, picnic tables and a small café.",
+            ],
+          },
+          {
+            heading: "Trails that start at Queimadas",
+            paragraphs: [],
+            list: [
+              "PR9 — Levada do Caldeirão Verde. Along the channel through the forest and several tunnels to the ‘Green Cauldron’, where a waterfall drops into a rocky bowl. About 6.5 km one way to the waterfall; the full trail to Caldeirão do Inferno is 8.7 km. Moderate difficulty, altitude 870–1,020 m. In places the path is narrow, with drops and wet stones.",
+              "PR9.1 — ‘A path for everyone’. A flat, wide 1.9 km track to Pico das Pedras park, about 45 minutes. No tunnels or drops — good for children, older guests and anyone who just wants a forest walk.",
+            ],
+          },
+          {
+            heading: "Tickets and parking",
+            paragraphs: [
+              "Access to the PR9 and PR9.1 trails is paid online on the SIMplifica portal: currently €4.50 per person over 12, free for children up to 12. From 1 April 2027 the PR9 fee rises to €15. Parking at the park costs €2 per hour. The road up is narrow and steep, two-way with blind bends, and by midday spaces often run out.",
+            ],
+          },
+          {
+            heading: "How I run tours at Queimadas",
+            paragraphs: [],
+            list: [
+              "A full day on the Caldeirão Verde levada — about 7 hours, €210 per car for up to 4 guests. I pick you up at your hotel, we book the trail tickets in advance, and the day before I check the weather and the official trail status.",
+              "An easy walk on PR9.1 — it can be added to a day in the east and north of the island, together with the Santana houses. A good option for families with children and anyone not ready for a long hike.",
+              "We arrive early, before the main stream of cars. The forest is quieter in the morning, and mist between the trunks looks especially beautiful.",
+              "I handle the drive and the parking, so you don’t have to tackle the mountain road yourself.",
+            ],
+          },
+          {
+            heading: "What to bring",
+            paragraphs: [],
+            list: [
+              "Shoes with a good grip — the stones by the levada are often wet",
+              "A rain jacket and a warm layer: it is cooler at 900 metres than on the coast",
+              "A torch or headlamp for the tunnels on PR9",
+              "Water and a snack",
+            ],
+          },
+        ],
+        cta: "Want to walk the Caldeirão Verde levada or just stroll through the Queimadas forest? Send your dates — Pavel will pick a day by the forecast and book the trail tickets.",
+      },
+    },
+  },
+  {
+    slug: "miradouro-do-guindaste",
+    updated: "2026-12-07",
+    imageId: "guindaste",
+    relatedTours: ["east-north", "sunrise", "whole-island", "cruise-one"],
+    sources: [
+      {
+        label: "Visit Madeira — Miradouro do Guindaste",
+        url: "https://visitmadeira.com/pt/onde-ir/madeira/costa-norte/santana/miradouro-do-guindaste/",
+      },
+      {
+        label: "DNOTICIAS — Miradouro do Guindaste encerra dois meses (2026)",
+        url: "https://www.dnoticias.pt/2026/1/19/478079-miradouro-do-guindaste-encerra-dois-meses/",
+      },
+      {
+        label: "RTP Madeira — Miradouro do Guindaste encerrado a partir de 2 de fevereiro",
+        url: "https://madeira.rtp.pt/sociedade/miradouro-do-guindaste-encerrado-a-partir-de-2-de-fevereiro-audio/",
+      },
+      {
+        label: "Madeira Web — Guindaste Viewpoint",
+        url: "https://www.madeira-web.com/en/places/santana/what-to-do/guindaste-viewpoint.html",
+      },
+    ],
+    copy: {
+      ru: {
+        title:
+          "Смотровая Гиндаште (Miradouro do Guindaste): стеклянные мостки над океаном на севере Мадейры",
+        seoTitle: "Смотровая Гиндаште на Мадейре: стеклянные мостки, рассвет, как добраться",
+        description:
+          "Miradouro do Guindaste в Файяле — стеклянные мостки над Атлантикой, вид от Пенья-д’Агиа до мыса Сан-Лоуренсу и один из лучших рассветов острова. Чем она отличается от Кабу-Жирана и как я вожу туда гостей.",
+        lead: "Если вам понравилась стеклянная площадка Кабу-Жиран, на северо-востоке острова есть её «младшая сестра» — смотровая Гиндаште в Файяле. Здесь стекло выходит прямо над океаном, а с площадки видно половину северного побережья. Рассказываю, что здесь смотреть, когда лучше приезжать и как я включаю это место в свои экскурсии.",
+        sections: [
+          {
+            heading: "Где это",
+            paragraphs: [
+              "Смотровая стоит на склоне у устья реки Рибейра-ду-Файял, в приходе Файял муниципалитета Сантана, рядом с пляжем Файяла. Отсюда видно северное побережье от Файяла до мыса Сан-Лоуренсу, скалу Пенья-д’Агиа, а в ясный день — даже остров Порту-Санту. По-английски её часто называют Crane Viewpoint: guindaste по-португальски — «подъёмный кран».",
+            ],
+          },
+          {
+            heading: "Стеклянные мостки",
+            paragraphs: [
+              "Смотровую закрывали на реконструкцию в 2021 году, а в конце августа 2022-го открыли уже с двумя стеклянными мостками, которые выходят над океаном. Под ногами — прозрачный пол и прибой, который разбивается о камни внизу.",
+            ],
+          },
+          {
+            heading: "Чем отличается от Кабу-Жирана",
+            paragraphs: [],
+            list: [
+              "Кабу-Жиран — на юге, между Фуншалом и Камара-ди-Лобуш. Там стеклянная платформа стоит над почти отвесным обрывом высотой около 580 метров: смотришь вниз на поля и океан с огромной высоты.",
+              "Гиндаште — на севере. Мостки висят невысоко над водой, зато прямо над прибоем, а в обе стороны открывается длинная линия зелёного северного берега.",
+              "На Кабу-Жиране обычно много туристических автобусов, на Гиндаште людей меньше — кроме рассвета.",
+              "Оба места легко совместить в один день по острову, но удобнее — в разные: Кабу-Жиран с югом и западом, Гиндаште — с востоком, Сантаной и лесом Кеймадаш.",
+            ],
+          },
+          {
+            heading: "Рассвет над океаном",
+            paragraphs: [
+              "Гиндаште смотрит на восток, поэтому это одно из лучших мест острова для встречи рассвета: солнце встаёт прямо из Атлантики за мысом Сан-Лоуренсу. По словам мэра Сантаны, желающие приезжают уже с семи утра. Зимой солнце встаёт позже, поэтому приезжать можно и к восьми.",
+            ],
+          },
+          {
+            heading: "Важно знать перед поездкой",
+            paragraphs: [
+              "Весной 2026 года смотровую на два месяца закрывали на работы: строили бар и улучшали доступ для людей с ограниченной подвижностью. Сейчас площадка снова открыта и работает круглосуточно, парковка и туалет бесплатные — но к рассвету мест на парковке бывает мало. Старую площадку на краю обрыва рядом закрыли из соображений безопасности: не заходите за ограждения ради фото.",
+            ],
+          },
+          {
+            heading: "Как я вожу сюда гостей",
+            paragraphs: [],
+            list: [
+              "Я живу в Машику, на востоке острова, — до Файяла недалеко, поэтому на рассвет могу привезти вас раньше большинства туристов.",
+              "Гиндаште входит в мой день по востоку и северу: Пику-ду-Фашу над Машику, Порту-да-Круш, Гиндаште, треугольные домики Сантаны и лес Кеймадаш.",
+              "Рассветный вариант: встречаем солнце над океаном и едем дальше по северному побережью.",
+              "Цена — за машину, а не за человека: до 4 гостей, от 150 € за 5 часов. Забираю из отеля или с лайнера.",
+            ],
+          },
+          {
+            heading: "Что взять с собой",
+            paragraphs: [],
+            list: [
+              "Ветровку: на северном мысе почти всегда дует",
+              "Тёплую кофту, если едете на рассвет",
+              "Обувь, в которой удобно на ступенях",
+              "Заряженный телефон — фото на стекле над прибоем того стоят",
+            ],
+          },
+        ],
+        cta: "Хотите увидеть Гиндаште на рассвете или вместе с востоком острова? Напишите даты — Павел подберёт день по погоде и предложит маршрут.",
+      },
+      uk: {
+        title:
+          "Оглядовий майданчик Гіндаште (Miradouro do Guindaste): скляні містки над океаном на півночі Мадейри",
+        seoTitle: "Оглядовий майданчик Гіндаште на Мадейрі: скляні містки, світанок, як дістатися",
+        description:
+          "Miradouro do Guindaste у Файялі — скляні містки над Атлантикою, вид від Пенья-д’Агіа до мису Сан-Лоуренсу й один із найкращих світанків острова. Чим він відрізняється від Кабу-Жирана і як я вожу туди гостей.",
+        lead: "Якщо вам сподобався скляний майданчик Кабу-Жиран, на північному сході острова є його «молодша сестра» — оглядовий майданчик Гіндаште у Файялі. Тут скло виходить просто над океаном, а з майданчика видно половину північного узбережжя. Розповідаю, що тут дивитися, коли краще приїжджати і як я включаю це місце у свої екскурсії.",
+        sections: [
+          {
+            heading: "Де це",
+            paragraphs: [
+              "Майданчик розташований на схилі біля гирла річки Рібейра-ду-Файял, у парафії Файял муніципалітету Сантана, поруч із пляжем Файяла. Звідси видно північне узбережжя від Файяла до мису Сан-Лоуренсу, скелю Пенья-д’Агіа, а в ясний день — навіть острів Порту-Санту. Англійською його часто називають Crane Viewpoint: guindaste португальською — «підйомний кран».",
+            ],
+          },
+          {
+            heading: "Скляні містки",
+            paragraphs: [
+              "Майданчик закривали на реконструкцію 2021 року, а наприкінці серпня 2022-го відкрили вже з двома скляними містками, що виходять над океаном. Під ногами — прозора підлога й прибій, що розбивається об каміння внизу.",
+            ],
+          },
+          {
+            heading: "Чим відрізняється від Кабу-Жирана",
+            paragraphs: [],
+            list: [
+              "Кабу-Жиран — на півдні, між Фуншалом і Камара-ді-Лобуш. Там скляна платформа стоїть над майже прямовисним урвищем заввишки близько 580 метрів: дивишся вниз на поля й океан з величезної висоти.",
+              "Гіндаште — на півночі. Містки висять невисоко над водою, зате просто над прибоєм, а в обидва боки відкривається довга лінія зеленого північного берега.",
+              "На Кабу-Жирані зазвичай багато туристичних автобусів, на Гіндаште людей менше — крім світанку.",
+              "Обидва місця легко поєднати в один день островом, але зручніше — в різні: Кабу-Жиран із півднем і заходом, Гіндаште — зі сходом, Сантаною й лісом Кеймадаш.",
+            ],
+          },
+          {
+            heading: "Світанок над океаном",
+            paragraphs: [
+              "Гіндаште дивиться на схід, тому це одне з найкращих місць острова, щоб зустріти світанок: сонце сходить просто з Атлантики за мисом Сан-Лоуренсу. За словами мера Сантани, охочі приїжджають уже з сьомої ранку. Узимку сонце сходить пізніше, тож приїжджати можна й на восьму.",
+            ],
+          },
+          {
+            heading: "Важливо знати перед поїздкою",
+            paragraphs: [
+              "Навесні 2026 року майданчик на два місяці закривали на роботи: будували бар і покращували доступ для людей з обмеженою мобільністю. Зараз він знову відкритий і працює цілодобово, паркування й туалет безкоштовні — але на світанок місць на паркуванні буває мало. Старий майданчик на краю урвища поруч закрили з міркувань безпеки: не заходьте за огорожі заради фото.",
+            ],
+          },
+          {
+            heading: "Як я вожу сюди гостей",
+            paragraphs: [],
+            list: [
+              "Я живу в Машику, на сході острова, — до Файяла недалеко, тож на світанок можу привезти вас раніше за більшість туристів.",
+              "Гіндаште входить у мій день сходом і північчю: Піку-ду-Фашу над Машику, Порту-да-Круш, Гіндаште, трикутні будиночки Сантани й ліс Кеймадаш.",
+              "Світанковий варіант: зустрічаємо сонце над океаном і їдемо далі північним узбережжям.",
+              "Ціна — за машину, а не за людину: до 4 гостей, від 150 € за 5 годин. Забираю з готелю або з лайнера.",
+            ],
+          },
+          {
+            heading: "Що взяти з собою",
+            paragraphs: [],
+            list: [
+              "Вітровку: на північному мисі майже завжди дме",
+              "Теплу кофту, якщо їдете на світанок",
+              "Взуття, в якому зручно на сходах",
+              "Заряджений телефон — фото на склі над прибоєм того варті",
+            ],
+          },
+        ],
+        cta: "Хочете побачити Гіндаште на світанку або разом зі сходом острова? Напишіть дати — Павло підбере день за погодою й запропонує маршрут.",
+      },
+      be: {
+        title:
+          "Аглядная пляцоўка Гіндаштэ (Miradouro do Guindaste): шкляныя масткі над акіянам на поўначы Мадэйры",
+        seoTitle: "Аглядная Гіндаштэ на Мадэйры: шкляныя масткі, світанне, як дабрацца",
+        description:
+          "Miradouro do Guindaste у Фаяле — шкляныя масткі над Атлантыкай, від ад Пенья-д’Агія да мыса Сан-Лоўрэнсу і адно з лепшых світанняў выспы. Чым яна адрозніваецца ад Кабу-Жырана і як я вязу туды гасцей.",
+        lead: "Калі вам спадабалася шкляная пляцоўка Кабу-Жыран, на паўночным усходзе выспы ёсць яе «малодшая сястра» — аглядная Гіндаштэ ў Фаяле. Тут шкло выходзіць проста над акіянам, а з пляцоўкі відаць палову паўночнага ўзбярэжжа. Расказваю, што тут глядзець, калі лепш прыязджаць і як я ўключаю гэтае месца ў свае экскурсіі.",
+        sections: [
+          {
+            heading: "Дзе гэта",
+            paragraphs: [
+              "Аглядная стаіць на схіле каля вусця ракі Рыбейра-ду-Фаял, у парафіі Фаял муніцыпалітэта Сантана, побач з пляжам Фаяла. Адсюль відаць паўночнае ўзбярэжжа ад Фаяла да мыса Сан-Лоўрэнсу, скалу Пенья-д’Агія, а ў ясны дзень — нават востраў Порту-Санту. Па-англійску яе часта называюць Crane Viewpoint: guindaste па-партугальску — «пад’ёмны кран».",
+            ],
+          },
+          {
+            heading: "Шкляныя масткі",
+            paragraphs: [
+              "Аглядную закрывалі на рэканструкцыю ў 2021 годзе, а ў канцы жніўня 2022-га адкрылі ўжо з двума шклянымі масткамі, якія выходзяць над акіянам. Пад нагамі — празрыстая падлога і прыбой, які б’ецца аб камяні ўнізе.",
+            ],
+          },
+          {
+            heading: "Чым адрозніваецца ад Кабу-Жырана",
+            paragraphs: [],
+            list: [
+              "Кабу-Жыран — на поўдні, паміж Фуншалам і Камара-дзі-Лобуш. Там шкляная платформа стаіць над амаль прамавіснай скалой вышынёй каля 580 метраў: глядзіш уніз на палі і акіян з велізарнай вышыні.",
+              "Гіндаштэ — на поўначы. Масткі вісяць невысока над вадой, затое проста над прыбоем, а ў абодва бакі адкрываецца доўгая лінія зялёнага паўночнага берага.",
+              "На Кабу-Жыране звычайна шмат турыстычных аўтобусаў, на Гіндаштэ людзей менш — акрамя світання.",
+              "Абодва месцы лёгка аб’яднаць у адзін дзень па востраве, але зручней — у розныя: Кабу-Жыран з поўднем і захадам, Гіндаштэ — з усходам, Сантанай і лесам Кеймадаш.",
+            ],
+          },
+          {
+            heading: "Світанне над акіянам",
+            paragraphs: [
+              "Гіндаштэ глядзіць на ўсход, таму гэта адно з лепшых месцаў выспы, каб сустрэць світанне: сонца ўзыходзіць проста з Атлантыкі за мысам Сан-Лоўрэнсу. Па словах мэра Сантаны, ахвотныя прыязджаюць ужо з сямі раніцы. Зімой сонца ўзыходзіць пазней, таму прыязджаць можна і на восьмую.",
+            ],
+          },
+          {
+            heading: "Важна ведаць перад паездкай",
+            paragraphs: [
+              "Увесну 2026 года аглядную на два месяцы закрывалі на работы: будавалі бар і паляпшалі доступ для людзей з абмежаванай рухомасцю. Цяпер пляцоўка зноў адкрыта і працуе кругласутачна, паркоўка і туалет бясплатныя — але на світанне месцаў на паркоўцы бывае мала. Старую пляцоўку на краі абрыву побач закрылі з меркаванняў бяспекі: не заходзьце за агароджы дзеля фота.",
+            ],
+          },
+          {
+            heading: "Як я вязу сюды гасцей",
+            paragraphs: [],
+            list: [
+              "Я жыву ў Машыку, на ўсходзе выспы, — да Фаяла недалёка, таму на світанне магу прывезці вас раней за большасць турыстаў.",
+              "Гіндаштэ ўваходзіць у мой дзень па ўсходзе і поўначы: Піку-ду-Фашу над Машыку, Порту-да-Круш, Гіндаштэ, трохвугольныя домікі Сантаны і лес Кеймадаш.",
+              "Світальны варыянт: сустракаем сонца над акіянам і едзем далей па паўночным узбярэжжы.",
+              "Цана — за машыну, а не за чалавека: да 4 гасцей, ад 150 € за 5 гадзін. Забіраю з гатэля або з лайнера.",
+            ],
+          },
+          {
+            heading: "Што ўзяць з сабой",
+            paragraphs: [],
+            list: [
+              "Ветроўку: на паўночным мысе амаль заўсёды дзьме",
+              "Цёплую кофту, калі едзеце на світанне",
+              "Абутак, у якім зручна на прыступках",
+              "Зараджаны тэлефон — фота на шкле над прыбоем таго вартыя",
+            ],
+          },
+        ],
+        cta: "Хочаце ўбачыць Гіндаштэ на світанні або разам з усходам выспы? Напішыце даты — Павел падбярэ дзень па надвор’і і прапануе маршрут.",
+      },
+      en: {
+        title: "Miradouro do Guindaste: glass walkways over the ocean on Madeira’s north coast",
+        seoTitle: "Miradouro do Guindaste, Madeira: glass walkways, sunrise, how to get there",
+        description:
+          "Miradouro do Guindaste in Faial: glass walkways over the Atlantic, a view from Penha d’Águia to the São Lourenço peninsula and one of the island’s best sunrises. How it differs from Cabo Girão and how I bring guests here.",
+        lead: "If you liked the Cabo Girão skywalk, the north-east of the island has its ‘little sister’: the Guindaste viewpoint in Faial. Here the glass reaches out right over the ocean, and the platform takes in half of the north coast. Here is what to see, when to come and how I include this spot in my tours.",
+        sections: [
+          {
+            heading: "Where it is",
+            paragraphs: [
+              "The viewpoint sits on a slope at the mouth of the Ribeira do Faial, in the parish of Faial in the municipality of Santana, next to Faial beach. From here you see the north coast from Faial to the São Lourenço peninsula, the Penha d’Águia rock and, on a clear day, even the island of Porto Santo. In English it is often called Crane Viewpoint — guindaste is Portuguese for ‘crane’.",
+            ],
+          },
+          {
+            heading: "The glass walkways",
+            paragraphs: [
+              "The viewpoint closed for renovation in 2021 and reopened at the end of August 2022 with two glass walkways that reach out over the ocean. Under your feet: a clear floor and the surf breaking on the rocks below.",
+            ],
+          },
+          {
+            heading: "How it differs from Cabo Girão",
+            paragraphs: [],
+            list: [
+              "Cabo Girão is in the south, between Funchal and Câmara de Lobos. Its glass platform stands above an almost sheer cliff of about 580 metres: you look down on fields and ocean from a great height.",
+              "Guindaste is in the north. The walkways hang low above the water but right over the surf, with a long line of green northern coast opening up on both sides.",
+              "Cabo Girão usually has plenty of tour coaches; Guindaste is quieter — except at sunrise.",
+              "Both fit into one day around the island, but they work better on separate days: Cabo Girão with the south and west, Guindaste with the east, Santana and the Queimadas forest.",
+            ],
+          },
+          {
+            heading: "Sunrise over the ocean",
+            paragraphs: [
+              "Guindaste faces east, which makes it one of the best places on the island for sunrise: the sun comes up straight out of the Atlantic behind the São Lourenço peninsula. According to the mayor of Santana, people start arriving from 7 a.m. In winter the sun rises later, so you can come closer to 8.",
+            ],
+          },
+          {
+            heading: "Good to know before you go",
+            paragraphs: [
+              "In spring 2026 the viewpoint closed for two months of works — a support bar and better access for people with reduced mobility. It is open again now, 24 hours a day, with free parking and toilets — though at sunrise the car park can fill up. The old cliff-edge spot next to it has been closed for safety reasons: don’t climb past the fences for a photo.",
+            ],
+          },
+          {
+            heading: "How I bring guests here",
+            paragraphs: [],
+            list: [
+              "I live in Machico, in the east of the island, not far from Faial — so for sunrise I can get you there before most visitors.",
+              "Guindaste is part of my east-and-north day: Pico do Facho above Machico, Porto da Cruz, Guindaste, the triangular houses of Santana and the Queimadas forest.",
+              "The sunrise option: we watch the sun come up over the ocean, then carry on along the north coast.",
+              "The price is per car, not per person: up to 4 guests, from €150 for 5 hours. Pick-up from your hotel or cruise ship.",
+            ],
+          },
+          {
+            heading: "What to bring",
+            paragraphs: [],
+            list: [
+              "A windbreaker: the northern headland is almost always windy",
+              "A warm layer if you come for sunrise",
+              "Shoes that are comfortable on steps",
+              "A charged phone — photos on the glass above the surf are worth it",
+            ],
+          },
+        ],
+        cta: "Want to see Guindaste at sunrise or as part of a day in the east? Send your dates — Pavel will pick a day by the forecast and suggest a route.",
+      },
+    },
+  },
+  {
     slug: "santana-houses-theme-park",
     updated: "2026-12-07",
     imageId: "santana",
