@@ -5,7 +5,7 @@ import { MosaicLogo } from "@/components/MosaicLogo";
 import { PhotoCreditsLink } from "@/components/PhotoCreditsLink";
 import { SalesInquiryForm } from "@/components/SalesInquiryForm";
 import { helpChooseRoute, tourTitle } from "@/components/SalesCatalog";
-import { LanguageSwitcher, useLang } from "@/lib/i18n/lang";
+import { LanguageSwitcher, langOrder, useLang } from "@/lib/i18n/lang";
 import { mosaicContent } from "@/lib/mosaic-content";
 import { salesTours } from "@/lib/sales";
 import { customRouteTitle } from "@/lib/custom-route";
@@ -38,7 +38,7 @@ export const Route = createFileRoute("/request")({
       ],
       links: [
         { rel: "canonical", href: canonical },
-        ...(["en", "ru", "be", "uk"] as const).map((l) => ({
+        ...langOrder.map((l) => ({
           rel: "alternate",
           hrefLang: l,
           href: `${SITE}/request?lang=${l}`,

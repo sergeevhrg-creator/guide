@@ -9,18 +9,27 @@ import {
 } from "react";
 import { useRouterState } from "@tanstack/react-router";
 
-export type Lang = "en" | "be" | "uk" | "ru";
+export type Lang = "en" | "be" | "uk" | "ru" | "de" | "fr";
 
-export const langOrder: Lang[] = ["en", "be", "uk", "ru"];
+export const langOrder: Lang[] = ["en", "de", "fr", "be", "uk", "ru"];
 
 export const langLabels: Record<Lang, string> = {
   en: "English",
   be: "Беларуская",
   uk: "Українська",
   ru: "Русский",
+  de: "Deutsch",
+  fr: "Français",
 };
 
-export const langShort: Record<Lang, string> = { en: "EN", be: "BE", uk: "UK", ru: "RU" };
+export const langShort: Record<Lang, string> = {
+  en: "EN",
+  be: "BE",
+  uk: "UK",
+  ru: "RU",
+  de: "DE",
+  fr: "FR",
+};
 
 interface LangContextValue {
   lang: Lang;

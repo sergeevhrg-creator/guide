@@ -1,6 +1,6 @@
 import type { ImageId } from "@/lib/image-credits";
 
-export type TourPageLang = "en" | "be" | "uk" | "ru";
+export type TourPageLang = "en" | "be" | "uk" | "ru" | "de" | "fr";
 type PrimaryTourPageLang = Extract<TourPageLang, "en" | "ru">;
 
 export type TourPageId =

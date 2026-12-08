@@ -1,3 +1,4 @@
+import { localizedSeoLinks } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { ArrowLeft, Check, Mail, MessageCircle, Send } from "lucide-react";
@@ -18,7 +19,7 @@ import { salesTours, type SalesTour } from "@/lib/sales";
 export const Route = createFileRoute("/tours")({
   validateSearch: (search: Record<string, unknown>): { lang?: "en" | "ru" | "be" | "uk" } => {
     const lang = search["lang"];
-    return lang === "en" || lang === "ru" || lang === "be" || lang === "uk" ? { lang } : {};
+    return lang === "en" || lang === "ru" || lang === "be" || lang === "uk" || lang === "de" || lang === "fr" ? { lang } : {};
   },
   head: ({ match }) => {
     const lang = match.search.lang ?? "en";
@@ -65,34 +66,7 @@ export const Route = createFileRoute("/tours")({
         { property: "og:url", content: canonical },
         { name: "twitter:card", content: "summary_large_image" },
       ],
-      links: [
-        { rel: "canonical", href: canonical },
-        {
-          rel: "alternate",
-          hrefLang: "en",
-          href: "https://privateguidemadeira.com/tours?lang=en",
-        },
-        {
-          rel: "alternate",
-          hrefLang: "ru",
-          href: "https://privateguidemadeira.com/tours?lang=ru",
-        },
-        {
-          rel: "alternate",
-          hrefLang: "be",
-          href: "https://privateguidemadeira.com/tours?lang=be",
-        },
-        {
-          rel: "alternate",
-          hrefLang: "uk",
-          href: "https://privateguidemadeira.com/tours?lang=uk",
-        },
-        {
-          rel: "alternate",
-          hrefLang: "x-default",
-          href: "https://privateguidemadeira.com/tours?lang=en",
-        },
-      ],
+      links: localizedSeoLinks("/tours", lang),
     };
   },
   component: ToursPage,

@@ -1,3 +1,4 @@
+import { localizedSeoLinks } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
 import { ArrowRight, ChevronRight, Menu, Mail, MessageCircle, Phone, Send, X } from "lucide-react";
@@ -31,7 +32,7 @@ import { useOpenRequest } from "@/lib/use-open-request";
 export const Route = createFileRoute("/")({
   validateSearch: (search: Record<string, unknown>): { lang?: "en" | "ru" | "be" | "uk" } => {
     const lang = search["lang"];
-    return lang === "en" || lang === "ru" || lang === "be" || lang === "uk" ? { lang } : {};
+    return lang === "en" || lang === "ru" || lang === "be" || lang === "uk" || lang === "de" || lang === "fr" ? { lang } : {};
   },
   head: ({ match }) => {
     const lang = match.search.lang ?? "en";
@@ -84,18 +85,7 @@ export const Route = createFileRoute("/")({
         { property: "og:url", content: canonical },
         { name: "twitter:card", content: "summary_large_image" },
       ],
-      links: [
-        { rel: "canonical", href: canonical },
-        { rel: "alternate", hrefLang: "en", href: "https://privateguidemadeira.com/?lang=en" },
-        { rel: "alternate", hrefLang: "ru", href: "https://privateguidemadeira.com/?lang=ru" },
-        { rel: "alternate", hrefLang: "be", href: "https://privateguidemadeira.com/?lang=be" },
-        { rel: "alternate", hrefLang: "uk", href: "https://privateguidemadeira.com/?lang=uk" },
-        {
-          rel: "alternate",
-          hrefLang: "x-default",
-          href: "https://privateguidemadeira.com/?lang=en",
-        },
-      ],
+      links: localizedSeoLinks("/", lang),
     };
   },
   component: HomePage,

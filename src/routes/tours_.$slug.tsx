@@ -218,7 +218,7 @@ function getEditorial(tourId: TourPageConfig["tourId"], lang: TourPageLang) {
   };
 }
 
-const tourPageLanguages = ["en", "be", "uk", "ru"] as const satisfies readonly TourPageLang[];
+const tourPageLanguages = ["en", "de", "fr", "be", "uk", "ru"] as const satisfies readonly TourPageLang[];
 
 function isTourPageLang(value: unknown): value is TourPageLang {
   return typeof value === "string" && tourPageLanguages.includes(value as TourPageLang);

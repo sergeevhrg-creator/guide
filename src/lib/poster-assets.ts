@@ -4,7 +4,7 @@ import { imageCredits } from "@/lib/image-credits";
 export const pavelImages = { portrait: "/assets/pavel-carapuca.jpg" };
 
 // A photo must document an identifiable stop, not merely the island or a promotional collage.
-export const tourPhotoNeeds: Record<string, Record<"en" | "be" | "uk" | "ru", string>> = {
+export const tourPhotoNeeds: Record<string, Record<"en" | "be" | "uk" | "ru" | "de" | "fr", string>> = {
   wine: {
     en: "Photo needed: Quinta do Barbusano vineyard, São Vicente",
     be: "Патрэбнае фота: вінаграднік Quinta do Barbusano, Сан-Вісэнтэ",
