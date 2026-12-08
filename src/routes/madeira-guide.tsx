@@ -49,6 +49,50 @@ const pageStrings = {
     checked: "Checked",
     openSection: "Open this guide section",
   },
+  de: {
+    badge: "Nachschlagewerk",
+    title: "Der Madeira-Reiseführer: ein vollständiger Katalog",
+    intro:
+      "Strände, Berge, Levadas, Essen, Feste, praktische Logistik und Notfallinformationen — in Registerkarten geordnet, damit Sie finden, was Ihnen gerade wichtig ist.",
+    formTitle: "Frage zum Reiseführer",
+    formQuestion:
+      "Welcher Teil des Reiseführers oder welche Frage zur Insel ist Ihnen gerade wichtig?",
+    back: "Zurück zur Startseite",
+    healthTitle: "112 — Notruf",
+    healthBody:
+      "In jeder lebensbedrohlichen oder dringenden Situation auf Madeira rufen Sie sofort die 112 an. Diese Nummer verbindet mit Rettungsdienst, Feuerwehr und Polizei.",
+    scheduledNote:
+      "Die Kontakte unten sind nur für geplante, nicht dringende Behandlungen — nutzen Sie sie im Notfall nie statt der 112.",
+    more: "Details",
+    expect: "Was Sie erwartet",
+    fit: "Für wen es passt",
+    practical: "Praktische Hinweise",
+    source: "Offizielle Quelle",
+    checked: "Geprüft",
+    openSection: "Diesen Abschnitt öffnen",
+  },
+  fr: {
+    badge: "Guide de référence",
+    title: "Le guide de Madère : un catalogue complet",
+    intro:
+      "Plages, montagnes, levadas, cuisine, fêtes, logistique pratique et informations d’urgence — classés en onglets pour trouver ce qui compte pour vous en ce moment.",
+    formTitle: "Une question sur le guide",
+    formQuestion:
+      "Quelle partie du guide ou quelle question sur l’île vous intéresse en ce moment ?",
+    back: "Retour à l’accueil",
+    healthTitle: "112 — Urgences",
+    healthBody:
+      "En cas de situation urgente ou de danger de mort à Madère, appelez immédiatement le 112. Ce numéro joint les ambulances, les pompiers et la police.",
+    scheduledNote:
+      "Les contacts ci-dessous concernent uniquement les soins programmés, non urgents — ne les utilisez jamais à la place du 112 en cas d’urgence.",
+    more: "Détails",
+    expect: "À quoi s’attendre",
+    fit: "Pour qui",
+    practical: "Infos pratiques",
+    source: "Source officielle",
+    checked: "Vérifié",
+    openSection: "Ouvrir cette section du guide",
+  },
   be: {
     badge: "Даведнік",
     title: "Гід па Мадэйры: поўны даведачны каталог",
@@ -175,6 +219,8 @@ export const Route = createFileRoute("/madeira-guide")({
     const page = pageStrings[lang];
     const descriptions = {
       en: "A practical Madeira guide to beaches, mountains, levadas, food, festivals, transport and useful island information.",
+      de: "Ein praktischer Madeira-Reiseführer zu Stränden, Bergen, Levadas, Essen, Festen, Verkehr und nützlichen Inselinformationen.",
+      fr: "Un guide pratique de Madère : plages, montagnes, levadas, cuisine, fêtes, transports et informations utiles sur l’île.",
       ru: "Практический гид по Мадейре: пляжи, горы, левады, рестораны, фестивали, транспорт и полезная информация об острове.",
       uk: "Практичний гід по Мадейрі: пляжі, гори, левади, їжа, фестивалі, транспорт і корисна інформація про острів.",
       be: "Практычны гід па Мадэйры: пляжы, горы, левады, ежа, фестывалі, транспарт і карысная інфармацыя пра востраў.",
@@ -186,6 +232,8 @@ export const Route = createFileRoute("/madeira-guide")({
           title: titleWithBrand(
             {
               en: "Madeira Travel Guide: What to See & Do",
+              de: "Madeira-Reiseführer: Sehenswürdigkeiten & Aktivitäten",
+              fr: "Guide de voyage de Madère : que voir et que faire",
               ru: "Что посмотреть на Мадейре: гид по острову",
               be: "Што паглядзець на Мадэйры: гід па востраве",
               uk: "Що подивитися на Мадейрі: гід островом",

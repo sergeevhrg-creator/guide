@@ -161,6 +161,110 @@ const notes: Record<Lang, Record<string, [string, string, string]>> = {
       "Check opening and age-specific ticket rules.",
     ],
   },
+  de: {
+    "cristal-sea": [
+      "Privates Boot oder Yacht auf dem Atlantik",
+      "Dauer und Boot hängen vom gewählten Ausflug ab.",
+      "Seegang und Entscheidung des Skippers bestimmen die Route.",
+    ],
+    seaya: [
+      "Segeln entlang der Küste Madeiras",
+      "Wählen Sie das Segelformat mit dem Anbieter.",
+      "Wind und Seegang bestimmen die Abfahrt.",
+    ],
+    h2o: [
+      "Wal- und Delfinbeobachtung ab Calheta",
+      "Dauer des Ausflugs mit dem Anbieter bestätigt.",
+      "Tiersichtungen können nicht garantiert werden.",
+    ],
+    "go-kart": [
+      "Kartfahren in Machico",
+      "Session und Teilnahmeregeln werden vor der Buchung bestätigt.",
+      "Verfügbarkeit der Bahn und Teilnahmevoraussetzungen müssen geprüft werden.",
+    ],
+    "surf-camp": [
+      "Surfstunden mit einem spezialisierten Lehrer",
+      "Format der Stunde wird mit dem Anbieter bestätigt.",
+      "Wellengang, Wind und Können bestimmen den Spot.",
+    ],
+    canyoning: [
+      "Canyoning mit einem spezialisierten Anbieter",
+      "Niveau und Route nach einer Sicherheitseinschätzung gewählt.",
+      "Regen und Wasserstand können den Plan ändern.",
+    ],
+    skybound: [
+      "Tandem-Gleitschirmflug mit einem spezialisierten Piloten",
+      "Flugplan wird mit dem Anbieter bestätigt.",
+      "Geflogen wird nur bei passendem Wind und Freigabe durch den Piloten.",
+    ],
+    outdoor: [
+      "Tauchen und Schnuppertauchen",
+      "Tauchformat und Eignung werden mit dem Anbieter bestätigt.",
+      "Seegang und Gesundheitscheck gelten.",
+    ],
+    "tee-times": [
+      "Golf auf Madeira oder Porto Santo",
+      "Platz und Abschlagzeit werden individuell bestätigt.",
+      "Verfügbarkeit und Platzzustand müssen geprüft werden.",
+    ],
+    "theme-park": [
+      "Familientag im Themenpark von Madeira",
+      "Eintrittsbedingungen werden mit dem Park bestätigt.",
+      "Öffnungszeiten und Ticketregeln nach Alter prüfen.",
+    ],
+  },
+  fr: {
+    "cristal-sea": [
+      "Bateau privé ou yacht sur l’Atlantique",
+      "La durée et le bateau dépendent de la sortie choisie.",
+      "L’état de la mer et la décision du skipper déterminent l’itinéraire.",
+    ],
+    seaya: [
+      "Voile le long de la côte de Madère",
+      "Choisissez la formule de navigation avec l’opérateur.",
+      "Le vent et l’état de la mer déterminent le départ.",
+    ],
+    h2o: [
+      "Observation des baleines et des dauphins depuis Calheta",
+      "Durée de la sortie confirmée avec l’opérateur.",
+      "L’observation des animaux ne peut pas être garantie.",
+    ],
+    "go-kart": [
+      "Karting à Machico",
+      "Séance et règles de participation confirmées avant la réservation.",
+      "Disponibilité de la piste et conditions d’accès à vérifier.",
+    ],
+    "surf-camp": [
+      "Cours de surf avec un moniteur spécialisé",
+      "Format du cours confirmé avec l’opérateur.",
+      "La houle, le vent et le niveau déterminent le spot.",
+    ],
+    canyoning: [
+      "Canyoning avec un opérateur spécialisé",
+      "Niveau et parcours choisis après une évaluation de sécurité.",
+      "La pluie et le débit de l’eau peuvent modifier le programme.",
+    ],
+    skybound: [
+      "Parapente en biplace avec un pilote spécialisé",
+      "Plan de vol confirmé avec l’opérateur.",
+      "Le vol n’a lieu qu’avec un vent favorable et l’accord du pilote.",
+    ],
+    outdoor: [
+      "Plongée et baptême de plongée",
+      "Formule et aptitude confirmées avec l’opérateur.",
+      "L’état de la mer et un contrôle de santé s’appliquent.",
+    ],
+    "tee-times": [
+      "Golf à Madère ou à Porto Santo",
+      "Parcours et heure de départ confirmés individuellement.",
+      "Disponibilité et état du parcours à vérifier.",
+    ],
+    "theme-park": [
+      "Journée en famille au parc thématique de Madère",
+      "Conditions d’entrée confirmées avec le parc.",
+      "Vérifiez les horaires et les règles de billetterie selon l’âge.",
+    ],
+  },
   ru: {
     "cristal-sea": [
       "Частная лодка или яхта в Атлантике",
@@ -324,6 +428,18 @@ const labels: Record<Lang, [string, string, string, string]> = {
     "Price on request · subject to partner confirmation",
     "Details",
     "Ask about this activity",
+  ],
+  de: [
+    "Aktivität eines spezialisierten Partners · Lizenz und Bedingungen zu bestätigen",
+    "Preis auf Anfrage · vorbehaltlich der Bestätigung durch den Partner",
+    "Details",
+    "Nach dieser Aktivität fragen",
+  ],
+  fr: [
+    "Activité assurée par un partenaire spécialisé · licence et conditions à confirmer",
+    "Prix sur demande · sous réserve de confirmation du partenaire",
+    "Détails",
+    "Se renseigner sur cette activité",
   ],
   be: [
     "Актыўнасць праводзіць профільны партнёр · ліцэнзію і ўмовы трэба пацвердзіць",

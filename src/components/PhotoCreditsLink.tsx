@@ -4,6 +4,8 @@ import { useLang } from "@/lib/i18n/lang";
 
 const labels = {
   en: "Photo credits",
+  de: "Bildnachweise",
+  fr: "Crédits photo",
   be: "Аўтары фотаздымкаў",
   uk: "Автори фотографій",
   ru: "Фотографии",

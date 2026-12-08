@@ -24,6 +24,8 @@ const heroColors = {
 const accents = ["bg-mosaic-ocean", "bg-mosaic-leaf", "bg-mosaic-roof", "bg-mosaic-hydrangea"];
 const retreatSiteLabel = {
   en: "Open the full programme website",
+  de: "Website mit dem vollständigen Programm öffnen",
+  fr: "Ouvrir le site du programme complet",
   be: "Адкрыць сайт поўнай праграмы",
   uk: "Відкрити сайт повної програми",
   ru: "Открыть сайт полной программы",
@@ -40,6 +42,8 @@ export function MosaicPage({
   const page = pageContent[pageKey][lang];
   const retreatMessage = {
     en: "Week of Silence: please confirm dates, price, accommodation and what is included.",
+    de: "Woche der Stille: Bitte bestätigen Sie Termine, Preis, Unterkunft und Leistungen.",
+    fr: "Semaine du silence : merci de confirmer les dates, le prix, l’hébergement et ce qui est inclus.",
     be: "Тыдзень цішыні: удакладніце даты, кошт, жыллё і склад паслуг.",
     uk: "Тиждень тиші: уточніть дати, вартість, житло та склад послуг.",
     ru: "Неделя тишины: уточните даты, цену, проживание и состав услуг.",
@@ -131,6 +135,8 @@ export function MosaicPage({
                     alt={
                       {
                         en: "Portrait of retreat host Pavel Sergeev",
+                        de: "Porträt von Retreat-Gastgeber Pavel Sergeev",
+                        fr: "Portrait de Pavel Sergeev, hôte de la retraite",
                         be: "Партрэт вядучага рэтрыту Паўла Сяргеева",
                         uk: "Портрет ведучого ретриту Павла Сергеєва",
                         ru: "Портрет ведущего ретрита Павла Сергеева",

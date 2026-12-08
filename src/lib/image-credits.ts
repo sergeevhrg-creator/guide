@@ -78,6 +78,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "home-coast",
     slot: {
       en: "Ribeira da Janela sea stacks on Madeira’s north coast",
+      de: "Brandungspfeiler von Ribeira da Janela an Madeiras Nordküste",
+      fr: "Rochers marins de Ribeira da Janela sur la côte nord de Madère",
       be: "Марскія скалы Рыбейра-да-Жанела на паўночным узбярэжжы Мадэйры",
       uk: "Морські скелі Рібейра-да-Жанела на північному узбережжі Мадейри",
       ru: "Морские скалы Рибейра-да-Жанела на северном побережье Мадейры",
@@ -91,6 +93,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       "https://commons.wikimedia.org/wiki/File:Ribeira_da_Janela_(Madeira,_Portugal),_Ilheus_da_Rib_--_2025_--_1582.jpg",
     alt: {
       en: "Ribeira da Janela sea stacks on Madeira’s north coast",
+      de: "Brandungspfeiler von Ribeira da Janela an Madeiras Nordküste",
+      fr: "Rochers marins de Ribeira da Janela sur la côte nord de Madère",
       be: "Марскія скалы Рыбейра-да-Жанела на паўночным узбярэжжы Мадэйры",
       uk: "Морські скелі Рібейра-да-Жанела на північному узбережжі Мадейри",
       ru: "Морские скалы Рибейра-да-Жанела на северном побережье Мадейры",
@@ -100,6 +104,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "pico-arieiro",
     slot: {
       en: "Mountain ridges and clouds at Pico do Arieiro, Madeira",
+      de: "Bergkämme und Wolken am Pico do Arieiro, Madeira",
+      fr: "Crêtes et nuages au Pico do Arieiro, Madère",
       be: "Горныя хрыбты і аблокі на Піку-ду-Арыейру, Мадэйра",
       uk: "Гірські хребти й хмари на Піку-ду-Арієйру, Мадейра",
       ru: "Горные хребты и облака на Пику-ду-Ариейру, Мадейра",
@@ -112,6 +118,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Pico_do_Arieiro_(33266992472).jpg",
     alt: {
       en: "Mountain ridges and clouds at Pico do Arieiro, Madeira",
+      de: "Bergkämme und Wolken am Pico do Arieiro, Madeira",
+      fr: "Crêtes et nuages au Pico do Arieiro, Madère",
       be: "Горныя хрыбты і аблокі на Піку-ду-Арыейру, Мадэйра",
       uk: "Гірські хребти й хмари на Піку-ду-Арієйру, Мадейра",
       ru: "Горные хребты и облака на Пику-ду-Ариейру, Мадейра",
@@ -121,6 +129,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "cetaceans",
     slot: {
       en: "Whale and dolphin watching boat on the Atlantic off Madeira",
+      de: "Boot zur Wal- und Delfinbeobachtung auf dem Atlantik vor Madeira",
+      fr: "Bateau d’observation des baleines et des dauphins sur l’Atlantique au large de Madère",
       be: "Судна для назірання за кітамі і дэльфінамі ў Атлантыцы ля Мадэйры",
       uk: "Судно для спостереження за китами й дельфінами в Атлантиці біля Мадейри",
       ru: "Судно для наблюдения за китами и дельфинами в Атлантике у Мадейры",
@@ -134,6 +144,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       "https://commons.wikimedia.org/wiki/File:Madeira-Atlantic-Whale_and_Dolphin_Watching_Tours-01ASD.jpg",
     alt: {
       en: "Whale and dolphin watching boat on the Atlantic off Madeira",
+      de: "Boot zur Wal- und Delfinbeobachtung auf dem Atlantik vor Madeira",
+      fr: "Bateau d’observation des baleines et des dauphins sur l’Atlantique au large de Madère",
       be: "Судна для назірання за кітамі і дэльфінамі ў Атлантыцы ля Мадэйры",
       uk: "Судно для спостереження за китами й дельфінами в Атлантиці біля Мадейри",
       ru: "Судно для наблюдения за китами и дельфинами в Атлантике у Мадейры",
@@ -143,6 +155,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "balcoes",
     slot: {
       en: "Levada path at Ribeiro Frio and Balcões, Madeira",
+      de: "Levada-Weg bei Ribeiro Frio und Balcões, Madeira",
+      fr: "Sentier de levada à Ribeiro Frio et Balcões, Madère",
       be: "Сцежка левады ў Рыбейру-Фрыу і Балкойш, Мадэйра",
       uk: "Стежка левади в Рібейру-Фріу та Балкойш, Мадейра",
       ru: "Тропа левады в Рибейру-Фриу и Балкойш, Мадейра",
@@ -156,6 +170,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       "https://commons.wikimedia.org/wiki/File:Madeira_levada_Ribeiro_Frio_Balc%C3%B5es_2016_4.jpg",
     alt: {
       en: "Levada path at Ribeiro Frio and Balcões, Madeira",
+      de: "Levada-Weg bei Ribeiro Frio und Balcões, Madeira",
+      fr: "Sentier de levada à Ribeiro Frio et Balcões, Madère",
       be: "Сцежка левады ў Рыбейру-Фрыу і Балкойш, Мадэйра",
       uk: "Стежка левади в Рібейру-Фріу та Балкойш, Мадейра",
       ru: "Тропа левады в Рибейру-Фриу и Балкойш, Мадейра",
@@ -165,6 +181,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "engenhos",
     slot: {
       en: "Engenhos do Norte sugar-cane rum mill in Porto da Cruz",
+      de: "Zuckerrohr-Rummühle Engenhos do Norte in Porto da Cruz",
+      fr: "Distillerie de rhum de canne Engenhos do Norte à Porto da Cruz",
       be: "Завод трысняговага рому Engenhos do Norte у Порту-да-Круш",
       uk: "Завод тростинного рому Engenhos do Norte у Порту-да-Круш",
       ru: "Завод тростникового рома Engenhos do Norte в Порту-да-Круш",
@@ -178,6 +196,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       "https://commons.wikimedia.org/wiki/File:Fabrica_de_aguardente_de_cana_de_a%C3%A7ucar,porto_cruz,_Madeira_-_panoramio.jpg",
     alt: {
       en: "Engenhos do Norte sugar-cane rum mill in Porto da Cruz",
+      de: "Zuckerrohr-Rummühle Engenhos do Norte in Porto da Cruz",
+      fr: "Distillerie de rhum de canne Engenhos do Norte à Porto da Cruz",
       be: "Завод трысняговага рому Engenhos do Norte у Порту-да-Круш",
       uk: "Завод тростинного рому Engenhos do Norte у Порту-да-Круш",
       ru: "Завод тростникового рома Engenhos do Norte в Порту-да-Круш",
@@ -187,6 +207,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "vineyard",
     slot: {
       en: "Terraced vineyard on Madeira",
+      de: "Terrassenweinberg auf Madeira",
+      fr: "Vignoble en terrasses à Madère",
       be: "Тэрасны вінаграднік на Мадэйры",
       uk: "Терасний виноградник на Мадейрі",
       ru: "Террасный виноградник на Мадейре",
@@ -199,6 +221,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Madeira_Vineyard.jpg",
     alt: {
       en: "Terraced vineyard on Madeira",
+      de: "Terrassenweinberg auf Madeira",
+      fr: "Vignoble en terrasses à Madère",
       be: "Тэрасны вінаграднік на Мадэйры",
       uk: "Терасний виноградник на Мадейрі",
       ru: "Террасный виноградник на Мадейре",
@@ -208,6 +232,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "food",
     slot: {
       en: "Fruit stalls inside Mercado dos Lavradores in Funchal",
+      de: "Obststände im Mercado dos Lavradores in Funchal",
+      fr: "Étals de fruits au Mercado dos Lavradores à Funchal",
       be: "Фруктовыя прылаўкі ў Mercado dos Lavradores у Фуншале",
       uk: "Фруктові прилавки в Mercado dos Lavradores у Фуншалі",
       ru: "Фруктовые прилавки в Mercado dos Lavradores в Фуншале",
@@ -221,6 +247,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       "https://commons.wikimedia.org/wiki/File:Funchal_(Madeira,_Portugal),_Mercado_dos_Lavradores_--_2025_--_0962.jpg",
     alt: {
       en: "Fruit stalls inside Mercado dos Lavradores in Funchal",
+      de: "Obststände im Mercado dos Lavradores in Funchal",
+      fr: "Étals de fruits au Mercado dos Lavradores à Funchal",
       be: "Фруктовыя прылаўкі ў Mercado dos Lavradores у Фуншале",
       uk: "Фруктові прилавки в Mercado dos Lavradores у Фуншалі",
       ru: "Фруктовые прилавки в Mercado dos Lavradores в Фуншале",
@@ -230,6 +258,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "yacht",
     slot: {
       en: "Sailboat at sunset off Madeira",
+      de: "Segelboot bei Sonnenuntergang vor Madeira",
+      fr: "Voilier au coucher du soleil au large de Madère",
       be: "Ветразнік на захадзе сонца ля Мадэйры",
       uk: "Вітрильник на заході сонця біля Мадейри",
       ru: "Парусник на закате у Мадейры",
@@ -243,6 +273,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       "https://commons.wikimedia.org/wiki/File:Sailboat_%26_Sunset,_Madeira_-_Nov_2010.jpg",
     alt: {
       en: "Sailboat at sunset off Madeira",
+      de: "Segelboot bei Sonnenuntergang vor Madeira",
+      fr: "Voilier au coucher du soleil au large de Madère",
       be: "Ветразнік на захадзе сонца ля Мадэйры",
       uk: "Вітрильник на заході сонця біля Мадейри",
       ru: "Парусник на закате у Мадейры",
@@ -252,6 +284,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "fireworks",
     slot: {
       en: "New Year lights and drone show over Funchal",
+      de: "Neujahrsbeleuchtung und Drohnenshow über Funchal",
+      fr: "Illuminations du Nouvel An et spectacle de drones au-dessus de Funchal",
       be: "Навагоднія агні і шоу дронаў над Фуншалам",
       uk: "Новорічні вогні та шоу дронів над Фуншалом",
       ru: "Новогодние огни и шоу дронов над Фуншалом",
@@ -265,6 +299,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       "https://commons.wikimedia.org/wiki/File:Funchal,_New_Year%27s_Eve_(drone_show)_2.jpg",
     alt: {
       en: "New Year lights and drone show over Funchal",
+      de: "Neujahrsbeleuchtung und Drohnenshow über Funchal",
+      fr: "Illuminations du Nouvel An et spectacle de drones au-dessus de Funchal",
       be: "Навагоднія агні і шоу дронаў над Фуншалам",
       uk: "Новорічні вогні та шоу дронів над Фуншалом",
       ru: "Новогодние огни и шоу дронов над Фуншалом",
@@ -274,6 +310,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "seixal",
     slot: {
       en: "Natural volcanic pools at Seixal, Madeira",
+      de: "Natürliche vulkanische Becken in Seixal, Madeira",
+      fr: "Piscines volcaniques naturelles de Seixal, Madère",
       be: "Прыродныя вулканічныя басейны ў Сейшале, Мадэйра",
       uk: "Природні вулканічні басейни в Сейшалі, Мадейра",
       ru: "Природные вулканические бассейны в Сейшале, Мадейра",
@@ -287,6 +325,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       "https://commons.wikimedia.org/wiki/File:Piscinas_Naturais_do_Seixal_-_Ilha_da_Madeira_-_Portugal_(6435834747).jpg",
     alt: {
       en: "Natural volcanic pools at Seixal, Madeira",
+      de: "Natürliche vulkanische Becken in Seixal, Madeira",
+      fr: "Piscines volcaniques naturelles de Seixal, Madère",
       be: "Прыродныя вулканічныя басейны ў Сейшале, Мадэйра",
       uk: "Природні вулканічні басейни в Сейшалі, Мадейра",
       ru: "Природные вулканические бассейны в Сейшале, Мадейра",
@@ -296,6 +336,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "porto-moniz",
     slot: {
       en: "Natural volcanic pools at Porto Moniz, Madeira",
+      de: "Natürliche vulkanische Becken in Porto Moniz, Madeira",
+      fr: "Piscines volcaniques naturelles de Porto Moniz, Madère",
       be: "Прыродныя вулканічныя басейны Порту-Моніш, Мадэйра",
       uk: "Природні вулканічні басейни Порту-Моніш, Мадейра",
       ru: "Природные вулканические бассейны Порту-Мониш, Мадейра",
@@ -309,6 +351,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       "https://commons.wikimedia.org/wiki/File:Piscinas_Naturais_do_Aqu%C3%A1rio_in_Porto_Moniz,_Madeira,_2023_May.jpg",
     alt: {
       en: "Natural volcanic pools at Porto Moniz, Madeira",
+      de: "Natürliche vulkanische Becken in Porto Moniz, Madeira",
+      fr: "Piscines volcaniques naturelles de Porto Moniz, Madère",
       be: "Прыродныя вулканічныя басейны Порту-Моніш, Мадэйра",
       uk: "Природні вулканічні басейни Порту-Моніш, Мадейра",
       ru: "Природные вулканические бассейны Порту-Мониш, Мадейра",
@@ -318,6 +362,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "sao-lourenco",
     slot: {
       en: "Volcanic cliffs of Ponta de São Lourenço, Madeira",
+      de: "Vulkanklippen der Ponta de São Lourenço, Madeira",
+      fr: "Falaises volcaniques de la Ponta de São Lourenço, Madère",
       be: "Вулканічныя скалы Понта-дэ-Сан-Лорэнсу, Мадэйра",
       uk: "Вулканічні скелі Понта-де-Сан-Лоуренсу, Мадейра",
       ru: "Вулканические скалы Понта-де-Сан-Лоренсу, Мадейра",
@@ -331,6 +377,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       "https://commons.wikimedia.org/wiki/File:Ponta_de_S%C3%A3o_Louren%C3%A7o,_Madeira,_Portugal,_2019-05-28,_DD_31.jpg",
     alt: {
       en: "Volcanic cliffs of Ponta de São Lourenço, Madeira",
+      de: "Vulkanklippen der Ponta de São Lourenço, Madeira",
+      fr: "Falaises volcaniques de la Ponta de São Lourenço, Madère",
       be: "Вулканічныя скалы Понта-дэ-Сан-Лорэнсу, Мадэйра",
       uk: "Вулканічні скелі Понта-де-Сан-Лоуренсу, Мадейра",
       ru: "Вулканические скалы Понта-де-Сан-Лоренсу, Мадейра",
@@ -340,6 +388,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "levada",
     slot: {
       en: "Levada dos Tornos with mountain and Atlantic views",
+      de: "Levada dos Tornos mit Blick auf Berge und Atlantik",
+      fr: "Levada dos Tornos avec vue sur les montagnes et l’Atlantique",
       be: "Левада-душ-Торнуш з відам на горы і Атлантыку",
       uk: "Левада-душ-Торнуш із краєвидом гір та Атлантики",
       ru: "Левада-душ-Торнуш с видом на горы и Атлантику",
@@ -353,6 +403,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       "https://commons.wikimedia.org/wiki/File:Levada_dos_Tornos,_Madeira,_view_to_Lombo_Urzal,_peaks_clear.jpg",
     alt: {
       en: "Levada dos Tornos with mountain and Atlantic views",
+      de: "Levada dos Tornos mit Blick auf Berge und Atlantik",
+      fr: "Levada dos Tornos avec vue sur les montagnes et l’Atlantique",
       be: "Левада-душ-Торнуш з відам на горы і Атлантыку",
       uk: "Левада-душ-Торнуш із краєвидом гір та Атлантики",
       ru: "Левада-душ-Торнуш с видом на горы и Атлантику",
@@ -362,6 +414,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "machico",
     slot: {
       en: "Machico bay and town on Madeira",
+      de: "Bucht und Stadt Machico auf Madeira",
+      fr: "Baie et ville de Machico à Madère",
       be: "Бухта і горад Машыку на Мадэйры",
       uk: "Бухта й місто Машику на Мадейрі",
       ru: "Бухта и город Машику на Мадейре",
@@ -375,6 +429,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       "https://commons.wikimedia.org/wiki/File:Madeira_-_Machico_-_view_across_the_bay_on_a_stormy_day_(33192095770).jpg",
     alt: {
       en: "Machico bay and town on Madeira",
+      de: "Bucht und Stadt Machico auf Madeira",
+      fr: "Baie et ville de Machico à Madère",
       be: "Бухта і горад Машыку на Мадэйры",
       uk: "Бухта й місто Машику на Мадейрі",
       ru: "Бухта и город Машику на Мадейре",
@@ -384,6 +440,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "santana",
     slot: {
       en: "Traditional thatched houses in Santana, Madeira",
+      de: "Traditionelle Strohdachhäuser in Santana, Madeira",
+      fr: "Maisons traditionnelles au toit de chaume à Santana, Madère",
       be: "Традыцыйныя саламяныя дамы ў Сантане, Мадэйра",
       uk: "Традиційні солом’яні будинки в Сантані, Мадейра",
       ru: "Традиционные соломенные дома в Сантане, Мадейра",
@@ -397,6 +455,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       "https://commons.wikimedia.org/wiki/File:Traditional_thatched_houses_(palheiros),_Santana,_Madeira,_Portugal.jpg",
     alt: {
       en: "Traditional thatched houses in Santana, Madeira",
+      de: "Traditionelle Strohdachhäuser in Santana, Madeira",
+      fr: "Maisons traditionnelles au toit de chaume à Santana, Madère",
       be: "Традыцыйныя саламяныя дамы ў Сантане, Мадэйра",
       uk: "Традиційні солом’яні будинки в Сантані, Мадейра",
       ru: "Традиционные соломенные дома в Сантане, Мадейра",
@@ -406,6 +466,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "fanal",
     slot: {
       en: "Ancient laurel trees in Fanal forest, Madeira",
+      de: "Uralte Lorbeerbäume im Wald von Fanal, Madeira",
+      fr: "Lauriers ancestraux dans la forêt de Fanal, Madère",
       be: "Старажытныя лаўровыя дрэвы ў лесе Фанал, Мадэйра",
       uk: "Стародавні лаврові дерева в лісі Фанал, Мадейра",
       ru: "Древние лавровые деревья в лесу Фанал, Мадейра",
@@ -418,6 +480,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     sourceUrl: "https://commons.wikimedia.org/wiki/File:O_Fanal,_Ilha_da_Madeira,_Portugal.jpg",
     alt: {
       en: "Ancient laurel trees in Fanal forest, Madeira",
+      de: "Uralte Lorbeerbäume im Wald von Fanal, Madeira",
+      fr: "Lauriers ancestraux dans la forêt de Fanal, Madère",
       be: "Старажытныя лаўровыя дрэвы ў лесе Фанал, Мадэйра",
       uk: "Стародавні лаврові дерева в лісі Фанал, Мадейра",
       ru: "Древние лавровые деревья в лесу Фанал, Мадейра",
@@ -427,6 +491,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "santa-catarina-interior",
     slot: {
       en: "Icon of St Spyridon before the altar of the Chapel of Santa Catarina, Funchal",
+      de: "Ikone des heiligen Spyridon vor dem Altar der Kapelle Santa Catarina, Funchal",
+      fr: "Icône de saint Spyridon devant l’autel de la chapelle Santa Catarina, Funchal",
       be: "Абраз святога Спірыдона перад алтаром капліцы Santa Catarina, Фуншал",
       uk: "Ікона святителя Спиридона перед вівтарем каплиці Santa Catarina, Фуншал",
       ru: "Икона святителя Спиридона перед алтарём часовни Santa Catarina, Фуншал",
@@ -439,6 +505,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     sourceUrl: "https://orthodoxmadeira.com/",
     alt: {
       en: "Inside the Chapel of Santa Catarina in Funchal: Orthodox icons on the Baroque altar and the icon of St Spyridon",
+      de: "Im Inneren der Kapelle Santa Catarina in Funchal: orthodoxe Ikonen am Barockaltar und die Ikone des heiligen Spyridon",
+      fr: "Intérieur de la chapelle Santa Catarina à Funchal : icônes orthodoxes sur l’autel baroque et icône de saint Spyridon",
       be: "Унутры капліцы Santa Catarina ў Фуншале: праваслаўныя абразы на барочным алтары і абраз святога Спірыдона",
       uk: "Усередині каплиці Santa Catarina у Фуншалі: православні ікони на бароковому вівтарі та ікона святителя Спиридона",
       ru: "Внутри часовни Santa Catarina в Фуншале: православные иконы на барочном алтаре и икона святителя Спиридона",
@@ -448,6 +516,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "santa-catarina-exterior",
     slot: {
       en: "Chapel of Santa Catarina in Funchal: porch on red-stone columns and the Cross of the Order of Christ",
+      de: "Kapelle Santa Catarina in Funchal: Vorhalle auf Säulen aus rotem Stein und das Kreuz des Christusordens",
+      fr: "Chapelle Santa Catarina à Funchal : porche sur colonnes de pierre rouge et croix de l’ordre du Christ",
       be: "Капліца Santa Catarina ў Фуншале: галерэя на калонах з чырвонага каменю і крыж Ордэна Хрыста",
       uk: "Каплиця Santa Catarina у Фуншалі: галерея на колонах із червоного каменю та хрест Ордену Христа",
       ru: "Часовня Santa Catarina в Фуншале: галерея на колоннах из красного камня и крест Ордена Христа",
@@ -460,6 +530,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     sourceUrl: "https://orthodoxmadeira.com/",
     alt: {
       en: "Chapel of Santa Catarina in Funchal: white walls, a porch on red-stone columns and the Cross of the Order of Christ on the gable",
+      de: "Kapelle Santa Catarina in Funchal: weiße Mauern, eine Vorhalle auf Säulen aus rotem Stein und das Kreuz des Christusordens am Giebel",
+      fr: "Chapelle Santa Catarina à Funchal : murs blancs, porche sur colonnes de pierre rouge et croix de l’ordre du Christ sur le pignon",
       be: "Капліца Santa Catarina ў Фуншале: белыя сцены, галерэя на калонах з чырвонага каменю і крыж Ордэна Хрыста на франтоне",
       uk: "Каплиця Santa Catarina у Фуншалі: білі стіни, галерея на колонах із червоного каменю та хрест Ордену Христа на фронтоні",
       ru: "Часовня Santa Catarina в Фуншале: белые стены, галерея на колоннах из красного камня и крест Ордена Христа на фронтоне",
@@ -469,6 +541,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "camara-de-lobos",
     slot: {
       en: "Fishing boats in the bay of Câmara de Lobos below terraced hillsides",
+      de: "Fischerboote in der Bucht von Câmara de Lobos unter terrassierten Hängen",
+      fr: "Bateaux de pêche dans la baie de Câmara de Lobos sous des coteaux en terrasses",
       be: "Рыбацкія лодкі ў бухце Câmara de Lobos пад тэрасамі на схілах",
       uk: "Рибальські човни в бухті Câmara de Lobos під терасованими схилами",
       ru: "Рыбацкие лодки в бухте Câmara de Lobos под террасами на склонах",
@@ -482,6 +556,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       "https://commons.wikimedia.org/wiki/File:CDL_-_Fishing_boats_in_the_bay_of_C%C3%A2mara_de_Lobos,_Madeira,_2023.jpg",
     alt: {
       en: "Fishing boats in the bay of Câmara de Lobos below terraced hillsides",
+      de: "Fischerboote in der Bucht von Câmara de Lobos unter terrassierten Hängen",
+      fr: "Bateaux de pêche dans la baie de Câmara de Lobos sous des coteaux en terrasses",
       be: "Рыбацкія лодкі ў бухце Câmara de Lobos пад тэрасамі на схілах",
       uk: "Рибальські човни в бухті Câmara de Lobos під терасованими схилами",
       ru: "Рыбацкие лодки в бухте Câmara de Lobos под террасами на склонах",
@@ -491,6 +567,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "church-se",
     slot: {
       en: "Façade of Funchal Cathedral (Sé) with its stone portal and bell tower",
+      de: "Fassade der Kathedrale von Funchal (Sé) mit Steinportal und Glockenturm",
+      fr: "Façade de la cathédrale de Funchal (Sé) avec son portail de pierre et son clocher",
       be: "Фасад кафедральнага сабора Фуншала (Sé) з каменным парталам і званіцай",
       uk: "Фасад кафедрального собору Фуншала (Sé) з кам’яним порталом і дзвіницею",
       ru: "Фасад кафедрального собора Фуншала (Sé) с каменным порталом и колокольней",
@@ -503,6 +581,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Funchal_Cathedral,_Madeira.jpg",
     alt: {
       en: "Façade of Funchal Cathedral (Sé) with its stone portal and bell tower",
+      de: "Fassade der Kathedrale von Funchal (Sé) mit Steinportal und Glockenturm",
+      fr: "Façade de la cathédrale de Funchal (Sé) avec son portail de pierre et son clocher",
       be: "Фасад кафедральнага сабора Фуншала (Sé) з каменным парталам і званіцай",
       uk: "Фасад кафедрального собору Фуншала (Sé) з кам’яним порталом і дзвіницею",
       ru: "Фасад кафедрального собора Фуншала (Sé) с каменным порталом и колокольней",
@@ -512,6 +592,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "church-monte",
     slot: {
       en: "The twin towers of the Church of Our Lady of Monte above the trees",
+      de: "Die Zwillingstürme der Kirche Nossa Senhora do Monte über den Bäumen",
+      fr: "Les tours jumelles de l’église Notre-Dame du Monte au-dessus des arbres",
       be: "Дзве вежы царквы Багародзіцы Монтэ над дрэвамі",
       uk: "Дві вежі церкви Богоматері Монте над деревами",
       ru: "Две башни церкви Богоматери Монте над деревьями",
@@ -525,6 +607,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       "https://commons.wikimedia.org/wiki/File:Igreja_de_Nossa_Senhora_do_Monte_-_Funchal,_Madeira_Island.jpg",
     alt: {
       en: "The twin towers of the Church of Our Lady of Monte above the trees",
+      de: "Die Zwillingstürme der Kirche Nossa Senhora do Monte über den Bäumen",
+      fr: "Les tours jumelles de l’église Notre-Dame du Monte au-dessus des arbres",
       be: "Дзве вежы царквы Багародзіцы Монтэ над дрэвамі",
       uk: "Дві вежі церкви Богоматері Монте над деревами",
       ru: "Две башни церкви Богоматери Монте над деревьями",
@@ -534,6 +618,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "church-socorro",
     slot: {
       en: "Socorro Church in Funchal’s old town decorated with festival flags",
+      de: "Socorro-Kirche in der Altstadt von Funchal mit Festfahnen geschmückt",
+      fr: "Église du Socorro dans la vieille ville de Funchal, décorée de drapeaux de fête",
       be: "Царква Сакору ў старым Фуншале са святочнымі сцяжкамі",
       uk: "Церква Сокору в старому Фуншалі зі святковими прапорцями",
       ru: "Церковь Сокору в старом Фуншале с праздничными флажками",
@@ -546,6 +632,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Igreja_do_Socorro,_Funchal,_Madeira.jpg",
     alt: {
       en: "Socorro Church in Funchal’s old town decorated with festival flags",
+      de: "Socorro-Kirche in der Altstadt von Funchal mit Festfahnen geschmückt",
+      fr: "Église du Socorro dans la vieille ville de Funchal, décorée de drapeaux de fête",
       be: "Царква Сакору ў старым Фуншале са святочнымі сцяжкамі",
       uk: "Церква Сокору в старому Фуншалі зі святковими прапорцями",
       ru: "Церковь Сокору в старом Фуншале с праздничными флажками",
@@ -555,6 +643,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "church-machico-matriz",
     slot: {
       en: "Clock tower of Machico parish church against the green valley slopes",
+      de: "Glockenturm der Pfarrkirche von Machico vor den grünen Talhängen",
+      fr: "Clocher de l’église paroissiale de Machico devant les pentes vertes de la vallée",
       be: "Гадзіннікавая вежа галоўнай царквы Машыку на фоне зялёных схілаў",
       uk: "Годинникова вежа головної церкви Машику на тлі зелених схилів",
       ru: "Часовая башня главной церкви Машику на фоне зелёных склонов долины",
@@ -568,6 +658,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       "https://commons.wikimedia.org/wiki/File:Machico,_Madeira_-_2013-04-04_-_90144757.jpg",
     alt: {
       en: "Clock tower of Machico parish church against the green valley slopes",
+      de: "Glockenturm der Pfarrkirche von Machico vor den grünen Talhängen",
+      fr: "Clocher de l’église paroissiale de Machico devant les pentes vertes de la vallée",
       be: "Гадзіннікавая вежа галоўнай царквы Машыку на фоне зялёных схілаў",
       uk: "Годинникова вежа головної церкви Машику на тлі зелених схилів",
       ru: "Часовая башня главной церкви Машику на фоне зелёных склонов долины",
@@ -577,6 +669,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "church-santa-cruz",
     slot: {
       en: "São Salvador Church in Santa Cruz with its white walls and basalt corners",
+      de: "Kirche São Salvador in Santa Cruz mit weißen Mauern und Basaltecken",
+      fr: "Église São Salvador à Santa Cruz, aux murs blancs et angles de basalte",
       be: "Царква Сан-Салвадор у Санта-Крушы з белымі сценамі і базальтавымі вугламі",
       uk: "Церква Сан-Салвадор у Санта-Круші з білими стінами й базальтовими кутами",
       ru: "Церковь Сан-Салвадор в Санта-Круше с белыми стенами и базальтовыми углами",
@@ -590,6 +684,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       "https://commons.wikimedia.org/wiki/File:Igreja_Matriz_de_Santa_Cruz,_Madeira_-_2012-09-23_-_DSC00456.jpg",
     alt: {
       en: "São Salvador Church in Santa Cruz with its white walls and basalt corners",
+      de: "Kirche São Salvador in Santa Cruz mit weißen Mauern und Basaltecken",
+      fr: "Église São Salvador à Santa Cruz, aux murs blancs et angles de basalte",
       be: "Царква Сан-Салвадор у Санта-Крушы з белымі сценамі і базальтавымі вугламі",
       uk: "Церква Сан-Салвадор у Санта-Круші з білими стінами й базальтовими кутами",
       ru: "Церковь Сан-Салвадор в Санта-Круше с белыми стенами и базальтовыми углами",
@@ -599,6 +695,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "church-camara",
     slot: {
       en: "White chapel by the fishing harbour of Câmara de Lobos",
+      de: "Weiße Kapelle am Fischerhafen von Câmara de Lobos",
+      fr: "Chapelle blanche près du port de pêche de Câmara de Lobos",
       be: "Белая капліца каля рыбацкай гавані Камара-дзі-Лобуш",
       uk: "Біла каплиця біля рибальської гавані Камара-ді-Лобуш",
       ru: "Белая часовня у рыбацкой гавани Камара-ди-Лобуш",
@@ -612,6 +710,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       "https://commons.wikimedia.org/wiki/File:Madeira_west_of_Funchal._Camara_De_Lobos._Fishing_port._The_Chapel_of_Saint_Sebastian._Read_below._(51859571866).jpg",
     alt: {
       en: "White chapel by the fishing harbour of Câmara de Lobos",
+      de: "Weiße Kapelle am Fischerhafen von Câmara de Lobos",
+      fr: "Chapelle blanche près du port de pêche de Câmara de Lobos",
       be: "Белая капліца каля рыбацкай гавані Камара-дзі-Лобуш",
       uk: "Біла каплиця біля рибальської гавані Камара-ді-Лобуш",
       ru: "Белая часовня у рыбацкой гавани Камара-ди-Лобуш",
@@ -621,6 +721,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "church-sao-jorge",
     slot: {
       en: "Gilded carved saint inside the São Jorge parish church",
+      de: "Vergoldete geschnitzte Heiligenfigur in der Pfarrkirche von São Jorge",
+      fr: "Statue de saint sculptée et dorée dans l’église paroissiale de São Jorge",
       be: "Пазалочаная разьбяная фігура святога ў царкве Сан-Жоржы",
       uk: "Позолочена різьблена фігура святого в церкві Сан-Жоржі",
       ru: "Позолоченная резная фигура святого в церкви Сан-Жоржи",
@@ -633,6 +735,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Igrj._S%C3%A3o_Jorge,_Madeira_(50).jpg",
     alt: {
       en: "Gilded carved saint inside the São Jorge parish church",
+      de: "Vergoldete geschnitzte Heiligenfigur in der Pfarrkirche von São Jorge",
+      fr: "Statue de saint sculptée et dorée dans l’église paroissiale de São Jorge",
       be: "Пазалочаная разьбяная фігура святога ў царкве Сан-Жоржы",
       uk: "Позолочена різьблена фігура святого в церкві Сан-Жоржі",
       ru: "Позолоченная резная фигура святого в церкви Сан-Жоржи",
@@ -642,6 +746,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "blandys-wine-lodge",
     slot: {
       en: "Courtyard of Blandy’s Wine Lodge in Funchal with Madeira wine casks and an old wine press",
+      de: "Innenhof von Blandy’s Wine Lodge in Funchal mit Madeiraweinfässern und einer alten Weinpresse",
+      fr: "Cour du Blandy’s Wine Lodge à Funchal avec des fûts de vin de Madère et un ancien pressoir",
       be: "Унутраны дворык Blandy’s Wine Lodge у Фуншале з бочкамі мадэры і старым вінным прэсам",
       uk: "Внутрішній дворик Blandy’s Wine Lodge у Фуншалі з бочками мадери та старим винним пресом",
       ru: "Внутренний дворик Blandy’s Wine Lodge в Фуншале с бочками мадеры и старым винным прессом",
@@ -654,6 +760,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     sourceUrl: "https://commons.wikimedia.org/wiki/File:Funchal,_Blandy%27s_Wine_Lodge_(2).jpg",
     alt: {
       en: "Courtyard of Blandy’s Wine Lodge in Funchal with Madeira wine casks and an old wine press",
+      de: "Innenhof von Blandy’s Wine Lodge in Funchal mit Madeiraweinfässern und einer alten Weinpresse",
+      fr: "Cour du Blandy’s Wine Lodge à Funchal avec des fûts de vin de Madère et un ancien pressoir",
       be: "Унутраны дворык Blandy’s Wine Lodge у Фуншале з бочкамі мадэры і старым вінным прэсам",
       uk: "Внутрішній дворик Blandy’s Wine Lodge у Фуншалі з бочками мадери та старим винним пресом",
       ru: "Внутренний дворик Blandy’s Wine Lodge в Фуншале с бочками мадеры и старым винным прессом",
@@ -663,6 +771,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "guindaste",
     slot: {
       en: "Ponta do Guindaste and Faial beach on Madeira’s north-east coast",
+      de: "Ponta do Guindaste und Strand von Faial an Madeiras Nordostküste",
+      fr: "Ponta do Guindaste et plage de Faial sur la côte nord-est de Madère",
       be: "Мыс Гіндаштэ і пляж Фаяла на паўночна-ўсходнім узбярэжжы Мадэйры",
       uk: "Мис Гіндаште й пляж Файяла на північно-східному узбережжі Мадейри",
       ru: "Мыс Гиндаште и пляж Файяла на северо-восточном побережье Мадейры",
@@ -676,6 +786,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       "https://commons.wikimedia.org/wiki/File:Ponta_do_Guindaste_e_praia_do_Faial_em_2015_(24351851144).jpg",
     alt: {
       en: "Ponta do Guindaste and Faial beach on Madeira’s north-east coast",
+      de: "Ponta do Guindaste und Strand von Faial an Madeiras Nordostküste",
+      fr: "Ponta do Guindaste et plage de Faial sur la côte nord-est de Madère",
       be: "Мыс Гіндаштэ і пляж Фаяла на паўночна-ўсходнім узбярэжжы Мадэйры",
       uk: "Мис Гіндаште й пляж Файяла на північно-східному узбережжі Мадейри",
       ru: "Мыс Гиндаште и пляж Файяла на северо-восточном побережье Мадейры",
@@ -685,6 +797,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "cabo-girao",
     slot: {
       en: "View down from the Cabo Girão skywalk to the ocean and terraced fields at the foot of the cliff",
+      de: "Blick vom Skywalk am Cabo Girão hinunter auf den Ozean und die Terrassenfelder am Fuß der Klippe",
+      fr: "Vue plongeante depuis le skywalk de Cabo Girão sur l’océan et les champs en terrasses au pied de la falaise",
       be: "Від са скайвока Cabo Girão уніз на акіян і тэрасы ля падножжа скалы",
       uk: "Вид зі скайвоку Cabo Girão вниз на океан і тераси біля підніжжя скелі",
       ru: "Вид со скайвока Cabo Girão вниз на океан и террасы у подножия скалы",
@@ -698,6 +812,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       "https://commons.wikimedia.org/wiki/File:View_from_Miradouro_do_Cabo_Gir%C3%A3o_02.jpg",
     alt: {
       en: "View down from the Cabo Girão skywalk to the ocean and terraced fields at the foot of the cliff",
+      de: "Blick vom Skywalk am Cabo Girão hinunter auf den Ozean und die Terrassenfelder am Fuß der Klippe",
+      fr: "Vue plongeante depuis le skywalk de Cabo Girão sur l’océan et les champs en terrasses au pied de la falaise",
       be: "Від са скайвока Cabo Girão уніз на акіян і тэрасы ля падножжа скалы",
       uk: "Вид зі скайвоку Cabo Girão вниз на океан і тераси біля підніжжя скелі",
       ru: "Вид со скайвока Cabo Girão вниз на океан и террасы у подножия скалы",
@@ -707,6 +823,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
     id: "vw-t-cross",
     slot: {
       en: "Volkswagen T-Cross in the “Your car for the day” block (background removed)",
+      de: "Volkswagen T-Cross im Block „Ihr Auto für den Tag“ (Hintergrund entfernt)",
+      fr: "Volkswagen T-Cross dans le bloc « Votre voiture pour la journée » (arrière-plan supprimé)",
       be: "Volkswagen T-Cross у блоку «Ваша машына на дзень» (фон выдалены)",
       uk: "Volkswagen T-Cross у блоці «Ваше авто на день» (фон видалено)",
       ru: "Volkswagen T-Cross в блоке «Ваша машина на день» (фон удалён)",
@@ -720,6 +838,8 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       "https://commons.wikimedia.org/wiki/File:VW_T-Cross_R-Line_(Facelift)_%E2%80%93_f_11102025.jpg",
     alt: {
       en: "Light blue Volkswagen T-Cross",
+      de: "Hellblauer Volkswagen T-Cross",
+      fr: "Volkswagen T-Cross bleu clair",
       be: "Блакітны Volkswagen T-Cross",
       uk: "Блакитний Volkswagen T-Cross",
       ru: "Голубой Volkswagen T-Cross",

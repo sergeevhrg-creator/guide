@@ -14,6 +14,8 @@ export const generatedTourCovers: Record<string, GeneratedTourCover> = {
     src: curralCover,
     alt: {
       en: "Illustration of Curral das Freiras village enclosed by Madeira's mountain ridges",
+      de: "Illustration des Dorfes Curral das Freiras, umschlossen von Madeiras Bergkämmen",
+      fr: "Illustration du village de Curral das Freiras entouré par les crêtes de Madère",
       be: "Ілюстрацыя вёскі Curral das Freiras сярод горных хрыбтоў Мадэйры",
       uk: "Ілюстрація селища Curral das Freiras серед гірських хребтів Мадейри",
       ru: "Иллюстрация деревни Curral das Freiras среди горных хребтов Мадейры",

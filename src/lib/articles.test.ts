@@ -3,7 +3,7 @@ import test from "node:test";
 
 import { articles } from "./articles.ts";
 
-const languages = ["en", "be", "uk", "ru"] as const;
+const languages = ["en", "de", "fr", "be", "uk", "ru"] as const;
 
 test("every article is complete in all four languages with matching structure", () => {
   assert.equal(articles.length, 8);

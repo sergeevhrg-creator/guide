@@ -41,6 +41,32 @@ export const customRouteCopy: Record<Lang, CustomRouteCopy> = {
     guests: `1 to ${CUSTOM_ROUTE_MAX_GUESTS} guests`,
     cta: "Discuss your route",
   },
+  de: {
+    label: "Freies Format",
+    title: "Ihre Route",
+    intro:
+      "Sie wählen Orte, Zeiten und Tempo. Ich fahre und bin da, wann immer Sie einen Vorschlag möchten.",
+    priceNote: "Preis für das Auto mit Fahrer",
+    includedTitle: "Im Preis enthalten",
+    fuel: "Kraftstoff",
+    wear: "Fahrzeugverschleiß",
+    insurance: "Versicherung",
+    guests: `1 bis ${CUSTOM_ROUTE_MAX_GUESTS} Gäste`,
+    cta: "Ihre Route besprechen",
+  },
+  fr: {
+    label: "Format libre",
+    title: "Votre itinéraire",
+    intro:
+      "Vous choisissez les lieux, les horaires et le rythme. Je conduis et je reste disponible si vous souhaitez un conseil.",
+    priceNote: "Prix de la voiture avec chauffeur",
+    includedTitle: "Compris dans le prix",
+    fuel: "Carburant",
+    wear: "Usure du véhicule",
+    insurance: "Assurance",
+    guests: `De 1 à ${CUSTOM_ROUTE_MAX_GUESTS} personnes`,
+    cta: "Discuter de votre itinéraire",
+  },
   be: {
     label: "Свабодны фармат",
     title: "Ваш маршрут",

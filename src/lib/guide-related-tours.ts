@@ -13,6 +13,8 @@ export const guideRelatedTourIds: Record<IndexableGuideCategoryId, readonly stri
 
 export const relatedToursHeading: Record<Lang, string> = {
   en: "Private tours to these places",
+  de: "Private Touren zu diesen Orten",
+  fr: "Excursions privées vers ces lieux",
   be: "Экскурсіі па гэтых мясцінах",
   uk: "Екскурсії до цих місць",
   ru: "Экскурсии по этим местам",

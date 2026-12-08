@@ -17,9 +17,18 @@ import { heroPriceLine, replyPromise } from "@/lib/trust-content";
 import { salesTours, type SalesTour } from "@/lib/sales";
 
 export const Route = createFileRoute("/tours")({
-  validateSearch: (search: Record<string, unknown>): { lang?: "en" | "ru" | "be" | "uk" } => {
+  validateSearch: (
+    search: Record<string, unknown>,
+  ): { lang?: "en" | "ru" | "be" | "uk" | "de" | "fr" } => {
     const lang = search["lang"];
-    return lang === "en" || lang === "ru" || lang === "be" || lang === "uk" || lang === "de" || lang === "fr" ? { lang } : {};
+    return lang === "en" ||
+      lang === "ru" ||
+      lang === "be" ||
+      lang === "uk" ||
+      lang === "de" ||
+      lang === "fr"
+      ? { lang }
+      : {};
   },
   head: ({ match }) => {
     const lang = match.search.lang ?? "en";
@@ -30,6 +39,20 @@ export const Route = createFileRoute("/tours")({
           "16 private Madeira day tours with a local guide for 1–4 guests: Pico do Areeiro sunrise, levadas, Porto Moniz pools, Funchal, wine and cruise shore excursions.",
         keywords:
           "Madeira private tours, Madeira day tours, private guided tours Madeira, Funchal shore excursions, Pico do Areeiro sunrise tour, Porto Moniz Seixal Fanal tour",
+      },
+      de: {
+        title: "Alle privaten Touren & Tagesausflüge auf Madeira | Madeira Mosaic",
+        description:
+          "16 private Tagestouren auf Madeira mit lokalem Guide für 1–4 Gäste, auf Englisch: Sonnenaufgang am Pico do Areeiro, Levadas, Porto Moniz, Funchal, Wein und Landausflüge.",
+        keywords:
+          "Madeira private Touren, Madeira Tagestouren, Madeira Ausflüge mit Guide, Landausflug Funchal, Pico do Areeiro Sonnenaufgang Tour, Porto Moniz Seixal Fanal Tour",
+      },
+      fr: {
+        title: "Toutes les excursions privées à Madère | Madeira Mosaic",
+        description:
+          "16 excursions privées à la journée à Madère avec un guide francophone pour 1 à 4 personnes : lever du soleil au Pico do Areeiro, levadas, Porto Moniz, Funchal, vin et escales.",
+        keywords:
+          "excursion privée Madère, excursions à la journée Madère, visite guidée Madère, excursion escale Funchal, lever du soleil Pico do Areeiro, Porto Moniz Seixal Fanal",
       },
       ru: {
         title: "Все экскурсии по Мадейре на русском | Madeira Mosaic",
@@ -75,13 +98,24 @@ export const Route = createFileRoute("/tours")({
 const heading = {
   ru: "Все экскурсии по Мадейре",
   en: "All Madeira tours",
+  de: "Alle Touren auf Madeira",
+  fr: "Toutes les excursions à Madère",
   be: "Усе экскурсіі па Мадэйры",
   uk: "Усі екскурсії Мадейрою",
 };
-const back = { ru: "На главную", en: "Home", be: "На галоўную", uk: "На головну" };
+const back = {
+  ru: "На главную",
+  en: "Home",
+  de: "Startseite",
+  fr: "Accueil",
+  be: "На галоўную",
+  uk: "На головну",
+};
 const contactPavelLabel = {
   ru: "Связаться с Павлом",
   en: "Contact Pavel",
+  de: "Pavel kontaktieren",
+  fr: "Contacter Pavel",
   be: "Звязацца з Паўлам",
   uk: "Зв’язатися з Павлом",
 } as const;
@@ -92,6 +126,16 @@ const trustFacts: Record<Lang, string[]> = {
     "Private: only your group in my car, a Volkswagen T-Cross, 1–4 guests",
     "Pick-up at your hotel anywhere on Madeira or at Funchal cruise port",
     "Pay on the day of the tour, free cancellation",
+  ],
+  de: [
+    "Privat: nur Ihre Gruppe in meinem Volkswagen T-Cross, 1–4 Gäste, Tour auf Englisch",
+    "Abholung am Hotel überall auf Madeira oder am Kreuzfahrthafen Funchal",
+    "Bezahlung am Tourtag, kostenlose Stornierung",
+  ],
+  fr: [
+    "En privé : seulement votre groupe dans mon Volkswagen T-Cross, 1 à 4 personnes, en français",
+    "Prise en charge à votre hôtel partout à Madère ou au port de croisière de Funchal",
+    "Paiement le jour de l’excursion, annulation gratuite",
   ],
   ru: [
     "Только ваша компания в моей машине Volkswagen T-Cross, 1–4 гостя",
@@ -111,12 +155,16 @@ const trustFacts: Record<Lang, string[]> = {
 };
 const guideLine: Record<Lang, string> = {
   en: "Pavel, your local guide and driver",
+  de: "Pavel, Ihr Guide und Fahrer vor Ort",
+  fr: "Pavel, votre guide et chauffeur sur place",
   ru: "Павел, ваш гид и водитель",
   uk: "Павло, ваш гід і водій",
   be: "Павел, ваш гід і кіроўца",
 };
 const whatsappCta: Record<Lang, string> = {
   en: "Message Pavel on WhatsApp",
+  de: "Pavel per WhatsApp schreiben",
+  fr: "Écrire à Pavel sur WhatsApp",
   ru: "Написать Павлу в WhatsApp",
   uk: "Написати Павлу у WhatsApp",
   be: "Напісаць Паўлу ў WhatsApp",
@@ -171,6 +219,8 @@ function ToursPage() {
                 {
                   ru: "Оставить заявку",
                   en: "Request a tour",
+                  de: "Tour anfragen",
+                  fr: "Demander une excursion",
                   be: "Пакінуць заяўку",
                   uk: "Залишити заявку",
                 }[lang]

@@ -9,6 +9,8 @@ export const CUSTOM_ROUTE_MAX_GUESTS = 4;
 
 const perHour: Record<Lang, string> = {
   en: "per hour",
+  de: "pro Stunde",
+  fr: "par heure",
   be: "/ гадзіна",
   uk: "/ година",
   ru: "/ час",
@@ -78,18 +80,24 @@ export function tourDiscountPercent(id: string): number | undefined {
 
 const request: Record<Lang, string> = {
   en: "Price on request",
+  de: "Preis auf Anfrage",
+  fr: "Prix sur demande",
   be: "Кошт па запыце",
   uk: "Вартість за запитом",
   ru: "Стоимость по запросу",
 };
 const perCar: Record<Lang, string> = {
   en: `per car, up to ${CUSTOM_ROUTE_MAX_GUESTS} guests`,
+  de: `pro Auto, bis zu ${CUSTOM_ROUTE_MAX_GUESTS} Gäste`,
+  fr: `par voiture, jusqu’à ${CUSTOM_ROUTE_MAX_GUESTS} personnes`,
   be: `за машыну, да ${CUSTOM_ROUTE_MAX_GUESTS} чалавек`,
   uk: `за авто, до ${CUSTOM_ROUTE_MAX_GUESTS} осіб`,
   ru: `за машину, до ${CUSTOM_ROUTE_MAX_GUESTS} человек`,
 };
 const insteadOf: Record<Lang, string> = {
   en: "instead of",
+  de: "statt",
+  fr: "au lieu de",
   be: "замест",
   uk: "замість",
   ru: "вместо",
@@ -116,6 +124,8 @@ export function displayTourPrice(id: string, lang: Lang) {
 
 export const tourExtrasNote: Record<Lang, string> = {
   en: "Entrance tickets, tastings, museums and meals are paid by guests separately.",
+  de: "Eintritte, Verkostungen, Museen und Mahlzeiten zahlen die Gäste separat.",
+  fr: "Entrées, dégustations, musées et repas sont à la charge des participants.",
   be: "Уваходныя квіткі, дэгустацыі, музеі і харчаванне госці аплачваюць асобна.",
   uk: "Вхідні квитки, дегустації, музеї та харчування гості оплачують окремо.",
   ru: "Входные билеты, дегустации, музеи и питание гости оплачивают отдельно.",

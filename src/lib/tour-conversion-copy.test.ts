@@ -29,10 +29,10 @@ const tourIds = [
   "whole-island",
 ] as const;
 
-const languages = ["en", "be", "uk", "ru"] as const;
+const languages = ["en", "de", "fr", "be", "uk", "ru"] as const;
 
 const blockingCopy =
-  /paid separately|not included|not promised|not guaranteed|not a booking|send it yourself|оплач\S*\s+отдельно|не\s+включ\S*|не\s+обещ\S*|не\s+гарант\S*|окремо\s+оплач\S*|сплач\S*\s+асобна|€35/i;
+  /paid separately|not included|not promised|not guaranteed|not a booking|send it yourself|оплач\S*\s+отдельно|не\s+включ\S*|не\s+обещ\S*|не\s+гарант\S*|окремо\s+оплач\S*|сплач\S*\s+асобна|separat\s+bezahlt|nicht\s+inbegriffen|nicht\s+garantiert|payé\S*\s+séparément|non\s+inclus|non\s+garanti\S*|€35/i;
 
 test("tour sales copy stays complete and conversion-friendly", async (t) => {
   await t.test("all 20 tours have Russian and English editorial copy", () => {
@@ -47,11 +47,15 @@ test("tour sales copy stays complete and conversion-friendly", async (t) => {
         salesCopy.childSeat[lang],
         lang === "en"
           ? /child seat.*free/i
-          : lang === "be"
-            ? /крэсла.*бясплат/i
-            : lang === "uk"
-              ? /крісло.*безплат/i
-              : /кресло.*бесплат/i,
+          : lang === "de"
+            ? /Kindersitz.*kostenlos/i
+            : lang === "fr"
+              ? /siège enfant.*(offert|gratuit)/i
+              : lang === "be"
+                ? /крэсла.*бясплат/i
+                : lang === "uk"
+                  ? /крісло.*безплат/i
+                  : /кресло.*бесплат/i,
       );
     }
   });

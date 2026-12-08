@@ -9,9 +9,9 @@ import {
 } from "react";
 import { useRouterState } from "@tanstack/react-router";
 
-export type Lang = "en" | "be" | "uk" | "ru" | "de" | "fr";
+import { langOrder, type Lang } from "./languages";
 
-export const langOrder: Lang[] = ["en", "de", "fr", "be", "uk", "ru"];
+export { langOrder, type Lang };
 
 export const langLabels: Record<Lang, string> = {
   en: "English",

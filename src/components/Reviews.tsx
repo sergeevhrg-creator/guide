@@ -10,7 +10,14 @@ import {
   type Review,
 } from "@/lib/reviews";
 
-const langLabel: Record<Lang, string> = { ru: "RU", en: "EN", be: "BE", uk: "UK" };
+const langLabel: Record<Lang, string> = {
+  ru: "RU",
+  en: "EN",
+  de: "DE",
+  fr: "FR",
+  be: "BE",
+  uk: "UK",
+};
 
 /** ?reviews=demo shows empty sample cards so the layout can be checked before real reviews exist. */
 function useDemo() {

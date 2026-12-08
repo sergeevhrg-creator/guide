@@ -97,6 +97,113 @@ export const articles: Article[] = [
         ],
         cta: "Planning the festive days on Madeira? Send a request — Pavel will suggest a route for a free day and tell you where best to watch the fireworks.",
       },
+      de: {
+        title: "Silvester auf Madeira 2026/2027: Feuerwerk, Lichter und das Festprogramm",
+        seoTitle: "Silvester auf Madeira 2026/2027: Feuerwerk in Funchal",
+        description:
+          "Wann die Lichter angehen, wo man das Silvesterfeuerwerk in Funchal sieht, was die Marktnacht ist und wie man die Festtage auf Madeira plant.",
+        lead: "Vom 1. Dezember 2026 bis zum 10. Januar 2027 ist Funchal im Festmodus: Lichter, Weihnachtsmarkt, Marktnacht und das Silvesterfeuerwerk über der Bucht. Hier steht, was wann passiert und wie Sie diese Tage planen.",
+        sections: [
+          {
+            heading: "Die Festzeit: wichtige Termine",
+            paragraphs: [
+              "Das offizielle Festprogramm Madeiras läuft vom 1. Dezember 2026 bis zum 10. Januar 2027. Das Zentrum von Funchal und die Hänge über der Bucht sind beleuchtet, und an der Avenida Arriaga öffnet ein Weihnachtsmarkt.",
+            ],
+            list: [
+              "1. Dezember — die Weihnachtsbeleuchtung in Funchal wird eingeschaltet",
+              "15.–23. Dezember — Missas do Parto: frühmorgendliche Messen mit Gesang in Kirchen auf der ganzen Insel",
+              "23. Dezember — Marktnacht (Noite do Mercado) im Mercado dos Lavradores: Lieder, Essen und Trubel bis zum Morgen",
+              "31. Dezember, Mitternacht — das Silvesterfeuerwerk über der Bucht von Funchal",
+              "5. Januar — Cantar os Reis: Dreikönigssingen am Vorabend des Dreikönigstags",
+            ],
+          },
+          {
+            heading: "Das Silvesterfeuerwerk",
+            paragraphs: [
+              "Das Feuerwerk von Funchal gehört zu den bekanntesten der Welt. Es beginnt genau um Mitternacht und dauert meist etwa acht Minuten. Für 2027 sind 59 Abschussstellen geplant: 27 an den Hängen rund um die Stadt, 25 entlang der Uferpromenade, 5 auf Plattformen im Meer und 2 auf Porto Santo — so umrahmt das Feuerwerk die ganze Bucht.",
+              "Kreuzfahrtschiffe ankern über Nacht in der Bucht — in den letzten Jahren waren es mehr als zehn — und werden Teil des Bildes.",
+            ],
+          },
+          {
+            heading: "Wo man zuschaut",
+            paragraphs: [],
+            list: [
+              "Uferpromenade von Funchal (Avenida do Mar) — mittendrin, aber sehr voll: kommen Sie früh, bis 22–23 Uhr.",
+              "Parque de Santa Catarina und die Terrassen über dem Hafen — guter Blick auf die Bucht nahe dem Zentrum.",
+              "Aussichtspunkte auf den Hügeln über der Stadt, etwa Pico dos Barcelos — Sie sehen das ganze Lichteramphitheater, aber die Parkplätze sind früh voll.",
+              "Vom Wasser aus — bei einer Bootsfahrt, wenn Sie früh genug buchen.",
+            ],
+          },
+          {
+            heading: "Wetter und praktische Tipps",
+            paragraphs: [
+              "Im Dezember liegt die Durchschnittstemperatur in Funchal bei etwa 18 °C, tagsüber bis 21 °C. Winterstürme kommen vor: Letztes Silvester wurde das Programm wegen schlechten Wetters gekürzt, das Feuerwerk fand aber trotzdem statt. Nehmen Sie eine Regenjacke mit und behalten Sie die Vorhersage im Blick.",
+              "An Silvester sind einige zentrale Straßen gesperrt, und freie Taxis sind schwer zu finden. Planen Sie schon vor dem Abend, wie Sie zum Hotel zurückkommen.",
+            ],
+          },
+          {
+            heading: "Was man tagsüber unternimmt",
+            paragraphs: [
+              "Die Festtage eignen sich gut für einen Ausflug aus der Stadt: morgens der Pico do Areeiro, die Lavapools von Porto Moniz oder die Halbinsel São Lourenço im Osten. Pavel plant die Route passend zum Wetter und bringt Sie rechtzeitig zum Abendprogramm nach Funchal zurück.",
+            ],
+          },
+        ],
+        cta: "Sie planen die Festtage auf Madeira? Senden Sie eine Anfrage — Pavel schlägt eine Route für einen freien Tag vor und sagt Ihnen, wo man das Feuerwerk am besten sieht.",
+      },
+      fr: {
+        title:
+          "Nouvel An à Madère 2026/2027 : feu d’artifice, illuminations et programme des fêtes",
+        seoTitle: "Nouvel An à Madère 2026/2027 : feu d’artifice de Funchal",
+        description:
+          "Quand s’allument les illuminations, où voir le feu d’artifice du Nouvel An à Funchal, ce qu’est la Nuit du marché et comment organiser les fêtes à Madère.",
+        lead: "Du 1er décembre 2026 au 10 janvier 2027, Funchal est en fête : illuminations, marché de Noël, Nuit du marché et feu d’artifice du Nouvel An sur la baie. Voici ce qui se passe et quand, et comment organiser ces journées.",
+        sections: [
+          {
+            heading: "La saison des fêtes : dates clés",
+            paragraphs: [
+              "Le programme officiel des fêtes de Madère se déroule du 1er décembre 2026 au 10 janvier 2027. Le centre de Funchal et les collines au-dessus de la baie sont illuminés, et un marché de Noël ouvre sur l’Avenida Arriaga.",
+            ],
+            list: [
+              "1er décembre — allumage des illuminations de Noël à Funchal",
+              "15–23 décembre — Missas do Parto : messes à l’aube avec chants dans les églises de toute l’île",
+              "23 décembre — Nuit du marché (Noite do Mercado) au Mercado dos Lavradores : chants, cuisine et foule jusqu’au matin",
+              "31 décembre, minuit — feu d’artifice du Nouvel An sur la baie de Funchal",
+              "5 janvier — Cantar os Reis : chants de l’Épiphanie la veille du jour des Rois",
+            ],
+          },
+          {
+            heading: "Le feu d’artifice du Nouvel An",
+            paragraphs: [
+              "Le feu d’artifice de Funchal est l’un des plus célèbres au monde. Il commence à minuit précise et dure généralement environ huit minutes. Pour 2027, 59 points de tir sont prévus : 27 sur les collines autour de la ville, 25 le long du front de mer, 5 sur des plateformes en mer et 2 à Porto Santo, si bien que le spectacle entoure toute la baie.",
+              "Des navires de croisière mouillent dans la baie pour la nuit — plus de dix ces dernières années — et font partie du spectacle.",
+            ],
+          },
+          {
+            heading: "Où le regarder",
+            paragraphs: [],
+            list: [
+              "Front de mer de Funchal (Avenida do Mar) — au cœur de la fête mais très fréquenté : arrivez tôt, vers 22–23 h.",
+              "Parc de Santa Catarina et terrasses au-dessus du port — belle vue sur la baie près du centre.",
+              "Belvédères sur les collines au-dessus de la ville, comme le Pico dos Barcelos — vous voyez tout l’amphithéâtre de lumières, mais les parkings se remplissent tôt.",
+              "Depuis la mer — lors d’une sortie en bateau, si vous réservez longtemps à l’avance.",
+            ],
+          },
+          {
+            heading: "Météo et conseils pratiques",
+            paragraphs: [
+              "En décembre, la température moyenne à Funchal tourne autour de 18 °C, avec des maximales jusqu’à 21 °C. Les tempêtes d’hiver arrivent : l’an dernier, le programme du réveillon a été écourté par le mauvais temps, mais le feu d’artifice a bien eu lieu. Prévoyez une veste imperméable et surveillez la météo.",
+              "Le soir du 31, certaines rues du centre sont fermées et les taxis libres se font rares. Prévoyez avant la soirée comment rentrer à votre hôtel.",
+            ],
+          },
+          {
+            heading: "Que faire dans la journée",
+            paragraphs: [
+              "Les jours de fête sont l’occasion de sortir de la ville : le Pico do Areeiro le matin, les piscines de lave de Porto Moniz ou la péninsule de São Lourenço à l’est. Pavel prévoit l’itinéraire selon la météo et vous ramène à Funchal pour le programme du soir.",
+            ],
+          },
+        ],
+        cta: "Vous préparez les fêtes à Madère ? Envoyez une demande — Pavel vous proposera un itinéraire pour une journée libre et vous dira où voir au mieux le feu d’artifice.",
+      },
       be: {
         title: "Новы год на Мадэйры 2026/2027: феерверк, агні і святочная праграма",
         seoTitle: "Новы год на Мадэйры 2026/2027: феерверк у Фуншале",
@@ -313,6 +420,104 @@ export const articles: Article[] = [
           },
         ],
         cta: "Send your ship’s name and port hours — Pavel will suggest a route with a buffer for getting back on board.",
+      },
+      de: {
+        title:
+          "Landausflug auf Madeira vom Kreuzfahrtschiff: was Sie beim Stopp in Funchal sehen können",
+        seoTitle: "Landausflug Funchal: Was man an einem Hafentag sieht",
+        description:
+          "Wo Kreuzfahrtschiffe in Funchal anlegen, wie weit es ins Zentrum ist, was in 4, 6 und 8 Stunden passt und wie Sie stressfrei wieder an Bord kommen.",
+        lead: "Kreuzfahrtschiffe legen in Funchal direkt an der Stadt an, und an einem Tag sehen Sie viel mehr als nur die Uferpromenade. So planen Sie Ihren Hafentag und wählen die Route, die zu Ihrer Zeit passt.",
+        sections: [
+          {
+            heading: "Wo Kreuzfahrtschiffe anlegen",
+            paragraphs: [
+              "Kreuzfahrtschiffe liegen an der Mole Pontinha, dem langen Wellenbrecher in der Bucht von Funchal. Im Terminal gibt es Touristeninformation, Geldautomaten, ein Café und WLAN, am Ausgang warten Taxis. Ins Stadtzentrum sind es 15–30 Minuten zu Fuß, je nach Liegeplatz Ihres Schiffs.",
+            ],
+          },
+          {
+            heading: "Wie viel Zeit Sie haben",
+            paragraphs: [
+              "Rechnen Sie ab dem Landgang bis „all aboard“, der Zeit, zu der Sie wieder an Bord sein müssen. Das ist meist etwa eine halbe Stunde vor dem Ablegen; die genaue Zeit steht im Tagesprogramm des Schiffs. Ein guter Plan hat einen Puffer, damit die letzte Stunde nicht zum Wettlauf wird.",
+            ],
+          },
+          {
+            heading: "Was an einen Hafentag passt",
+            paragraphs: [],
+            list: [
+              "4 Stunden — Funchal und Umgebung: Altstadt, Mercado dos Lavradores und Aussichtspunkte über der Bucht, oder Câmara de Lobos und Cabo Girão.",
+              "6 Stunden — der Süden und die Berge: Câmara de Lobos, die Glasplattform von Cabo Girão und der Aussichtspunkt Eira do Serrado über dem Nonnental.",
+              "8 Stunden — weiter hinaus: der Westen mit den Lavapools von Porto Moniz oder der Osten mit der Halbinsel São Lourenço und Machico.",
+              "Ein Aufenthalt über Nacht oder zwei Tage — Westen und Osten der Insel an zwei Tagen.",
+            ],
+          },
+          {
+            heading: "Auf eigene Faust oder mit Guide",
+            paragraphs: [
+              "Funchal lässt sich gut zu Fuß erkunden. Die Berge, der Norden und der Westen bedeuten aber steile, kurvige Straßen und eine Stunde Fahrt pro Strecke — ohne Auto sind sie an einem Hafentag nicht erreichbar. Ein privater Guide mit Auto holt Sie am Hafen ab, plant die Route nach dem Fahrplan des Schiffs und bringt Sie mit Zeitreserve zur Mole zurück. Bis zu vier Gäste pro Auto; ein Kindersitz ist kostenlos.",
+            ],
+          },
+          {
+            heading: "Was Sie mitnehmen sollten",
+            paragraphs: [],
+            list: [
+              "Bordkarte und Ausweis — sie werden am Hafentor kontrolliert",
+              "Bequeme Schuhe und eine leichte Jacke: In den Bergen ist es kühler als an der Küste",
+              "Etwas Bargeld für Kaffee und kleine Einkäufe",
+              "Die Telefonnummer Ihres Guides, falls sich der Landgang verzögert",
+            ],
+          },
+        ],
+        cta: "Senden Sie den Namen Ihres Schiffs und die Hafenzeiten — Pavel schlägt eine Route mit Zeitpuffer für die Rückkehr an Bord vor.",
+      },
+      fr: {
+        title:
+          "Excursion à Madère depuis un bateau de croisière : que voir pendant l’escale à Funchal",
+        seoTitle: "Excursion d’escale à Funchal : que voir en une journée",
+        description:
+          "Où accostent les navires de croisière à Funchal, la distance jusqu’au centre, ce que l’on peut faire en 4, 6 et 8 heures, et comment remonter à bord sans stress.",
+        lead: "À Funchal, les navires de croisière accostent tout près de la ville, et en une journée on peut voir bien plus que le front de mer. Voici comment organiser votre escale et quel itinéraire choisir selon le temps dont vous disposez.",
+        sections: [
+          {
+            heading: "Où accostent les navires",
+            paragraphs: [
+              "Les navires de croisière accostent à la jetée de Pontinha, la longue digue de la baie de Funchal. Le terminal dispose d’un point d’information touristique, de distributeurs, d’un café et du Wi‑Fi, avec des taxis à la sortie. Le centre-ville est à 15–30 minutes à pied, selon le poste d’amarrage de votre navire.",
+            ],
+          },
+          {
+            heading: "Combien de temps vous avez",
+            paragraphs: [
+              "Comptez à partir de la descente à terre jusqu’à l’heure de « all aboard », celle à laquelle vous devez être de retour à bord. C’est généralement une demi-heure environ avant le départ ; l’heure exacte figure dans le programme du jour du navire. Un bon plan prévoit une marge pour que la dernière heure ne tourne pas à la course.",
+            ],
+          },
+          {
+            heading: "Ce que l’on peut faire en une escale",
+            paragraphs: [],
+            list: [
+              "4 heures — Funchal et ses environs : la vieille ville, le Mercado dos Lavradores et les belvédères sur la baie, ou Câmara de Lobos et Cabo Girão.",
+              "6 heures — le sud et la montagne : Câmara de Lobos, la plateforme vitrée de Cabo Girão et le belvédère d’Eira do Serrado au-dessus de la Vallée des Nonnes.",
+              "8 heures — plus loin : l’ouest avec les piscines de lave de Porto Moniz, ou l’est avec la péninsule de São Lourenço et Machico.",
+              "Escale de nuit ou de deux jours — l’ouest et l’est de l’île sur deux journées.",
+            ],
+          },
+          {
+            heading: "Seul ou avec un guide",
+            paragraphs: [
+              "Funchal se découvre facilement à pied. Mais la montagne, le nord et l’ouest, ce sont des routes raides et sinueuses et une heure de trajet dans chaque sens : sans voiture, impossible de les atteindre pendant une escale. Un guide privé avec voiture vous attend au port, organise l’itinéraire selon les horaires du navire et vous ramène à la jetée avec de la marge. Jusqu’à quatre personnes par voiture ; le siège enfant est gratuit.",
+            ],
+          },
+          {
+            heading: "Que prendre avec vous",
+            paragraphs: [],
+            list: [
+              "Votre carte de croisière et une pièce d’identité — elles sont contrôlées à l’entrée du port",
+              "Des chaussures confortables et une veste légère : il fait plus frais en montagne que sur la côte",
+              "Un peu d’argent liquide pour un café et de petits achats",
+              "Le numéro de téléphone de votre guide, au cas où la descente à terre serait retardée",
+            ],
+          },
+        ],
+        cta: "Envoyez le nom de votre navire et les horaires d’escale — Pavel vous proposera un itinéraire avec une marge pour remonter à bord.",
       },
       be: {
         title: "Экскурсія з круізнага лайнера на Мадэйры: што паспець за стаянку ў Фуншале",
@@ -531,6 +736,110 @@ export const articles: Article[] = [
           },
         ],
         cta: "Want to walk a levada with a guide? Send a request — Pavel will pick a trail to suit the weather and your fitness.",
+      },
+      de: {
+        title: "Wandergebühren auf Madeira 2026 und 2027: Preise und Bezahlung",
+        seoTitle: "Wandergebühren Madeira 2026–2027: Preise und SIMplifica",
+        description:
+          "Was Levada- und Bergwanderwege auf Madeira jetzt und ab dem 1. April 2027 kosten, wie man bei SIMplifica bezahlt und was ohne Ticket passiert.",
+        lead: "Für einen der klassifizierten Wanderwege Madeiras (mit PR-Code) müssen Sie vorab online eine Zugangsgebühr zahlen. Ab dem 1. April 2027 steigen die Gebühren auf das Zwei- bis Vierfache. Hier die aktuellen Zahlen und Regeln.",
+        sections: [
+          {
+            heading: "Was es jetzt kostet (2026)",
+            paragraphs: [
+              "2026 beträgt die Gebühr für klassifizierte Wege (PR) 4,50 € pro Person. Ausnahme ist PR1 Vereda do Areeiro mit 10,50 €. Einwohner Madeiras zahlen nichts.",
+            ],
+          },
+          {
+            heading: "Preise ab 1. April 2027",
+            paragraphs: [
+              "Die neuen Tarife wurden mit der Portaria n.º 662/2026 vom 25. November 2026 festgelegt. Sie gelten für Besucher über 12 Jahre.",
+            ],
+            list: [
+              "7,50 € — der allgemeine Tarif für die meisten Wege, darunter Vereda do Areeiro bis zum Aussichtspunkt Pedra Rija, Levada do Moinho, Levada do Rei und Vereda do Fanal",
+              "15 € — Pico Ruivo, Ponta de São Lourenço (PR8), Caldeirão Verde (PR9) und Balcões (PR11)",
+              "18 € — die gesamte Vereda do Areeiro (PR1) bis Pico Ruivo und Encumeada sowie das Wegenetz von Rabaçal einschließlich der Levada der 25 Fontes (PR6)",
+            ],
+          },
+          {
+            heading: "Die Preise können sich noch ändern",
+            paragraphs: [
+              "Der Regionalpräsident Madeiras hat erklärt, dass die Erhöhung überprüft werden könnte, wenn die Besucherzahlen sinken. Wenn Sie im Frühjahr 2027 reisen, prüfen Sie die Preise vor der Reise.",
+            ],
+          },
+          {
+            heading: "Wie man bezahlt",
+            paragraphs: [
+              "Tickets kauft man vorab online auf dem Portal SIMplifica der Regierung Madeiras: Weg, Datum und Personenzahl wählen und mit Karte bezahlen. Zahlen Sie vor dem Aufbruch, denn in den Bergen ist das mobile Internet oft lückenhaft. Ohne Buchung einen Weg zu begehen ist eine Ordnungswidrigkeit: Man kann Sie auffordern, den Weg zu verlassen, und ein Bußgeld verhängen.",
+            ],
+          },
+          {
+            heading: "Gebühren bei Pavels Touren",
+            paragraphs: [
+              "Jeder Gast zahlt seine Gebühr selbst bei SIMplifica; Pavel sagt Ihnen vorab, welches Ticket Sie für welche Uhrzeit kaufen sollen.",
+            ],
+            list: [
+              "Ribeiro Frio & Balcões (PR11): 4,50 €, ab April 2027 — 15 €",
+              "Levada der 25 Fontes (PR6): 4,50 €, ab April 2027 — 18 €",
+              "Levada do Caldeirão Verde (PR9): 4,50 €, ab April 2027 — 15 €",
+              "Wanderung Pico do Areeiro – Pico Ruivo (PR1): 10,50 €, ab April 2027 — 18 €",
+              "Sonnenaufgang am Pico do Areeiro und Ost-Madeira mit São Lourenço: Gebühr nur, wenn wir den Weg gehen",
+            ],
+          },
+        ],
+        cta: "Möchten Sie eine Levada mit Guide gehen? Senden Sie eine Anfrage — Pavel wählt einen Weg passend zum Wetter und zu Ihrer Kondition.",
+      },
+      fr: {
+        title: "Droits d’accès aux sentiers de Madère en 2026 et 2027 : tarifs et paiement",
+        seoTitle: "Sentiers de Madère 2026–2027 : tarifs et SIMplifica",
+        description:
+          "Ce que coûtent aujourd’hui et à partir du 1er avril 2027 les levadas et sentiers de montagne de Madère, comment payer sur SIMplifica et ce qui se passe sans billet.",
+        lead: "Pour parcourir l’un des sentiers classés de Madère (ceux qui ont un code PR), il faut payer à l’avance un droit d’accès en ligne. À partir du 1er avril 2027, les tarifs sont multipliés par deux à quatre. Voici les chiffres et les règles en vigueur.",
+        sections: [
+          {
+            heading: "Ce que cela coûte aujourd’hui (2026)",
+            paragraphs: [
+              "En 2026, le droit d’accès aux sentiers classés (PR) est de 4,50 € par personne. Exception : le PR1 Vereda do Areeiro, à 10,50 €. Les résidents de Madère ne paient pas.",
+            ],
+          },
+          {
+            heading: "Tarifs à partir du 1er avril 2027",
+            paragraphs: [
+              "Les nouveaux tarifs ont été fixés par la Portaria n.º 662/2026, publiée le 25 novembre 2026. Ils s’appliquent aux visiteurs de plus de 12 ans.",
+            ],
+            list: [
+              "7,50 € — tarif général pour la plupart des sentiers, dont la Vereda do Areeiro jusqu’au belvédère de Pedra Rija, la Levada do Moinho, la Levada do Rei et la Vereda do Fanal",
+              "15 € — Pico Ruivo, Ponta de São Lourenço (PR8), Caldeirão Verde (PR9) et Balcões (PR11)",
+              "18 € — la Vereda do Areeiro complète (PR1) jusqu’au Pico Ruivo et à Encumeada, et le réseau de Rabaçal, dont la levada des 25 Fontes (PR6)",
+            ],
+          },
+          {
+            heading: "Les tarifs peuvent encore changer",
+            paragraphs: [
+              "Le président du gouvernement régional de Madère a indiqué que la hausse pourrait être revue si la fréquentation baissait. Si vous voyagez au printemps 2027, vérifiez les tarifs avant le départ.",
+            ],
+          },
+          {
+            heading: "Comment payer",
+            paragraphs: [
+              "Les billets s’achètent à l’avance en ligne sur le portail SIMplifica du gouvernement de Madère : choisissez le sentier, la date et le nombre de personnes, puis payez par carte. Payez avant de partir, car l’internet mobile est souvent capricieux en montagne. Emprunter un sentier sans réservation est une infraction : on peut vous demander de quitter le sentier et vous verbaliser.",
+            ],
+          },
+          {
+            heading: "Les droits d’accès lors des sorties avec Pavel",
+            paragraphs: [
+              "Chaque participant paie lui-même son droit d’accès sur SIMplifica ; Pavel vous indique à l’avance quel billet acheter et pour quelle heure.",
+            ],
+            list: [
+              "Ribeiro Frio & Balcões (PR11) : 4,50 €, à partir d’avril 2027 — 15 €",
+              "Levada des 25 Fontes (PR6) : 4,50 €, à partir d’avril 2027 — 18 €",
+              "Levada do Caldeirão Verde (PR9) : 4,50 €, à partir d’avril 2027 — 15 €",
+              "Randonnée Pico do Areeiro – Pico Ruivo (PR1) : 10,50 €, à partir d’avril 2027 — 18 €",
+              "Lever du soleil au Pico do Areeiro et est de Madère avec São Lourenço : droit d’accès uniquement si nous empruntons le sentier",
+            ],
+          },
+        ],
+        cta: "Envie de parcourir une levada avec un guide ? Envoyez une demande — Pavel choisira un sentier adapté à la météo et à votre forme.",
       },
       be: {
         title: "Зборы на сцежках Мадэйры ў 2026 і 2027 годзе: цэны і як аплаціць",
@@ -878,6 +1187,93 @@ export const articles: Article[] = [
         ],
         cta: "Send your ship’s name, the date and your flight time — Pavel will suggest a route from the airport to the terminal (or the other way round) with time to spare.",
       },
+      de: {
+        title: "Ihre Kreuzfahrt beginnt in Funchal: so nutzen Sie den Ein- oder Ausschiffungstag",
+        seoTitle: "Kreuzfahrt ab Funchal: private Tour am Einschiffungstag",
+        description:
+          "Diesen Winter fährt die MSC Fantasia jeden Dienstag von Funchal zu den Kanaren. So verbringen Sie den Tag vor dem Einschiffen oder nach dem Ausschiffen: vom Flughafen mit Gepäck zum Terminal oder vom Schiff zum Flug.",
+        lead: "Vom 15. Dezember 2026 bis zum 23. März 2027 beginnt und endet die MSC Fantasia jede Woche siebentägige Kanaren-Kreuzfahrten in Funchal. Viele Gäste landen morgens auf Madeira, der Check-in öffnet aber erst zu der Zeit auf dem Ticket. Diese Stunden können Sie nutzen, um die Insel zu sehen, statt vor dem Terminal zu warten.",
+        sections: [
+          {
+            heading: "Welche Kreuzfahrten in Funchal beginnen",
+            paragraphs: [
+              "Diesen Winter fährt die MSC Fantasia 15 siebentägige Kreuzfahrten ab Funchal: Lanzarote, Gran Canaria, La Palma, Teneriffa, Fuerteventura und zurück nach Madeira. Ein- und Ausschiffung finden am selben Tag statt, meist an einem Dienstag. Die genauen Ankunfts- und Abfahrtszeiten stehen auf Ihrem Ticket und in der App MSC for Me.",
+            ],
+          },
+          {
+            heading: "Wie viel Zeit Sie haben",
+            paragraphs: [
+              "Bei MSC beginnt der Check-in zu der auf dem Ticket angegebenen Zeit; Check-in und Einschiffung schließen 2 Stunden vor dem Ablegen. Vom Flughafen zum Kreuzfahrtterminal sind es über die Schnellstraße etwa 20–25 Minuten. Ich plane die Route so, dass Sie pünktlich zu Ihrem Check-in-Fenster am Terminal sind, ohne Wettlauf in der letzten Stunde.",
+            ],
+          },
+          {
+            heading: "Was an diesen Tag passt",
+            paragraphs: [],
+            list: [
+              "Landung am Morgen und Einschiffung am Abend — ich hole Sie am Flughafen ab. Ich wohne in Machico, wenige Minuten entfernt. Wir beginnen im Osten: Aussichtspunkt Pico do Facho über Machico, die Bucht mit ihrem gelben Fort von 1706, dann Funchal und das Terminal.",
+              "Ausschiffung und Abflug am Abend — ich hole Sie am Terminal ab. Câmara de Lobos, die Glasplattform von Cabo Girão, der Aussichtspunkt Eira do Serrado und dann zum Flughafen.",
+              "Anreise am Vortag oder Verlängerung nach der Kreuzfahrt — wählen Sie eine beliebige Tagestour: den Westen mit den Lavapools von Porto Moniz, die Berge über den Wolken oder eine Levada-Wanderung.",
+            ],
+          },
+          {
+            heading: "Und das Gepäck?",
+            paragraphs: [
+              "Ihre Koffer bleiben den ganzen Tag im Kofferraum, Sie müssen also nicht zurück, um sie zu holen. Sagen Sie mir vorab, wie viele Gepäckstücke Sie haben, und ich bestätige, dass sie passen. Bei der Einschiffung bringt MSC das Gepäck in die Kabine, meist ab dem späten Nachmittag — Dokumente, Medikamente und das Nötigste gehören also ins Handgepäck.",
+            ],
+          },
+          {
+            heading: "Was es kostet",
+            paragraphs: [
+              "Der Preis gilt pro Auto, nicht pro Person: bis zu 4 Gäste, ab 150 € für 5 Stunden und 30 € für jede weitere Stunde. Eintritte, Verkostungen und Mittagessen werden separat bezahlt. Keine Vorauszahlung; ein Kindersitz ist kostenlos.",
+            ],
+          },
+        ],
+        cta: "Senden Sie den Namen Ihres Schiffs, das Datum und Ihre Flugzeit — Pavel schlägt eine Route vom Flughafen zum Terminal (oder umgekehrt) mit Zeitreserve vor.",
+      },
+      fr: {
+        title:
+          "Votre croisière part de Funchal : comment profiter du jour d’embarquement ou de débarquement",
+        seoTitle: "Croisière au départ de Funchal : une sortie privée le jour J",
+        description:
+          "Cet hiver, le MSC Fantasia part de Funchal vers les Canaries chaque mardi. Comment occuper la journée avant l’embarquement ou après le débarquement : de l’aéroport au terminal avec vos bagages, ou du navire à votre vol.",
+        lead: "Du 15 décembre 2026 au 23 mars 2027, le MSC Fantasia commence et termine chaque semaine des croisières de sept nuits aux Canaries à Funchal. Beaucoup de passagers atterrissent à Madère le matin, mais l’enregistrement n’ouvre qu’à l’heure indiquée sur le billet. Ces heures peuvent servir à découvrir l’île plutôt qu’à attendre devant le terminal.",
+        sections: [
+          {
+            heading: "Quelles croisières partent de Funchal",
+            paragraphs: [
+              "Cet hiver, le MSC Fantasia effectue 15 croisières de sept nuits au départ de Funchal : Lanzarote, Grande Canarie, La Palma, Tenerife, Fuerteventura et retour à Madère. Embarquement et débarquement ont lieu le même jour, généralement un mardi. Les heures exactes d’arrivée et de départ figurent sur votre billet et dans l’application MSC for Me.",
+            ],
+          },
+          {
+            heading: "Combien de temps vous avez",
+            paragraphs: [
+              "Chez MSC, l’enregistrement commence à l’heure imprimée sur votre billet, et l’enregistrement comme l’embarquement ferment 2 heures avant le départ du navire. L’aéroport est à environ 20–25 minutes du terminal de croisière par la voie rapide. Je prévois l’itinéraire pour que vous arriviez au terminal à votre créneau d’enregistrement, sans course dans la dernière heure.",
+            ],
+          },
+          {
+            heading: "Ce que l’on peut faire dans la journée",
+            paragraphs: [],
+            list: [
+              "Arrivée le matin et embarquement le soir — je vous attends à l’aéroport. J’habite à Machico, à quelques minutes. On commence par l’est : le belvédère du Pico do Facho au-dessus de Machico, la baie et son fort jaune de 1706, puis Funchal et le terminal.",
+              "Débarquement et vol le soir — je vous prends au terminal. Câmara de Lobos, la plateforme vitrée de Cabo Girão, le belvédère d’Eira do Serrado, puis direction l’aéroport pour votre vol.",
+              "Arrivée la veille ou séjour prolongé après la croisière — choisissez n’importe quel itinéraire à la journée : l’ouest et les piscines de lave de Porto Moniz, la montagne au-dessus des nuages, ou une marche le long d’une levada.",
+            ],
+          },
+          {
+            heading: "Et les bagages ?",
+            paragraphs: [
+              "Vos valises restent toute la journée dans le coffre : inutile de repasser les chercher. Dites-moi à l’avance combien vous avez de bagages et je vous confirmerai qu’ils rentrent. À l’embarquement, MSC livre les bagages en cabine, généralement à partir de la fin d’après-midi : gardez vos papiers, médicaments et affaires essentielles dans votre bagage à main.",
+            ],
+          },
+          {
+            heading: "Combien cela coûte",
+            paragraphs: [
+              "Le prix s’entend par voiture, et non par personne : jusqu’à 4 personnes, à partir de 150 € pour 5 heures et 30 € par heure supplémentaire. Entrées, dégustations et déjeuner sont à régler à part. Aucun acompte ; le siège enfant est gratuit.",
+            ],
+          },
+        ],
+        cta: "Envoyez le nom de votre navire, la date et l’heure de votre vol — Pavel vous proposera un itinéraire de l’aéroport au terminal (ou l’inverse) avec de la marge.",
+      },
     },
   },
   {
@@ -1135,6 +1531,122 @@ export const articles: Article[] = [
           },
         ],
         cta: "Want to walk the Caldeirão Verde levada or just stroll through the Queimadas forest? Send your dates — Pavel will pick a day by the forecast and book the trail tickets.",
+      },
+      de: {
+        title:
+          "Waldpark Queimadas (Parque Florestal das Queimadas): Lorbeerwald, ein Strohdachhaus und der Start der Levada Caldeirão Verde",
+        seoTitle: "Waldpark Queimadas, Madeira: Levada Caldeirão Verde, Tickets, Anfahrt",
+        description:
+          "Der Waldpark Queimadas oberhalb von Santana: uralter Lorbeerwald, ein traditionelles Strohdachhaus, die Wege PR9 und PR9.1, Ticket- und Parkpreise und wie ich hier meine Touren gestalte.",
+        lead: "Queimadas ist ein Waldpark in den Hügeln oberhalb von Santana an der Nordküste Madeiras. Hier beginnt eine der schönsten Levadas der Insel, die zum Wasserfall Caldeirão Verde führt, und neben dem Parkplatz steht ein dreieckiges Haus mit Strohdach. Was Sie sehen können, welchen Weg Sie wählen und wie ich Gäste hierher bringe.",
+        sections: [
+          {
+            heading: "Was für ein Ort das ist",
+            paragraphs: [
+              "Der Park liegt in der Gemeinde Santana auf etwa 900 Metern Höhe. Ringsum wächst der Lorbeerwald Laurissilva, seit 1999 UNESCO-Weltnaturerbe. Hier stehen alte Lorbeerbäume, Stinklorbeer und Madeira-Heidelbeere, und in den Baumkronen hört man oft das Madeiragoldhähnchen und die Lorbeertaube.",
+              "Es ist einer der meistbesuchten Waldorte Madeiras: Touristen wie Einheimische kommen zum Spazieren, Picknicken und als Ausgangspunkt für Wanderungen.",
+            ],
+          },
+          {
+            heading: "Das Strohdachhaus",
+            paragraphs: [
+              "Am Parkeingang steht die Casa das Queimadas, gebaut wie die traditionellen Häuser von Santana: dreieckig, mit Strohdach. Früher war sie eine Unterkunft für Reisende und Förster; heute ist sie das Haus der Madeirensischen Traditionen mit einer Sammlung von Gegenständen aus dem alten Landleben. Daneben gibt es einen Ententeich, Picknicktische und ein kleines Café.",
+            ],
+          },
+          {
+            heading: "Wege, die in Queimadas beginnen",
+            paragraphs: [],
+            list: [
+              "PR9 — Levada do Caldeirão Verde. Entlang des Kanals durch den Wald und mehrere Tunnel zum „Grünen Kessel“, wo ein Wasserfall in ein Felsbecken stürzt. Etwa 6,5 km einfach bis zum Wasserfall; der ganze Weg bis Caldeirão do Inferno misst 8,7 km. Mittlere Schwierigkeit, Höhe 870–1.020 m. Stellenweise ist der Pfad schmal, mit Abgründen und nassen Steinen.",
+              "PR9.1 — „Ein Weg für alle“. Ein flacher, breiter Weg von 1,9 km zum Park Pico das Pedras, etwa 45 Minuten. Keine Tunnel, keine Abgründe — gut für Kinder, ältere Gäste und alle, die einfach durch den Wald spazieren möchten.",
+            ],
+          },
+          {
+            heading: "Tickets und Parken",
+            paragraphs: [
+              "Der Zugang zu den Wegen PR9 und PR9.1 wird online auf dem Portal SIMplifica bezahlt: derzeit 4,50 € pro Person über 12 Jahre, Kinder bis 12 frei. Ab dem 1. April 2027 steigt die Gebühr für PR9 auf 15 €. Parken am Park kostet 2 € pro Stunde. Die Zufahrt ist schmal und steil, mit Gegenverkehr und unübersichtlichen Kurven, und gegen Mittag sind die Plätze oft belegt.",
+            ],
+          },
+          {
+            heading: "Wie ich Touren in Queimadas gestalte",
+            paragraphs: [],
+            list: [
+              "Ein ganzer Tag an der Levada Caldeirão Verde — etwa 7 Stunden, 210 € pro Auto für bis zu 4 Gäste. Ich hole Sie im Hotel ab, wir buchen die Wegtickets vorab, und am Vortag prüfe ich Wetter und offiziellen Wegstatus.",
+              "Ein leichter Spaziergang auf PR9.1 — lässt sich mit einem Tag im Osten und Norden der Insel und den Häusern von Santana verbinden. Eine gute Wahl für Familien mit Kindern und alle, die keine lange Wanderung möchten.",
+              "Wir kommen früh, vor dem Hauptstrom der Autos. Morgens ist der Wald ruhiger, und Nebel zwischen den Stämmen sieht besonders schön aus.",
+              "Fahren und Parken übernehme ich, Sie müssen sich also nicht selbst auf die Bergstraße wagen.",
+            ],
+          },
+          {
+            heading: "Was Sie mitnehmen sollten",
+            paragraphs: [],
+            list: [
+              "Schuhe mit gutem Profil — die Steine an der Levada sind oft nass",
+              "Regenjacke und eine warme Schicht: Auf 900 Metern ist es kühler als an der Küste",
+              "Taschen- oder Stirnlampe für die Tunnel auf PR9",
+              "Wasser und einen Snack",
+            ],
+          },
+        ],
+        cta: "Möchten Sie die Levada Caldeirão Verde gehen oder einfach durch den Wald von Queimadas spazieren? Senden Sie Ihre Daten — Pavel wählt einen Tag nach der Vorhersage und bucht die Wegtickets.",
+      },
+      fr: {
+        title:
+          "Parc forestier de Queimadas (Parque Florestal das Queimadas) : forêt de lauriers, maison au toit de chaume et départ de la levada du Caldeirão Verde",
+        seoTitle: "Parc de Queimadas, Madère : levada du Caldeirão Verde, billets, accès",
+        description:
+          "Le parc forestier de Queimadas au-dessus de Santana : forêt de lauriers ancestrale, maison traditionnelle au toit de chaume, sentiers PR9 et PR9.1, prix des billets et du parking, et comment j’y organise mes sorties.",
+        lead: "Queimadas est un parc forestier dans les hauteurs de Santana, sur la côte nord de Madère. C’est le point de départ de l’une des plus belles levadas de l’île, qui mène à la cascade du Caldeirão Verde, et à côté du parking se dresse une maison triangulaire au toit de chaume. Voici ce qu’il faut voir, quel sentier choisir et comment j’y emmène mes visiteurs.",
+        sections: [
+          {
+            heading: "Quel genre de lieu",
+            paragraphs: [
+              "Le parc se trouve sur la commune de Santana, à environ 900 mètres d’altitude. Il est entouré par la forêt de lauriers Laurissilva, inscrite au patrimoine mondial de l’UNESCO depuis 1999. On y trouve de vieux lauriers, des tils et la myrtille de Madère, et l’on entend souvent dans la canopée le roitelet de Madère et le pigeon trocaz.",
+              "C’est l’un des lieux forestiers les plus fréquentés de Madère : touristes et habitants y viennent pour se promener, pique-niquer et partir en randonnée.",
+            ],
+          },
+          {
+            heading: "La maison au toit de chaume",
+            paragraphs: [
+              "À l’entrée du parc se trouve la Casa das Queimadas, construite comme les maisons traditionnelles de Santana : triangulaire, avec un toit de chaume. C’était autrefois un abri pour les voyageurs et les forestiers ; c’est aujourd’hui la Maison des traditions madériennes, avec une collection d’objets de l’ancienne vie rurale. À côté, un étang aux canards, des tables de pique-nique et un petit café.",
+            ],
+          },
+          {
+            heading: "Les sentiers qui partent de Queimadas",
+            paragraphs: [],
+            list: [
+              "PR9 — Levada do Caldeirão Verde. Le long du canal à travers la forêt et plusieurs tunnels jusqu’au « Chaudron vert », où une cascade tombe dans un bassin rocheux. Environ 6,5 km aller jusqu’à la cascade ; le sentier complet jusqu’au Caldeirão do Inferno fait 8,7 km. Difficulté modérée, altitude 870–1 020 m. Par endroits, le chemin est étroit, avec du vide et des pierres mouillées.",
+              "PR9.1 — « Un chemin pour tous ». Un chemin plat et large de 1,9 km jusqu’au parc de Pico das Pedras, environ 45 minutes. Ni tunnels ni vide — idéal pour les enfants, les personnes âgées et tous ceux qui veulent simplement se promener en forêt.",
+            ],
+          },
+          {
+            heading: "Billets et parking",
+            paragraphs: [
+              "L’accès aux sentiers PR9 et PR9.1 se paie en ligne sur le portail SIMplifica : actuellement 4,50 € par personne de plus de 12 ans, gratuit jusqu’à 12 ans. À partir du 1er avril 2027, le PR9 passe à 15 €. Le parking du parc coûte 2 € de l’heure. La route d’accès est étroite et raide, à double sens avec des virages sans visibilité, et vers midi les places manquent souvent.",
+            ],
+          },
+          {
+            heading: "Comment j’organise les sorties à Queimadas",
+            paragraphs: [],
+            list: [
+              "Une journée complète sur la levada du Caldeirão Verde — environ 7 heures, 210 € par voiture jusqu’à 4 personnes. Je vous prends à votre hôtel, nous réservons les billets du sentier à l’avance, et la veille je vérifie la météo et le statut officiel du sentier.",
+              "Une promenade facile sur le PR9.1 — à combiner avec une journée dans l’est et le nord de l’île et les maisons de Santana. Une bonne option pour les familles avec enfants et ceux qui ne sont pas prêts pour une longue randonnée.",
+              "Nous arrivons tôt, avant le gros des voitures. Le matin, la forêt est plus calme, et la brume entre les troncs est particulièrement belle.",
+              "Je m’occupe de la conduite et du stationnement : vous n’avez pas à affronter vous-même la route de montagne.",
+            ],
+          },
+          {
+            heading: "Que prendre avec vous",
+            paragraphs: [],
+            list: [
+              "Des chaussures qui accrochent bien — les pierres le long de la levada sont souvent mouillées",
+              "Une veste de pluie et une couche chaude : à 900 mètres, il fait plus frais que sur la côte",
+              "Une lampe de poche ou frontale pour les tunnels du PR9",
+              "De l’eau et un en-cas",
+            ],
+          },
+        ],
+        cta: "Envie de parcourir la levada du Caldeirão Verde ou simplement de flâner dans la forêt de Queimadas ? Envoyez vos dates — Pavel choisira un jour selon la météo et réservera les billets du sentier.",
       },
     },
   },
@@ -1421,6 +1933,135 @@ export const articles: Article[] = [
         ],
         cta: "Want to see Guindaste at sunrise or as part of a day in the east? Send your dates — Pavel will pick a day by the forecast and suggest a route.",
       },
+      de: {
+        title: "Miradouro do Guindaste: gläserne Stege über dem Ozean an Madeiras Nordküste",
+        seoTitle: "Miradouro do Guindaste, Madeira: Glasstege, Sonnenaufgang, Anfahrt",
+        description:
+          "Der Miradouro do Guindaste in Faial: gläserne Stege über dem Atlantik, Blick von der Penha d’Águia bis zur Halbinsel São Lourenço und einer der schönsten Sonnenaufgänge der Insel. Der Unterschied zu Cabo Girão und wie ich Gäste hierher bringe.",
+        lead: "Wenn Ihnen der Skywalk am Cabo Girão gefallen hat, gibt es im Nordosten der Insel seine „kleine Schwester“: den Aussichtspunkt Guindaste in Faial. Hier ragt das Glas direkt über den Ozean, und die Plattform überblickt die halbe Nordküste. Was Sie sehen, wann Sie kommen sollten und wie ich diesen Ort in meine Touren einbaue.",
+        sections: [
+          {
+            heading: "Wo er liegt",
+            paragraphs: [
+              "Der Aussichtspunkt liegt an einem Hang an der Mündung der Ribeira do Faial, in der Gemeinde Faial im Kreis Santana, neben dem Strand von Faial. Von hier sehen Sie die Nordküste von Faial bis zur Halbinsel São Lourenço, den Felsen Penha d’Águia und an klaren Tagen sogar die Insel Porto Santo. Auf Englisch heißt er oft Crane Viewpoint — guindaste ist das portugiesische Wort für „Kran“.",
+            ],
+          },
+          {
+            heading: "Die gläsernen Stege",
+            paragraphs: [
+              "Der Aussichtspunkt wurde 2021 zur Renovierung geschlossen und Ende August 2022 mit zwei gläsernen Stegen wiedereröffnet, die über den Ozean hinausragen. Unter Ihren Füßen: ein durchsichtiger Boden und die Brandung, die unten an die Felsen schlägt.",
+            ],
+          },
+          {
+            heading: "Der Unterschied zu Cabo Girão",
+            paragraphs: [],
+            list: [
+              "Cabo Girão liegt im Süden, zwischen Funchal und Câmara de Lobos. Seine Glasplattform steht über einer fast senkrechten Klippe von etwa 580 Metern: Sie blicken aus großer Höhe auf Felder und Ozean.",
+              "Guindaste liegt im Norden. Die Stege hängen niedrig über dem Wasser, aber direkt über der Brandung, und zu beiden Seiten öffnet sich eine lange Linie grüner Nordküste.",
+              "Am Cabo Girão halten meist viele Reisebusse; Guindaste ist ruhiger — außer bei Sonnenaufgang.",
+              "Beide passen in einen Tag rund um die Insel, an getrennten Tagen funktionieren sie aber besser: Cabo Girão mit dem Süden und Westen, Guindaste mit dem Osten, Santana und dem Wald von Queimadas.",
+            ],
+          },
+          {
+            heading: "Sonnenaufgang über dem Ozean",
+            paragraphs: [
+              "Guindaste blickt nach Osten und ist damit einer der besten Orte der Insel für den Sonnenaufgang: Die Sonne steigt direkt aus dem Atlantik hinter der Halbinsel São Lourenço. Laut dem Bürgermeister von Santana kommen die ersten Besucher ab 7 Uhr. Im Winter geht die Sonne später auf, Sie können also eher gegen 8 Uhr kommen.",
+            ],
+          },
+          {
+            heading: "Gut zu wissen vor dem Besuch",
+            paragraphs: [
+              "Im Frühjahr 2026 war der Aussichtspunkt zwei Monate wegen Bauarbeiten geschlossen — für einen Haltebügel und einen besseren Zugang für Menschen mit eingeschränkter Mobilität. Jetzt ist er wieder geöffnet, rund um die Uhr, mit kostenlosem Parkplatz und Toiletten — bei Sonnenaufgang kann der Parkplatz allerdings voll sein. Die alte Stelle am Klippenrand daneben ist aus Sicherheitsgründen gesperrt: Klettern Sie für ein Foto nicht über die Absperrungen.",
+            ],
+          },
+          {
+            heading: "Wie ich Gäste hierher bringe",
+            paragraphs: [],
+            list: [
+              "Ich wohne in Machico im Osten der Insel, nicht weit von Faial — zum Sonnenaufgang bin ich mit Ihnen also vor den meisten Besuchern dort.",
+              "Guindaste gehört zu meinem Tag im Osten und Norden: Pico do Facho über Machico, Porto da Cruz, Guindaste, die dreieckigen Häuser von Santana und der Wald von Queimadas.",
+              "Die Variante mit Sonnenaufgang: Wir sehen die Sonne über dem Ozean aufgehen und fahren dann die Nordküste entlang weiter.",
+              "Der Preis gilt pro Auto, nicht pro Person: bis zu 4 Gäste, ab 150 € für 5 Stunden. Abholung am Hotel oder Kreuzfahrtschiff.",
+            ],
+          },
+          {
+            heading: "Was Sie mitnehmen sollten",
+            paragraphs: [],
+            list: [
+              "Eine Windjacke: An der Nordspitze weht fast immer Wind",
+              "Eine warme Schicht, wenn Sie zum Sonnenaufgang kommen",
+              "Schuhe, in denen Sie bequem Treppen gehen",
+              "Ein geladenes Handy — Fotos auf dem Glas über der Brandung lohnen sich",
+            ],
+          },
+        ],
+        cta: "Möchten Sie Guindaste bei Sonnenaufgang oder bei einem Tag im Osten sehen? Senden Sie Ihre Daten — Pavel wählt einen Tag nach der Vorhersage und schlägt eine Route vor.",
+      },
+      fr: {
+        title:
+          "Miradouro do Guindaste : passerelles vitrées au-dessus de l’océan sur la côte nord de Madère",
+        seoTitle: "Miradouro do Guindaste, Madère : passerelles vitrées, lever du soleil, accès",
+        description:
+          "Le Miradouro do Guindaste à Faial : passerelles vitrées au-dessus de l’Atlantique, vue de la Penha d’Águia à la péninsule de São Lourenço et l’un des plus beaux levers de soleil de l’île. Ce qui le distingue de Cabo Girão et comment j’y emmène mes visiteurs.",
+        lead: "Si vous avez aimé le skywalk de Cabo Girão, le nord-est de l’île a sa « petite sœur » : le belvédère de Guindaste à Faial. Ici, le verre s’avance au-dessus de l’océan, et la plateforme embrasse la moitié de la côte nord. Voici ce qu’il faut voir, quand venir et comment j’intègre ce lieu à mes sorties.",
+        sections: [
+          {
+            heading: "Où il se trouve",
+            paragraphs: [
+              "Le belvédère est accroché à une pente à l’embouchure de la Ribeira do Faial, dans la paroisse de Faial sur la commune de Santana, à côté de la plage de Faial. On y voit la côte nord de Faial jusqu’à la péninsule de São Lourenço, le rocher de Penha d’Águia et, par temps clair, même l’île de Porto Santo. En anglais, on l’appelle souvent Crane Viewpoint — guindaste signifie « grue » en portugais.",
+            ],
+          },
+          {
+            heading: "Les passerelles vitrées",
+            paragraphs: [
+              "Le belvédère a fermé pour travaux en 2021 et a rouvert fin août 2022 avec deux passerelles vitrées qui s’avancent au-dessus de l’océan. Sous vos pieds : un sol transparent et les vagues qui se brisent sur les rochers en contrebas.",
+            ],
+          },
+          {
+            heading: "Ce qui le distingue de Cabo Girão",
+            paragraphs: [],
+            list: [
+              "Cabo Girão est au sud, entre Funchal et Câmara de Lobos. Sa plateforme vitrée domine une falaise presque verticale d’environ 580 mètres : on regarde de très haut les champs et l’océan.",
+              "Guindaste est au nord. Les passerelles sont basses au-dessus de l’eau, mais juste au-dessus du ressac, avec de chaque côté une longue ligne de côte nord verdoyante.",
+              "Cabo Girão accueille généralement beaucoup d’autocars ; Guindaste est plus calme — sauf au lever du soleil.",
+              "Les deux tiennent dans une journée autour de l’île, mais ils se marient mieux avec des journées différentes : Cabo Girão avec le sud et l’ouest, Guindaste avec l’est, Santana et la forêt de Queimadas.",
+            ],
+          },
+          {
+            heading: "Le lever du soleil sur l’océan",
+            paragraphs: [
+              "Guindaste est orienté à l’est, ce qui en fait l’un des meilleurs endroits de l’île pour le lever du soleil : l’astre surgit de l’Atlantique derrière la péninsule de São Lourenço. Selon le maire de Santana, les premiers visiteurs arrivent dès 7 h. En hiver, le soleil se lève plus tard, vous pouvez donc venir plutôt vers 8 h.",
+            ],
+          },
+          {
+            heading: "Bon à savoir avant d’y aller",
+            paragraphs: [
+              "Au printemps 2026, le belvédère a fermé deux mois pour travaux — une barre d’appui et un meilleur accès pour les personnes à mobilité réduite. Il est de nouveau ouvert, 24 h/24, avec parking gratuit et toilettes — mais au lever du soleil, le parking peut être complet. L’ancien point de vue au bord de la falaise, juste à côté, est fermé pour des raisons de sécurité : ne franchissez pas les barrières pour une photo.",
+            ],
+          },
+          {
+            heading: "Comment j’y emmène mes visiteurs",
+            paragraphs: [],
+            list: [
+              "J’habite à Machico, à l’est de l’île, non loin de Faial — pour le lever du soleil, je peux donc vous y conduire avant la plupart des visiteurs.",
+              "Guindaste fait partie de ma journée est et nord : le Pico do Facho au-dessus de Machico, Porto da Cruz, Guindaste, les maisons triangulaires de Santana et la forêt de Queimadas.",
+              "L’option lever du soleil : nous regardons le soleil se lever sur l’océan, puis nous continuons le long de la côte nord.",
+              "Le prix s’entend par voiture, et non par personne : jusqu’à 4 personnes, à partir de 150 € pour 5 heures. Prise en charge à votre hôtel ou à votre navire de croisière.",
+            ],
+          },
+          {
+            heading: "Que prendre avec vous",
+            paragraphs: [],
+            list: [
+              "Un coupe-vent : sur le promontoire nord, il y a presque toujours du vent",
+              "Une couche chaude si vous venez pour le lever du soleil",
+              "Des chaussures confortables pour les marches",
+              "Un téléphone chargé — les photos sur le verre au-dessus du ressac en valent la peine",
+            ],
+          },
+        ],
+        cta: "Envie de voir Guindaste au lever du soleil ou lors d’une journée dans l’est ? Envoyez vos dates — Pavel choisira un jour selon la météo et vous proposera un itinéraire.",
+      },
     },
   },
   {
@@ -1679,6 +2320,122 @@ export const articles: Article[] = [
         ],
         cta: "Want to see the Santana houses, the Queimadas forest or take the children to the Theme Park? Send your dates — Pavel will plan a route for your group.",
       },
+      de: {
+        title: "Santana: dreieckige Strohdachhäuser und der Madeira-Themenpark",
+        seoTitle: "Santana, Madeira: Strohdachhäuser und der Madeira-Themenpark",
+        description:
+          "Warum die Häuser von Santana dreieckig sind, wo man sie kostenlos sieht, was einen im Madeira-Themenpark erwartet, Öffnungszeiten und wie man Santana mit dem Wald von Queimadas und dem Aussichtspunkt Guindaste verbindet.",
+        lead: "Santana ist eine kleine Stadt an der Nordküste Madeiras, und der ganze Kreis ist ein UNESCO-Biosphärenreservat. Ihr Symbol ist das dreieckige Strohdachhaus, längst das Aushängeschild der ganzen Insel. Gleich außerhalb der Stadt liegt der Madeira-Themenpark, ein entspannter Ausflug mit Kindern. Was Sie sehen können und wie ich Gäste hierher bringe.",
+        sections: [
+          {
+            heading: "Warum die Häuser dreieckig sind",
+            paragraphs: [
+              "Solche Häuser wurden seit der Zeit der ersten Siedler gebaut. Das Gerüst ist aus Holz — Holz gab es hier reichlich, und es hält die Wärme. Das Dach wurde mit Stroh vom Weizen und Roggen der nahen Felder gedeckt, und die steile Neigung ließ den Regen schnell ablaufen. Innen war es einfach: unten Küche und Schlafzimmer, unter dem Dach ein Speicher für die Ernte. Außen wurden die Häuser in kräftigen Farben gestrichen — blau, rot und weiß.",
+              "Diese Bauweise spiegelt die Abgeschiedenheit Santanas wider: Lange war der Ort über Land und See schwer zu erreichen, also baute man mit dem, was zur Hand war.",
+            ],
+          },
+          {
+            heading: "Wo man die Häuser sieht",
+            paragraphs: [
+              "Am einfachsten im Núcleo de Casas Típicas im Zentrum, neben dem Rathaus. Hier stehen mehrere Häuser beieinander, drinnen werden regionale Produkte und Souvenirs verkauft, und der Aussichtspunkt blickt über die grünen Felder Santanas. Der Eintritt ist frei. Einzelne Häuser sehen Sie auch in der Umgebung, und ein Strohdach-Schutzhaus steht im Waldpark Queimadas.",
+            ],
+          },
+          {
+            heading: "Der Madeira-Themenpark",
+            paragraphs: [
+              "Der Parque Temático da Madeira umfasst rund 7 Hektar am Rand von Santana und erzählt von Geschichte und Traditionen der Insel. Es gibt ein Dorf aus Santana-Häusern, Werkstätten für Stickerei, Korbflechterei, Wolle und Leinen, einen kleinen Bauernhof mit Tieren, Gärten, einen Nachbau der alten Monte-Bahn, einen See mit Booten, Multimedia-Pavillons, ein Labyrinth und einen Spielplatz.",
+              "Der Park ist dienstags bis sonntags von 10:00 bis 18:00 Uhr geöffnet, montags geschlossen. Parken ist kostenlos. Ein Besuch dauert meist 2–4 Stunden. Es gibt ein einfaches Eintrittsticket und ein Komplettticket mit Attraktionen; manche Aktivitäten kosten extra, prüfen Sie also vor dem Besuch die aktuellen Preise auf der Website des Parks. Am besten passt er zu Familien mit Kindern und ist eine gute Wahl für einen Regentag.",
+            ],
+          },
+          {
+            heading: "Was es in der Nähe noch gibt",
+            paragraphs: [],
+            list: [
+              "Waldpark Queimadas — uralter Lorbeerwald und Start der Levada Caldeirão Verde, in den Hügeln oberhalb von Santana, eine kurze Fahrt vom Zentrum.",
+              "Der Aussichtspunkt Guindaste in Faial — gläserne Stege über dem Ozean und einer der schönsten Sonnenaufgänge der Insel.",
+              "Pico do Arieiro — der dritthöchste Gipfel Madeiras; die Straße hinauf führt durch die Berge oberhalb von Santana.",
+            ],
+          },
+          {
+            heading: "Wie ich Gäste nach Santana bringe",
+            paragraphs: [],
+            list: [
+              "Santana gehört zu meinem Tag im Osten und Norden: Pico do Facho über Machico, Porto da Cruz, Guindaste, die Häuser von Santana und der Wald von Queimadas.",
+              "Wenn Sie mit Kindern reisen, tauschen wir den langen Waldspaziergang gegen ein paar Stunden im Themenpark — ich passe die Route an.",
+              "Für die Häuser braucht man meist 20–30 Minuten: Fotos, Souvenirs, der Blick über die Felder. Der Rest des Tages gehört der Natur.",
+              "Der Preis gilt pro Auto, nicht pro Person: bis zu 4 Gäste, ab 150 € für 5 Stunden. Abholung am Hotel oder Kreuzfahrtschiff.",
+            ],
+          },
+          {
+            heading: "Gut zu wissen",
+            paragraphs: [],
+            list: [
+              "Der Themenpark ist montags geschlossen — planen Sie ihn für einen anderen Tag",
+              "Das Wetter im Norden wechselt schnell: Nehmen Sie Regenjacke und eine warme Schicht mit",
+              "Kommen Sie morgens zu den Häusern im Zentrum, bevor die Reisebusse eintreffen",
+            ],
+          },
+        ],
+        cta: "Möchten Sie die Häuser von Santana, den Wald von Queimadas sehen oder mit den Kindern in den Themenpark? Senden Sie Ihre Daten — Pavel plant eine Route für Ihre Gruppe.",
+      },
+      fr: {
+        title: "Santana : maisons triangulaires au toit de chaume et le Parc thématique de Madère",
+        seoTitle: "Santana, Madère : maisons au toit de chaume et Parc thématique",
+        description:
+          "Pourquoi les maisons de Santana sont triangulaires, où les voir gratuitement, ce qui vous attend au Parc thématique de Madère, les horaires, et comment combiner Santana avec la forêt de Queimadas et le belvédère de Guindaste.",
+        lead: "Santana est une petite ville de la côte nord de Madère, et toute sa commune est une réserve de biosphère de l’UNESCO. Son symbole est la maison triangulaire au toit de chaume, devenue depuis longtemps l’emblème de toute l’île. Juste à la sortie de la ville se trouve le Parc thématique de Madère, une sortie facile avec des enfants. Voici ce qu’il faut voir et comment j’y emmène mes visiteurs.",
+        sections: [
+          {
+            heading: "Pourquoi les maisons sont triangulaires",
+            paragraphs: [
+              "Ces maisons ont été construites dès l’époque des premiers colons. La charpente est en bois — il y en avait en abondance et il garde la chaleur. Le toit était couvert de la paille du blé et du seigle cultivés dans les champs voisins, et sa forte pente évacuait vite la pluie. L’intérieur était simple : cuisine et chambre en bas, un grenier sous le toit pour la récolte. À l’extérieur, les maisons étaient peintes de couleurs vives — bleu, rouge et blanc.",
+              "Cette architecture reflète l’isolement de Santana : longtemps difficile d’accès par la terre comme par la mer, on y construisait avec ce que l’on avait sous la main.",
+            ],
+          },
+          {
+            heading: "Où voir les maisons",
+            paragraphs: [
+              "Le plus simple est le Núcleo de Casas Típicas, au centre, à côté de la mairie. Plusieurs maisons y sont regroupées, on y vend des produits locaux et des souvenirs, et le belvédère donne sur les champs verdoyants de Santana. L’entrée est gratuite. Vous verrez aussi des maisons isolées dans les environs, et une maison-abri au toit de chaume se trouve dans le parc forestier de Queimadas.",
+            ],
+          },
+          {
+            heading: "Le Parc thématique de Madère",
+            paragraphs: [
+              "Le Parque Temático da Madeira s’étend sur environ 7 hectares en bordure de Santana et raconte l’histoire et les traditions de l’île. On y trouve un village de maisons de Santana, des ateliers de broderie, de vannerie, de laine et de lin, une petite ferme avec des animaux, des jardins, une réplique de l’ancien train de Monte, un lac avec des barques, des pavillons multimédias, un labyrinthe et une aire de jeux.",
+              "Le parc est ouvert du mardi au dimanche, de 10 h à 18 h, et fermé le lundi. Le parking est gratuit. Une visite dure généralement 2 à 4 heures. Il existe un billet d’entrée simple et un billet complet avec attractions ; certaines activités sont payantes à part, vérifiez donc les prix en vigueur sur le site du parc avant d’y aller. Il convient surtout aux familles avec enfants et constitue une bonne option par temps de pluie.",
+            ],
+          },
+          {
+            heading: "À voir aussi à proximité",
+            paragraphs: [],
+            list: [
+              "Parc forestier de Queimadas — forêt de lauriers ancestrale et départ de la levada du Caldeirão Verde, dans les hauteurs de Santana, à quelques minutes du centre en voiture.",
+              "Le belvédère de Guindaste à Faial — passerelles vitrées au-dessus de l’océan et l’un des plus beaux levers de soleil de l’île.",
+              "Pico do Arieiro — troisième plus haut sommet de Madère ; la route qui y monte traverse les montagnes au-dessus de Santana.",
+            ],
+          },
+          {
+            heading: "Comment j’emmène mes visiteurs à Santana",
+            paragraphs: [],
+            list: [
+              "Santana fait partie de ma journée est et nord : le Pico do Facho au-dessus de Machico, Porto da Cruz, Guindaste, les maisons de Santana et la forêt de Queimadas.",
+              "Si vous voyagez avec des enfants, nous pouvons remplacer la longue promenade en forêt par quelques heures au Parc thématique — j’adapte l’itinéraire.",
+              "Les maisons prennent généralement 20 à 30 minutes : photos, souvenirs, vue sur les champs. Le reste de la journée est consacré à la nature.",
+              "Le prix s’entend par voiture, et non par personne : jusqu’à 4 personnes, à partir de 150 € pour 5 heures. Prise en charge à votre hôtel ou à votre navire de croisière.",
+            ],
+          },
+          {
+            heading: "Bon à savoir",
+            paragraphs: [],
+            list: [
+              "Le Parc thématique est fermé le lundi — prévoyez-le un autre jour",
+              "Le temps change vite dans le nord : prenez une veste de pluie et une couche chaude",
+              "Venez voir les maisons du centre le matin, avant l’arrivée des autocars",
+            ],
+          },
+        ],
+        cta: "Envie de voir les maisons de Santana, la forêt de Queimadas ou d’emmener les enfants au Parc thématique ? Envoyez vos dates — Pavel préparera un itinéraire pour votre groupe.",
+      },
     },
   },
   {
@@ -1689,12 +2446,16 @@ export const articles: Article[] = [
     infographic: {
       src: {
         en: "/assets/madeira-beaches-map-en.webp",
+        de: "/assets/madeira-beaches-map-en.webp",
+        fr: "/assets/madeira-beaches-map-en.webp",
         ru: "/assets/madeira-beaches-map-ru.webp",
         be: "/assets/madeira-beaches-map-ru.webp",
         uk: "/assets/madeira-beaches-map-ru.webp",
       },
       alt: {
         en: "Map of Madeira with 31 numbered beaches and ocean pools, coloured by type, with entry prices",
+        de: "Karte von Madeira mit 31 nummerierten Stränden und Meeresschwimmbecken, farblich nach Typ markiert, mit Eintrittspreisen",
+        fr: "Carte de Madère avec 31 plages et piscines naturelles numérotées, colorées selon leur type, avec les prix d’entrée",
         ru: "Карта Мадейры: 31 пляж и океанский бассейн, номера и цвета по типу, цены на вход",
         be: "Карта Мадэйры: 31 пляж і акіянскі басейн, нумары і колеры па тыпе, цэны на ўваход",
         uk: "Карта Мадейри: 31 пляж та океанський басейн, номери й кольори за типом, ціни на вхід",
@@ -1947,6 +2708,224 @@ export const articles: Article[] = [
         ],
         cta: "Want to swim in the Porto Moniz lava pools or find a calm beach for the children? Send your dates — Pavel will plan a route for your group.",
       },
+      de: {
+        title: "Strände und Meeresschwimmbecken auf Madeira: 31 Orte von Machico bis Porto Moniz",
+        seoTitle: "Strände und Naturpools auf Madeira: wo man baden kann, Preise 2026",
+        description:
+          "Alle Strände und Meerwasserbecken Madeiras nach Region: Sand, Kiesel, die Lavapools von Porto Moniz und Seixal, die Badeanlagen von Funchal, Eintrittspreise 2026 und wo man mit Kindern baden kann.",
+        lead: "Madeira ist eine Vulkaninsel, lange Sandstrände sind hier selten. Dafür gibt es natürlichen schwarzen Sand, Kieselstrände, Lavapools und Badeanlagen mit Meerwasser, in denen man auch bei rauer See ruhig schwimmen kann. Ich wohne in Machico und habe selbst an jedem dieser Orte gebadet, vom Osten bis in den Norden. Wie jeder Ort ist, was der Eintritt kostet und wohin man mit Kindern geht.",
+        sections: [
+          {
+            heading: "Was man über Madeiras Strände wissen sollte",
+            paragraphs: [
+              "Die meisten Strände der Insel sind Kieselstrände aus glatten, dunklen Steinen. Natürlicher Sand ist hier schwarz und vulkanisch: Sie finden ihn in Seixal, an der Prainha bei Caniçal und in Teilen der Praia Formosa. Goldenen Sand gibt es nur an zwei künstlichen Stränden, in Calheta und Machico — er wurde aus Marokko herangeschafft.",
+              "Die zweite Besonderheit sind die Badeanlagen (complexos balneares). Das sind Badebereiche direkt am Ufer: Meerwasserbecken, Liegen, Duschen und Treppen ins Meer. Bei rauer See wird der Zugang zum Meer geschlossen, in den Becken kann man aber weiter schwimmen. Rettungsschwimmer sind während der Badesaison, meist von Juni bis September, an Stränden und in den Anlagen im Einsatz.",
+            ],
+          },
+          {
+            heading: "Der Osten: Machico, Caniçal und São Lourenço",
+            paragraphs: [],
+            list: [
+              "Prainha do Caniçal — eine kleine Bucht mit natürlichem schwarzem Sand an der Halbinsel São Lourenço. Vom Parkplatz auf der Klippe geht man zu Fuß hinunter; unten gibt es ein Café. Bei Flut bleibt fast kein Sand, kommen Sie also morgens.",
+              "Praia da Ribeira de Natal — ein ruhiger Strand in Caniçal am Ende der Promenade vom Walmuseum. Sehr klares Wasser, Liegen, Sonnenschirme, eine Bar und Parkplätze.",
+              "Complexo Balnear do Caniçal — eine 2003 eröffnete Anlage: zwei Meerwasserbecken (für Erwachsene und Kinder) und zwei Treppen ins Meer. Der Eintritt kostet.",
+              "Praia de Machico (Banda d’Além) — ein Strand mit goldenem marokkanischem Sand in der Bucht von Machico. Wellenbrecher halten das Meer ruhig, deshalb kommen Familien mit Kindern hierher.",
+              "Praia de São Roque — ein Kieselstrand in derselben Bucht, zwischen Flussmündung und der Kapelle São Roque von 1489. Eintritt frei, mit Einrichtungen.",
+              "Praia de São Lourenço — ein wilder Kieselstrand an der Nordseite der Halbinsel São Lourenço, unterhalb des Wegs PR8. Man steigt zu Fuß hinab, es gibt keine Einrichtungen, nehmen Sie also Wasser und Proviant mit. Ein schöner Ort für ein Bad nach der Wanderung.",
+            ],
+          },
+          {
+            heading: "Santa Cruz und Caniço",
+            paragraphs: [],
+            list: [
+              "Praia das Palmeiras in Santa Cruz — zwei Bereiche: ein Becken und ein Kieselstrand. Vom Ufer aus sieht man Flugzeuge am Flughafen landen.",
+              "Complexo Balnear da Ribeira da Boaventura — zwei Becken, eine kleine geschützte Bucht mit Meerzugang, Liegen, Umkleiden und eine Terrasse. Eine gute Wahl für Familien.",
+              "Aquaparque Madeira — der einzige Wasserpark des Archipels, gleich neben dieser Anlage: Rutschen, ein Black Hole, ein Strömungskanal und ein Kinderbereich. Nur im Sommer geöffnet; Preise auf der Website des Parks prüfen.",
+              "Praia dos Reis Magos in Caniço — ein Kieselstrand mit klarem Wasser, Rettungsschwimmern, einer Bar und Liegenverleih. In der Nähe gibt es ein Tauchzentrum.",
+              "Lido Galomar — eine Anlage auf den Vulkanfelsen von Caniço de Baixo: Meerwasserbecken, Kinderbecken, Tauchzentrum und ein Panoramaaufzug die Klippe hinunter.",
+              "Strand von Garajau — ein Kieselstrand unterhalb der Christusstatue im Meeresschutzgebiet Garajau. Die Straße hinunter ist für Besucher gesperrt, also nimmt man die Seilbahn. Hervorragend zum Schnorcheln.",
+            ],
+          },
+          {
+            heading: "Funchal",
+            paragraphs: [
+              "Die Badeanlagen von Funchal betreibt die städtische Gesellschaft Frente MarFunchal. 2026 kostet der Eintritt zu Lido, Ponta Gorda, Barreirinha und Doca do Cavacas 6 € für Erwachsene, 2 € für 7- bis 17-Jährige und ist bis 6 Jahre frei. Liege oder Sonnenschirm kosten je 2,50 €. Praia Formosa, Gorgulho und Almirante Reis sind kostenlos.",
+            ],
+            list: [
+              "Complexo Balnear da Barreirinha — in der Altstadt, mit Blick auf den Hafen. Sonnenterrassen, bequemer Meerzugang, Rettungsschwimmer und Blaue Flagge. Saison: Juni bis September.",
+              "Praia do Almirante Reis — ein Kieselstrand mitten im Zentrum, zwischen Praça da Autonomia und dem Fort. Der Meeresboden fällt schnell ab.",
+              "Complexo Balnear do Lido — die bekannteste Anlage der Stadt: zwei Meerwasserbecken (eines für Erwachsene, eines für Kinder mit Rutschen) und Meerzugang. Hier kann man das ganze Jahr schwimmen.",
+              "Praia do Gorgulho — ein kleiner kostenloser Kieselstrand an der Lido-Promenade. Duschen und Toiletten, kein Rettungsschwimmer.",
+              "Complexo Balnear da Ponta Gorda (Poças do Governador) — Meerwasserbecken für Erwachsene und Kinder, Meerzugang und ein Spielplatz. Ein Beckenlifter hilft Gästen mit eingeschränkter Mobilität.",
+              "Doca do Cavacas (Poças do Gomes) — Lavapools und eine kleine Sonnenterrasse mit Blick auf Cabo Girão. Ein Tunnel führt zur Praia Formosa.",
+              "Praia Formosa — der größte kostenlose Strand der Insel: etwa 2 km aus vier Abschnitten mit Kieseln und dunklem Sand. Von hier führt die Promenade bis Câmara de Lobos.",
+            ],
+          },
+          {
+            heading: "Der Südwesten: von Câmara de Lobos bis Calheta",
+            paragraphs: [],
+            list: [
+              "Praia do Vigário — der Hauptstrand von Câmara de Lobos, kostenlos, gleich südlich des zentralen Platzes. Cafés und der Fischerhafen liegen daneben.",
+              "Fajã dos Padres — ein Kieselstrand am Fuß einer Klippe, nur mit der Seilbahn oder dem Boot erreichbar. Unten gibt es ein Restaurant, Weinberge und einen Biohof. Die Seilbahn kostet.",
+              "Praia da Ribeira Brava — Kiesel und schwarzer Sand an der Uferpromenade. Daneben eine Anlage mit Becken, Kinderbecken, Bar und Meerzugang.",
+              "Praia da Ponta do Sol — ein Kieselstrand in der geschützten Bucht der sonnigsten Stadt der Insel. Treppen führen ins Wasser.",
+              "Praia da Madalena do Mar — Kiesel und schwarzer Sand in einem ruhigen Dorf zwischen Bananenplantagen.",
+              "Praia da Calheta — Madeiras erster künstlicher Strand (2004): 100 Meter marokkanischer Sand zwischen zwei Wellenbrechern. Ruhiges, flaches Wasser, gut für Kinder. Gleich daneben liegt die kieselige Praia do Calhau.",
+            ],
+          },
+          {
+            heading: "Der Norden: Porto Moniz, Seixal, São Vicente, Santana",
+            paragraphs: [],
+            list: [
+              "Naturpools von Porto Moniz — die wichtigsten Lavapools der Insel, etwa 3.800 m². 2026 kostet der Eintritt 3 € für Erwachsene, mit Rettungsschwimmern, Umkleiden und Bar. Die Becken von Cachalote nebenan sind kostenlos, aber ohne Rettungsschwimmer.",
+              "Naturpools von Seixal (Poças das Lesmas) — Lavapools mit einem Steinbogen. Seit 2024 gibt es einen Rettungsschwimmer, der Eintritt kostet 2,50 €. Toiletten, Duschen und eine Bar.",
+              "Praia do Porto do Seixal — ein natürlicher schwarzer Sandstrand am Hafen von Seixal vor grünen Bergen, mit einem kleinen Wasserfall in der Nähe.",
+              "Piscinas Calamar in São Vicente — ein Naturbecken zwischen den Felsen am Hotel Calamar. Bei Ebbe ist es am sichersten; bei Flut schlagen Wellen ins Becken.",
+              "Complexo Balnear do Calhau de São Jorge — drei Becken und eine Süßwasserlagune bis 5 Meter Tiefe an der Flussmündung. Das Meer ist hier rau und bei Surfern beliebt.",
+              "Praia do Faial — ein Kieselstrand an der Mündung des Faial-Flusses: Meerwasser-Kinderbecken, Spielplatz und Erste-Hilfe-Station. Darüber liegt der Aussichtspunkt Guindaste.",
+            ],
+          },
+          {
+            heading: "Wie man wählt",
+            paragraphs: [],
+            list: [
+              "Mit kleinen Kindern — der Sand in Calheta und Machico oder die Kinderbecken von Lido, Ponta Gorda, Caniçal und Ribeira da Boaventura.",
+              "Zum Schnorcheln — das Schutzgebiet Garajau, Reis Magos und Ribeira de Natal, wo das Wasser am klarsten ist.",
+              "Für die Aussicht — Seixal, die Prainha bei Caniçal und Fajã dos Padres.",
+              "Bei rauer See wählen Sie die Becken. Die Nordküste ist öfter rau als der Süden, und bei hohen Wellen können die Pools von Porto Moniz und Seixal schließen.",
+            ],
+          },
+          {
+            heading: "Wie ich mit Gästen baden gehe",
+            paragraphs: [],
+            list: [
+              "Ein Bad passt in jede Route. Im Osten halten wir an der Prainha oder in Machico, im Nordwesten an den Lavapools von Porto Moniz und Seixal.",
+              "Mit Kindern wähle ich Orte mit Rettungsschwimmern und Kinderbecken und lege den Halt passend zu Gezeiten und Wetter.",
+              "Der Preis gilt pro Auto, nicht pro Person: bis zu 4 Gäste, ab 150 € für 5 Stunden. Abholung am Hotel oder Kreuzfahrtschiff. Nehmen Sie Badesachen und ein Handtuch mit.",
+            ],
+          },
+          {
+            heading: "Gut zu wissen",
+            paragraphs: [],
+            list: [
+              "Nehmen Sie Badeschuhe für Kieselstrände mit — die Steine sind rutschig und unbequem",
+              "Rettungsschwimmer sind in der Badesaison im Einsatz, meist Juni bis September; im Winter schließen viele Anlagen oder haben kürzere Öffnungszeiten",
+              "Achten Sie auf die Flaggen und gesperrte Meerzugänge: Gehen Sie bei Wellengang nicht ins Meer",
+              "Die Eintrittspreise ändern sich jedes Jahr — prüfen Sie vor dem Besuch die Website der Anlage",
+            ],
+          },
+        ],
+        cta: "Möchten Sie in den Lavapools von Porto Moniz schwimmen oder einen ruhigen Strand für die Kinder finden? Senden Sie Ihre Daten — Pavel plant eine Route für Ihre Gruppe.",
+      },
+      fr: {
+        title: "Plages et piscines naturelles de Madère : 31 lieux de Machico à Porto Moniz",
+        seoTitle: "Plages et piscines naturelles de Madère : où se baigner, prix 2026",
+        description:
+          "Toutes les plages et piscines d’eau de mer de Madère par zone : sable, galets, piscines de lave de Porto Moniz et Seixal, complexes balnéaires de Funchal, prix d’entrée 2026 et où se baigner avec des enfants.",
+        lead: "Madère est une île volcanique : les longues plages de sable y sont rares. En revanche, on y trouve du sable noir naturel, des plages de galets, des piscines de lave et des complexes balnéaires d’eau de mer où l’on nage tranquillement même par mer agitée. J’habite à Machico et je me suis baigné moi-même dans chacun de ces lieux, de l’est au nord. Voici comment est chacun d’eux, ce que coûte l’entrée et où aller avec des enfants.",
+        sections: [
+          {
+            heading: "Ce qu’il faut savoir sur les plages de Madère",
+            paragraphs: [
+              "La plupart des plages de l’île sont des plages de galets sombres et lisses. Le sable naturel y est noir et volcanique : on le trouve à Seixal, à la Prainha près de Caniçal et sur une partie de la Praia Formosa. Le sable doré n’existe que sur deux plages artificielles, à Calheta et à Machico — il a été importé du Maroc.",
+              "L’autre particularité, ce sont les complexes balnéaires (complexos balneares) : des espaces de baignade au bord de l’eau, avec piscines d’eau de mer, transats, douches et échelles vers l’océan. Quand la mer est agitée, l’accès à l’océan ferme, mais on peut toujours nager dans les piscines. Des maîtres-nageurs surveillent plages et complexes pendant la saison balnéaire, généralement de juin à septembre.",
+            ],
+          },
+          {
+            heading: "L’est : Machico, Caniçal et São Lourenço",
+            paragraphs: [],
+            list: [
+              "Prainha do Caniçal — une petite crique de sable noir naturel près de la péninsule de São Lourenço. On descend à pied depuis le parking au sommet de la falaise ; il y a un café en bas. À marée haute, il ne reste presque plus de sable : venez le matin.",
+              "Praia da Ribeira de Natal — une plage tranquille à Caniçal, au bout de la promenade qui part du Musée de la baleine. Eau très claire, transats, parasols, bar et parking.",
+              "Complexo Balnear do Caniçal — un complexe ouvert en 2003 : deux piscines d’eau de mer (adultes et enfants) et deux échelles vers l’océan. Entrée payante.",
+              "Praia de Machico (Banda d’Além) — une plage de sable doré marocain dans la baie de Machico. Les digues gardent la mer calme, c’est pourquoi les familles avec enfants y viennent.",
+              "Praia de São Roque — une plage de galets dans la même baie, entre l’embouchure de la rivière et la chapelle São Roque de 1489. Entrée gratuite, avec équipements.",
+              "Praia de São Lourenço — une plage de galets sauvage sur le versant nord de la péninsule de São Lourenço, en contrebas du sentier PR8. On y descend à pied et il n’y a aucun équipement : prenez de l’eau et de quoi manger. Idéale pour une baignade après la randonnée.",
+            ],
+          },
+          {
+            heading: "Santa Cruz et Caniço",
+            paragraphs: [],
+            list: [
+              "Praia das Palmeiras à Santa Cruz — deux espaces : une piscine et une plage de galets. Depuis le rivage, on voit les avions atterrir à l’aéroport.",
+              "Complexo Balnear da Ribeira da Boaventura — deux piscines, une petite baie abritée avec accès à la mer, transats, vestiaires et terrasse. Un bon choix pour les familles.",
+              "Aquaparque Madeira — le seul parc aquatique de l’archipel, à côté du même complexe : toboggans, trou noir, rivière lente et espace enfants. Ouvert l’été uniquement ; vérifiez les prix sur le site du parc.",
+              "Praia dos Reis Magos à Caniço — une plage de galets à l’eau claire, avec maîtres-nageurs, bar et location de transats. Un centre de plongée se trouve à proximité.",
+              "Lido Galomar — un complexe sur les rochers volcaniques de Caniço de Baixo : piscine d’eau de mer, bassin pour enfants, centre de plongée et ascenseur panoramique le long de la falaise.",
+              "Plage de Garajau — une plage de galets sous la statue du Christ, dans la réserve marine de Garajau. La route qui y descend est fermée aux visiteurs : on prend le téléphérique. Excellent spot de snorkeling.",
+            ],
+          },
+          {
+            heading: "Funchal",
+            paragraphs: [
+              "Les complexes de Funchal sont gérés par la société municipale Frente MarFunchal. En 2026, l’entrée au Lido, à Ponta Gorda, Barreirinha et Doca do Cavacas coûte 6 € pour les adultes, 2 € pour les 7–17 ans, et elle est gratuite jusqu’à 6 ans. Transat ou parasol : 2,50 € chacun. La Praia Formosa, Gorgulho et Almirante Reis sont gratuites.",
+            ],
+            list: [
+              "Complexo Balnear da Barreirinha — dans la vieille ville, face au port. Solariums, accès facile à la mer, maîtres-nageurs et Pavillon bleu. Saison : de juin à septembre.",
+              "Praia do Almirante Reis — une plage de galets en plein centre, entre la Praça da Autonomia et le fort. Le fond descend rapidement.",
+              "Complexo Balnear do Lido — le complexe le plus connu de la ville : deux piscines d’eau de mer (une pour adultes, une pour enfants avec toboggans) et accès à l’océan. On peut s’y baigner toute l’année.",
+              "Praia do Gorgulho — une petite plage de galets gratuite sur la promenade du Lido. Douches et toilettes, pas de maître-nageur.",
+              "Complexo Balnear da Ponta Gorda (Poças do Governador) — piscines d’eau de mer pour adultes et enfants, accès à la mer et aire de jeux. Un élévateur aide les personnes à mobilité réduite à entrer dans l’eau.",
+              "Doca do Cavacas (Poças do Gomes) — piscines de lave et petit solarium face à Cabo Girão. Un tunnel mène à la Praia Formosa.",
+              "Praia Formosa — la plus grande plage gratuite de l’île : environ 2 km répartis en quatre sections de galets et de sable sombre. La promenade va d’ici jusqu’à Câmara de Lobos.",
+            ],
+          },
+          {
+            heading: "Le sud-ouest : de Câmara de Lobos à Calheta",
+            paragraphs: [],
+            list: [
+              "Praia do Vigário — la plage principale de Câmara de Lobos, gratuite, juste au sud de la place centrale. Cafés et port de pêche à côté.",
+              "Fajã dos Padres — une plage de galets au pied d’une falaise, accessible uniquement par téléphérique ou en bateau. En bas : un restaurant, des vignes et une ferme bio. Le téléphérique est payant.",
+              "Praia da Ribeira Brava — galets et sable noir sur le front de mer. À côté, un complexe avec piscines, bassin pour enfants, bar et accès à la mer.",
+              "Praia da Ponta do Sol — une plage de galets dans la baie abritée de la ville la plus ensoleillée de l’île. Des marches mènent à l’eau.",
+              "Praia da Madalena do Mar — galets et sable noir dans un village tranquille au milieu des bananeraies.",
+              "Praia da Calheta — la première plage artificielle de Madère (2004) : 100 mètres de sable marocain entre deux digues. Eau calme et peu profonde, idéale pour les enfants. La Praia do Calhau, de galets, est juste à côté.",
+            ],
+          },
+          {
+            heading: "Le nord : Porto Moniz, Seixal, São Vicente, Santana",
+            paragraphs: [],
+            list: [
+              "Piscines naturelles de Porto Moniz — les principales piscines de lave de l’île, environ 3 800 m². En 2026, l’entrée coûte 3 € pour les adultes, avec maîtres-nageurs, vestiaires et bar. Les bassins de Cachalote, juste à côté, sont gratuits mais sans surveillance.",
+              "Piscines naturelles de Seixal (Poças das Lesmas) — des piscines de lave avec une arche de pierre. Un maître-nageur est présent depuis 2024 et l’entrée coûte 2,50 €. Toilettes, douches et bar.",
+              "Praia do Porto do Seixal — une plage de sable noir naturel près du port de Seixal, face aux montagnes vertes, avec une petite cascade à proximité.",
+              "Piscinas Calamar à São Vicente — une piscine naturelle entre les rochers près de l’hôtel Calamar. Plus sûre à marée basse ; à marée haute, les vagues entrent dans le bassin.",
+              "Complexo Balnear do Calhau de São Jorge — trois piscines et un lagon d’eau douce jusqu’à 5 mètres de profondeur à l’embouchure de la rivière. La mer y est agitée et prisée des surfeurs.",
+              "Praia do Faial — une plage de galets à l’embouchure de la rivière de Faial : bassin d’eau de mer pour enfants, aire de jeux et poste de secours. Le belvédère de Guindaste la surplombe.",
+            ],
+          },
+          {
+            heading: "Comment choisir",
+            paragraphs: [],
+            list: [
+              "Avec de jeunes enfants — le sable de Calheta et de Machico, ou les bassins pour enfants du Lido, de Ponta Gorda, de Caniçal et de Ribeira da Boaventura.",
+              "Pour le snorkeling — la réserve de Garajau, Reis Magos et Ribeira de Natal, où l’eau est la plus claire.",
+              "Pour la vue — Seixal, la Prainha près de Caniçal et Fajã dos Padres.",
+              "Si la mer est agitée, choisissez les piscines. La côte nord est plus souvent agitée que le sud, et par grosses vagues les piscines de Porto Moniz et de Seixal peuvent fermer.",
+            ],
+          },
+          {
+            heading: "Comment j’emmène mes visiteurs se baigner",
+            paragraphs: [],
+            list: [
+              "Une baignade s’intègre à n’importe quel itinéraire. À l’est, nous nous arrêtons à la Prainha ou à Machico ; au nord-ouest, aux piscines de lave de Porto Moniz et de Seixal.",
+              "Avec des enfants, je choisis des lieux surveillés avec bassins pour enfants, et je cale l’arrêt selon la marée et la météo.",
+              "Le prix s’entend par voiture, et non par personne : jusqu’à 4 personnes, à partir de 150 € pour 5 heures. Prise en charge à votre hôtel ou à votre navire. Prenez un maillot et une serviette.",
+            ],
+          },
+          {
+            heading: "Bon à savoir",
+            paragraphs: [],
+            list: [
+              "Prenez des chaussures d’eau pour les plages de galets — les pierres sont glissantes et inconfortables",
+              "Les maîtres-nageurs sont présents en saison balnéaire, généralement de juin à septembre ; en hiver, beaucoup de complexes ferment ou réduisent leurs horaires",
+              "Respectez les drapeaux et les accès à la mer fermés : n’entrez pas dans l’océan quand les vagues sont fortes",
+              "Les prix d’entrée changent chaque année — vérifiez sur le site du complexe avant d’y aller",
+            ],
+          },
+        ],
+        cta: "Envie de nager dans les piscines de lave de Porto Moniz ou de trouver une plage calme pour les enfants ? Envoyez vos dates — Pavel préparera un itinéraire pour votre groupe.",
+      },
       be: {
         title: "Пляжы і акіянскія басейны Мадэйры: 31 месца ад Машыку да Порту-Моніша",
         seoTitle: "Пляжы Мадэйры і прыродныя басейны: дзе купацца, цэны 2026",
@@ -2175,6 +3154,8 @@ export function getArticle(slug: string) {
 
 export const articlesHeading: Record<Lang, string> = {
   en: "Articles for planning your trip",
+  de: "Artikel zur Reiseplanung",
+  fr: "Articles pour préparer votre voyage",
   be: "Артыкулы для планавання паездкі",
   uk: "Статті для планування поїздки",
   ru: "Статьи для планирования поездки",

@@ -60,6 +60,54 @@ const copy = {
     float: "Plan my trip",
     close: "Close",
   },
+  de: {
+    route: {
+      text: "Sollen wir eine Route passend zum Wetter und zu Ihren Interessen finden?",
+      action: "Anfrage senden",
+    },
+    tour: {
+      text: "Fragen? Besprechen Sie die Tour direkt.",
+      whatsapp: "WhatsApp",
+      call: "Anrufen",
+      note: "Pavel bestätigt nach Ihrer Anfrage den Kontaktweg.",
+    },
+    instagram: { text: "Entdecken Sie eine andere Seite Madeiras", action: "Instagram öffnen" },
+    retreat: {
+      text: "Bereit, über Termine zu sprechen?",
+      dates: "Nach den nächsten Terminen der Woche der Stille fragen",
+      family: "Programm der Familienreise erhalten",
+    },
+    family: {
+      text: "Möchten Sie das Programm der Familienreise?",
+      action: "Familienwoche besprechen",
+    },
+    float: "Meine Reise planen",
+    close: "Schließen",
+  },
+  fr: {
+    route: {
+      text: "Et si l’on choisissait un itinéraire selon la météo et vos envies ?",
+      action: "Envoyer une demande",
+    },
+    tour: {
+      text: "Des questions ? Parlons du voyage directement.",
+      whatsapp: "WhatsApp",
+      call: "Appeler",
+      note: "Pavel confirme le moyen de contact après votre demande.",
+    },
+    instagram: { text: "Découvrez une autre facette de Madère", action: "Ouvrir Instagram" },
+    retreat: {
+      text: "Prêt à parler des dates ?",
+      dates: "Demander les prochaines dates de la Semaine du silence",
+      family: "Recevoir le programme du voyage en famille",
+    },
+    family: {
+      text: "Souhaitez-vous le programme du voyage en famille ?",
+      action: "Discuter de la semaine en famille",
+    },
+    float: "Préparer mon voyage",
+    close: "Fermer",
+  },
   be: {
     route: { text: "Падабраць маршрут пад надвор'е і вашы інтарэсы?", action: "Пакінуць заяўку" },
     tour: {

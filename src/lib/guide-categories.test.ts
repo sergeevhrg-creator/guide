@@ -28,7 +28,7 @@ test("churches guide opens with Santa Catarina and every card is written in all 
   assert.ok(churches);
   assert.equal(churches.cards[0]?.id, "churches-santa-catarina");
   for (const card of churches.cards) {
-    for (const lang of ["en", "be", "uk", "ru"] as const) {
+    for (const lang of ["en", "de", "fr", "be", "uk", "ru"] as const) {
       for (const field of [card.description, card.benefit, card.fit, card.practical, card.area]) {
         assert.ok(field[lang].length > 20 || field === card.area, `${card.id} ${lang} too short`);
       }

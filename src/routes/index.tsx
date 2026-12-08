@@ -30,9 +30,18 @@ import { CustomRouteOffer } from "@/components/CustomRouteOffer";
 import { RequestCta } from "@/components/RequestCta";
 import { useOpenRequest } from "@/lib/use-open-request";
 export const Route = createFileRoute("/")({
-  validateSearch: (search: Record<string, unknown>): { lang?: "en" | "ru" | "be" | "uk" } => {
+  validateSearch: (
+    search: Record<string, unknown>,
+  ): { lang?: "en" | "ru" | "be" | "uk" | "de" | "fr" } => {
     const lang = search["lang"];
-    return lang === "en" || lang === "ru" || lang === "be" || lang === "uk" || lang === "de" || lang === "fr" ? { lang } : {};
+    return lang === "en" ||
+      lang === "ru" ||
+      lang === "be" ||
+      lang === "uk" ||
+      lang === "de" ||
+      lang === "fr"
+      ? { lang }
+      : {};
   },
   head: ({ match }) => {
     const lang = match.search.lang ?? "en";
@@ -43,6 +52,20 @@ export const Route = createFileRoute("/")({
           "Private Madeira tours and Funchal shore excursions with local guide Pavel for 1–4 guests: mountains, levadas, ocean pools, Funchal. Own route: €30/hour.",
         keywords:
           "Madeira private tours, private guided tours Madeira, Madeira day tours, Funchal private tours, Funchal shore excursions, Pico do Areeiro sunrise tour",
+      },
+      de: {
+        title: "Private Touren auf Madeira & Landausflüge mit lokalem Guide",
+        description:
+          "Private Touren auf Madeira und Landausflüge ab Funchal mit Guide Pavel für 1–4 Gäste, auf Englisch: Berge, Levadas, Naturpools, Funchal. Eigene Route: 30 €/Stunde.",
+        keywords:
+          "Madeira private Touren, Madeira Ausflüge, Madeira Tagestouren, privater Guide Madeira, Landausflug Funchal, Pico do Areeiro Sonnenaufgang Tour",
+      },
+      fr: {
+        title: "Excursions privées à Madère avec un guide francophone",
+        description:
+          "Excursions privées à Madère et escales à Funchal avec Pavel, guide local francophone, pour 1 à 4 personnes : montagne, levadas, piscines naturelles, Funchal. Itinéraire libre : 30 €/h.",
+        keywords:
+          "excursion privée Madère, guide francophone Madère, visite guidée Madère, excursions Funchal, excursion escale Funchal, lever du soleil Pico do Areeiro",
       },
       ru: {
         title: "Экскурсии на Мадейре на русском — частный гид Павел",
@@ -93,6 +116,8 @@ export const Route = createFileRoute("/")({
 
 const contactPavelLabel = {
   en: "Contact Pavel",
+  de: "Pavel kontaktieren",
+  fr: "Contacter Pavel",
   be: "Звязацца з Паўлам",
   uk: "Зв’язатися з Павлом",
   ru: "Связаться с Павлом",
@@ -100,6 +125,8 @@ const contactPavelLabel = {
 
 const brandDescriptor = {
   en: "Madeira Mosaic — private Madeira tours with Pavel.",
+  de: "Madeira Mosaic — private Touren auf Madeira mit Pavel.",
+  fr: "Madeira Mosaic — excursions privées à Madère avec Pavel.",
   be: "Madeira Mosaic («Мадэйра Мазаіка») — прыватныя экскурсіі па востраве з Паўлам.",
   uk: "Madeira Mosaic («Мадейра Мозаїка») — приватні екскурсії островом із Павлом.",
   ru: "Madeira Mosaic («Мадейра Мозаика») — индивидуальные экскурсии по острову с Павлом.",
@@ -107,6 +134,8 @@ const brandDescriptor = {
 
 const sevenDayLabel = {
   en: "7 DAYS",
+  de: "7 TAGE",
+  fr: "7 JOURS",
   be: "7 ДЗЁН",
   uk: "7 ДНІВ",
   ru: "7 ДНЕЙ",
@@ -154,22 +183,40 @@ function HomePage() {
   const pavelCta = {
     ru: "Подобрать экскурсию с Павлом",
     en: "Plan a tour with Pavel",
+    de: "Tour mit Pavel planen",
+    fr: "Préparer une excursion avec Pavel",
     be: "Падабраць экскурсію з Паўлам",
     uk: "Підібрати екскурсію з Павлом",
   }[lang];
-  const pavelCall = { ru: "Позвонить", en: "Call", be: "Патэлефанаваць", uk: "Зателефонувати" }[
-    lang
-  ];
+  const pavelCall = {
+    ru: "Позвонить",
+    en: "Call",
+    de: "Anrufen",
+    fr: "Appeler",
+    be: "Патэлефанаваць",
+    uk: "Зателефонувати",
+  }[lang];
   const pavelMore = {
     ru: "Подробнее о Павле",
     en: "More about Pavel",
+    de: "Mehr über Pavel",
+    fr: "En savoir plus sur Pavel",
     be: "Больш пра Паўла",
     uk: "Докладніше про Павла",
   }[lang];
-  const mobileMenuLabel = { ru: "Меню", en: "Menu", be: "Меню", uk: "Меню" }[lang];
+  const mobileMenuLabel = {
+    ru: "Меню",
+    en: "Menu",
+    de: "Menü",
+    fr: "Menu",
+    be: "Меню",
+    uk: "Меню",
+  }[lang];
   const mobileMenuCloseLabel = {
     ru: "Закрыть меню",
     en: "Close menu",
+    de: "Menü schließen",
+    fr: "Fermer le menu",
     be: "Закрыць меню",
     uk: "Закрити меню",
   }[lang];
@@ -219,6 +266,8 @@ function HomePage() {
                 {
                   ru: "Оставить заявку",
                   en: "Request a tour",
+                  de: "Tour anfragen",
+                  fr: "Demander une excursion",
                   be: "Пакінуць заяўку",
                   uk: "Залишити заявку",
                 }[lang]
@@ -330,6 +379,8 @@ function HomePage() {
                     {
                       {
                         en: "Hi, I’m Pavel — your guide",
+                        de: "Hallo, ich bin Pavel — Ihr Guide",
+                        fr: "Bonjour, je suis Pavel — votre guide",
                         be: "Прывітанне, я Павел — ваш гід",
                         uk: "Вітаю, я Павло — ваш гід",
                         ru: "Здравствуйте, я Павел — ваш гид",
@@ -340,6 +391,8 @@ function HomePage() {
                     {
                       {
                         en: "I live on Madeira and show guests around the island myself",
+                        de: "Ich lebe auf Madeira und zeige Gästen die Insel selbst — auf Englisch",
+                        fr: "Je vis à Madère et je fais moi-même découvrir l’île à mes visiteurs, en français",
                         be: "Жыву на Мадэйры і сам вазію гасцей па востраве",
                         uk: "Живу на Мадейрі й сам вожу гостей островом",
                         ru: "Живу на Мадейре и сам вожу гостей по острову",
@@ -402,6 +455,8 @@ function HomePage() {
                 {
                   {
                     en: "Tell Pavel what you would like to see, and he’ll personally suggest a fitting route.",
+                    de: "Sagen Sie Pavel, was Sie sehen möchten, und er schlägt Ihnen persönlich eine passende Route vor.",
+                    fr: "Dites à Pavel ce que vous aimeriez voir, et il vous proposera personnellement un itinéraire adapté.",
                     be: "Раскажыце Паўлу, што хочаце ўбачыць, — ён асабіста прапануе прыдатны маршрут.",
                     uk: "Розкажіть Павлу, що хочете побачити, — він особисто запропонує відповідний маршрут.",
                     ru: "Расскажите Павлу, что хотите увидеть, — он лично предложит подходящий маршрут.",
@@ -422,6 +477,8 @@ function HomePage() {
                   alt={
                     {
                       en: "Pavel Sergeev in Madeira",
+                      de: "Pavel Sergeev auf Madeira",
+                      fr: "Pavel Sergeev à Madère",
                       be: "Павел Сяргееў на Мадэйры",
                       uk: "Павло Сергєєв на Мадейрі",
                       ru: "Павел Сергеев на Мадейре",
@@ -711,6 +768,8 @@ function SectionHeading({ label, title }: { label: string; title: string }) {
 const allToursLabel = {
   ru: "Посмотреть все экскурсии",
   en: "View all tours",
+  de: "Alle Touren ansehen",
+  fr: "Voir toutes les excursions",
   be: "Паглядзець усе экскурсіі",
   uk: "Переглянути всі екскурсії",
 };

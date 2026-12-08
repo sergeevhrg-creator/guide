@@ -1,6 +1,12 @@
 import logo from "@/assets/brand/madeira-mosaic-logo-transparent-v2.png.asset.json";
 
-export function MosaicLogo({ compact = false, onDark = false }: { compact?: boolean; onDark?: boolean }) {
+export function MosaicLogo({
+  compact = false,
+  onDark = false,
+}: {
+  compact?: boolean;
+  onDark?: boolean;
+}) {
   return (
     <span className={onDark ? "inline-flex" : "inline-flex"}>
       <img

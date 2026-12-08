@@ -27,6 +27,28 @@ const pageCopy = {
     checked: "Checked",
     more: "Explore another guide section",
   },
+  de: {
+    guide: "Madeira-Reiseführer",
+    back: "Alle Abschnitte",
+    area: "Gebiet",
+    expect: "Was Sie erwartet",
+    fit: "Für wen es passt",
+    practical: "Praktische Hinweise",
+    source: "Offizielle Quelle",
+    checked: "Geprüft",
+    more: "Einen anderen Abschnitt entdecken",
+  },
+  fr: {
+    guide: "Guide de Madère",
+    back: "Toutes les sections du guide",
+    area: "Zone",
+    expect: "À quoi s’attendre",
+    fit: "Pour qui",
+    practical: "Infos pratiques",
+    source: "Source officielle",
+    checked: "Vérifié",
+    more: "Explorer une autre section du guide",
+  },
   be: {
     guide: "Гід па Мадэйры",
     back: "Усе раздзелы гіда",
@@ -65,24 +87,32 @@ const pageCopy = {
 const categorySeoTitles = {
   beaches: {
     en: "Madeira Beaches & Natural Swimming Pools",
+    de: "Strände & Naturschwimmbecken auf Madeira",
+    fr: "Plages & piscines naturelles de Madère",
     ru: "Пляжи Мадейры для купания и природные бассейны",
     be: "Пляжы Мадэйры і прыродныя басейны",
     uk: "Пляжі Мадейри для купання та природні басейни",
   },
   levadas: {
     en: "Madeira Levada Walks: Routes & Trail Rules",
+    de: "Levada-Wanderungen auf Madeira: Routen & Regeln",
+    fr: "Randonnées sur les levadas de Madère : itinéraires & règles",
     ru: "Левады Мадейры: маршруты и правила троп",
     be: "Левады Мадэйры: маршруты і правілы сцежак",
     uk: "Левади Мадейри: маршрути та правила стежок",
   },
   mountains: {
     en: "Madeira Mountains & Viewpoints: Pico do Areeiro & More",
+    de: "Berge & Aussichtspunkte auf Madeira: Pico do Areeiro & mehr",
+    fr: "Montagnes & belvédères de Madère : Pico do Areeiro & plus",
     ru: "Горы Мадейры и смотровые площадки: что посмотреть",
     be: "Горы Мадэйры і аглядныя пляцоўкі",
     uk: "Гори Мадейри та оглядові майданчики",
   },
   churches: {
     en: "Churches & Shrines of Madeira: History, Feasts, Pilgrimages",
+    de: "Kirchen & Heiligtümer Madeiras: Geschichte, Feste, Wallfahrten",
+    fr: "Églises & sanctuaires de Madère : histoire, fêtes, pèlerinages",
     ru: "Храмы и святыни Мадейры: история, праздники, православный храм",
     be: "Храмы і святыні Мадэйры: гісторыя і святы",
     uk: "Храми та святині Мадейри: історія і свята",
@@ -112,7 +142,14 @@ export const Route = createFileRoute("/madeira-guide_/$category")({
     const description = conciseMetaDescription(category.intro[lang]);
     const path = `/madeira-guide/${category.id}`;
     const canonical = `https://privateguidemadeira.com${path}?lang=${lang}`;
-    const ogLocale = { en: "en_GB", be: "be_BY", uk: "uk_UA", ru: "ru_RU" }[lang];
+    const ogLocale = {
+      en: "en_GB",
+      de: "de_DE",
+      fr: "fr_FR",
+      be: "be_BY",
+      uk: "uk_UA",
+      ru: "ru_RU",
+    }[lang];
 
     return {
       meta: [
@@ -154,7 +191,14 @@ function GuideCategoryPage() {
           {
             "@type": "ListItem",
             position: 1,
-            name: { en: "Home", be: "Галоўная", uk: "Головна", ru: "Главная" }[lang],
+            name: {
+              en: "Home",
+              de: "Startseite",
+              fr: "Accueil",
+              be: "Галоўная",
+              uk: "Головна",
+              ru: "Главная",
+            }[lang],
             item: `https://privateguidemadeira.com/?lang=${lang}`,
           },
           {

@@ -6,6 +6,8 @@ import { useLang } from "@/lib/i18n/lang";
 
 const labels = {
   en: ["Pause background motion", "Resume background motion"],
+  de: ["Hintergrundanimation anhalten", "Hintergrundanimation fortsetzen"],
+  fr: ["Mettre en pause l’animation d’arrière-plan", "Reprendre l’animation d’arrière-plan"],
   be: ["Спыніць рух фону", "Аднавіць рух фону"],
   uk: ["Зупинити рух фону", "Відновити рух фону"],
   ru: ["Остановить движение фона", "Возобновить движение фона"],

@@ -5,7 +5,11 @@ import { localizedSeoLinks } from "@/lib/seo";
 export const Route = createFileRoute("/cookies")({
   validateSearch: (search: Record<string, unknown>) => ({
     lang:
-      search.lang === "ru" || search.lang === "be" || search.lang === "uk"
+      search.lang === "ru" ||
+      search.lang === "be" ||
+      search.lang === "uk" ||
+      search["lang"] === "de" ||
+      search["lang"] === "fr"
         ? search.lang
         : ("en" as const),
   }),
@@ -18,6 +22,14 @@ export const Route = createFileRoute("/cookies")({
       en: [
         "Cookies and preferences — Madeira Mosaic",
         "Which cookies and local settings the Madeira Mosaic website uses, why they are needed and how to change your analytics and advertising consent.",
+      ],
+      de: [
+        "Cookies und Einstellungen — Madeira Mosaic",
+        "Welche Cookies und lokalen Einstellungen die Website Madeira Mosaic nutzt, wozu sie nötig sind und wie Sie Ihre Einwilligung zu Analyse und Werbung ändern.",
+      ],
+      fr: [
+        "Cookies et préférences — Madeira Mosaic",
+        "Quels cookies et réglages locaux le site Madeira Mosaic utilise, pourquoi ils sont nécessaires et comment modifier votre consentement à la mesure d’audience et à la publicité.",
       ],
       be: [
         "Файлы cookies і налады — Madeira Mosaic",

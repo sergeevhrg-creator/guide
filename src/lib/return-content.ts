@@ -197,6 +197,395 @@ export const returnContent = {
     },
     footer: "Madeira Mosaic · Private tours and journeys across Madeira",
   },
+  de: {
+    nav: {
+      home: "Madeira Mosaic",
+      tours: "Touren",
+      guide: "Reiseführer",
+      pavel: "Über Pavel",
+      week: "Die Woche",
+      activities: "Aktivitäten",
+      formats: "Für wen",
+      inquiry: "Nach Terminen fragen",
+    },
+    languages: "Englisch · Russisch · Belarussisch",
+    hero: {
+      eyebrow: "Ein fröhliches siebentägiges Familienabenteuer auf Madeira",
+      title: "Madeira. Zurück zum Wesentlichen",
+      subtitle: "Sieben Tage voller Freude, Ozean, Spiele und Entdeckungen für die ganze Familie",
+      cta: "Nach Terminen und Programm fragen",
+    },
+    facts: [
+      "Lebhafte Eindrücke für Kinder",
+      "Abenteuer, die die ganze Familie teilt",
+      "Alle paar Tage Baden und Ozean",
+      "Ein angenehmes Tempo für jedes Alter",
+      "Echte Erholung für die Eltern",
+      "Ein Plan B für Regentage, damit kein Tag verloren geht",
+    ],
+    host: {
+      label: "Autor und Gastgeber",
+      title: "Pavel Sergeev",
+      paragraphs: [
+        "Pavel lebt auf Madeira und begleitet die Reise auf Englisch, Französisch, Portugiesisch, Russisch oder Belarussisch; deutschsprachige Familien begleitet er auf Englisch. Er passt jeden Tag an die Familie, die Energie der Kinder und das Wetter auf der Insel an.",
+        "Die Woche ist für Familien mit einem oder zwei Kindern gedacht, auch mit jüngeren: Baden, Spiele, leichte Wanderungen und viel Zeit ohne Eile.",
+        "Altersgrenzen und Einschränkungen hängen von der jeweiligen Aktivität ab und werden vor der Buchung immer mit dem lizenzierten Partner bestätigt.",
+      ],
+    },
+    week: {
+      label: "Die Route",
+      title: "Sieben verschiedene Tage. Eine Inselgeschichte.",
+      intro: "Öffnen Sie jeden Tag für die Route, den Familienspaß und eine Alternative bei Regen.",
+    },
+    days: [
+      {
+        title: "Die Insel kennenlernen",
+        place: "Machico · der Ozean · Altstadt",
+        body: "Wir spazieren durch Altstadt und Bucht, sitzen zum ersten Mal gemeinsam am Tisch, lernen die Gruppe kennen und beginnen eine Familien-Schatzkarte mit dem ersten Sticker.",
+        joy: "Die Kinder planschen in der Bucht, jagen den ersten Sticker für die Schatzkarte, und alle teilen sich ein Eis auf der Promenade.",
+        weather:
+          "Bei Regen tauschen wir den Spaziergang gegen die Markthalle in Funchal und ein gemütliches Willkommensessen.",
+      },
+      {
+        title: "Den lebendigen Ozean spüren",
+        place: "Machico oder Caniçal · Atlantik",
+        body: "Eine Bootsfahrt mit einem lizenzierten Partner auf der Suche nach Delfinen, Walen, Schildkröten und Seevögeln. Begegnungen mit Wildtieren sind nie garantiert und hängen ganz vom Ozean ab.",
+        joy: "Die Spannung beim Absuchen der Wellen nach Delfinen, Wind in den Haaren an Deck und ein neuer Stempel für die Schatzkarte.",
+        weather:
+          "Bei rauer See verschiebt der Partner die Fahrt, und wir besuchen stattdessen die aquariumartigen Gezeitenbecken in Porto Moniz.",
+      },
+      {
+        title: "Den uralten Wald hören",
+        place: "Ribeiro Frio · Laurissilva · Balcões",
+        body: "Wir folgen einem leichten Levada-Weg durch den Lorbeerwald, erreichen den Aussichtspunkt Balcões und besuchen die Forellenzucht. Die Kinder dürfen vorangehen und Eidechsen, Bäche und versteckte Brücken entdecken.",
+        joy: "Die Forellen füttern, die besten Verstecke entlang der Levada finden und um die Wette zum Aussichtspunkt laufen.",
+        weather:
+          "Bei starkem Regen verkürzen wir den Weg und bleiben länger bei der überdachten Forellenzucht, dazu ein Halt in einem Spielecafé.",
+      },
+      {
+        title: "Handwerk berühren",
+        place: "Nordküste · Dorfwerkstatt",
+        body: "Wir besuchen ein Dorf an der Nordküste, lernen einen Handwerker kennen und probieren gemeinsam ein Handwerk aus. Handwerker und Werkstatt werden vom Partner im Voraus bestätigt.",
+        joy: "Etwas mit eigenen Händen machen und mit nach Hause nehmen, dazu ein Snack in einem Dorfcafé mit Meerblick.",
+        weather:
+          "Die Werkstatt ist drinnen, dieser Tag funktioniert also bei jedem Wetter — wir ergänzen einfach eine gemütliche Brettspielpause.",
+      },
+      {
+        title: "Das eigene Abenteuer wählen",
+        place: "Madeiras Bergpfade und die Korbschlittenfahrt",
+        body: "Je nach Wetter, offiziellem Wegstatus und Energie der Gruppe an diesem Morgen wählen wir eine familienfreundliche Wanderung, ein Picknick am Aussichtspunkt oder die berühmte Korbschlittenfahrt vom Monte hinunter.",
+        joy: "Im Korbschlitten den Hang hinuntersausen und ein Picknick mit Blick über Funchal.",
+        weather:
+          "Bei schlechtem Wetter tauschen wir Schlitten und Aussichtspunkte gegen den Tropengarten Monte Palace, der größtenteils geschützt ist.",
+      },
+      {
+        title: "Die Geschichte der Insel schmecken",
+        place: "Porto da Cruz · Engenhos do Norte",
+        body: "Wir verfolgen die Geschichte des Zuckerrohrs in der alten Mühle. Wenn der Partner es erlaubt, probieren Erwachsene Madeira-Rum oder Poncha, Kinder Zitrusfrüchte mit Honig. Dann ist Strandzeit, auf Wunsch Surfen und ein Café-Stopp.",
+        joy: "In den Wellen am Strand von Porto da Cruz planschen und eine erste Surfstunde mit Softboards für Kinder.",
+        weather:
+          "Ist das Meer zu rau für den Strand, bleiben wir länger in der Mühle und beenden den Tag in einem beheizten Pool.",
+      },
+      {
+        title: "Die Ernte der Woche einbringen",
+        place: "Weinberge über dem Atlantik",
+        body: "Wir erfahren, wie Trauben angebaut werden und Madeirawein entsteht. Besuche in Weinberg und Keller müssen im Voraus bestätigt werden. Erwachsene probieren Wein; Kinder bekommen Traubensaft und füllen gemeinsam ihr Stickerheft fertig.",
+        joy: "Trauben pflücken, wenn die Saison es erlaubt, mit Traubensaft anstoßen und die letzte Seite der Schatzkarte mit einem goldenen Sticker abschließen.",
+        weather:
+          "Ist der Weinberg wegen des Wetters geschlossen, gibt es eine Weinprobe für Erwachsene und eine Saftprobe für Kinder in einem überdachten Keller in Funchal.",
+      },
+    ],
+    activities: {
+      label: "Optionale Aktivitäten",
+      title: "Wählen Sie Ihre eigenen Familienabenteuer",
+      intro:
+        "Über das Tagesprogramm hinaus können Familien altersgerechte Aktivitäten hinzufügen. Alters- und Sicherheitsvoraussetzungen hängen immer von der jeweiligen Aktivität ab und werden vorab mit dem lizenzierten Partner bestätigt.",
+      items: [
+        {
+          title: "Aquaparque Madeira",
+          body: "Wasserrutschen und Becken für einen ganzen Tag Familienspaß, für die meisten Altersstufen geeignet, mit Rettungsschwimmern vor Ort.",
+        },
+        {
+          title: "Einführung ins Segeln",
+          body: "Ein sanfter Segeltörn mit einem erfahrenen Kapitän — eine schöne Art, die Küste gemeinsam als Familie zu sehen.",
+        },
+        {
+          title: "Surfen",
+          body: "Anfängerstunden mit Softboards und Lehrern, die es gewohnt sind, Kinder wie Eltern zu unterrichten.",
+        },
+        {
+          title: "SUP und Stand-up-Paddling",
+          body: "Paddeln auf ruhigem Wasser — eine entspannte Art für Kinder und Erwachsene, aufs Meer hinauszukommen.",
+        },
+        {
+          title: "Golf in Santo da Serra",
+          body: "Ein malerischer Platz über den Wolken, mit Schnupperstunden für ältere Kinder und Eltern.",
+        },
+        {
+          title: "Canyoning",
+          body: "Ein spannender Abstieg durch Wasserfälle und Becken — nur angeboten, wenn Alter, Größe und Können vom lizenzierten Partner bestätigt sind.",
+        },
+      ],
+    },
+    parentsCorner: {
+      label: "Zeit für Eltern",
+      title: "Orte zum Schwimmen, Durchatmen und einfach Sitzen",
+      body: "Eltern bleiben jederzeit für ihre Kinder verantwortlich, und ruhige Pausen sind einfach in den natürlichen Rhythmus des Familientages eingebaut — gemeinsam baden in Porto da Cruz oder Ponta Delgada, ein langes Mittagessen am Meer in Machico, ein ruhiger Kaffee auf einer Dorfterrasse mit Aussicht. Eltern bleiben während der ganzen Reise für ihre Kinder verantwortlich. Pavel stellt einen angenehmen Familienplan zusammen und koordiniert ihn, spezielle Aktivitäten führen lizenzierte Partner nach ihren Sicherheitsregeln durch.",
+    },
+    formats: {
+      label: "Familienvarianten",
+      title: "Dieselbe Insel, zugeschnitten auf Ihre Familie",
+      items: [
+        {
+          title: "Eine Familie mit kleinem Kind",
+          body: "Kürzere Wege, mehr Zeit an Strand und Pool und ein Tempo, das Raum für Mittagsschlaf und ungeplante Entdeckungen lässt.",
+        },
+        {
+          title: "Eine Familie mit zwei Kindern unterschiedlichen Alters",
+          body: "Aktivitäten, die sich anpassen — das ältere Kind probiert Surfen, während das jüngere in der Nähe planscht, und alle treffen sich zum Essen und zur Schatzkarte.",
+        },
+        {
+          title: "Eltern, die echte Erholung brauchen",
+          body: "Ruhige Abschnitte des Tages — Strandzeit, ein langes Mittagessen, ein kurzer leichter Spaziergang — so geplant, dass Eltern schwimmen, lesen oder nichts tun können und trotzdem bei ihren Kindern sind.",
+        },
+      ],
+    },
+    keepsakes: {
+      label: "Nach der Reise",
+      title: "Was Sie mit nach Hause nehmen",
+      body: "Eine verspielte Familien-Erinnerungskarte füllt sich mit Fotos, Stickern und Stempeln aus jedem Tag — eine Schatzsuche für Kinder und zugleich ein Andenken. Am letzten Tag klebt jeder seinen letzten Sticker ein und wählt eine Lieblingserinnerung.",
+    },
+    boundaries: {
+      label: "Fürsorge",
+      title: "Ihr Tempo und Ihr Wohlbefinden",
+      body: "Wählen Sie an jedem Tag ein ruhigeres Tempo, lassen Sie eine Aktivität aus oder bitten Sie um eine längere Pause — das Programm passt sich der Familie an. Fotos und Videos entstehen nur mit Zustimmung. Familienzeit und Ruhezeiten werden immer respektiert.",
+    },
+    notice: {
+      title: "Wichtig vor Ihrer Anfrage",
+      body: "Dies ist eine vorläufige Beschreibung eines Autorenprogramms, keine automatische Buchung. Unterkunft, Flüge, Mahlzeiten, Verkostungen, Tickets, Bootsfahrten und Leistungen Dritter sind nicht enthalten, sofern nicht ausdrücklich angegeben. Jede Aktivität hängt von Wetter, offiziellem Wegzugang und der Bestätigung durch Partner ab. Altersgrenzen und Sicherheitsauflagen für einzelne Aktivitäten legt der lizenzierte Partner fest und bestätigt sie vor der Buchung.",
+    },
+    form: {
+      label: "Nur Anfrage",
+      title: "Nach Terminen und Programm fragen",
+      intro:
+        "Sagen Sie Pavel, wer wann reist. Dieses Formular nimmt keine Zahlung entgegen und bestätigt keine Buchung.",
+      fields: {
+        name: "Name",
+        contact: "E-Mail, WhatsApp oder Telegram",
+        dates: "Wunschtermine",
+        guests: "Wer reist?",
+        note: "Was ist Ihnen bei dieser Reise wichtig?",
+      },
+      placeholders: {
+        name: "Ihr Name",
+        contact: "Wie Pavel Sie erreichen kann",
+        dates: "Zum Beispiel 12.–19. Oktober",
+        guests: "Familie; Alter der Kinder",
+        note: "Ein paar Sätze genügen",
+      },
+      submit: "Anfrage senden",
+      successTitle: "Ihre Anfrage ist notiert",
+      successBody:
+        "Dies ist ein visueller Prototyp, es wurde also nichts gesendet. Auf der fertigen Website antwortet Pavel persönlich.",
+      reset: "Weitere Anfrage schreiben",
+    },
+    footer: "Madeira Mosaic · Private Touren und Reisen auf Madeira",
+  },
+  fr: {
+    nav: {
+      home: "Madeira Mosaic",
+      tours: "Excursions",
+      guide: "Guide",
+      pavel: "À propos de Pavel",
+      week: "La semaine",
+      activities: "Activités",
+      formats: "Pour qui",
+      inquiry: "Demander les dates",
+    },
+    languages: "Français · Anglais · Russe · Biélorusse",
+    hero: {
+      eyebrow: "Une joyeuse aventure familiale de sept jours à Madère",
+      title: "Madère. Revenir à l’essentiel",
+      subtitle: "Sept jours de joie, d’océan, de jeux et de découvertes pour toute la famille",
+      cta: "Demander les dates et le programme",
+    },
+    facts: [
+      "Des impressions fortes pour les enfants",
+      "Des aventures partagées par toute la famille",
+      "Baignade et océan tous les deux ou trois jours",
+      "Un rythme confortable pour tous les âges",
+      "Un vrai repos pour les parents",
+      "Un plan B pour les jours de pluie, pour ne perdre aucune journée",
+    ],
+    host: {
+      label: "Auteur et hôte",
+      title: "Pavel Sergeev",
+      paragraphs: [
+        "Pavel vit à Madère et accompagne le voyage en français, anglais, portugais, russe ou biélorusse. Il adapte chaque journée à la famille, à l’énergie des enfants et à la météo de l’île.",
+        "La semaine est pensée pour les familles avec un ou deux enfants, y compris les plus jeunes : baignade, jeux, randonnées faciles et beaucoup de temps sans se presser.",
+        "Les limites d’âge et les éventuelles restrictions dépendent de l’activité choisie et sont toujours confirmées avec le partenaire agréé avant la réservation.",
+      ],
+    },
+    week: {
+      label: "L’itinéraire",
+      title: "Sept journées différentes. Une seule histoire de l’île.",
+      intro:
+        "Ouvrez chaque journée pour voir l’itinéraire, les plaisirs en famille et l’alternative en cas de pluie.",
+    },
+    days: [
+      {
+        title: "Faire connaissance avec l’île",
+        place: "Machico · l’océan · vieille ville",
+        body: "Nous flânons dans la vieille ville et la baie, partageons notre premier repas, faisons connaissance avec le groupe et commençons une carte de quête familiale avec le premier autocollant.",
+        joy: "Les enfants barbotent dans la baie, courent après le premier autocollant de la carte, et tout le monde partage une glace sur la promenade.",
+        weather:
+          "S’il pleut, nous remplaçons la promenade par le marché couvert de Funchal et un déjeuner d’accueil chaleureux.",
+      },
+      {
+        title: "Sentir l’océan vivant",
+        place: "Machico ou Caniçal · Atlantique",
+        body: "Une sortie en bateau avec un partenaire agréé à la recherche de dauphins, de baleines, de tortues et d’oiseaux marins. Les rencontres ne sont jamais garanties et dépendent entièrement de l’océan.",
+        joy: "Le frisson de scruter les vagues à la recherche des dauphins, le vent dans les cheveux sur le pont, et un nouveau tampon pour la carte.",
+        weather:
+          "Par mer agitée, le partenaire reporte la sortie et nous visitons plutôt les bassins naturels de Porto Moniz, comme un aquarium à ciel ouvert.",
+      },
+      {
+        title: "Écouter la forêt ancienne",
+        place: "Ribeiro Frio · Laurissilva · Balcões",
+        body: "Nous suivons un sentier de levada facile à travers la forêt de lauriers, atteignons le belvédère de Balcões et visitons la pisciculture de truites. Les enfants peuvent ouvrir la marche et repérer lézards, ruisseaux et ponts cachés.",
+        joy: "Nourrir les truites, dénicher les meilleures cachettes le long de la levada et faire la course jusqu’au belvédère.",
+        weather:
+          "Sous une forte pluie, nous raccourcissons la marche et restons plus longtemps à la pisciculture couverte, avec une halte dans un café-jeux.",
+      },
+      {
+        title: "Toucher l’artisanat",
+        place: "Côte nord · atelier de village",
+        body: "Nous visitons un village de la côte nord, rencontrons un artisan local et essayons ensemble un savoir-faire. L’artisan et l’atelier sont confirmés à l’avance par le partenaire.",
+        joy: "Fabriquer quelque chose de ses mains à rapporter à la maison, avec un goûter dans un café de village avec vue sur l’océan.",
+        weather:
+          "L’atelier est en intérieur : cette journée fonctionne par tous les temps — nous ajoutons simplement une pause jeux de société.",
+      },
+      {
+        title: "Choisir son aventure",
+        place: "Sentiers de montagne et luge en osier de Madère",
+        body: "Selon la météo, le statut officiel des sentiers et l’énergie du groupe ce matin-là, nous choisissons une marche adaptée aux familles, un pique-nique au belvédère ou la célèbre descente en luge d’osier depuis le Monte.",
+        joy: "Dévaler la colline dans la luge en osier et pique-niquer avec vue sur Funchal.",
+        weather:
+          "Par mauvais temps, nous remplaçons la luge et les belvédères par le jardin tropical du Monte Palace, en grande partie abrité.",
+      },
+      {
+        title: "Goûter l’histoire de l’île",
+        place: "Porto da Cruz · Engenhos do Norte",
+        body: "Nous retraçons l’histoire de la canne à sucre à l’ancienne distillerie. Si le partenaire le permet, les adultes goûtent le rhum de Madère ou la poncha, et les enfants des agrumes au miel. Ensuite, plage, surf facultatif et pause café.",
+        joy: "S’éclabousser dans les vagues de la plage de Porto da Cruz et essayer un premier cours de surf avec des planches en mousse pour les enfants.",
+        weather:
+          "Si la mer est trop agitée pour la plage, nous restons plus longtemps à la distillerie et terminons la journée dans une piscine chauffée.",
+      },
+      {
+        title: "Récolter les fruits de la semaine",
+        place: "Vignobles au-dessus de l’Atlantique",
+        body: "Nous découvrons comment on cultive le raisin et comment naît le vin de Madère. Les visites du vignoble et du chai doivent être confirmées à l’avance. Les adultes dégustent le vin ; les enfants ont du jus de raisin et terminent ensemble leur cahier d’autocollants.",
+        joy: "Cueillir du raisin si la saison le permet, trinquer au jus de raisin et compléter la dernière page de la carte avec un autocollant doré.",
+        weather:
+          "Si le vignoble est fermé à cause de la météo, nous faisons une dégustation de vin pour les grands et de jus pour les petits dans un chai couvert à Funchal.",
+      },
+    ],
+    activities: {
+      label: "Activités facultatives",
+      title: "Choisissez vos propres aventures en famille",
+      intro:
+        "En plus du programme quotidien, les familles peuvent ajouter des activités adaptées à l’âge des enfants. Les conditions d’âge et de sécurité dépendent toujours de l’activité et sont confirmées au préalable avec le partenaire agréé.",
+      items: [
+        {
+          title: "Aquaparque Madeira",
+          body: "Toboggans et piscines pour une journée complète de plaisir en famille, adaptés à la plupart des âges, avec maîtres-nageurs sur place.",
+        },
+        {
+          title: "Initiation à la voile",
+          body: "Une navigation douce avec un capitaine expérimenté, une belle façon de découvrir la côte en famille.",
+        },
+        {
+          title: "Surf",
+          body: "Cours pour débutants avec planches en mousse et moniteurs habitués à enseigner aux enfants comme aux parents.",
+        },
+        {
+          title: "SUP et paddle",
+          body: "Des sessions de paddle en eau calme, une façon détendue pour petits et grands d’aller sur l’océan.",
+        },
+        {
+          title: "Golf à Santo da Serra",
+          body: "Un parcours panoramique au-dessus des nuages, avec des séances d’initiation pour les grands enfants et les parents.",
+        },
+        {
+          title: "Canyoning",
+          body: "Une descente palpitante entre cascades et vasques — proposée uniquement une fois l’âge, la taille et le niveau confirmés par le partenaire agréé.",
+        },
+      ],
+    },
+    parentsCorner: {
+      label: "Du temps pour les parents",
+      title: "Des lieux pour nager, respirer et simplement s’asseoir",
+      body: "Les parents restent responsables de leurs enfants à tout moment, et les pauses au calme font simplement partie du rythme naturel de la journée en famille — une baignade ensemble à Porto da Cruz ou à Ponta Delgada, un long déjeuner au bord de l’océan à Machico, un café tranquille sur une terrasse de village avec vue. Les parents restent responsables de leurs enfants pendant tout le voyage. Pavel conçoit et coordonne un itinéraire familial confortable, tandis que les activités spécialisées sont encadrées par des partenaires agréés selon leurs règles de sécurité.",
+    },
+    formats: {
+      label: "Variantes en famille",
+      title: "La même île, adaptée à votre famille",
+      items: [
+        {
+          title: "Une famille avec un jeune enfant",
+          body: "Des marches plus courtes, plus de temps à la plage et à la piscine, et un rythme qui laisse place à la sieste et aux découvertes imprévues.",
+        },
+        {
+          title: "Une famille avec deux enfants d’âges différents",
+          body: "Des activités qui s’adaptent — l’aîné peut essayer le surf pendant que le plus jeune barbote à côté, et tout le monde se retrouve pour les repas et la carte de quête.",
+        },
+        {
+          title: "Des parents qui ont besoin d’un vrai repos",
+          body: "Des moments sans hâte — plage, long déjeuner, courte marche facile — prévus pour que les parents puissent nager, lire ou ne rien faire tout en restant avec leurs enfants.",
+        },
+      ],
+    },
+    keepsakes: {
+      label: "Après le voyage",
+      title: "Ce que vous rapportez",
+      body: "Une carte-souvenir ludique se remplit chaque jour de photos, d’autocollants et de tampons — une chasse au trésor pour les enfants autant qu’un souvenir. Le dernier jour, chacun colle son dernier autocollant et choisit son souvenir préféré.",
+    },
+    boundaries: {
+      label: "Attention",
+      title: "Votre rythme et votre confort",
+      body: "Choisissez un rythme plus calme n’importe quel jour, sautez une activité ou demandez une pause plus longue — le programme s’adapte à la famille. Photos et vidéos uniquement avec votre accord. Le temps en famille et les moments de repos sont toujours respectés.",
+    },
+    notice: {
+      title: "Important avant votre demande",
+      body: "Il s’agit d’une description préliminaire d’un programme d’auteur, et non d’une réservation automatique. Hébergement, vols, repas, dégustations, billets, sorties en mer et services de tiers ne sont pas inclus sauf mention expresse. Chaque activité dépend de la météo, de l’accès officiel aux sentiers et de la confirmation des partenaires. Les limites d’âge et les règles de sécurité des activités sont fixées et confirmées par le partenaire agréé avant la réservation.",
+    },
+    form: {
+      label: "Demande uniquement",
+      title: "Demander les dates et le programme",
+      intro:
+        "Dites à Pavel qui voyage et quand. Ce formulaire ne prend aucun paiement et ne confirme aucune réservation.",
+      fields: {
+        name: "Nom",
+        contact: "E-mail, WhatsApp ou Telegram",
+        dates: "Dates souhaitées",
+        guests: "Qui voyage ?",
+        note: "Qu’est-ce qui compte pour vous dans ce voyage ?",
+      },
+      placeholders: {
+        name: "Votre nom",
+        contact: "Comment Pavel peut vous joindre",
+        dates: "Par exemple, 12–19 octobre",
+        guests: "Famille ; âge des enfants",
+        note: "Quelques phrases suffisent",
+      },
+      submit: "Envoyer une demande",
+      successTitle: "Votre demande est notée",
+      successBody:
+        "Ceci est un prototype visuel, rien n’a donc été envoyé. Sur le site final, Pavel répondra personnellement.",
+      reset: "Écrire une autre demande",
+    },
+    footer: "Madeira Mosaic · Excursions et voyages privés à Madère",
+  },
   ru: {
     nav: {
       home: "Мозаика Мадейры",

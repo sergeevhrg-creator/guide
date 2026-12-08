@@ -26,6 +26,24 @@ const pageCopy = {
     request: "Request a tour",
     more: "More articles",
   },
+  de: {
+    guide: "Madeira-Reiseführer",
+    back: "Madeira-Reiseführer",
+    updated: "Aktualisiert",
+    tours: "Private Touren zu diesem Thema",
+    sources: "Quellen",
+    request: "Tour anfragen",
+    more: "Weitere Artikel",
+  },
+  fr: {
+    guide: "Guide de Madère",
+    back: "Guide de Madère",
+    updated: "Mis à jour",
+    tours: "Excursions privées sur ce thème",
+    sources: "Sources",
+    request: "Demander une excursion",
+    more: "Autres articles",
+  },
   be: {
     guide: "Гід па Мадэйры",
     back: "Гід па Мадэйры",
@@ -56,7 +74,9 @@ const pageCopy = {
 } as const;
 
 function formatDate(iso: string, lang: Lang) {
-  const locale = { en: "en-GB", be: "be-BY", uk: "uk-UA", ru: "ru-RU" }[lang];
+  const locale = { en: "en-GB", de: "de-DE", fr: "fr-FR", be: "be-BY", uk: "uk-UA", ru: "ru-RU" }[
+    lang
+  ];
   return new Date(`${iso}T12:00:00Z`).toLocaleDateString(locale, {
     day: "numeric",
     month: "long",
@@ -86,7 +106,14 @@ export const Route = createFileRoute("/articles/$slug")({
     const path = `/articles/${article.slug}`;
     const canonical = `https://privateguidemadeira.com${path}?lang=${lang}`;
     const image = imageCredits[article.imageId];
-    const ogLocale = { en: "en_GB", be: "be_BY", uk: "uk_UA", ru: "ru_RU" }[lang];
+    const ogLocale = {
+      en: "en_GB",
+      de: "de_DE",
+      fr: "fr_FR",
+      be: "be_BY",
+      uk: "uk_UA",
+      ru: "ru_RU",
+    }[lang];
     return {
       meta: [
         { title },
