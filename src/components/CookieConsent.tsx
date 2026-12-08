@@ -7,6 +7,8 @@ import { applyConsent } from "@/lib/tracking";
 
 const copy = {
   ru: {
+    short:
+      "Cookies Google Analytics и Google Ads — только с вашего согласия. Сайт работает одинаково при любом выборе.",
     title: "Cookies и аналитика",
     text: "Сайт хранит язык и настройки интерфейса. С вашего согласия мы также используем Google Analytics и Google Ads через Google Tag Manager, чтобы понимать, какие страницы и реклама полезны. Вы можете согласиться или отказаться — сайт работает одинаково.",
     acceptAll: "Принять все",
@@ -25,6 +27,8 @@ const copy = {
       "Google Ads: измерение заявок с рекламы и подбор аудитории. Без согласия рекламные cookies не ставятся и данные для персонализации не передаются.",
   },
   en: {
+    short:
+      "Google Analytics and Google Ads cookies only with your consent. The site works the same either way.",
     title: "Cookies and analytics",
     text: "The site stores your language and interface settings. With your consent we also use Google Analytics and Google Ads via Google Tag Manager to understand which pages and ads are useful. You can accept or decline — the site works the same either way.",
     acceptAll: "Accept all",
@@ -43,6 +47,8 @@ const copy = {
       "Google Ads: measuring enquiries from ads and audience matching. Without consent no advertising cookies are set and no data is shared for personalisation.",
   },
   be: {
+    short:
+      "Cookies Google Analytics і Google Ads — толькі з вашай згоды. Сайт працуе аднолькава пры любым выбары.",
     title: "Cookies і аналітыка",
     text: "Сайт захоўвае мову і налады інтэрфейсу. З вашай згоды мы таксама выкарыстоўваем Google Analytics і Google Ads праз Google Tag Manager, каб разумець, якія старонкі і рэклама карысныя. Вы можаце пагадзіцца або адмовіцца — сайт працуе аднолькава.",
     acceptAll: "Прыняць усе",
@@ -61,6 +67,8 @@ const copy = {
       "Google Ads: вымярэнне заявак з рэкламы і падбор аўдыторыі. Без згоды рэкламныя cookies не ставяцца і даныя для персаналізацыі не перадаюцца.",
   },
   uk: {
+    short:
+      "Cookies Google Analytics і Google Ads — лише за вашою згодою. Сайт працює однаково за будь-якого вибору.",
     title: "Cookies і аналітика",
     text: "Сайт зберігає мову й налаштування інтерфейсу. За вашою згодою ми також використовуємо Google Analytics і Google Ads через Google Tag Manager, щоб розуміти, які сторінки й реклама корисні. Ви можете погодитися або відмовитися — сайт працює однаково.",
     acceptAll: "Прийняти всі",
@@ -123,6 +131,8 @@ export function CookieConsent() {
 
   if (!open) return null;
 
+  const compactButton =
+    "h-auto min-h-11 whitespace-normal px-2 py-2 text-center text-xs font-bold leading-4";
   const toggle = "mt-1 h-5 w-5 shrink-0 cursor-pointer accent-mosaic-deep";
 
   return (
@@ -133,15 +143,30 @@ export function CookieConsent() {
       aria-modal="false"
       aria-labelledby="cookie-notice-title"
       aria-describedby="cookie-notice-description"
-      className="fixed inset-x-3 bottom-3 z-50 mx-auto max-h-[min(80dvh,42rem)] max-w-xl overflow-y-auto rounded-2xl border border-border bg-background p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom,0px))] shadow-2xl sm:inset-x-6"
+      className={
+        details
+          ? "fixed inset-x-3 bottom-3 z-50 mx-auto max-h-[min(80dvh,42rem)] max-w-xl overflow-y-auto rounded-2xl border border-border bg-background p-5 pb-[calc(1.25rem+env(safe-area-inset-bottom,0px))] shadow-2xl sm:inset-x-6"
+          : "fixed inset-x-2 bottom-2 z-50 mx-auto max-w-xl rounded-xl border border-border bg-background px-3 pb-[calc(0.75rem+env(safe-area-inset-bottom,0px))] pt-3 shadow-xl sm:inset-x-6"
+      }
     >
-      <h2 id="cookie-notice-title" className="font-display text-xl font-extrabold text-mosaic-deep">
+      {/* First view stays a slim bar: a visitor from an ad sees the page, not the notice. */}
+      <h2
+        id="cookie-notice-title"
+        className={details ? "font-display text-xl font-extrabold text-mosaic-deep" : "sr-only"}
+      >
         {t.title}
       </h2>
-      <p id="cookie-notice-description" className="mt-2 text-sm leading-6 text-muted-foreground">
-        {t.text}
+      <p
+        id="cookie-notice-description"
+        className={
+          details
+            ? "mt-2 text-sm leading-6 text-muted-foreground"
+            : "text-xs leading-5 text-muted-foreground"
+        }
+      >
+        {details ? t.text : t.short}
       </p>
-      <div className="mt-4 space-y-4">
+      <div className={details ? "mt-4 space-y-4" : "mt-2"}>
         {details && (
           <div className="space-y-4 rounded-xl bg-mosaic-mist p-4">
             <div>
@@ -178,16 +203,24 @@ export function CookieConsent() {
             </label>
           </div>
         )}
-        <div className="grid gap-2 sm:grid-cols-2">
+        <div className={details ? "grid gap-2 sm:grid-cols-2" : "grid grid-cols-3 gap-2"}>
           <Button
-            className="h-auto min-h-11 whitespace-normal py-3 text-center font-bold"
+            className={
+              details
+                ? "h-auto min-h-11 whitespace-normal py-3 text-center font-bold"
+                : compactButton
+            }
             onClick={() => decide({ analytics: true, marketing: true })}
           >
             {t.acceptAll}
           </Button>
           <Button
             variant="outline"
-            className="h-auto min-h-11 whitespace-normal py-3 text-center font-bold"
+            className={
+              details
+                ? "h-auto min-h-11 whitespace-normal py-3 text-center font-bold"
+                : compactButton
+            }
             onClick={() => decide({ analytics: false, marketing: false })}
           >
             {t.necessaryOnly}
@@ -210,11 +243,7 @@ export function CookieConsent() {
               </Button>
             </>
           ) : (
-            <Button
-              variant="ghost"
-              className="h-auto min-h-11 whitespace-normal py-3 text-center font-bold sm:col-span-2"
-              onClick={() => setDetails(true)}
-            >
+            <Button variant="ghost" className={compactButton} onClick={() => setDetails(true)}>
               {t.customise}
             </Button>
           )}
