@@ -1106,10 +1106,10 @@ export const mosaicContent: Record<
   },
   fr: {
     nav: ["Excursions", "Voyages", "Guide", "À propos de Pavel"],
-    heroSub: "Guide local francophone · itinéraire privé",
+    heroSub: "Guide local · excursion en anglais · itinéraire privé",
     heroTitle: "Excursions privées à Madère pour 1 à 4 personnes",
     heroText:
-      "Lever du soleil au Pico do Areeiro, Funchal, Fanal, Seixal et Porto Moniz. Pavel vous aide à choisir un itinéraire pour votre groupe et règle personnellement les détails. L’excursion se fait en français.",
+      "Lever du soleil au Pico do Areeiro, Funchal, Fanal, Seixal et Porto Moniz. Pavel vous aide à choisir un itinéraire pour votre groupe et règle personnellement les détails. L’excursion se fait en anglais.",
     toursCta: "Choisir une excursion",
     journeyCta: "Écrire à Pavel",
     productsLabel: "Quatre façons de voyager",
@@ -1184,9 +1184,9 @@ export const mosaicContent: Record<
     aboutText: [
       "Pavel vit à Madère et conçoit lui-même des itinéraires privés, en adaptant chaque journée à la météo et aux personnes venues.",
       "Derrière cela, des années dans les ressources humaines et dans des entreprises technologiques internationales : de l’attention aux personnes, aux détails et à une journée bien organisée.",
-      "Langues : français, russe, biélorusse, anglais, portugais ; comprend l’ukrainien.",
+      "Langues : anglais, russe, biélorusse, portugais, français ; comprend l’ukrainien. Les excursions se déroulent en anglais.",
     ],
-    aboutPoints: ["FR · EN · PT · RU · BE", "Jusqu’à 4 personnes", "Itinéraires selon la météo"],
+    aboutPoints: ["Excursion en anglais", "Jusqu’à 4 personnes", "Itinéraires selon la météo"],
     formTitle: "Demander un itinéraire",
     formText:
       "Dites ce que vous aimeriez voir. Pavel vous répondra personnellement et vous aidera à construire l’itinéraire.",

@@ -80,7 +80,7 @@ export const salesCopy = {
     "Понад 4 роки живе на Мадейрі й понад 10 років організовує поїздки Європою та Кіпром. Живе в Машику з родиною і сам возить гостей. Невеликі приватні поїздки у вашому темпі. Мови: російська, білоруська, англійська, французька, португальська; розуміє українську.",
     "Больше 4 лет живёт на Мадейре и больше 10 лет организует поездки по Европе и Кипру. Живёт в Машику с семьёй и сам возит гостей. Небольшие частные поездки в вашем темпе. Языки: русский, белорусский, английский, французский, португальский; понимает украинский.",
     "Lebt seit über 4 Jahren auf Madeira und organisiert seit über 10 Jahren Reisen durch Europa und Zypern. Wohnt mit seiner Familie in Machico und fährt die Gäste selbst. Kleine private Ausflüge in Ihrem Tempo. Die Tour findet auf Englisch statt. Sprachen: Russisch, Belarussisch, Englisch, Französisch, Portugiesisch; versteht Ukrainisch.",
-    "Vit à Madère depuis plus de 4 ans et organise des voyages en Europe et à Chypre depuis plus de 10 ans. Habite à Machico avec sa famille et conduit lui-même ses hôtes. Petites sorties privées à votre rythme. L’excursion se déroule en français. Langues : français, anglais, russe, biélorusse, portugais ; comprend l’ukrainien.",
+    "Vit à Madère depuis plus de 4 ans et organise des voyages en Europe et à Chypre depuis plus de 10 ans. Habite à Machico avec sa famille et conduit lui-même ses hôtes. Petites sorties privées à votre rythme. L’excursion se déroule en anglais. Langues : anglais, russe, biélorusse, portugais, français ; comprend l’ukrainien.",
   ),
   transport: l(
     "Pavel welcomes up to four guests in his sky-blue 2025 Volkswagen T-Cross. A child seat is prepared free of charge when requested in advance.",

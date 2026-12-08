@@ -49,7 +49,7 @@ const tourFactsLead: Record<Lang, (duration: string) => string> = {
   en: (d) => `Private tour with local guide Pavel: ${d}, 1–4 guests, by car.`,
   de: (d) => `Private Tour mit Guide Pavel (auf Englisch): ${d}, 1–4 Gäste, mit dem Auto.`,
   fr: (d) =>
-    `Excursion privée en français avec Pavel, guide local : ${d}, 1 à 4 personnes, en voiture.`,
+    `Excursion privée avec Pavel, guide local (en anglais) : ${d}, 1 à 4 personnes, en voiture.`,
   be: (d) => `Індывідуальная экскурсія па-беларуску з Паўлам: ${d}, 1–4 госці, на аўтамабілі.`,
   uk: (d) => `Індивідуальна екскурсія з гідом Павлом: ${d}, 1–4 гості, на автомобілі.`,
 };

@@ -402,7 +402,7 @@ export const returnContent = {
       formats: "Pour qui",
       inquiry: "Demander les dates",
     },
-    languages: "Français · Anglais · Russe · Biélorusse",
+    languages: "Anglais · Russe · Biélorusse",
     hero: {
       eyebrow: "Une joyeuse aventure familiale de sept jours à Madère",
       title: "Madère. Revenir à l’essentiel",
@@ -421,7 +421,7 @@ export const returnContent = {
       label: "Auteur et hôte",
       title: "Pavel Sergeev",
       paragraphs: [
-        "Pavel vit à Madère et accompagne le voyage en français, anglais, portugais, russe ou biélorusse. Il adapte chaque journée à la famille, à l’énergie des enfants et à la météo de l’île.",
+        "Pavel vit à Madère et accompagne le voyage en anglais, portugais, russe ou biélorusse. Il adapte chaque journée à la famille, à l’énergie des enfants et à la météo de l’île.",
         "La semaine est pensée pour les familles avec un ou deux enfants, y compris les plus jeunes : baignade, jeux, randonnées faciles et beaucoup de temps sans se presser.",
         "Les limites d’âge et les éventuelles restrictions dépendent de l’activité choisie et sont toujours confirmées avec le partenaire agréé avant la réservation.",
       ],

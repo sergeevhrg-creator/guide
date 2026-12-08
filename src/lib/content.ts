@@ -351,7 +351,7 @@ export const content = {
       ],
       points: [
         "Vit à Madère toute l’année et conduit lui-même",
-        "Conversation en français, russe, biélorusse, anglais ou portugais",
+        "Conversation en anglais, russe, biélorusse ou portugais",
         "Pas de sermon, pas de pression, pas de discours appris par cœur",
         "Petits groupes uniquement — trois ou quatre personnes",
       ],
@@ -404,7 +404,7 @@ export const content = {
         children: "ex. 2 enfants, 7 et 11 ans",
         meaningful: "Quelques phrases suffisent.",
       },
-      languages: ["Français", "Anglais", "Russe", "Biélorusse"],
+      languages: ["Anglais", "Russe", "Biélorusse"],
       experienceOptions: [
         "Le cœur sauvage de Madère",
         "Madère en famille",
@@ -424,7 +424,7 @@ export const content = {
       brand: "Madeira Mosaic",
       place: "Madère, Portugal",
       languagesLabel: "Langues",
-      languages: "Français · Anglais · Russe · Biélorusse",
+      languages: "Anglais · Russe · Biélorusse",
       byInquiry: "Uniquement sur demande",
       rights: "Site prototype. Toutes les images sont illustratives.",
     },
