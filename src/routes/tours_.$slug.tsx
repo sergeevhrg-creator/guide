@@ -554,7 +554,7 @@ function TourPage() {
               <ArrowLeft className="h-4 w-4" aria-hidden />
               {t.back}
             </a>
-            <div className="mt-6 grid items-center gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
+            <div className="mt-6 grid items-center gap-8 [&>*]:min-w-0 break-words hyphens-auto lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
               <img
                 src={image.src}
                 alt={image.alt[lang]}
