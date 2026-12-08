@@ -110,7 +110,7 @@ export function LanguageSwitcher({
             lang={code}
             title={langLabels[code]}
             onClick={() => setLang(code)}
-            className={`rounded px-1.5 py-1.5 text-xs font-extrabold transition sm:px-2.5 sm:text-sm ${active ? activeClass : idleClass}`}
+            className={`rounded px-1 py-1.5 text-xs font-extrabold transition sm:px-2.5 sm:text-sm ${active ? activeClass : idleClass}`}
           >
             {langShort[code]}
           </button>

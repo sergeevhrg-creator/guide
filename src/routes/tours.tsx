@@ -190,7 +190,7 @@ function ToursPage() {
           <Link to="/" search={{ lang }} className="min-w-0">
             <MosaicLogo />
           </Link>
-          <div className="ml-auto flex items-center gap-3">
+          <div className="ml-auto flex items-center gap-2 sm:gap-3">
             <LanguageSwitcher />
             <Button
               asChild
