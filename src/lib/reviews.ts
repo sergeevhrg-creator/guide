@@ -164,7 +164,10 @@ export function localizeReview(review: Review, lang: Lang) {
       : undefined;
   const translation = own ?? viaEnglish;
   return {
-    name: review.localizedName?.[lang] ?? review.name,
+    name:
+      review.localizedName?.[lang] ??
+      (lang === "de" || lang === "fr" ? review.localizedName?.en : undefined) ??
+      review.name,
     from: pick(review.from, lang, review.lang),
     trip: pick(review.trip, lang, review.lang),
     text: translation ?? review.text,
