@@ -111,7 +111,7 @@ export const Route = createFileRoute("/madeira-guide_/$category")({
     );
     const description = conciseMetaDescription(category.intro[lang]);
     const path = `/madeira-guide/${category.id}`;
-    const canonical = `https://guide.orthodoxmadeira.com${path}?lang=${lang}`;
+    const canonical = `https://privateguidemadeira.com${path}?lang=${lang}`;
     const ogLocale = { en: "en_GB", be: "be_BY", uk: "uk_UA", ru: "ru_RU" }[lang];
 
     return {
@@ -144,7 +144,7 @@ function GuideCategoryPage() {
   if (!category) return null;
 
   const copy = pageCopy[lang];
-  const canonical = `https://guide.orthodoxmadeira.com/madeira-guide/${category.id}?lang=${lang}`;
+  const canonical = `https://privateguidemadeira.com/madeira-guide/${category.id}?lang=${lang}`;
   const structuredData = {
     "@context": "https://schema.org",
     "@graph": [
@@ -155,13 +155,13 @@ function GuideCategoryPage() {
             "@type": "ListItem",
             position: 1,
             name: { en: "Home", be: "Галоўная", uk: "Головна", ru: "Главная" }[lang],
-            item: `https://guide.orthodoxmadeira.com/?lang=${lang}`,
+            item: `https://privateguidemadeira.com/?lang=${lang}`,
           },
           {
             "@type": "ListItem",
             position: 2,
             name: copy.guide,
-            item: `https://guide.orthodoxmadeira.com/madeira-guide?lang=${lang}`,
+            item: `https://privateguidemadeira.com/madeira-guide?lang=${lang}`,
           },
           {
             "@type": "ListItem",

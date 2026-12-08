@@ -84,7 +84,7 @@ export const Route = createFileRoute("/articles/$slug")({
     const title = titleWithBrand(copy.seoTitle);
     const description = conciseMetaDescription(copy.description);
     const path = `/articles/${article.slug}`;
-    const canonical = `https://guide.orthodoxmadeira.com${path}?lang=${lang}`;
+    const canonical = `https://privateguidemadeira.com${path}?lang=${lang}`;
     const image = imageCredits[article.imageId];
     const ogLocale = { en: "en_GB", be: "be_BY", uk: "uk_UA", ru: "ru_RU" }[lang];
     return {
@@ -97,7 +97,7 @@ export const Route = createFileRoute("/articles/$slug")({
         { property: "og:site_name", content: "Madeira Mosaic" },
         { property: "og:locale", content: ogLocale },
         { property: "og:url", content: canonical },
-        { property: "og:image", content: `https://guide.orthodoxmadeira.com${image.src}` },
+        { property: "og:image", content: `https://privateguidemadeira.com${image.src}` },
         { name: "twitter:card", content: "summary_large_image" },
         { name: "twitter:title", content: title },
         { name: "twitter:description", content: description },
@@ -119,7 +119,7 @@ function ArticlePage() {
   const copy = article.copy[lang];
   const t = pageCopy[lang];
   const image = imageCredits[article.imageId];
-  const canonical = `https://guide.orthodoxmadeira.com/articles/${article.slug}?lang=${lang}`;
+  const canonical = `https://privateguidemadeira.com/articles/${article.slug}?lang=${lang}`;
   const tours = article.relatedTours.flatMap((id) => {
     const tour = salesTours.find((item) => item.id === id);
     const pageSlug = getTourPageSlug(id);
@@ -141,7 +141,7 @@ function ArticlePage() {
     description: copy.description,
     inLanguage: lang,
     dateModified: article.updated,
-    image: `https://guide.orthodoxmadeira.com${image.src}`,
+    image: `https://privateguidemadeira.com${image.src}`,
     mainEntityOfPage: canonical,
     author: { "@type": "Person", name: "Pavel Sergeev" },
     publisher: { "@type": "Organization", name: "Madeira Mosaic" },

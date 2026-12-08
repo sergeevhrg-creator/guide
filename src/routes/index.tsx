@@ -65,7 +65,7 @@ export const Route = createFileRoute("/")({
           "індивідуальні екскурсії на Мадейрі, екскурсії на Мадейрі, приватні тури Мадейрою, екскурсія з порту Фуншал",
       },
     }[lang];
-    const canonical = `https://guide.orthodoxmadeira.com/?lang=${lang}`;
+    const canonical = `https://privateguidemadeira.com/?lang=${lang}`;
     return {
       meta: [
         { title: seo.title },
@@ -86,14 +86,14 @@ export const Route = createFileRoute("/")({
       ],
       links: [
         { rel: "canonical", href: canonical },
-        { rel: "alternate", hrefLang: "en", href: "https://guide.orthodoxmadeira.com/?lang=en" },
-        { rel: "alternate", hrefLang: "ru", href: "https://guide.orthodoxmadeira.com/?lang=ru" },
-        { rel: "alternate", hrefLang: "be", href: "https://guide.orthodoxmadeira.com/?lang=be" },
-        { rel: "alternate", hrefLang: "uk", href: "https://guide.orthodoxmadeira.com/?lang=uk" },
+        { rel: "alternate", hrefLang: "en", href: "https://privateguidemadeira.com/?lang=en" },
+        { rel: "alternate", hrefLang: "ru", href: "https://privateguidemadeira.com/?lang=ru" },
+        { rel: "alternate", hrefLang: "be", href: "https://privateguidemadeira.com/?lang=be" },
+        { rel: "alternate", hrefLang: "uk", href: "https://privateguidemadeira.com/?lang=uk" },
         {
           rel: "alternate",
           hrefLang: "x-default",
-          href: "https://guide.orthodoxmadeira.com/?lang=en",
+          href: "https://privateguidemadeira.com/?lang=en",
         },
       ],
     };

@@ -51,7 +51,7 @@ export const Route = createFileRoute("/tours")({
           "індивідуальні екскурсії на Мадейрі, приватні тури Мадейрою, світанок на Pico do Areeiro, екскурсія Фуншалом",
       },
     }[lang];
-    const canonical = `https://guide.orthodoxmadeira.com/tours?lang=${lang}`;
+    const canonical = `https://privateguidemadeira.com/tours?lang=${lang}`;
     return {
       meta: [
         { title: seo.title },
@@ -69,27 +69,27 @@ export const Route = createFileRoute("/tours")({
         {
           rel: "alternate",
           hrefLang: "en",
-          href: "https://guide.orthodoxmadeira.com/tours?lang=en",
+          href: "https://privateguidemadeira.com/tours?lang=en",
         },
         {
           rel: "alternate",
           hrefLang: "ru",
-          href: "https://guide.orthodoxmadeira.com/tours?lang=ru",
+          href: "https://privateguidemadeira.com/tours?lang=ru",
         },
         {
           rel: "alternate",
           hrefLang: "be",
-          href: "https://guide.orthodoxmadeira.com/tours?lang=be",
+          href: "https://privateguidemadeira.com/tours?lang=be",
         },
         {
           rel: "alternate",
           hrefLang: "uk",
-          href: "https://guide.orthodoxmadeira.com/tours?lang=uk",
+          href: "https://privateguidemadeira.com/tours?lang=uk",
         },
         {
           rel: "alternate",
           hrefLang: "x-default",
-          href: "https://guide.orthodoxmadeira.com/tours?lang=en",
+          href: "https://privateguidemadeira.com/tours?lang=en",
         },
       ],
     };

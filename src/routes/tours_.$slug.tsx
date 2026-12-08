@@ -248,9 +248,9 @@ export const Route = createFileRoute("/tours_/$slug")({
 
     const editorial = getEditorial(page.tourId, lang);
     const description = tourMetaDescription(lang, getDurationLabel(page, lang), editorial.short);
-    const canonical = `https://guide.orthodoxmadeira.com/tours/${page.slug}?lang=${lang}`;
+    const canonical = `https://privateguidemadeira.com/tours/${page.slug}?lang=${lang}`;
     const image = getTourPageImage(page);
-    const absoluteImage = `https://guide.orthodoxmadeira.com${image.src}`;
+    const absoluteImage = `https://privateguidemadeira.com${image.src}`;
     const title = getSeoTitle(page, lang);
     const ogLocale = { en: "en_GB", be: "be_BY", uk: "uk_UA", ru: "ru_RU" }[lang];
     return {
@@ -277,12 +277,12 @@ export const Route = createFileRoute("/tours_/$slug")({
         ...tourPageLanguages.map((code) => ({
           rel: "alternate",
           hrefLang: code,
-          href: `https://guide.orthodoxmadeira.com/tours/${page.slug}?lang=${code}`,
+          href: `https://privateguidemadeira.com/tours/${page.slug}?lang=${code}`,
         })),
         {
           rel: "alternate",
           hrefLang: "x-default",
-          href: `https://guide.orthodoxmadeira.com/tours/${page.slug}?lang=en`,
+          href: `https://privateguidemadeira.com/tours/${page.slug}?lang=en`,
         },
       ],
     };
@@ -340,8 +340,8 @@ function TourPage() {
   const pageTitle = getPageTitle(page, lang);
   const image = getTourPageImage(page);
   const paragraphs = publicTourParagraphs(editorial.full, lang);
-  const canonical = `https://guide.orthodoxmadeira.com/tours/${page.slug}?lang=${lang}`;
-  const absoluteImage = `https://guide.orthodoxmadeira.com${image.src}`;
+  const canonical = `https://privateguidemadeira.com/tours/${page.slug}?lang=${lang}`;
+  const absoluteImage = `https://privateguidemadeira.com${image.src}`;
   const eyebrow =
     page.kind === "cruise" ? t.cruiseDay : page.kind === "photo" ? t.photoDay : t.privateDay;
   const structuredData = {
@@ -370,12 +370,12 @@ function TourPage() {
         areaServed: { "@type": "AdministrativeArea", name: "Madeira" },
         itinerary: { "@type": "ItemList", name: tour.route[lang] },
         provider: {
-          "@id": "https://guide.orthodoxmadeira.com/#organization",
+          "@id": "https://privateguidemadeira.com/#organization",
         },
         offers: {
           "@type": "Offer",
           availability: "https://schema.org/InStock",
-          url: `https://guide.orthodoxmadeira.com/request?lang=${lang}&tour=${page.tourId}`,
+          url: `https://privateguidemadeira.com/request?lang=${lang}&tour=${page.tourId}`,
           description: displayTourPrice(page.tourId, lang),
           ...(tourPriceEur(page.tourId)
             ? { price: tourPriceEur(page.tourId), priceCurrency: "EUR" }
@@ -389,13 +389,13 @@ function TourPage() {
             "@type": "ListItem",
             position: 1,
             name: { en: "Home", be: "Галоўная", uk: "Головна", ru: "Главная" }[lang],
-            item: `https://guide.orthodoxmadeira.com/?lang=${lang}`,
+            item: `https://privateguidemadeira.com/?lang=${lang}`,
           },
           {
             "@type": "ListItem",
             position: 2,
             name: { en: "Tours", be: "Экскурсіі", uk: "Екскурсії", ru: "Экскурсии" }[lang],
-            item: `https://guide.orthodoxmadeira.com/tours?lang=${lang}`,
+            item: `https://privateguidemadeira.com/tours?lang=${lang}`,
           },
           { "@type": "ListItem", position: 3, name: pageTitle, item: canonical },
         ],

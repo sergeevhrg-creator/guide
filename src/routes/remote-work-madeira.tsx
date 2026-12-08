@@ -20,7 +20,7 @@ export const Route = createFileRoute("/remote-work-madeira")({
         { property: "og:title", content: seo[0] },
         { property: "og:description", content: seo[1] },
         { property: "og:type", content: "website" },
-        { property: "og:url", content: `https://guide.orthodoxmadeira.com/remote-work-madeira?lang=${lang}` },
+        { property: "og:url", content: `https://privateguidemadeira.com/remote-work-madeira?lang=${lang}` },
         { name: "twitter:card", content: "summary_large_image" },
       ],
       links: localizedSeoLinks("/remote-work-madeira", lang),

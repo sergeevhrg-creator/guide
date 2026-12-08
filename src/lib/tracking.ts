@@ -103,6 +103,11 @@ const PARAMS = [
 ] as const;
 export type Attribution = Partial<Record<(typeof PARAMS)[number] | "referrer" | "landing", string>>;
 
+/** Hosts that belong to this site (current domain, its www, and the old address that now redirects here). */
+export function isOwnHost(host: string): boolean {
+  return host.endsWith("privateguidemadeira.com") || host.endsWith("orthodoxmadeira.com");
+}
+
 export function attributionFromUrl(
   search: string,
   referrer: string,
@@ -120,7 +125,7 @@ export function attributionFromUrl(
   } catch {
     refHost = "";
   }
-  const external = refHost && !refHost.endsWith("orthodoxmadeira.com") ? refHost : "";
+  const external = refHost && !isOwnHost(refHost) ? refHost : "";
   if (Object.keys(found).length === 0 && !external) return null;
   if (external) found.referrer = external;
   found.landing = landing.slice(0, 120);

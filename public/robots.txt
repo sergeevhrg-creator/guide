@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://guide.orthodoxmadeira.com/sitemap.xml
+Sitemap: https://privateguidemadeira.com/sitemap.xml
