@@ -23,9 +23,9 @@ const heroColors = {
 };
 const accents = ["bg-mosaic-ocean", "bg-mosaic-leaf", "bg-mosaic-roof", "bg-mosaic-hydrangea"];
 const retreatSiteLabel = {
-  en: "Open the full programme website",
-  de: "Website mit dem vollständigen Programm öffnen",
-  fr: "Ouvrir le site du programme complet",
+  en: "See the full programme",
+  de: "Vollständiges Programm ansehen",
+  fr: "Voir le programme complet",
   be: "Адкрыць сайт поўнай праграмы",
   uk: "Відкрити сайт повної програми",
   ru: "Открыть сайт полной программы",
