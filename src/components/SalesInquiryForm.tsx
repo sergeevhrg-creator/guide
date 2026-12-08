@@ -2,8 +2,8 @@ import { useRef, useState, type FormEvent } from "react";
 import { useNavigate } from "@tanstack/react-router";
 import { Mail, MessageCircle, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { CONTACTS, contactUrl } from "@/lib/contacts";
-import { useLang } from "@/lib/i18n/lang";
+import { CONTACTS, contactUrl, QUICK_INQUIRY } from "@/lib/contacts";
+import { useLang, type Lang } from "@/lib/i18n/lang";
 import { normalizePhone } from "@/lib/callback";
 import {
   readAttribution,
@@ -85,6 +85,13 @@ const copy = {
 type FieldError = "name" | "phone" | null;
 
 /** Short request form: name and phone with country code. Goes to Pavel by email. */
+const tourInquiry: Record<Lang, string> = {
+  ru: "Здравствуйте, Павел! Хочу узнать про экскурсию:",
+  en: "Hello Pavel! I would like to ask about this tour:",
+  uk: "Вітаю, Павле! Хочу дізнатися про екскурсію:",
+  be: "Вітаю, Павел! Хачу даведацца пра экскурсію:",
+};
+
 export function SalesInquiryForm({
   selected,
   location = "page",
@@ -107,6 +114,8 @@ export function SalesInquiryForm({
   const [sendError, setSendError] = useState(false);
   const started = useRef(false);
   const product = selected || t.empty;
+  // Messenger buttons carry the chosen tour, so Pavel sees what the visitor was looking at.
+  const directMessage = selected ? `${tourInquiry[lang]} ${selected}` : QUICK_INQUIRY[lang];
 
   function markStarted() {
     if (started.current) return;
@@ -252,7 +261,11 @@ export function SalesInquiryForm({
               variant="outline"
               className="h-auto min-h-11 whitespace-normal py-3 text-center"
             >
-              <a href={CONTACTS.whatsappUrl} target="_blank" rel="noopener noreferrer">
+              <a
+                href={contactUrl("whatsapp", directMessage)}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <MessageCircle />
                 WhatsApp {CONTACTS.whatsappNumber}
               </a>
@@ -263,7 +276,11 @@ export function SalesInquiryForm({
               variant="outline"
               className="h-auto min-h-11 whitespace-normal py-3 text-center"
             >
-              <a href={CONTACTS.telegramUrl} target="_blank" rel="noopener noreferrer">
+              <a
+                href={contactUrl("telegram", directMessage)}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <Send />
                 Telegram {CONTACTS.telegramHandle}
               </a>

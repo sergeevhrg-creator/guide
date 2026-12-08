@@ -1,6 +1,6 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import { ArrowLeft, Mail, MessageCircle, Send } from "lucide-react";
+import { ArrowLeft, Check, Mail, MessageCircle, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { MosaicLogo } from "@/components/MosaicLogo";
 import { PhotoCreditsLink } from "@/components/PhotoCreditsLink";
@@ -9,9 +9,10 @@ import { CustomRouteOffer } from "@/components/CustomRouteOffer";
 import { RequestCta } from "@/components/RequestCta";
 import { useOpenRequest } from "@/lib/use-open-request";
 import { SalesTourCard, TourDetailsDialog } from "@/components/SalesCatalog";
-import { LanguageSwitcher, useLang } from "@/lib/i18n/lang";
+import { LanguageSwitcher, useLang, type Lang } from "@/lib/i18n/lang";
 import { CONTACTS, contactUrl, QUICK_INQUIRY } from "@/lib/contacts";
 import { mosaicContent } from "@/lib/mosaic-content";
+import { heroPriceLine, replyPromise } from "@/lib/trust-content";
 import { salesTours, type SalesTour } from "@/lib/sales";
 
 export const Route = createFileRoute("/tours")({
@@ -110,6 +111,42 @@ const contactPavelLabel = {
   be: "Звязацца з Паўлам",
   uk: "Зв’язатися з Павлом",
 } as const;
+
+/** Facts a visitor from an ad needs before writing: who drives, price terms, pick-up. Confirmed by Pavel (see trust-content.ts). */
+const trustFacts: Record<Lang, string[]> = {
+  en: [
+    "Private: only your group in my car, a Volkswagen T-Cross, 1–4 guests",
+    "Pick-up at your hotel anywhere on Madeira or at Funchal cruise port",
+    "No prepayment: pay on the day, free cancellation",
+  ],
+  ru: [
+    "Только ваша компания в моей машине Volkswagen T-Cross, 1–4 гостя",
+    "Заберу из отеля в любой части Мадейры или из круизного порта Фуншала",
+    "Без предоплаты: оплата в день поездки, бесплатная отмена",
+  ],
+  uk: [
+    "Лише ваша компанія в моєму авто Volkswagen T-Cross, 1–4 гості",
+    "Заберу з готелю в будь-якій частині Мадейри або з круїзного порту Фуншала",
+    "Без передоплати: оплата в день поїздки, безкоштовне скасування",
+  ],
+  be: [
+    "Толькі ваша кампанія ў маёй машыне Volkswagen T-Cross, 1–4 госці",
+    "Забяру з гатэля ў любой частцы Мадэйры або з круізнага порта Фуншала",
+    "Без перадаплаты: аплата ў дзень паездкі, бясплатная адмена",
+  ],
+};
+const guideLine: Record<Lang, string> = {
+  en: "Pavel, your local guide and driver",
+  ru: "Павел, ваш гид и водитель",
+  uk: "Павло, ваш гід і водій",
+  be: "Павел, ваш гід і кіроўца",
+};
+const whatsappCta: Record<Lang, string> = {
+  en: "Message Pavel on WhatsApp",
+  ru: "Написать Павлу в WhatsApp",
+  uk: "Написати Павлу у WhatsApp",
+  be: "Напісаць Паўлу ў WhatsApp",
+};
 
 function ToursPage() {
   const { lang, setLang } = useLang();
@@ -210,6 +247,49 @@ function ToursPage() {
               {heading[lang]}
             </h1>
             <p className="mt-5 max-w-3xl leading-7 text-muted-foreground">{t.catalogIntro}</p>
+            <div
+              data-tours-trust
+              className="mt-6 grid gap-5 rounded-xl border border-border bg-background p-5 shadow-sm sm:p-6 lg:grid-cols-[auto_1fr_auto] lg:items-center"
+            >
+              <div className="flex items-center gap-3">
+                <img
+                  src="/assets/pavel-carapuca.jpg"
+                  alt={guideLine[lang]}
+                  width={64}
+                  height={64}
+                  className="h-16 w-16 shrink-0 rounded-full object-cover"
+                />
+                <p className="font-display text-sm font-extrabold text-mosaic-deep lg:max-w-40">
+                  {guideLine[lang]}
+                </p>
+              </div>
+              <div className="grid gap-2">
+                <p className="font-extrabold text-mosaic-deep">{heroPriceLine[lang]}</p>
+                <ul className="grid gap-1 text-sm leading-6 text-muted-foreground">
+                  {trustFacts[lang].map((fact) => (
+                    <li key={fact} className="flex gap-2">
+                      <Check className="mt-1 h-4 w-4 shrink-0 text-mosaic-leaf" aria-hidden />
+                      {fact}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div className="grid gap-2">
+                <Button asChild size="lg" className="bg-mosaic-leaf font-bold hover:bg-mosaic-deep">
+                  <a
+                    href={contactUrl("whatsapp", QUICK_INQUIRY[lang])}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <MessageCircle />
+                    {whatsappCta[lang]}
+                  </a>
+                </Button>
+                <p className="text-center text-xs font-semibold text-mosaic-deep">
+                  {replyPromise[lang]}
+                </p>
+              </div>
+            </div>
             <div
               data-sales-grid
               className="mt-10 grid grid-cols-1 items-stretch gap-6 md:grid-cols-2 xl:grid-cols-4"
