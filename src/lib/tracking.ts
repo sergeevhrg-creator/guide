@@ -171,6 +171,8 @@ export function sourceSummary(a: Attribution | null): string {
 const sourceLabel: Record<Lang, string> = {
   ru: "Источник",
   en: "Source",
+  de: "Quelle",
+  fr: "Source",
   be: "Крыніца",
   uk: "Джерело",
 };

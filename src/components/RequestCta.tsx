@@ -6,6 +6,8 @@ import { requestCopy } from "@/lib/request-content";
 const buttonLabel = {
   ru: "Оставить заявку",
   en: "Send a request",
+  de: "Anfrage senden",
+  fr: "Envoyer une demande",
   be: "Пакінуць заяўку",
   uk: "Залишити заявку",
 } as const;

@@ -151,7 +151,7 @@ function RootShell({ children }: { children: ReactNode }) {
                   name: "Madeira Mosaic",
                   alternateName: ["Мадейра Мозаика", "privateguidemadeira.com"],
                   url: "https://privateguidemadeira.com/",
-                  inLanguage: ["en", "ru", "uk", "be"],
+                  inLanguage: ["en", "de", "fr", "ru", "uk", "be"],
                   publisher: {
                     "@id": "https://privateguidemadeira.com/#organization",
                   },

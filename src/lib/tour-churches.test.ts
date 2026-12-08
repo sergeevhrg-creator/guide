@@ -18,9 +18,9 @@ test("Funchal tours visit the Sé and Capela de Santa Catarina", () => {
 
 test("church notes exist in every language", () => {
   for (const church of Object.values(churches)) {
-    for (const lang of ["ru", "uk", "be", "en"] as const) assert.ok(church.note[lang].length > 20);
+    for (const lang of ["ru", "uk", "be", "en", "de", "fr"] as const) assert.ok(church.note[lang].length > 20);
   }
-  for (const lang of ["ru", "uk", "be", "en"] as const) assert.ok(churchCopy.intro[lang]);
+  for (const lang of ["ru", "uk", "be", "en", "de", "fr"] as const) assert.ok(churchCopy.intro[lang]);
 });
 
 test("church names and notes are localized: no Portuguese words in RU/UK/BE", () => {

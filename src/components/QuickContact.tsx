@@ -8,10 +8,48 @@ import { useLang } from "@/lib/i18n/lang";
 import { track } from "@/lib/tracking";
 
 const copy = {
-  ru: { button: "Помочь выбрать маршрут", title: "Помочь выбрать экскурсию?", text: "Расскажите, какую Мадейру вы хотите увидеть. Я лично отвечу, помогу выбрать маршрут и заранее согласую все детали поездки.", call: "Позвонить Павлу", form: "Оставить заявку" },
-  en: { button: "Help me choose a route", title: "Would you like help choosing a tour?", text: "Tell me what you would like to see in Madeira. I’ll reply personally, help you choose a route and agree the trip details in advance.", call: "Call Pavel", form: "Send an inquiry" },
-  be: { button: "Дапамагчы выбраць маршрут", title: "Дапамагчы выбраць экскурсію?", text: "Раскажыце, якую Мадэйру вы хочаце ўбачыць. Я адкажу асабіста, дапамагу выбраць маршрут і загадзя ўзгадню ўсе дэталі паездкі.", call: "Патэлефанаваць Паўлу", form: "Пакінуць запыт" },
-  uk: { button: "Допомогти обрати маршрут", title: "Допомогти обрати екскурсію?", text: "Розкажіть, яку Мадейру ви хочете побачити. Я відповім особисто, допоможу обрати маршрут і заздалегідь погоджу всі деталі поїздки.", call: "Зателефонувати Павлу", form: "Залишити запит" },
+  ru: {
+    button: "Помочь выбрать маршрут",
+    title: "Помочь выбрать экскурсию?",
+    text: "Расскажите, какую Мадейру вы хотите увидеть. Я лично отвечу, помогу выбрать маршрут и заранее согласую все детали поездки.",
+    call: "Позвонить Павлу",
+    form: "Оставить заявку",
+  },
+  en: {
+    button: "Help me choose a route",
+    title: "Would you like help choosing a tour?",
+    text: "Tell me what you would like to see in Madeira. I’ll reply personally, help you choose a route and agree the trip details in advance.",
+    call: "Call Pavel",
+    form: "Send an inquiry",
+  },
+  de: {
+    button: "Hilfe bei der Routenwahl",
+    title: "Brauchen Sie Hilfe bei der Wahl einer Tour?",
+    text: "Erzählen Sie mir, was Sie auf Madeira sehen möchten. Ich antworte persönlich, helfe Ihnen bei der Wahl der Route und stimme die Details der Tour vorab ab.",
+    call: "Pavel anrufen",
+    form: "Anfrage senden",
+  },
+  fr: {
+    button: "M’aider à choisir un itinéraire",
+    title: "Besoin d’aide pour choisir une excursion ?",
+    text: "Dites-moi ce que vous aimeriez voir à Madère. Je vous réponds personnellement, je vous aide à choisir un itinéraire et je règle les détails de la sortie à l’avance.",
+    call: "Appeler Pavel",
+    form: "Envoyer une demande",
+  },
+  be: {
+    button: "Дапамагчы выбраць маршрут",
+    title: "Дапамагчы выбраць экскурсію?",
+    text: "Раскажыце, якую Мадэйру вы хочаце ўбачыць. Я адкажу асабіста, дапамагу выбраць маршрут і загадзя ўзгадню ўсе дэталі паездкі.",
+    call: "Патэлефанаваць Паўлу",
+    form: "Пакінуць запыт",
+  },
+  uk: {
+    button: "Допомогти обрати маршрут",
+    title: "Допомогти обрати екскурсію?",
+    text: "Розкажіть, яку Мадейру ви хочете побачити. Я відповім особисто, допоможу обрати маршрут і заздалегідь погоджу всі деталі поїздки.",
+    call: "Зателефонувати Павлу",
+    form: "Залишити запит",
+  },
 };
 
 const AUTO_OPEN_DELAY_MS = 25_000;
@@ -47,7 +85,9 @@ export function QuickContact({ onOpenForm }: { onOpenForm: () => void }) {
       window.addEventListener("scroll", onScroll, { passive: true });
       return () => window.removeEventListener("scroll", onScroll);
     }
-    const io = new IntersectionObserver((entries) => setVisible(!(entries[0]?.isIntersecting ?? true)));
+    const io = new IntersectionObserver((entries) =>
+      setVisible(!(entries[0]?.isIntersecting ?? true)),
+    );
     io.observe(hero);
     return () => io.disconnect();
   }, []);
@@ -91,19 +131,71 @@ export function QuickContact({ onOpenForm }: { onOpenForm: () => void }) {
         </Button>
       )}
       <Sheet open={open} onOpenChange={changeOpen}>
-        <SheetContent side={isMobile ? "bottom" : "right"} data-quick-panel data-track-location="quick_panel" onClickCapture={(e) => { if ((e.target as Element).closest("a[href]")) acted.current = true; }} className={isMobile ? "max-h-[88dvh] overflow-y-auto rounded-t-xl pb-[calc(1.5rem+env(safe-area-inset-bottom,0px))]" : "w-full overflow-y-auto sm:max-w-sm"}>
-          <SheetTitle className="pr-14 font-display text-xl font-extrabold text-mosaic-deep">{t.title}</SheetTitle>
+        <SheetContent
+          side={isMobile ? "bottom" : "right"}
+          data-quick-panel
+          data-track-location="quick_panel"
+          onClickCapture={(e) => {
+            if ((e.target as Element).closest("a[href]")) acted.current = true;
+          }}
+          className={
+            isMobile
+              ? "max-h-[88dvh] overflow-y-auto rounded-t-xl pb-[calc(1.5rem+env(safe-area-inset-bottom,0px))]"
+              : "w-full overflow-y-auto sm:max-w-sm"
+          }
+        >
+          <SheetTitle className="pr-14 font-display text-xl font-extrabold text-mosaic-deep">
+            {t.title}
+          </SheetTitle>
           <SheetDescription className="mt-2 leading-6">{t.text}</SheetDescription>
           <div className="mt-6 grid gap-3">
-            <Button className="h-auto min-h-11 whitespace-normal py-3 text-center bg-mosaic-leaf font-bold hover:bg-mosaic-deep" onClick={() => { acted.current = true; changeOpen(false); onOpenForm(); }}>{t.form}</Button>
-            <Button asChild variant="outline" className="h-auto min-h-11 whitespace-normal py-3 text-center font-bold">
-              <a href={contactUrl("whatsapp", QUICK_INQUIRY[lang])} target="_blank" rel="noopener noreferrer"><MessageCircle />WhatsApp {CONTACTS.whatsappNumber}</a>
+            <Button
+              className="h-auto min-h-11 whitespace-normal py-3 text-center bg-mosaic-leaf font-bold hover:bg-mosaic-deep"
+              onClick={() => {
+                acted.current = true;
+                changeOpen(false);
+                onOpenForm();
+              }}
+            >
+              {t.form}
             </Button>
-            <Button asChild variant="outline" className="h-auto min-h-11 whitespace-normal py-3 text-center font-bold">
-              <a href={contactUrl("telegram", QUICK_INQUIRY[lang])} target="_blank" rel="noopener noreferrer"><Send />Telegram {CONTACTS.telegramHandle}</a>
+            <Button
+              asChild
+              variant="outline"
+              className="h-auto min-h-11 whitespace-normal py-3 text-center font-bold"
+            >
+              <a
+                href={contactUrl("whatsapp", QUICK_INQUIRY[lang])}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <MessageCircle />
+                WhatsApp {CONTACTS.whatsappNumber}
+              </a>
             </Button>
-            <Button asChild variant="outline" className="h-auto min-h-11 whitespace-normal py-3 text-center font-bold">
-              <a href={CONTACTS.phoneUrl} aria-label={`${t.call}: ${CONTACTS.phoneNumber}`}><Phone />{t.call} · {CONTACTS.phoneNumber}</a>
+            <Button
+              asChild
+              variant="outline"
+              className="h-auto min-h-11 whitespace-normal py-3 text-center font-bold"
+            >
+              <a
+                href={contactUrl("telegram", QUICK_INQUIRY[lang])}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <Send />
+                Telegram {CONTACTS.telegramHandle}
+              </a>
+            </Button>
+            <Button
+              asChild
+              variant="outline"
+              className="h-auto min-h-11 whitespace-normal py-3 text-center font-bold"
+            >
+              <a href={CONTACTS.phoneUrl} aria-label={`${t.call}: ${CONTACTS.phoneNumber}`}>
+                <Phone />
+                {t.call} · {CONTACTS.phoneNumber}
+              </a>
             </Button>
           </div>
         </SheetContent>

@@ -9,18 +9,27 @@ import {
 } from "react";
 import { useRouterState } from "@tanstack/react-router";
 
-export type Lang = "en" | "be" | "uk" | "ru";
+import { langOrder, type Lang } from "./languages";
 
-export const langOrder: Lang[] = ["en", "be", "uk", "ru"];
+export { langOrder, type Lang };
 
 export const langLabels: Record<Lang, string> = {
   en: "English",
   be: "Беларуская",
   uk: "Українська",
   ru: "Русский",
+  de: "Deutsch",
+  fr: "Français",
 };
 
-export const langShort: Record<Lang, string> = { en: "EN", be: "BE", uk: "UK", ru: "RU" };
+export const langShort: Record<Lang, string> = {
+  en: "EN",
+  be: "BE",
+  uk: "UK",
+  ru: "RU",
+  de: "DE",
+  fr: "FR",
+};
 
 interface LangContextValue {
   lang: Lang;
@@ -101,7 +110,7 @@ export function LanguageSwitcher({
             lang={code}
             title={langLabels[code]}
             onClick={() => setLang(code)}
-            className={`rounded px-1.5 py-1.5 text-xs font-extrabold transition sm:px-2.5 sm:text-sm ${active ? activeClass : idleClass}`}
+            className={`rounded px-1 py-1.5 text-xs font-extrabold transition sm:px-2.5 sm:text-sm ${active ? activeClass : idleClass}`}
           >
             {langShort[code]}
           </button>

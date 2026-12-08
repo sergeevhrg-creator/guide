@@ -15,7 +15,7 @@ export type RequestSearch = {
   from?: string;
 };
 
-const LANGS: Lang[] = ["en", "ru", "be", "uk"];
+const LANGS: Lang[] = ["en", "de", "fr", "ru", "be", "uk"];
 const clean = (value: unknown, max = 120) =>
   typeof value === "string" && value.trim() ? value.trim().slice(0, max) : undefined;
 
@@ -113,6 +113,59 @@ export const requestCopy: Record<
     emailThanksTitle: "Thank you! Your request is sent",
     emailThanksText:
       "Pavel has received your request by email and will reply personally to the contact you gave, usually within an hour.",
+  },
+  de: {
+    seoTitle: "Private Madeira-Tour anfragen — Madeira Mosaic",
+    seoDescription:
+      "Fragen Sie eine private Tour auf Madeira für 1–4 Gäste an. Pavel antwortet persönlich per WhatsApp oder Telegram. Tour auf Englisch.",
+    eyebrow: "Anfrage",
+    title: "Erzählen Sie Pavel von Ihrer Wunschtour",
+    intro:
+      "Hinterlassen Sie Namen und Telefonnummer — Pavel meldet sich per WhatsApp oder Telegram und schlägt eine Route vor. Das dauert eine halbe Minute.",
+    points: [
+      "Pavel antwortet persönlich",
+      "1 bis 4 Gäste",
+      "Route passend zu Ihrem Tempo und dem Wetter",
+    ],
+    back: "Zurück zu den Touren",
+    thanksSeoTitle: "Ihre Nachricht ist bereit — Madeira Mosaic",
+    thanksTitle: "Vielen Dank! Tippen Sie nur noch auf Senden",
+    thanksText: (channel) =>
+      `Wir haben ${channel} mit einer fertigen Nachricht an Pavel geöffnet. Prüfen Sie sie und tippen Sie auf Senden — Pavel antwortet persönlich.`,
+    thanksReminder:
+      "Falls sich der Messenger nicht geöffnet hat, nutzen Sie die Schaltfläche unten.",
+    reopen: (channel) => `${channel} erneut öffnen`,
+    toTours: "Zurück zu den Touren",
+    noLead: "Um Pavel zu schreiben, füllen Sie bitte das Anfrageformular aus.",
+    emailThanksTitle: "Vielen Dank! Ihre Anfrage ist gesendet",
+    emailThanksText:
+      "Pavel hat Ihre Anfrage per E-Mail erhalten und antwortet persönlich an den angegebenen Kontakt, meist innerhalb einer Stunde.",
+  },
+  fr: {
+    seoTitle: "Demander une excursion privée à Madère — Madeira Mosaic",
+    seoDescription:
+      "Demandez une excursion privée à Madère pour 1 à 4 personnes, en français. Pavel répond personnellement sur WhatsApp ou Telegram.",
+    eyebrow: "Demande",
+    title: "Parlez à Pavel de la sortie qui vous fait envie",
+    intro:
+      "Laissez votre nom et votre téléphone — Pavel vous contactera sur WhatsApp ou Telegram et vous proposera un itinéraire. Cela prend trente secondes.",
+    points: [
+      "Pavel répond personnellement",
+      "De 1 à 4 personnes",
+      "Itinéraire adapté à votre rythme et à la météo",
+    ],
+    back: "Retour aux excursions",
+    thanksSeoTitle: "Votre message est prêt — Madeira Mosaic",
+    thanksTitle: "Merci ! Il ne reste qu’à appuyer sur Envoyer",
+    thanksText: (channel) =>
+      `Nous avons ouvert ${channel} avec un message prêt pour Pavel. Vérifiez-le et appuyez sur Envoyer — Pavel vous répondra personnellement.`,
+    thanksReminder: "Si la messagerie ne s’est pas ouverte, utilisez le bouton ci-dessous.",
+    reopen: (channel) => `Rouvrir ${channel}`,
+    toTours: "Retour aux excursions",
+    noLead: "Pour écrire à Pavel, merci de remplir le formulaire de demande.",
+    emailThanksTitle: "Merci ! Votre demande est envoyée",
+    emailThanksText:
+      "Pavel a reçu votre demande par e-mail et répondra personnellement au contact indiqué, généralement dans l’heure.",
   },
   be: {
     seoTitle: "Заяўка на экскурсію па Мадэйры — Madeira Mosaic",

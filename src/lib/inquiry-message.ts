@@ -2,6 +2,8 @@ import type { Lang } from "@/lib/i18n/lang";
 
 export const openWhatsAppLabel: Record<Lang, string> = {
   en: "Open WhatsApp",
+  de: "WhatsApp öffnen",
+  fr: "Ouvrir WhatsApp",
   be: "Адкрыць WhatsApp",
   uk: "Відкрити WhatsApp",
   ru: "Открыть WhatsApp",

@@ -10,7 +10,14 @@ import { readLastLead, type LastLead } from "@/lib/tracking";
 export const Route = createFileRoute("/request_/thanks")({
   validateSearch: (search: Record<string, unknown>): { lang?: Lang } => {
     const lang = search["lang"];
-    return lang === "en" || lang === "ru" || lang === "be" || lang === "uk" ? { lang } : {};
+    return lang === "en" ||
+      lang === "ru" ||
+      lang === "be" ||
+      lang === "uk" ||
+      lang === "de" ||
+      lang === "fr"
+      ? { lang }
+      : {};
   },
   head: ({ match }) => ({
     meta: [

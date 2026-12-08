@@ -27,7 +27,7 @@ import { LanguageSwitcher, useLang } from "@/lib/i18n/lang";
 import { localizedSeoLinks, validateLangSearch } from "@/lib/seo";
 import { SalesInquiryForm } from "@/components/SalesInquiryForm";
 
-const dayWord = { en: "Day", be: "Дзень", uk: "День", ru: "День" } as const;
+const dayWord = { en: "Day", de: "Tag", fr: "Jour", be: "Дзень", uk: "День", ru: "День" } as const;
 
 export const Route = createFileRoute("/return-to-what-matters")({
   validateSearch: validateLangSearch,
@@ -37,6 +37,14 @@ export const Route = createFileRoute("/return-to-what-matters")({
       en: [
         "Madeira: A Return to What Matters — 7-Day Family Journey",
         "A seven-day family journey through Madeira’s ocean, mountains, Laurissilva forest, villages and vineyards, shaped around your family’s pace.",
+      ],
+      de: [
+        "Madeira: Zurück zum Wesentlichen — 7-tägige Familienreise",
+        "Eine siebentägige Familienreise durch Ozean, Berge, Laurissilva-Wald, Dörfer und Weinberge Madeiras, gestaltet im Tempo Ihrer Familie.",
+      ],
+      fr: [
+        "Madère : Revenir à l’essentiel — voyage en famille de 7 jours",
+        "Un voyage en famille de sept jours entre l’océan, les montagnes, la forêt Laurissilva, les villages et les vignobles de Madère, au rythme de votre famille.",
       ],
       ru: [
         "Мадейра: вернуться к главному — семейное путешествие на 7 дней",

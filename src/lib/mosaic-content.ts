@@ -83,6 +83,28 @@ export const tours: Tour[] = [
         price: "Price on request",
         weather: "Cloud, wind or closed trails can move us to another viewpoint the same morning.",
       },
+      de: {
+        title: "Sonnenaufgang am Pico do Areeiro",
+        outcome:
+          "Sie sehen das erste Licht über einem Wolkenmeer aufsteigen, spüren die kalte Bergluft und behalten einen Morgen, den es nirgendwo sonst gibt.",
+        route: "Funchal · Pico do Areeiro · Aussichtspunkte im Zentralmassiv",
+        duration: "5–6 Stunden (sehr früher Start)",
+        format: "Privat · bis zu 4 Gäste",
+        price: "Preis auf Anfrage",
+        weather:
+          "Wolken, Wind oder gesperrte Wege können uns am selben Morgen zu einem anderen Aussichtspunkt führen.",
+      },
+      fr: {
+        title: "Lever du soleil au Pico do Areeiro",
+        outcome:
+          "Vous voyez la première lumière se lever sur une mer de nuages, sentez l’air froid de la montagne et gardez un matin qu’on ne vit nulle part ailleurs.",
+        route: "Funchal · Pico do Areeiro · belvédères du massif central",
+        duration: "5 à 6 heures (départ très matinal)",
+        format: "Privé · jusqu’à 4 personnes",
+        price: "Prix sur demande",
+        weather:
+          "Nuages, vent ou sentiers fermés peuvent nous conduire vers un autre belvédère le matin même.",
+      },
       be: {
         title: "Усход сонца на Pico do Areeiro",
         outcome:
@@ -132,6 +154,28 @@ export const tours: Tour[] = [
         price: "Price on request",
         weather: "Rain and official trail status decide the walking section that morning.",
       },
+      de: {
+        title: "Ribeiro Frio & Vereda dos Balcões",
+        outcome:
+          "Sie gehen im grünen Schatten neben fließendem Wasser und erreichen einen Talblick, der die ganze Insel nah erscheinen lässt.",
+        route: "Ribeiro Frio · Vereda dos Balcões · Aussichtspunkt Balcões",
+        duration: "4–5 Stunden",
+        format: "Privat · bis zu 4 Gäste · leichte Wanderung",
+        price: "Preis auf Anfrage",
+        weather:
+          "Regen und der offizielle Wegstatus bestimmen an diesem Morgen den Wanderabschnitt.",
+      },
+      fr: {
+        title: "Ribeiro Frio & Vereda dos Balcões",
+        outcome:
+          "Vous marchez à l’ombre verte au bord de l’eau vive et arrivez à une vue sur la vallée qui rend toute l’île proche.",
+        route: "Ribeiro Frio · Vereda dos Balcões · belvédère de Balcões",
+        duration: "4 à 5 heures",
+        format: "Privé · jusqu’à 4 personnes · marche facile",
+        price: "Prix sur demande",
+        weather:
+          "La pluie et le statut officiel du sentier décident de la partie à pied ce matin-là.",
+      },
       be: {
         title: "Ribeiro Frio і Vereda dos Balcões",
         outcome:
@@ -179,6 +223,29 @@ export const tours: Tour[] = [
         format: "Family · up to 4 guests",
         price: "Price on request",
         weather: "Ocean swell can close the pools; we then keep to viewpoints and sheltered bays.",
+      },
+      de: {
+        title: "Pools von Porto Moniz & Seixal",
+        outcome:
+          "Kinder schwimmen in natürlichen Lavapools, alle halten an Wasserfällen, und der Tag endet mit schwarzem Sand und warmem Licht über dem Ozean.",
+        route: "Naturpools von Porto Moniz · Vulkanbecken von Seixal · Strand von Seixal",
+        duration: "7–8 Stunden · gemütliches Tempo",
+        format: "Familie · bis zu 4 Gäste",
+        price: "Preis auf Anfrage",
+        weather:
+          "Hoher Wellengang kann die Pools schließen; dann bleiben wir bei Aussichtspunkten und geschützten Buchten.",
+      },
+      fr: {
+        title: "Piscines de Porto Moniz & Seixal",
+        outcome:
+          "Les enfants nagent dans des piscines de lave naturelles, tout le monde s’arrête aux cascades, et la journée se termine sur le sable noir dans la chaude lumière de l’océan.",
+        route:
+          "Piscines naturelles de Porto Moniz · piscines volcaniques de Seixal · plage de Seixal",
+        duration: "7 à 8 heures · rythme tranquille",
+        format: "En famille · jusqu’à 4 personnes",
+        price: "Prix sur demande",
+        weather:
+          "La houle peut fermer les piscines ; nous restons alors aux belvédères et dans les baies abritées.",
       },
       be: {
         title: "Басейны Порту-Моніш і Сейшал",
@@ -231,6 +298,28 @@ export const tours: Tour[] = [
         price: "Price on request",
         weather: "Wind on the peninsula may shorten the walk; the drive and viewpoints stay.",
       },
+      de: {
+        title: "Ponta de São Lourenço, Caniçal & Faial",
+        outcome:
+          "Sie wechseln an einem Tag von trockenen roten Klippen in einen grünen Norden und erleben, wie viele Inseln in Madeira stecken.",
+        route: "Ponta de São Lourenço · Caniçal · Machico · Porto da Cruz · Faial",
+        duration: "8 Stunden",
+        format: "Privat · bis zu 4 Gäste",
+        price: "Preis auf Anfrage",
+        weather:
+          "Wind auf der Halbinsel kann die Wanderung verkürzen; Fahrt und Aussichtspunkte bleiben.",
+      },
+      fr: {
+        title: "Ponta de São Lourenço, Caniçal & Faial",
+        outcome:
+          "Vous passez en une journée des falaises rouges et sèches à un nord verdoyant, et vous comprenez combien d’îles tiennent dans Madère.",
+        route: "Ponta de São Lourenço · Caniçal · Machico · Porto da Cruz · Faial",
+        duration: "8 heures",
+        format: "Privé · jusqu’à 4 personnes",
+        price: "Prix sur demande",
+        weather:
+          "Le vent sur la péninsule peut raccourcir la marche ; le trajet et les belvédères restent.",
+      },
       be: {
         title: "Ponta de São Lourenço, Caniçal і Faial",
         outcome:
@@ -280,6 +369,28 @@ export const tours: Tour[] = [
         price: "Price on request",
         weather: "Programme follows the official festival and illumination calendar.",
       },
+      de: {
+        title: "Uferpromenade von Funchal & Festbeleuchtung",
+        outcome:
+          "Sie sehen Funchal erstrahlen: beleuchtete Straßen, Musik auf den Plätzen und die ganze Bucht, die unter Ihnen leuchtet.",
+        route:
+          "Zentrum von Funchal · Uferpromenade · Aussichtspunkt über der Bucht (je nach offiziellem Programm)",
+        duration: "3–4 Stunden, abends",
+        format: "Privat · bis zu 4 Gäste",
+        price: "Preis auf Anfrage",
+        weather: "Das Programm folgt dem offiziellen Fest- und Beleuchtungskalender.",
+      },
+      fr: {
+        title: "Front de mer de Funchal & illuminations des fêtes",
+        outcome:
+          "Vous voyez Funchal s’illuminer : rues éclairées, musique sur les places et toute la baie qui brille sous vos yeux.",
+        route:
+          "Centre de Funchal · front de mer · belvédère sur la baie (selon le programme officiel)",
+        duration: "3 à 4 heures, en soirée",
+        format: "Privé · jusqu’à 4 personnes",
+        price: "Prix sur demande",
+        weather: "Le programme suit le calendrier officiel des fêtes et des illuminations.",
+      },
       be: {
         title: "Набярэжная Фуншала і святочныя агні",
         outcome:
@@ -328,6 +439,28 @@ export const tours: Tour[] = [
         format: "Private hosting + licensed surf partner",
         price: "Price on request",
         weather: "Surf depends on swell and the partner school's decision.",
+      },
+      de: {
+        title: "Porto da Cruz & Engenhos do Norte",
+        outcome:
+          "Sie riechen warmes Zuckerrohr in einer arbeitenden Mühle und stehen dann in der Atlantikbrandung, hinter Ihnen schwarze Klippen.",
+        route:
+          "Porto da Cruz · Engenhos do Norte (Besuch je nach Öffnung) · Küste; Surfstunde separat beim Partner",
+        duration: "6 Stunden",
+        format: "Private Begleitung + lizenzierter Surfpartner",
+        price: "Preis auf Anfrage",
+        weather: "Das Surfen hängt vom Wellengang und der Entscheidung der Partnerschule ab.",
+      },
+      fr: {
+        title: "Porto da Cruz & Engenhos do Norte",
+        outcome:
+          "Vous sentez la canne à sucre chaude dans une distillerie en activité, puis vous voilà dans les vagues de l’Atlantique, falaises noires dans le dos.",
+        route:
+          "Porto da Cruz · Engenhos do Norte (visite selon ouverture) · côte ; cours de surf à part avec un partenaire",
+        duration: "6 heures",
+        format: "Accompagnement privé + école de surf partenaire agréée",
+        price: "Prix sur demande",
+        weather: "Le surf dépend de la houle et de la décision de l’école partenaire.",
       },
       be: {
         title: "Порту-да-Круш і Engenhos do Norte",
@@ -380,6 +513,27 @@ export const tours: Tour[] = [
         price: "Price on request",
         weather: "Wildlife encounters are never guaranteed; departures depend on the ocean.",
       },
+      de: {
+        title: "Meerestierbeobachtung ab Machico oder Caniçal",
+        outcome:
+          "Sie erleben den Ozean als Lebensraum: Delfine am Rumpf, Seevögel über Ihnen und Stille, wenn alle einfach nur schauen.",
+        route: "Abfahrt in Machico oder Caniçal (vom Partner zu bestätigen) · Atlantikküste",
+        duration: "3 Stunden",
+        format: "Boot des Partners + Begleitung durch Pavel",
+        price: "Preis auf Anfrage",
+        weather: "Tierbegegnungen sind nie garantiert; Abfahrten hängen vom Ozean ab.",
+      },
+      fr: {
+        title: "Observation de la faune marine depuis Machico ou Caniçal",
+        outcome:
+          "Vous découvrez l’océan comme un espace vivant : dauphins le long de la coque, oiseaux marins au-dessus et silence quand tout le monde regarde.",
+        route: "Départ de Machico ou de Caniçal (à confirmer par le partenaire) · côte atlantique",
+        duration: "3 heures",
+        format: "Bateau du partenaire + accompagnement de Pavel",
+        price: "Prix sur demande",
+        weather:
+          "Les rencontres avec les animaux ne sont jamais garanties ; les départs dépendent de l’océan.",
+      },
       be: {
         title: "Назіранне за марскімі жывёламі з Машыку ці Канісала",
         outcome:
@@ -427,6 +581,27 @@ export const tours: Tour[] = [
         format: "Licensed skipper's small group",
         price: "Price on request",
         weather: "The skipper confirms departure by wind and swell.",
+      },
+      de: {
+        title: "Segeln von Funchal Richtung Cabo Girão",
+        outcome:
+          "Sie lassen den Lärm an Land, sehen Cabo Girão golden werden und kehren mit der ruhigsten Stunde Ihrer Reise zurück.",
+        route: "Marina Funchal · Câmara de Lobos · Cabo Girão (Route vom Skipper bestätigt)",
+        duration: "3 Stunden",
+        format: "Kleine Gruppe mit lizenziertem Skipper",
+        price: "Preis auf Anfrage",
+        weather: "Der Skipper bestätigt die Abfahrt je nach Wind und Wellengang.",
+      },
+      fr: {
+        title: "Voile de Funchal vers Cabo Girão",
+        outcome:
+          "Vous laissez le bruit à terre, voyez Cabo Girão se dorer et revenez avec l’heure la plus paisible de votre voyage.",
+        route:
+          "Marina de Funchal · Câmara de Lobos · Cabo Girão (itinéraire confirmé par le skipper)",
+        duration: "3 heures",
+        format: "Petit groupe avec skipper agréé",
+        price: "Prix sur demande",
+        weather: "Le skipper confirme le départ selon le vent et la houle.",
       },
       be: {
         title: "Ветразны выхад з Фуншала да Cabo Girão",
@@ -476,6 +651,27 @@ export const tours: Tour[] = [
         price: "Price on request",
         weather: "The route follows rain, official trail access and ocean conditions.",
       },
+      de: {
+        title: "Levada dos Tornos & die Atlantikküste",
+        outcome:
+          "Ein bewusster Tag ohne Benachrichtigungen, mit einer Levada, dem Atlantik und einem gemütlichen Mittagessen.",
+        route: "Levada dos Tornos · Küste von Ribeira da Janela (je nach Weg- und Wetterprüfung)",
+        duration: "5–6 Stunden",
+        format: "Privat · bis zu 4 Gäste · kein Retreat",
+        price: "Preis auf Anfrage",
+        weather: "Die Route richtet sich nach Regen, offiziellem Wegzugang und Meeresbedingungen.",
+      },
+      fr: {
+        title: "Levada dos Tornos & côte atlantique",
+        outcome:
+          "Une journée choisie loin des notifications, avec une levada, l’Atlantique et un déjeuner sans hâte.",
+        route:
+          "Levada dos Tornos · côte de Ribeira da Janela (selon vérification du sentier et de la météo)",
+        duration: "5 à 6 heures",
+        format: "Privé · jusqu’à 4 personnes · pas une retraite",
+        price: "Prix sur demande",
+        weather: "L’itinéraire suit la pluie, l’accès officiel aux sentiers et l’état de l’océan.",
+      },
       be: {
         title: "Левада-душ-Торнуш і ўзбярэжжа Атлантыкі",
         outcome: "Свядомы дзень без апавяшчэнняў: левада, Атлантыка і нетаропкі абед.",
@@ -521,6 +717,27 @@ export const tours: Tour[] = [
         format: "Private · up to 4 guests",
         price: "Price on request",
         weather: "Vineyard and cellar visits require confirmation from the producer.",
+      },
+      de: {
+        title: "Weintour: Quinta do Barbusano, São Vicente & Seixal",
+        outcome:
+          "Sie stehen in einem Weinberg über dem Atlantik und verstehen, warum dieser Wein nach Wind, Vulkanboden und Geduld schmeckt.",
+        route: "São Vicente · Weinberg Quinta do Barbusano (nach Bestätigung) · Nordküste · Seixal",
+        duration: "6–7 Stunden",
+        format: "Privat · bis zu 4 Gäste",
+        price: "Preis auf Anfrage",
+        weather: "Besuche in Weinberg und Keller müssen vom Erzeuger bestätigt werden.",
+      },
+      fr: {
+        title: "Route des vins : Quinta do Barbusano, São Vicente & Seixal",
+        outcome:
+          "Vous êtes dans une vigne au-dessus de l’Atlantique et comprenez pourquoi ce vin a le goût du vent, du sol volcanique et de la patience.",
+        route:
+          "São Vicente · vignoble de la Quinta do Barbusano (sur confirmation) · côte nord · Seixal",
+        duration: "6 à 7 heures",
+        format: "Privé · jusqu’à 4 personnes",
+        price: "Prix sur demande",
+        weather: "Les visites du vignoble et du chai doivent être confirmées par le producteur.",
       },
       be: {
         title: "Вінны тур: Quinta do Barbusano, São Vicente і Seixal",
@@ -572,6 +789,26 @@ export const tours: Tour[] = [
         format: "Private · up to 4 guests",
         price: "Price on request",
         weather: "Market days and tavern hours shape the order of stops.",
+      },
+      de: {
+        title: "Mercado dos Lavradores & kulinarische Stopps in Funchal",
+        outcome:
+          "Sie schmecken die Insel, statt über sie zu lesen: Espada mit Banane, Espetada, Bolo do Caco und Früchte, die Sie noch nie gesehen haben.",
+        route: "Mercado dos Lavradores · kulinarische Stopps in Funchal nach Bestätigung",
+        duration: "4 Stunden",
+        format: "Privat · bis zu 4 Gäste",
+        price: "Preis auf Anfrage",
+        weather: "Markttage und Öffnungszeiten der Tavernen bestimmen die Reihenfolge der Stopps.",
+      },
+      fr: {
+        title: "Mercado dos Lavradores & dégustations à Funchal",
+        outcome:
+          "Vous goûtez l’île au lieu de lire à son sujet : espada à la banane, espetada, bolo do caco et des fruits que vous n’avez jamais vus.",
+        route: "Mercado dos Lavradores · haltes gourmandes à Funchal choisies après confirmation",
+        duration: "4 heures",
+        format: "Privé · jusqu’à 4 personnes",
+        price: "Prix sur demande",
+        weather: "Les jours de marché et les horaires des tavernes déterminent l’ordre des haltes.",
       },
       be: {
         title: "Mercado dos Lavradores і гастранамічныя прыпынкі Фуншала",
@@ -771,6 +1008,197 @@ export const mosaicContent: Record<
     successBody: "Nothing was sent: this is a visual form only.",
     footer: "Madeira Mosaic · Private tours and journeys across Madeira",
     footerNote: "Pavel replies personally",
+  },
+  de: {
+    nav: ["Touren", "Reisen", "Reiseführer", "Über Pavel"],
+    heroSub: "Englischsprachiger Guide vor Ort · Tour auf Englisch",
+    heroTitle: "Private Touren auf Madeira für 1–4 Gäste",
+    heroText:
+      "Sonnenaufgang am Pico do Areeiro, Funchal, Fanal, Seixal und Porto Moniz. Pavel hilft Ihnen, eine Route für Ihre Gruppe zu wählen, und stimmt die Details persönlich ab. Die Tour findet auf Englisch statt.",
+    toursCta: "Tour wählen",
+    journeyCta: "Pavel schreiben",
+    productsLabel: "Vier Arten zu reisen",
+    productsTitle: "Erst das Format wählen, dann die Route",
+    products: [
+      {
+        title: "Tagestouren",
+        body: "Einzelne Tage auf der ganzen Insel: Ozean, Gipfel, Wälder, Genuss und Feste, für bis zu vier Gäste.",
+        link: "Katalog ansehen",
+      },
+      {
+        title: "Familienreise: Zurück zum Wesentlichen",
+        body: "Sieben Tage für eine Familie oder ein Paar, mit gemeinsamen Routen und einem Reisebuch zum Mitnehmen.",
+        link: "Die 7-tägige Reise öffnen",
+      },
+      {
+        title: "Spirituelles Retreat: Woche der Stille",
+        body: "Ein ruhiges siebentägiges Programm mit klarem Rhythmus, Zeit in der Natur und Raum für persönliche Besinnung.",
+        link: "Das Retreat öffnen",
+      },
+      {
+        title: "Remote Work & Concierge Madeira",
+        body: "Auf der Insel leben und arbeiten: Wohnung, Internet, Arbeitsplätze, Netzwerk und praktische Hilfe.",
+        link: "Remote Work öffnen",
+      },
+    ],
+    exploreLabel: "Was möchten Sie sehen?",
+    exploreTitle: "Wie soll sich Ihr Madeira anfühlen?",
+    all: "Alle Touren",
+    categories: [
+      "Ozean & Tierwelt",
+      "Gipfel & Wolken",
+      "Wälder & Levadas",
+      "Gastronomie & Genuss",
+      "Segeln & Sonnenuntergang",
+      "Feste & Feuerwerk",
+      "Familie & Kinder",
+      "Fahrt & Abenteuer",
+      "Stille Orte",
+    ],
+    found: "Touren gefunden",
+    reset: "Alle Touren anzeigen",
+    catalogLabel: "Tourenkatalog",
+    catalogTitle: "Private Touren auf Madeira",
+    catalogIntro:
+      "Berge, Ozean, Wald oder Funchal — beginnen Sie mit dem, was Sie am liebsten sehen möchten. Pavel antwortet persönlich und gestaltet die Route für Ihre Gruppe.",
+    details: "Details",
+    outcomeLabel: "Was Sie mitnehmen",
+    routeLabel: "Route",
+    duration: "Dauer",
+    format: "Format",
+    weather: "Wetter & Zugang",
+    included: "Inklusive",
+    includedText:
+      "Persönliche Routenplanung, Pavels Begleitung und auf Wunsch ein kostenloser Kindersitz bei Anmeldung im Voraus.",
+    excluded: "Für Ihren Tag dazubuchen",
+    excludedText:
+      "Pavel hilft Ihnen bei der Wahl von Cafés, Verkostungen und Besuchen mit Eintritt, wenn Sie die Route besprechen.",
+    inquiry: "Anfrage senden",
+    empty: "In dieser Kategorie gibt es noch keine Touren.",
+    partnersLabel: "Partneraktivitäten",
+    partnersTitle: "Zusätzliche Erlebnisse mit spezialisierten Partnern",
+    partnersPrice: "Preis auf Anfrage — abhängig von Datum, Dauer, Gruppengröße und Erfahrung.",
+    guideLabel: "Madeira-Reiseführer",
+    guideTitle: "Strände, Essen, Traditionen und Feste",
+    guideText:
+      "Ein praktischer Inselführer: wo man baden kann, was man isst, welche Traditionen lebendig sind und wann die Feste stattfinden.",
+    guideLink: "Reiseführer öffnen",
+    aboutLabel: "Über Pavel",
+    aboutTitle: "Pavel Sergeev",
+    aboutText: [
+      "Pavel lebt auf Madeira und gestaltet private Routen selbst — jeden Tag passend zum Wetter und zu den Menschen, die gekommen sind.",
+      "Dahinter stehen Jahre in der Personalarbeit und in internationalen Technologieunternehmen: Aufmerksamkeit für Menschen, Details und einen gut organisierten Tag.",
+      "Sprachen: Russisch, Belarussisch, Englisch, Französisch, Portugiesisch; versteht Ukrainisch. Deutschsprachige Gäste begleitet er auf Englisch.",
+    ],
+    aboutPoints: ["Tour auf Englisch", "Bis zu 4 Gäste", "Routen nach Wetterlage"],
+    formTitle: "Route anfragen",
+    formText:
+      "Erzählen Sie, was Sie sehen möchten. Pavel antwortet persönlich und hilft bei der Route.",
+    formBadge: "Routenanfrage",
+    name: "Ihr Name",
+    contact: "E-Mail, WhatsApp oder Telegram",
+    note: "Welche Tour und welche Daten interessieren Sie?",
+    send: "Anfrage senden",
+    success: "Anfrage im Prototyp notiert",
+    successBody: "Es wurde nichts gesendet: Dies ist nur ein visuelles Formular.",
+    footer: "Madeira Mosaic · Private Touren und Reisen auf Madeira",
+    footerNote: "Pavel antwortet persönlich",
+  },
+  fr: {
+    nav: ["Excursions", "Voyages", "Guide", "À propos de Pavel"],
+    heroSub: "Guide local francophone · itinéraire privé",
+    heroTitle: "Excursions privées à Madère pour 1 à 4 personnes",
+    heroText:
+      "Lever du soleil au Pico do Areeiro, Funchal, Fanal, Seixal et Porto Moniz. Pavel vous aide à choisir un itinéraire pour votre groupe et règle personnellement les détails. L’excursion se fait en français.",
+    toursCta: "Choisir une excursion",
+    journeyCta: "Écrire à Pavel",
+    productsLabel: "Quatre façons de voyager",
+    productsTitle: "Choisissez d’abord le format, puis l’itinéraire",
+    products: [
+      {
+        title: "Excursions à la journée",
+        body: "Des journées à travers toute l’île : océan, sommets, forêts, saveurs et fêtes, jusqu’à quatre personnes.",
+        link: "Voir le catalogue",
+      },
+      {
+        title: "Voyage en famille : Revenir à l’essentiel",
+        body: "Sept jours pour une famille ou un couple, avec des itinéraires partagés et un carnet de voyage à rapporter.",
+        link: "Découvrir le voyage de 7 jours",
+      },
+      {
+        title: "Retraite spirituelle : Semaine du silence",
+        body: "Un programme calme de sept jours, au rythme clair, avec du temps dehors et de l’espace pour la réflexion personnelle.",
+        link: "Découvrir la retraite",
+      },
+      {
+        title: "Télétravail & conciergerie à Madère",
+        body: "Vivre et travailler sur l’île : logement, internet, espaces de travail, réseau et aide pratique.",
+        link: "Découvrir le télétravail",
+      },
+    ],
+    exploreLabel: "Que souhaitez-vous voir ?",
+    exploreTitle: "À quoi ressemblera votre Madère ?",
+    all: "Toutes les excursions",
+    categories: [
+      "Océan & faune",
+      "Sommets & nuages",
+      "Forêts & levadas",
+      "Gastronomie & saveurs",
+      "Voile & coucher de soleil",
+      "Fêtes & feux d’artifice",
+      "Famille & enfants",
+      "Route & aventure",
+      "Coins tranquilles",
+    ],
+    found: "excursions trouvées",
+    reset: "Afficher toutes les excursions",
+    catalogLabel: "Catalogue des excursions",
+    catalogTitle: "Excursions privées à Madère",
+    catalogIntro:
+      "Montagne, océan, forêt ou Funchal — commencez par ce que vous avez le plus envie de voir. Pavel vous répond personnellement et adapte l’itinéraire à votre groupe.",
+    details: "Détails",
+    outcomeLabel: "Ce que vous en retirez",
+    routeLabel: "Itinéraire",
+    duration: "Durée",
+    format: "Format",
+    weather: "Météo & accès",
+    included: "Inclus",
+    includedText:
+      "Itinéraire personnalisé, accompagnement de Pavel et siège enfant gratuit sur demande préalable.",
+    excluded: "À ajouter à votre journée",
+    excludedText:
+      "Pavel peut vous aider à choisir cafés, dégustations et visites payantes lorsque vous discutez de l’itinéraire.",
+    inquiry: "Envoyer une demande",
+    empty: "Pas encore d’excursions dans cette catégorie.",
+    partnersLabel: "Activités partenaires",
+    partnersTitle: "Expériences supplémentaires avec des partenaires spécialisés",
+    partnersPrice:
+      "Prix sur demande — selon les dates, la durée, la taille du groupe et le niveau d’expérience.",
+    guideLabel: "Guide de Madère",
+    guideTitle: "Plages, cuisine, traditions et fêtes",
+    guideText:
+      "Un guide pratique de l’île : où se baigner, que manger, quelles traditions sont encore vivantes et quand ont lieu les fêtes.",
+    guideLink: "Ouvrir le guide",
+    aboutLabel: "À propos de Pavel",
+    aboutTitle: "Pavel Sergeev",
+    aboutText: [
+      "Pavel vit à Madère et conçoit lui-même des itinéraires privés, en adaptant chaque journée à la météo et aux personnes venues.",
+      "Derrière cela, des années dans les ressources humaines et dans des entreprises technologiques internationales : de l’attention aux personnes, aux détails et à une journée bien organisée.",
+      "Langues : français, russe, biélorusse, anglais, portugais ; comprend l’ukrainien.",
+    ],
+    aboutPoints: ["FR · EN · PT · RU · BE", "Jusqu’à 4 personnes", "Itinéraires selon la météo"],
+    formTitle: "Demander un itinéraire",
+    formText:
+      "Dites ce que vous aimeriez voir. Pavel vous répondra personnellement et vous aidera à construire l’itinéraire.",
+    formBadge: "Demande d’itinéraire",
+    name: "Votre nom",
+    contact: "E-mail, WhatsApp ou Telegram",
+    note: "Quelle excursion et quelles dates vous intéressent ?",
+    send: "Envoyer une demande",
+    success: "Demande notée dans le prototype",
+    successBody: "Rien n’a été envoyé : ce formulaire est uniquement visuel.",
+    footer: "Madeira Mosaic · Excursions et voyages privés à Madère",
+    footerNote: "Pavel répond personnellement",
   },
   be: {
     nav: ["Экскурсіі", "Падарожжы", "Гід", "Пра Паўла"],

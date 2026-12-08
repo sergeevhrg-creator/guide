@@ -31,6 +31,35 @@ const privacy = {
       `Data controller: Pavel Sergeev, Madeira Mosaic, Madeira, Portugal. For personal-data questions, use WhatsApp ${CONTACTS.whatsappNumber}.`,
     ],
   },
+  de: {
+    title: "Datenschutz",
+    intro:
+      "Dieser Hinweis beschreibt, wie die Website Madeira Mosaic tatsächlich mit Informationen umgeht.",
+    sections: [
+      "Das Kontaktformular sendet oder speichert Ihre Daten nicht auf dem eigenen Server der Website. Es bereitet eine Nachricht vor und öffnet den von Ihnen gewählten Messenger; Sie entscheiden, ob Sie sie senden.",
+      "Wenn Sie die Nachricht senden, kann sie Ihren Namen, Ihre Kontaktdaten und freiwillig gemachte Angaben enthalten. Sie wird nur verwendet, um zu antworten, eine Route zu besprechen und eine mögliche Buchung zu prüfen.",
+      "Wenn Sie uns wegen einer Route oder einer möglichen Buchung kontaktieren, ist die Verarbeitung erforderlich, um auf Ihre Anfrage hin die Einzelheiten vor einem Vertragsabschluss zu besprechen (Art. 6 Abs. 1 lit. b DSGVO). Werbenachrichten werden nicht ohne gesonderte, freiwillige Einwilligung versendet.",
+      "WhatsApp und Telegram sind externe Dienste und verarbeiten Daten nach ihren eigenen Datenschutzrichtlinien. Vor dem Senden einer Nachricht verlassen Sie die Website Madeira Mosaic.",
+      "Wenn Sie in den Cookie-Einstellungen zustimmen, erhalten Google Analytics und Google Ads (Google Ireland Limited) Informationen über Ihren Besuch und darüber, dass das Anfrageformular gesendet wurde — ohne Ihren Namen, Ihre Kontaktdaten oder den Nachrichtentext (Art. 6 Abs. 1 lit. a DSGVO). Sie können Ihre Einwilligung jederzeit widerrufen.",
+      "Gesprächsdaten werden nur so lange aufbewahrt, wie es für Antwort, Planung oder Buchung nötig ist, und länger nur, wenn geltendes Recht dies verlangt.",
+      "Sie können Auskunft, Berichtigung, Löschung oder Einschränkung Ihrer Daten verlangen und gegebenenfalls Ihr Widerspruchsrecht und Ihr Recht auf Datenübertragbarkeit ausüben. Sie können sich außerdem bei der portugiesischen Datenschutzbehörde CNPD beschweren.",
+      `Verantwortlicher: Pavel Sergeev, Madeira Mosaic, Madeira, Portugal. Bei Fragen zu personenbezogenen Daten schreiben Sie per WhatsApp an ${CONTACTS.whatsappNumber}.`,
+    ],
+  },
+  fr: {
+    title: "Confidentialité",
+    intro: "Cet avis décrit comment le site Madeira Mosaic traite réellement les informations.",
+    sections: [
+      "Le formulaire de contact n’envoie ni ne stocke vos données sur le serveur du site. Il prépare un message et ouvre la messagerie de votre choix ; c’est vous qui décidez de l’envoyer.",
+      "Si vous envoyez le message, il peut contenir votre nom, vos coordonnées et les informations que vous fournissez volontairement. Il sert uniquement à vous répondre, à discuter d’un itinéraire et à étudier une éventuelle réservation.",
+      "Lorsque vous nous contactez au sujet d’un itinéraire ou d’une réservation, le traitement est nécessaire pour discuter des modalités à votre demande avant la conclusion d’un contrat (article 6, paragraphe 1, point b du RGPD). Aucun message commercial n’est envoyé sans consentement distinct et libre.",
+      "WhatsApp et Telegram sont des services externes qui traitent les données selon leurs propres politiques de confidentialité. Vous quittez le site Madeira Mosaic avant d’envoyer un message.",
+      "Si vous y consentez dans les réglages des cookies, Google Analytics et Google Ads (Google Ireland Limited) reçoivent des informations sur votre visite et sur l’envoi du formulaire de demande — sans votre nom, vos coordonnées ni le texte du message (article 6, paragraphe 1, point a du RGPD). Vous pouvez retirer votre consentement à tout moment.",
+      "Les données de conversation ne sont conservées que le temps nécessaire pour répondre, planifier ou organiser une réservation, et plus longtemps uniquement si la loi l’exige.",
+      "Vous pouvez demander l’accès, la rectification, l’effacement ou la limitation de vos données et, le cas échéant, exercer vos droits d’opposition et à la portabilité. Vous pouvez aussi déposer une plainte auprès de la CNPD portugaise.",
+      `Responsable du traitement : Pavel Sergeev, Madeira Mosaic, Madère, Portugal. Pour toute question sur les données personnelles, écrivez sur WhatsApp au ${CONTACTS.whatsappNumber}.`,
+    ],
+  },
   be: {
     title: "Канфідэнцыяльнасць",
     intro: "Тут апісана фактычная апрацоўка даных на сайце Madeira Mosaic.",
@@ -72,6 +101,16 @@ const privacyLinks = {
     telegram: "Telegram Privacy Policy",
     cnpd: "Lodge a complaint with the CNPD",
   },
+  de: {
+    whatsapp: "Datenschutzrichtlinie von WhatsApp",
+    telegram: "Datenschutzrichtlinie von Telegram",
+    cnpd: "Beschwerde bei der CNPD einreichen",
+  },
+  fr: {
+    whatsapp: "Politique de confidentialité de WhatsApp",
+    telegram: "Politique de confidentialité de Telegram",
+    cnpd: "Déposer une plainte auprès de la CNPD",
+  },
   be: {
     whatsapp: "Палітыка прыватнасці WhatsApp",
     telegram: "Палітыка прыватнасці Telegram",
@@ -109,6 +148,32 @@ const cookies = {
       "The site loads Google Tag Manager (Google Ireland Limited) with Consent Mode v2. Before you choose, no analytics or advertising cookies are set; Google may receive cookieless, non-identifying signals to count visits.",
       "With analytics consent, Google Analytics measures page views, button clicks and enquiry form submissions. With advertising consent, Google Ads measures enquiries from ads and may use the data for audience matching. Google cookies (_ga, _gcl_au and similar) are kept for up to 13 months.",
       "You can change or withdraw consent at any time through the Cookie settings link in the footer.",
+    ],
+  },
+  de: {
+    title: "Cookies und lokaler Speicher",
+    intro:
+      "Die Website nutzt notwendigen lokalen Speicher sowie Analyse- und Werbetools von Google nur mit Ihrer Zustimmung.",
+    sections: [
+      "Sie speichert Ihre gewählte Sprache, Ihre Entscheidung zu diesem Hinweis und ob Oberflächenhinweise und das Kontaktfenster angezeigt oder geschlossen wurden.",
+      "Sprache, Hinweisentscheidung und die Markierung des letzten Besuchs bleiben erhalten, bis Sie die Website-Daten löschen oder sich die Version der Einstellungen ändert. Ein geschlossener Verkaufshinweis wird bis zu 7 Tage gespeichert; Markierungen für Seitenaufrufe und das automatische Öffnen des Kontaktfensters werden am Ende der Browsersitzung gelöscht.",
+      "Für die Dauer der Browsersitzung speichert die Website die Herkunft des Besuchs (zum Beispiel Kennzeichnungen einer Werbekampagne), damit sie Ihrer Nachricht an Pavel hinzugefügt werden kann. Sie wird nicht an Dritte weitergegeben, außer Sie senden diese Nachricht selbst.",
+      "Die Website lädt den Google Tag Manager (Google Ireland Limited) mit Consent Mode v2. Bevor Sie wählen, werden keine Analyse- oder Werbe-Cookies gesetzt; Google kann cookielose, nicht identifizierende Signale zur Zählung von Besuchen erhalten.",
+      "Mit Analyse-Einwilligung misst Google Analytics Seitenaufrufe, Klicks auf Schaltflächen und Übermittlungen des Anfrageformulars. Mit Werbe-Einwilligung misst Google Ads Anfragen aus Anzeigen und kann die Daten für den Zielgruppenabgleich nutzen. Google-Cookies (_ga, _gcl_au und ähnliche) werden bis zu 13 Monate gespeichert.",
+      "Sie können Ihre Einwilligung jederzeit über den Link „Cookie-Einstellungen“ in der Fußzeile ändern oder widerrufen.",
+    ],
+  },
+  fr: {
+    title: "Cookies et stockage local",
+    intro:
+      "Le site utilise le stockage local nécessaire, et les outils de mesure et de publicité de Google uniquement avec votre accord.",
+    sections: [
+      "Il enregistre votre langue, votre choix concernant cet avis, et si les indications d’interface et la fenêtre de contact ont été affichées ou fermées.",
+      "La langue, le choix concernant l’avis et le marqueur de visite précédente restent enregistrés jusqu’à ce que vous effaciez les données du site ou que la version des réglages change. Une suggestion commerciale fermée est mémorisée 7 jours maximum ; les marqueurs de pages vues et d’ouverture automatique du contact sont supprimés à la fin de la session du navigateur.",
+      "Pendant la session du navigateur, le site conserve la provenance de la visite (par exemple les balises d’une campagne publicitaire) afin de l’ajouter à votre message à Pavel. Elle n’est pas transmise à des tiers, sauf si vous envoyez vous-même ce message.",
+      "Le site charge Google Tag Manager (Google Ireland Limited) avec le mode de consentement v2. Avant votre choix, aucun cookie de mesure ou publicitaire n’est déposé ; Google peut recevoir des signaux sans cookie et non identifiants pour compter les visites.",
+      "Avec votre accord pour la mesure d’audience, Google Analytics mesure les pages vues, les clics sur les boutons et les envois du formulaire de demande. Avec votre accord pour la publicité, Google Ads mesure les demandes issues des annonces et peut utiliser les données pour le ciblage d’audience. Les cookies Google (_ga, _gcl_au et similaires) sont conservés jusqu’à 13 mois.",
+      "Vous pouvez modifier ou retirer votre consentement à tout moment via le lien « Réglages des cookies » en bas de page.",
     ],
   },
   be: {

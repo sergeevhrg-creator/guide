@@ -31,6 +31,8 @@ export const localized = (
   be: string,
   uk: string,
   ru: string,
-): LocalizedText => ({ en, be, uk, ru });
+  de: string,
+  fr: string,
+): LocalizedText => ({ en, be, uk, ru, de, fr });
 
 export const VERIFIED_ON = "2026-09-17";

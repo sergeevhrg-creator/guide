@@ -30,7 +30,14 @@ export type Review = {
 export const REVIEWS: Review[] = [
   {
     name: "Sophie Bennett",
-    from: { ru: "Франция", en: "France", be: "Францыя", uk: "Франція" },
+    from: {
+      ru: "Франция",
+      en: "France",
+      de: "Frankreich",
+      fr: "France",
+      be: "Францыя",
+      uk: "Франція",
+    },
     photo: "/assets/reviews/sophie-bennett.webp",
     lang: "en",
     text: "I’d already spent two days in Funchal and thought I’d seen most of the old town. Ten minutes into our walk, we turned down a lane I’d passed twice without noticing. You told me why the old shop doors were so wide, and after that I kept spotting them everywhere. I’m usually the first person to get bored on a guided walk, so that came as a bit of a surprise.",
@@ -42,7 +49,14 @@ export const REVIEWS: Review[] = [
   },
   {
     name: "Martin Keller",
-    from: { ru: "Нидерланды", en: "Netherlands", be: "Нідэрланды", uk: "Нідерланди" },
+    from: {
+      ru: "Нидерланды",
+      en: "Netherlands",
+      de: "Niederlande",
+      fr: "Pays-Bas",
+      be: "Нідэрланды",
+      uk: "Нідерланди",
+    },
     photo: "/assets/reviews/martin-keller.webp",
     lang: "en",
     text: "Low cloud was sitting over the ridge when we set off. You gave us two options, explained what the footing would be like on each, and let us decide. We took the lower trail and stopped by a levada, where you showed us how the little gates divert the water. I appreciated how calmly you changed the plan and how clearly you explained things along the way.",
@@ -54,10 +68,19 @@ export const REVIEWS: Review[] = [
   },
   {
     name: "Olena Kovalenko",
-    from: { ru: "Украина", en: "Ukraine", be: "Украіна", uk: "Україна" },
+    from: {
+      ru: "Украина",
+      en: "Ukraine",
+      de: "Ukraine",
+      fr: "Ukraine",
+      be: "Украіна",
+      uk: "Україна",
+    },
     trip: {
       ru: "Семейный отдых",
       en: "Family holiday",
+      de: "Familienurlaub",
+      fr: "Vacances en famille",
       be: "Сямейны адпачынак",
       uk: "Сімейний відпочинок",
     },
@@ -72,7 +95,14 @@ export const REVIEWS: Review[] = [
   },
   {
     name: "Daniel Costa",
-    from: { ru: "Португалия", en: "Portugal", be: "Партугалія", uk: "Португалія" },
+    from: {
+      ru: "Португалия",
+      en: "Portugal",
+      de: "Portugal",
+      fr: "Portugal",
+      be: "Партугалія",
+      uk: "Португалія",
+    },
     photo: "/assets/reviews/daniel-costa.webp",
     lang: "en",
     text: "We drove straight past the viewpoint I’d pinned. A few minutes later you pulled over, and we took a path down to an old stone landing right by the sea. There were two people fishing and that was about it. I’d been to Madeira before, and I still spent the drive back wondering how many places like that I’d gone right past.",
@@ -84,7 +114,14 @@ export const REVIEWS: Review[] = [
   },
   {
     name: "Eva van Dijk",
-    from: { ru: "Германия", en: "Germany", be: "Германія", uk: "Німеччина" },
+    from: {
+      ru: "Германия",
+      en: "Germany",
+      de: "Deutschland",
+      fr: "Allemagne",
+      be: "Германія",
+      uk: "Німеччина",
+    },
     photo: "/assets/reviews/eva-van-dijk.webp",
     lang: "en",
     text: "I mentioned at the start that I was a little worried about the hills. You found us a gentler way through the village and paused whenever there was somewhere to sit. At one of those stops you told me how people used to get their produce down to the coast, and we ended up talking about what life must have been like before the roads. I felt very well looked after, and I never felt that I was holding you up.",
@@ -97,12 +134,14 @@ export const REVIEWS: Review[] = [
   {
     name: "Алексей Морозов",
     localizedName: { en: "Alexey Morozov" },
-    from: { ru: "Россия", en: "Russia", be: "Расія", uk: "Росія" },
+    from: { ru: "Россия", en: "Russia", de: "Russland", fr: "Russie", be: "Расія", uk: "Росія" },
     photo: "/assets/reviews/alexey-morozov.webp",
     lang: "ru",
     text: "Я обычно сам езжу по островам, но на Мадейре решил взять экскурсию и теперь рад, что так сделал. Больше всего запомнилось, как мы свернули с дороги и вышли к старой тропе между террасами — я бы сам этот поворот точно пропустил. Вы показали, как вода доходит до участков, и рассказали, зачем здесь до сих пор ухаживают за этими каналами. Я по дороге задал, наверное, вопросов двадцать, и ни разу не почувствовал, что мы куда-то спешим. Если бы друзья собрались на Мадейру, я бы дал им ваш контакт.",
     translations: {
       en: "I usually explore islands on my own, but on Madeira I decided to book a tour, and now I’m glad I did. What stayed with me most was when we turned off the road and came out onto an old path between the terraces — I’d definitely have missed that turn on my own. You showed us how the water reaches the plots and explained why people still look after these channels. I must have asked about twenty questions along the way, and not once did I feel we were in a hurry. If friends were heading to Madeira, I’d give them your contact.",
+      de: "Normalerweise erkunde ich Inseln auf eigene Faust, aber auf Madeira habe ich mich für eine Tour entschieden und bin jetzt froh darüber. Am meisten ist mir in Erinnerung geblieben, wie wir von der Straße abbogen und auf einen alten Pfad zwischen den Terrassen kamen — diese Abzweigung hätte ich allein bestimmt verpasst. Sie haben uns gezeigt, wie das Wasser zu den Feldern gelangt, und erklärt, warum man diese Kanäle bis heute pflegt. Ich habe unterwegs bestimmt zwanzig Fragen gestellt und hatte nie das Gefühl, dass wir es eilig haben. Wenn Freunde nach Madeira fahren würden, würde ich ihnen Ihren Kontakt geben.",
+      fr: "D’habitude, j’explore les îles seul, mais à Madère j’ai décidé de réserver une excursion, et je suis content de l’avoir fait. Ce qui m’a le plus marqué, c’est quand nous avons quitté la route pour déboucher sur un vieux chemin entre les terrasses — seul, j’aurais certainement manqué ce virage. Vous nous avez montré comment l’eau arrive jusqu’aux parcelles et expliqué pourquoi on entretient encore ces canaux. J’ai dû poser une vingtaine de questions en route, et pas une fois je n’ai eu l’impression que nous étions pressés. Si des amis partaient à Madère, je leur donnerais votre contact.",
       be: "Звычайна я сам езджу па астравах, але на Мадэйры вырашыў узяць экскурсію і цяпер рады, што так зрабіў. Найбольш запомнілася, як мы звярнулі з дарогі і выйшлі да старой сцежкі паміж тэрасамі — сам я гэты паварот дакладна прапусціў бы. Вы паказалі, як вада даходзіць да ўчасткаў, і расказалі, навошта тут дагэтуль даглядаюць гэтыя каналы. Па дарозе я задаў, напэўна, пытанняў дваццаць і ні разу не адчуў, што мы кудысьці спяшаемся. Калі б сябры сабраліся на Мадэйру, я даў бы ім ваш кантакт.",
       uk: "Зазвичай я сам подорожую островами, але на Мадейрі вирішив узяти екскурсію і тепер радий, що так зробив. Найбільше запам’яталося, як ми звернули з дороги й вийшли до старої стежки між терасами — сам я цей поворот точно пропустив би. Ви показали, як вода доходить до ділянок, і розповіли, навіщо тут досі доглядають ці канали. Дорогою я поставив, мабуть, запитань двадцять і жодного разу не відчув, що ми кудись поспішаємо. Якби друзі зібралися на Мадейру, я дав би їм ваш контакт.",
     },
@@ -111,18 +150,28 @@ export const REVIEWS: Review[] = [
 
 function pick(value: string | Localized | undefined, lang: Lang, original: Lang) {
   if (value === undefined || typeof value === "string") return value;
-  return value[lang] ?? value[original] ?? value.en;
+  const viaEnglish = lang === "de" || lang === "fr" ? value.en : undefined;
+  return value[lang] ?? viaEnglish ?? value[original] ?? value.en;
 }
 
 /** What a card shows on a given site version; translatedFrom is set when the text is a translation. */
 export function localizeReview(review: Review, lang: Lang) {
-  const translation = review.lang === lang ? undefined : review.translations?.[lang];
+  const own = review.lang === lang ? undefined : review.translations?.[lang];
+  // German and French visitors read the English translation when no own one exists.
+  const viaEnglish =
+    !own && (lang === "de" || lang === "fr") && review.lang !== "en"
+      ? review.translations?.en
+      : undefined;
+  const translation = own ?? viaEnglish;
   return {
-    name: review.localizedName?.[lang] ?? review.name,
+    name:
+      review.localizedName?.[lang] ??
+      (lang === "de" || lang === "fr" ? review.localizedName?.en : undefined) ??
+      review.name,
     from: pick(review.from, lang, review.lang),
     trip: pick(review.trip, lang, review.lang),
     text: translation ?? review.text,
-    textLang: translation ? lang : review.lang,
+    textLang: own ? lang : viaEnglish ? "en" : review.lang,
     translatedFrom: translation ? review.lang : null,
   };
 }
@@ -153,6 +202,22 @@ export const reviewsCopy: Record<
     demoName: "Guest name",
     demoText: "The guest's review goes here: 2–4 sentences about the trip.",
     translated: "Translated",
+  },
+  de: {
+    title: "Bewertungen von Gästen",
+    lead: "Was Reisende sagen, denen Pavel Madeira bereits gezeigt hat.",
+    demo: "Beispielkarte — hier steht eine echte Bewertung",
+    demoName: "Name des Gastes",
+    demoText: "Hier steht die Bewertung des Gastes: 2–4 Sätze über die Tour.",
+    translated: "Übersetzt",
+  },
+  fr: {
+    title: "Avis des voyageurs",
+    lead: "Ce qu’en disent les voyageurs à qui Pavel a déjà fait découvrir Madère.",
+    demo: "Carte d’exemple — un vrai avis viendra ici",
+    demoName: "Nom du voyageur",
+    demoText: "L’avis du voyageur viendra ici : 2 à 4 phrases sur la sortie.",
+    translated: "Traduit",
   },
   be: {
     title: "Водгукі гасцей",

@@ -46,6 +46,46 @@ const copy = {
     marketingHelp:
       "Google Ads: measuring enquiries from ads and audience matching. Without consent no advertising cookies are set and no data is shared for personalisation.",
   },
+  de: {
+    short:
+      "Cookies von Google Analytics und Google Ads nur mit Ihrer Zustimmung. Die Website funktioniert in jedem Fall gleich.",
+    title: "Cookies und Analyse",
+    text: "Die Website speichert Ihre Sprache und Oberflächeneinstellungen. Mit Ihrer Zustimmung nutzen wir außerdem Google Analytics und Google Ads über den Google Tag Manager, um zu verstehen, welche Seiten und Anzeigen nützlich sind. Sie können zustimmen oder ablehnen — die Website funktioniert in jedem Fall gleich.",
+    acceptAll: "Alle akzeptieren",
+    necessaryOnly: "Nur notwendige",
+    customise: "Anpassen",
+    save: "Auswahl speichern",
+    hideDetails: "Einstellungen ausblenden",
+    necessary: "Notwendig — immer aktiv",
+    necessaryHelp:
+      "Ihre gewählte Sprache und Ihre Entscheidung zu diesem Hinweis; Markierungen der aktuellen Sitzung; die Herkunft des Besuchs für diese Sitzung, damit sie Ihrer Nachricht an Pavel hinzugefügt werden kann; geschlossene Hinweise für bis zu 7 Tage.",
+    analytics: "Analyse",
+    analyticsHelp:
+      "Google Analytics: Seitenaufrufe, Klicks auf Schaltflächen und Formularübermittlungen, um die Website zu verbessern. Ohne Zustimmung werden keine Analyse-Cookies gesetzt.",
+    marketing: "Werbung",
+    marketingHelp:
+      "Google Ads: Messung von Anfragen aus Anzeigen und Zielgruppenabgleich. Ohne Zustimmung werden keine Werbe-Cookies gesetzt und keine Daten zur Personalisierung weitergegeben.",
+  },
+  fr: {
+    short:
+      "Cookies Google Analytics et Google Ads uniquement avec votre accord. Le site fonctionne de la même façon dans tous les cas.",
+    title: "Cookies et mesure d’audience",
+    text: "Le site enregistre votre langue et vos réglages d’interface. Avec votre accord, nous utilisons aussi Google Analytics et Google Ads via Google Tag Manager pour comprendre quelles pages et quelles annonces sont utiles. Vous pouvez accepter ou refuser — le site fonctionne de la même façon dans tous les cas.",
+    acceptAll: "Tout accepter",
+    necessaryOnly: "Uniquement nécessaires",
+    customise: "Personnaliser",
+    save: "Enregistrer mon choix",
+    hideDetails: "Masquer les réglages",
+    necessary: "Nécessaires — toujours actifs",
+    necessaryHelp:
+      "Votre langue et votre choix concernant cet avis ; des marqueurs de la session en cours ; la provenance de la visite pour cette session, afin de l’ajouter à votre message à Pavel ; les suggestions fermées pendant 7 jours maximum.",
+    analytics: "Mesure d’audience",
+    analyticsHelp:
+      "Google Analytics : pages vues, clics sur les boutons et envois de formulaire, pour améliorer le site. Aucun cookie de mesure n’est déposé sans accord.",
+    marketing: "Publicité",
+    marketingHelp:
+      "Google Ads : mesure des demandes issues des annonces et ciblage d’audience. Sans accord, aucun cookie publicitaire n’est déposé et aucune donnée n’est partagée pour la personnalisation.",
+  },
   be: {
     short:
       "Cookies Google Analytics і Google Ads — толькі з вашай згоды. Сайт працуе аднолькава пры любым выбары.",

@@ -27,6 +27,8 @@ export const TRAIL_FEES: Record<string, TrailFee> = {
     optional: true,
     note2027: {
       en: "up to the Pedra Rija viewpoint",
+      de: "bis zum Aussichtspunkt Pedra Rija",
+      fr: "jusqu’au belvédère de Pedra Rija",
       be: "да агляднай пляцоўкі Педра-Рыжа",
       uk: "до оглядового майданчика Педра-Ріжа",
       ru: "до смотровой Педра-Рижа",
@@ -55,6 +57,16 @@ export function trailFeeNote(tourId: string, lang: Lang): string | null {
     en: {
       lead: fee.optional ? `If we walk trail ${fee.trail}: ` : `Trail fee ${fee.trail}: `,
       body: `${now} per person, paid online on SIMplifica. From 1 April 2027: ${later}${note}.`,
+    },
+    de: {
+      lead: fee.optional ? `Wenn wir den Weg ${fee.trail} gehen: ` : `Weggebühr ${fee.trail}: `,
+      body: `${now} pro Person, online bei SIMplifica zu zahlen. Ab 1. April 2027: ${later}${note}.`,
+    },
+    fr: {
+      lead: fee.optional
+        ? `Si nous empruntons le sentier ${fee.trail} : `
+        : `Droit d’accès au sentier ${fee.trail} : `,
+      body: `${now} par personne, à payer en ligne sur SIMplifica. À partir du 1er avril 2027 : ${later}${note}.`,
     },
     be: {
       lead: fee.optional ? `Калі ідзём па сцежцы ${fee.trail}: ` : `Збор за сцежку ${fee.trail}: `,

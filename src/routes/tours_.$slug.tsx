@@ -50,6 +50,8 @@ import type { TourPageConfig } from "@/lib/tour-pages";
 
 const photoTourPageAlt: Record<TourPageLang, string> = {
   en: "Illustration of a photographer creating a portrait at a Madeira Atlantic viewpoint",
+  de: "Illustration eines Fotografen, der an einem Atlantik-Aussichtspunkt auf Madeira ein Porträt aufnimmt",
+  fr: "Illustration d’un photographe réalisant un portrait sur un belvédère de l’Atlantique à Madère",
   be: "Ілюстрацыя фатографа, які стварае партрэт на акіянскай агляднай пляцоўцы Мадэйры",
   uk: "Ілюстрація фотографа, який створює портрет на океанському оглядовому майданчику Мадейри",
   ru: "Иллюстрация фотосессии на океанской смотровой Мадейры",
@@ -92,6 +94,56 @@ const pageCopy = {
     notFound: "This tour page could not be found.",
     catalogue: "Return to the tour catalogue",
     footer: "Madeira Mosaic · Private tours in Madeira",
+  },
+  de: {
+    back: "Alle Touren",
+    privateDay: "Ihr privater Tag auf Madeira",
+    cruiseDay: "Ein privater Tag an Land, abgestimmt auf Ihr Schiff",
+    photoDay: "Eine malerische Route über Madeira für Ihre Fotos",
+    route: "Route",
+    duration: "Dauer",
+    format: "Format",
+    price: "Preis",
+    guests: "1–4 Gäste",
+    wholeCar: "für das ganze Auto",
+    details: "Wie sich Ihr Tag anfühlen kann",
+    important: "Persönlich für Sie geplant",
+    transport: "Unterwegs mit Pavel",
+    transportText:
+      "Für eine private Tour mit bis zu vier Gästen empfängt Pavel Sie in seinem himmelblauen Volkswagen T-Cross. Die Tour findet auf Englisch statt.",
+    whatsapp: "Per WhatsApp besprechen",
+    telegram: "Per Telegram besprechen",
+    contact: "Pavel kontaktieren",
+    other: "Weitere private Touren",
+    viewTour: "Tour ansehen",
+    notFound: "Diese Tourseite wurde nicht gefunden.",
+    catalogue: "Zurück zum Tourenkatalog",
+    footer: "Madeira Mosaic · Private Touren auf Madeira",
+  },
+  fr: {
+    back: "Toutes les excursions",
+    privateDay: "Votre journée privée à Madère",
+    cruiseDay: "Une journée privée à terre, organisée autour de votre navire",
+    photoDay: "Un itinéraire panoramique à Madère pour vos photos",
+    route: "Itinéraire",
+    duration: "Durée",
+    format: "Format",
+    price: "Prix",
+    guests: "1 à 4 personnes",
+    wholeCar: "pour toute la voiture",
+    details: "À quoi peut ressembler votre journée",
+    important: "Organisé personnellement pour vous",
+    transport: "En route avec Pavel",
+    transportText:
+      "Pour une sortie privée jusqu’à quatre personnes, Pavel vous accueille dans son Volkswagen T-Cross bleu ciel. L’excursion se déroule en français.",
+    whatsapp: "En parler sur WhatsApp",
+    telegram: "En parler sur Telegram",
+    contact: "Contacter Pavel",
+    other: "Autres excursions privées",
+    viewTour: "Voir l’excursion",
+    notFound: "Cette page d’excursion est introuvable.",
+    catalogue: "Retour au catalogue des excursions",
+    footer: "Madeira Mosaic · Excursions privées à Madère",
   },
   ru: {
     back: "Все экскурсии",
@@ -175,12 +227,13 @@ function getTour(page: TourPageConfig) {
 }
 
 function getPageTitle(page: TourPageConfig, lang: TourPageLang) {
-  if (lang === "ru" || lang === "en") return page.h1[lang];
+  if (lang === "ru" || lang === "en" || lang === "de" || lang === "fr") return page.h1[lang];
   return getTour(page)?.title[lang] ?? page.h1.en;
 }
 
 function getSeoTitle(page: TourPageConfig, lang: TourPageLang) {
-  if (lang === "ru" || lang === "en") return titleWithBrand(page.seoTitle[lang]);
+  if (lang === "ru" || lang === "en" || lang === "de" || lang === "fr")
+    return titleWithBrand(page.seoTitle[lang]);
   return titleWithBrand(getPageTitle(page, lang));
 }
 
@@ -188,17 +241,19 @@ function getDurationLabel(page: TourPageConfig, lang: TourPageLang) {
   const tour = getTour(page);
   return (
     page.durationLabel?.[lang] ??
-    `${tour?.hours ?? ""} ${{ en: "hours", be: "гадзін", uk: "годин", ru: "часов" }[lang]}`.trim()
+    `${tour?.hours ?? ""} ${
+      { en: "hours", de: "Stunden", fr: "heures", be: "гадзін", uk: "годин", ru: "часов" }[lang]
+    }`.trim()
   );
 }
 
 function getKeywords(page: TourPageConfig, lang: TourPageLang) {
-  if (lang === "ru" || lang === "en") return page.keywords[lang];
+  if (lang === "ru" || lang === "en" || lang === "de" || lang === "fr") return page.keywords[lang];
   return `${getPageTitle(page, lang)}, Madeira, Madeira Mosaic`;
 }
 
 function getEditorial(tourId: TourPageConfig["tourId"], lang: TourPageLang) {
-  if (lang === "ru" || lang === "en") {
+  if (lang === "ru" || lang === "en" || lang === "de" || lang === "fr") {
     const editorial = lang === "ru" ? salesEditorialRu[tourId] : salesEditorialEn[tourId];
     if (!editorial) throw new Error(`Missing ${lang} editorial copy for ${tourId}`);
     return editorial;
@@ -218,7 +273,14 @@ function getEditorial(tourId: TourPageConfig["tourId"], lang: TourPageLang) {
   };
 }
 
-const tourPageLanguages = ["en", "be", "uk", "ru"] as const satisfies readonly TourPageLang[];
+const tourPageLanguages = [
+  "en",
+  "de",
+  "fr",
+  "be",
+  "uk",
+  "ru",
+] as const satisfies readonly TourPageLang[];
 
 function isTourPageLang(value: unknown): value is TourPageLang {
   return typeof value === "string" && tourPageLanguages.includes(value as TourPageLang);
@@ -252,7 +314,14 @@ export const Route = createFileRoute("/tours_/$slug")({
     const image = getTourPageImage(page);
     const absoluteImage = `https://privateguidemadeira.com${image.src}`;
     const title = getSeoTitle(page, lang);
-    const ogLocale = { en: "en_GB", be: "be_BY", uk: "uk_UA", ru: "ru_RU" }[lang];
+    const ogLocale = {
+      en: "en_GB",
+      de: "de_DE",
+      fr: "fr_FR",
+      be: "be_BY",
+      uk: "uk_UA",
+      ru: "ru_RU",
+    }[lang];
     return {
       meta: [
         { title },
@@ -357,12 +426,16 @@ function TourPage() {
         inLanguage: lang,
         serviceType: {
           en: "Private tour",
+          de: "Private Tour",
+          fr: "Excursion privée",
           be: "Індывідуальная экскурсія",
           uk: "Індивідуальна екскурсія",
           ru: "Индивидуальная экскурсия",
         }[lang],
         touristType: {
           en: "Small private group (1–4 guests)",
+          de: "Kleine private Gruppe (1–4 Gäste)",
+          fr: "Petit groupe privé (1 à 4 personnes)",
           be: "Невялікая група (1–4 госці)",
           uk: "Невелика група (1–4 гості)",
           ru: "Небольшая группа (1–4 гостя)",
@@ -388,13 +461,27 @@ function TourPage() {
           {
             "@type": "ListItem",
             position: 1,
-            name: { en: "Home", be: "Галоўная", uk: "Головна", ru: "Главная" }[lang],
+            name: {
+              en: "Home",
+              de: "Startseite",
+              fr: "Accueil",
+              be: "Галоўная",
+              uk: "Головна",
+              ru: "Главная",
+            }[lang],
             item: `https://privateguidemadeira.com/?lang=${lang}`,
           },
           {
             "@type": "ListItem",
             position: 2,
-            name: { en: "Tours", be: "Экскурсіі", uk: "Екскурсії", ru: "Экскурсии" }[lang],
+            name: {
+              en: "Tours",
+              de: "Touren",
+              fr: "Excursions",
+              be: "Экскурсіі",
+              uk: "Екскурсії",
+              ru: "Экскурсии",
+            }[lang],
             item: `https://privateguidemadeira.com/tours?lang=${lang}`,
           },
           { "@type": "ListItem", position: 3, name: pageTitle, item: canonical },
@@ -404,6 +491,8 @@ function TourPage() {
   };
   const message = {
     en: `Hello Pavel! I would like to discuss the “${pageTitle}”. Could you please let me know which dates are available?`,
+    de: `Hallo Pavel! Ich möchte die Tour „${pageTitle}“ besprechen. Können Sie mir sagen, welche Termine frei sind?`,
+    fr: `Bonjour Pavel ! J’aimerais parler de l’excursion « ${pageTitle} ». Pourriez-vous m’indiquer les dates disponibles ?`,
     be: `Добры дзень, Павел! Хачу абмеркаваць экскурсію «${pageTitle}». Падкажыце, калі ласка, якія даты даступныя.`,
     uk: `Добрий день, Павле! Хочу обговорити екскурсію «${pageTitle}». Підкажіть, будь ласка, які дати доступні.`,
     ru: `Здравствуйте, Павел! Хочу обсудить экскурсию «${pageTitle}». Подскажите, пожалуйста, какие даты доступны.`,
@@ -465,7 +554,7 @@ function TourPage() {
               <ArrowLeft className="h-4 w-4" aria-hidden />
               {t.back}
             </a>
-            <div className="mt-6 grid items-center gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
+            <div className="mt-6 grid items-center gap-8 [&>*]:min-w-0 break-words hyphens-auto lg:grid-cols-[1.05fr_0.95fr] lg:gap-14">
               <img
                 src={image.src}
                 alt={image.alt[lang]}
@@ -600,6 +689,8 @@ function TourPage() {
                 {
                   {
                     en: "Send an inquiry",
+                    de: "Anfrage senden",
+                    fr: "Envoyer une demande",
                     be: "Адправіць заяўку",
                     uk: "Надіслати заявку",
                     ru: "Отправить заявку",

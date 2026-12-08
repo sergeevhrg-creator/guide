@@ -173,6 +173,14 @@
     border-color: var(--color-border);
   }
 
+  /* Long German and French compounds must not widen narrow screens. */
+  h1,
+  h2,
+  h3 {
+    overflow-wrap: break-word;
+    hyphens: auto;
+  }
+
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);

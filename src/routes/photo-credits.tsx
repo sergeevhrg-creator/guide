@@ -9,9 +9,15 @@ export const Route = createFileRoute("/photo-credits")({
   head: () => ({
     meta: [
       { title: "Photo credits — Madeira Mosaic" },
-      { name: "description", content: "Sources, authors and licenses for photographs in the Madeira Mosaic guide." },
+      {
+        name: "description",
+        content: "Sources, authors and licenses for photographs in the Madeira Mosaic guide.",
+      },
       { property: "og:title", content: "Photo credits — Madeira Mosaic" },
-      { property: "og:description", content: "Photograph authors, source links and licenses for Madeira Mosaic." },
+      {
+        property: "og:description",
+        content: "Photograph authors, source links and licenses for Madeira Mosaic.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
@@ -29,6 +35,24 @@ const copy = {
     source: "Source",
     license: "License",
     file: "Local file",
+  },
+  de: {
+    title: "Bildnachweise",
+    intro:
+      "Die in diesem Prototyp verwendeten Fotos sind lokal gespeichert und ihren ursprünglichen Urhebern zugeordnet.",
+    back: "Zurück zur Startseite",
+    source: "Quelle",
+    license: "Lizenz",
+    file: "Lokale Datei",
+  },
+  fr: {
+    title: "Crédits photo",
+    intro:
+      "Les photographies utilisées dans ce prototype sont stockées localement et créditées à leurs auteurs d’origine.",
+    back: "Retour à l’accueil",
+    source: "Source",
+    license: "Licence",
+    file: "Fichier local",
   },
   be: {
     title: "Аўтары фотаздымкаў",
