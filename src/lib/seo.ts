@@ -6,7 +6,7 @@ export function validateLangSearch(search: Record<string, unknown>): { lang?: La
 }
 
 export function localizedSeoLinks(path: string, lang: Lang) {
-  const base = `https://guide.orthodoxmadeira.com${path}`;
+  const base = `https://privateguidemadeira.com${path}`;
   return [
     { rel: "canonical", href: `${base}?lang=${lang}` },
     { rel: "alternate", hrefLang: "en", href: `${base}?lang=en` },
@@ -18,7 +18,7 @@ export function localizedSeoLinks(path: string, lang: Lang) {
 }
 
 export const BRAND = "Madeira Mosaic";
-export const SITE_URL = "https://guide.orthodoxmadeira.com";
+export const SITE_URL = "https://privateguidemadeira.com";
 
 /** Google shows roughly 60–65 characters of a title; add the brand only when the whole title still fits. */
 export function titleWithBrand(title: string, max = 65) {

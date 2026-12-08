@@ -29,6 +29,7 @@ test("auto-tagged Google Ads clicks without UTM are labelled", () => {
 
 test("internal and direct visits add no source line", () => {
   assert.equal(attributionFromUrl("", "", "/"), null);
+  assert.equal(attributionFromUrl("", "https://privateguidemadeira.com/tours", "/request"), null);
   assert.equal(attributionFromUrl("", "https://guide.orthodoxmadeira.com/tours", "/request"), null);
   assert.equal(sourceLine("ru", null), "");
 });

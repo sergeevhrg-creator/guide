@@ -60,7 +60,7 @@ export const Route = createFileRoute("/return-to-what-matters")({
         { property: "og:type", content: "website" },
         {
           property: "og:url",
-          content: `https://guide.orthodoxmadeira.com/return-to-what-matters?lang=${lang}`,
+          content: `https://privateguidemadeira.com/return-to-what-matters?lang=${lang}`,
         },
         { name: "twitter:card", content: "summary_large_image" },
       ],

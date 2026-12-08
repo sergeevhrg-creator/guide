@@ -179,7 +179,7 @@ export const Route = createFileRoute("/madeira-guide")({
       uk: "Практичний гід по Мадейрі: пляжі, гори, левади, їжа, фестивалі, транспорт і корисна інформація про острів.",
       be: "Практычны гід па Мадэйры: пляжы, горы, левады, ежа, фестывалі, транспарт і карысная інфармацыя пра востраў.",
     };
-    const canonical = `https://guide.orthodoxmadeira.com/madeira-guide?lang=${lang}`;
+    const canonical = `https://privateguidemadeira.com/madeira-guide?lang=${lang}`;
     return {
       meta: [
         {

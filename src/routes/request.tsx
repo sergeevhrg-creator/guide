@@ -17,7 +17,7 @@ import {
   validateRequestSearch,
 } from "@/lib/request-content";
 
-const SITE = "https://guide.orthodoxmadeira.com";
+const SITE = "https://privateguidemadeira.com";
 
 export const Route = createFileRoute("/request")({
   validateSearch: validateRequestSearch,

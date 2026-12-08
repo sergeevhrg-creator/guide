@@ -20,7 +20,7 @@ export const Route = createFileRoute("/week-of-silence")({
         { property: "og:title", content: seo[0] },
         { property: "og:description", content: seo[1] },
         { property: "og:type", content: "website" },
-        { property: "og:url", content: `https://guide.orthodoxmadeira.com/week-of-silence?lang=${lang}` },
+        { property: "og:url", content: `https://privateguidemadeira.com/week-of-silence?lang=${lang}` },
         { name: "twitter:card", content: "summary_large_image" },
       ],
       links: localizedSeoLinks("/week-of-silence", lang),
