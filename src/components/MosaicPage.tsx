@@ -166,7 +166,7 @@ export function MosaicPage({
         </section>
 
         <section id="inquiry" className="scroll-mt-20 bg-mosaic-mist py-16 sm:py-24">
-          <div className="mx-auto grid max-w-5xl gap-8 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
+          <div className="mx-auto grid max-w-5xl gap-8 break-words px-4 sm:px-6 lg:grid-cols-2 lg:px-8 [&>*]:min-w-0">
             <div>
               <span className="inline-flex rounded bg-mosaic-flower px-3 py-1 text-xs font-extrabold uppercase text-mosaic-deep">
                 {t.formBadge}
