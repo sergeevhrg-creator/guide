@@ -117,22 +117,22 @@ const trustFacts: Record<Lang, string[]> = {
   en: [
     "Private: only your group in my car, a Volkswagen T-Cross, 1–4 guests",
     "Pick-up at your hotel anywhere on Madeira or at Funchal cruise port",
-    "No prepayment: pay on the day, free cancellation",
+    "Pay on the day of the tour, free cancellation",
   ],
   ru: [
     "Только ваша компания в моей машине Volkswagen T-Cross, 1–4 гостя",
     "Заберу из отеля в любой части Мадейры или из круизного порта Фуншала",
-    "Без предоплаты: оплата в день поездки, бесплатная отмена",
+    "Оплата в день поездки, бесплатная отмена",
   ],
   uk: [
     "Лише ваша компанія в моєму авто Volkswagen T-Cross, 1–4 гості",
     "Заберу з готелю в будь-якій частині Мадейри або з круїзного порту Фуншала",
-    "Без передоплати: оплата в день поїздки, безкоштовне скасування",
+    "Оплата в день поїздки, безкоштовне скасування",
   ],
   be: [
     "Толькі ваша кампанія ў маёй машыне Volkswagen T-Cross, 1–4 госці",
     "Забяру з гатэля ў любой частцы Мадэйры або з круізнага порта Фуншала",
-    "Без перадаплаты: аплата ў дзень паездкі, бясплатная адмена",
+    "Аплата ў дзень паездкі, бясплатная адмена",
   ],
 };
 const guideLine: Record<Lang, string> = {
