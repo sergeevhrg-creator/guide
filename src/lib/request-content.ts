@@ -144,7 +144,7 @@ export const requestCopy: Record<
   fr: {
     seoTitle: "Demander une excursion privée à Madère — Madeira Mosaic",
     seoDescription:
-      "Demandez une excursion privée à Madère pour 1 à 4 personnes, en français. Pavel répond personnellement sur WhatsApp ou Telegram.",
+      "Demandez une excursion privée à Madère pour 1 à 4 personnes, en anglais. Pavel répond personnellement sur WhatsApp ou Telegram.",
     eyebrow: "Demande",
     title: "Parlez à Pavel de la sortie qui vous fait envie",
     intro:

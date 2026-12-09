@@ -50,7 +50,7 @@ export const Route = createFileRoute("/tours")({
       fr: {
         title: "Toutes les excursions privées à Madère | Madeira Mosaic",
         description:
-          "16 excursions privées à la journée à Madère avec un guide francophone pour 1 à 4 personnes : lever du soleil au Pico do Areeiro, levadas, Porto Moniz, Funchal, vin et escales.",
+          "16 excursions privées à la journée à Madère avec un guide local, en anglais, pour 1 à 4 personnes : lever du soleil au Pico do Areeiro, levadas, Porto Moniz, Funchal, vin et escales.",
         keywords:
           "excursion privée Madère, excursions à la journée Madère, visite guidée Madère, excursion escale Funchal, lever du soleil Pico do Areeiro, Porto Moniz Seixal Fanal",
       },
@@ -133,7 +133,7 @@ const trustFacts: Record<Lang, string[]> = {
     "Bezahlung am Tourtag, kostenlose Stornierung",
   ],
   fr: [
-    "En privé : seulement votre groupe dans mon Volkswagen T-Cross, 1 à 4 personnes, en français",
+    "En privé : seulement votre groupe dans mon Volkswagen T-Cross, 1 à 4 personnes, excursion en anglais",
     "Prise en charge à votre hôtel partout à Madère ou au port de croisière de Funchal",
     "Paiement le jour de l’excursion, annulation gratuite",
   ],

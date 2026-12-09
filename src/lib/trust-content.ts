@@ -287,7 +287,7 @@ export const faqItems: Array<{ q: Text; a: Text }> = [
     a: {
       en: "Russian, Belarusian, English, French and Portuguese. He also understands Ukrainian.",
       de: "Englisch, Französisch, Portugiesisch, Russisch und Belarussisch; er versteht auch Ukrainisch. Deutsch spricht Pavel nicht — deutschsprachige Gäste begleitet er auf Englisch.",
-      fr: "Le français, l’anglais, le portugais, le russe et le biélorusse. Il comprend aussi l’ukrainien. L’excursion se déroule en français.",
+      fr: "L’anglais, le portugais, le russe, le biélorusse et le français. Il comprend aussi l’ukrainien. L’excursion se déroule en anglais.",
       be: "Па-руску, па-беларуску, па-англійску, па-французску і па-партугальску. Разумее ўкраінскую.",
       uk: "Російською, білоруською, англійською, французькою та португальською. Розуміє українську.",
       ru: "По-русски, по-белорусски, по-английски, по-французски и по-португальски. Понимает украинский.",

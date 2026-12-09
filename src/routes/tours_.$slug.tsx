@@ -135,7 +135,7 @@ const pageCopy = {
     important: "Organisé personnellement pour vous",
     transport: "En route avec Pavel",
     transportText:
-      "Pour une sortie privée jusqu’à quatre personnes, Pavel vous accueille dans son Volkswagen T-Cross bleu ciel. L’excursion se déroule en français.",
+      "Pour une sortie privée jusqu’à quatre personnes, Pavel vous accueille dans son Volkswagen T-Cross bleu ciel. L’excursion se déroule en anglais.",
     whatsapp: "En parler sur WhatsApp",
     telegram: "En parler sur Telegram",
     contact: "Contacter Pavel",

@@ -61,11 +61,11 @@ export const Route = createFileRoute("/")({
           "Madeira private Touren, Madeira Ausflüge, Madeira Tagestouren, privater Guide Madeira, Landausflug Funchal, Pico do Areeiro Sonnenaufgang Tour",
       },
       fr: {
-        title: "Excursions privées à Madère avec un guide francophone",
+        title: "Excursions privées à Madère avec un guide local",
         description:
-          "Excursions privées à Madère et escales à Funchal avec Pavel, guide local francophone, pour 1 à 4 personnes : montagne, levadas, piscines naturelles, Funchal. Itinéraire libre : 30 €/h.",
+          "Excursions privées à Madère et escales à Funchal avec Pavel, guide local (excursion en anglais), pour 1 à 4 personnes : montagne, levadas, piscines naturelles, Funchal. Itinéraire libre : 30 €/h.",
         keywords:
-          "excursion privée Madère, guide francophone Madère, visite guidée Madère, excursions Funchal, excursion escale Funchal, lever du soleil Pico do Areeiro",
+          "excursion privée Madère, guide privé Madère, visite guidée Madère, excursions Funchal, excursion escale Funchal, lever du soleil Pico do Areeiro",
       },
       ru: {
         title: "Экскурсии на Мадейре на русском — частный гид Павел",
@@ -392,7 +392,7 @@ function HomePage() {
                       {
                         en: "I live on Madeira and show guests around the island myself",
                         de: "Ich lebe auf Madeira und zeige Gästen die Insel selbst — auf Englisch",
-                        fr: "Je vis à Madère et je fais moi-même découvrir l’île à mes visiteurs, en français",
+                        fr: "Je vis à Madère et je fais moi-même découvrir l’île à mes visiteurs, en anglais",
                         be: "Жыву на Мадэйры і сам вазію гасцей па востраве",
                         uk: "Живу на Мадейрі й сам вожу гостей островом",
                         ru: "Живу на Мадейре и сам вожу гостей по острову",
