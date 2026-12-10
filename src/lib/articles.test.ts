@@ -5,8 +5,8 @@ import { articles } from "./articles.ts";
 
 const languages = ["en", "de", "fr", "be", "uk", "ru"] as const;
 
-test("every article is complete in all four languages with matching structure", () => {
-  assert.equal(articles.length, 8);
+test("every article is complete in all six languages with matching structure", () => {
+  assert.equal(articles.length, 9);
   for (const article of articles) {
     const sectionCount = article.copy.ru.sections.length;
     for (const lang of languages) {
@@ -31,5 +31,15 @@ test("trail fee article matches the official 2027 rates", () => {
   const text = JSON.stringify(fees?.copy.ru);
   for (const value of ["4,50 €", "10,50 €", "7,50 €", "15 €", "18 €", "662/2026"]) {
     assert.ok(text.includes(value), value);
+  }
+});
+
+test("PR1 article states the one-way rule, the fee and links to the hike tour", () => {
+  const pr1 = articles.find((a) => a.slug === "pr1-pico-do-areeiro-pico-ruivo");
+  assert.ok(pr1);
+  assert.equal(pr1.relatedTours[0], "pico-ruivo");
+  const ru = JSON.stringify(pr1.copy.ru);
+  for (const value of ["10,50 €", "18 €", "Ашада-ду-Тейшейра", "одну сторону"]) {
+    assert.ok(ru.includes(value), value);
   }
 });

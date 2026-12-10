@@ -25,6 +25,7 @@ const pageCopy = {
     sources: "Sources",
     request: "Request a tour",
     more: "More articles",
+    topTour: "Prefer not to plan it yourself?",
   },
   de: {
     guide: "Madeira-Reiseführer",
@@ -34,6 +35,7 @@ const pageCopy = {
     sources: "Quellen",
     request: "Tour anfragen",
     more: "Weitere Artikel",
+    topTour: "Lieber nicht selbst planen?",
   },
   fr: {
     guide: "Guide de Madère",
@@ -43,6 +45,7 @@ const pageCopy = {
     sources: "Sources",
     request: "Demander une excursion",
     more: "Autres articles",
+    topTour: "Vous préférez ne pas tout organiser vous-même ?",
   },
   be: {
     guide: "Гід па Мадэйры",
@@ -52,6 +55,7 @@ const pageCopy = {
     sources: "Крыніцы",
     request: "Заяўка на экскурсію",
     more: "Іншыя артыкулы",
+    topTour: "Не хочаце разбірацца самі?",
   },
   uk: {
     guide: "Гід по Мадейрі",
@@ -61,6 +65,7 @@ const pageCopy = {
     sources: "Джерела",
     request: "Заявка на екскурсію",
     more: "Інші статті",
+    topTour: "Не хочете розбиратися самі?",
   },
   ru: {
     guide: "Гид по Мадейре",
@@ -70,6 +75,7 @@ const pageCopy = {
     sources: "Источники",
     request: "Заявка на экскурсию",
     more: "Другие статьи",
+    topTour: "Не хотите разбираться самостоятельно?",
   },
 } as const;
 
@@ -219,6 +225,18 @@ function ArticlePage() {
           />
 
           <div className="mx-auto max-w-3xl px-4 py-10 sm:px-6 lg:px-8">
+            {tours[0] && (
+              <a
+                href={tours[0].href}
+                data-article-top-tour={tours[0].id}
+                className="mb-10 flex min-h-11 flex-col gap-1 rounded-xl border border-mosaic-ocean/40 bg-mosaic-mist p-4 transition-colors hover:border-mosaic-ocean sm:flex-row sm:items-center sm:justify-between"
+              >
+                <span className="text-sm text-foreground/75">{t.topTour}</span>
+                <span className="font-bold text-mosaic-deep underline-offset-4 hover:underline">
+                  {tours[0].title} →
+                </span>
+              </a>
+            )}
             {copy.sections.map((section, index) => (
               <section key={section.heading} className="mt-10 first:mt-0">
                 <h2 className="font-display text-2xl font-extrabold text-mosaic-deep sm:text-3xl">
