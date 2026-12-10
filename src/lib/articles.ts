@@ -3545,6 +3545,548 @@ export const articles: Article[] = [
       },
     },
   },
+  {
+    slug: "private-guide-vs-bus-tour-vs-rental-car",
+    updated: "2026-12-10",
+    imageId: "vw-t-cross",
+    relatedTours: ["family-west", "whole-island", "east-north"],
+    sources: [
+      {
+        label: "Civitatis — West Madeira bus tour",
+        url: "https://www.civitatis.com/en/funchal/west-madeira-tour/",
+      },
+      {
+        label: "Musement / TUI — Full-day Madeira Island West tour with a stop in Porto Moniz",
+        url: "https://www.musement.com/us/madeira/tagesausflug-durch-den-westen-der-insel-madeira-mit-einem-zwischenstopp-in-porto-moniz-424206/",
+      },
+      {
+        label: "Madeira Seekers — West Island full-day shared tour",
+        url: "https://www.ebookers.fi/things-to-do/a.a5207867.activity-details",
+      },
+      {
+        label: "Beyond Madeira — Car rental guide 2026",
+        url: "https://beyondmadeira.com/car-rental-guide-2026",
+      },
+      {
+        label: "Beyond Madeira — 12 practical tips for renting a car in 2026",
+        url: "https://beyondmadeira.com/?p=29604",
+      },
+    ],
+    copy: {
+      en: {
+        title: "Bus tour, rental car or private guide on Madeira: an honest comparison",
+        seoTitle: "Madeira: Bus Tour vs Rental Car vs Private Guide — Honest Comparison",
+        description:
+          "What a group bus tour, a rental car and a private guide really cost on Madeira, what the hidden costs and risks are, and which option suits whom.",
+        lead: "There are three ways to see Madeira in a day: a group bus tour, a rental car or a private guide with a car. Each has a real price and real limits. Here is an honest comparison from a guide who drives these roads every week, including the cases where a guide is not the best choice.",
+        sections: [
+          {
+            heading: "Short answer",
+            paragraphs: [],
+            list: [
+              "Travelling alone or as a couple on a tight budget: a group bus tour is the cheapest way to see the main sights",
+              "Confident driver, several days, happy to plan everything yourself: a rental car with full insurance",
+              "Group of 3–4, children, older parents, cruise stop or first time on the island: a private guide costs about the same per person as a bus tour and removes the stress",
+            ],
+          },
+          {
+            heading: "Group bus tour: pros and cons",
+            paragraphs: [
+              "A full-day bus tour to the west of the island starts at about €36–60 per person. The price is low because the bus is shared by dozens of people, and that also explains the limits.",
+            ],
+            list: [
+              "Pro: the lowest price for one or two people",
+              "Pro: you do not drive and do not plan",
+              "Con: a fixed route and timetable — 20–30 minutes at each stop, whatever the weather",
+              "Con: big buses cannot use narrow mountain roads, so many viewpoints and villages are out of reach",
+              "Con: pick-ups outside Funchal often cost €10–20 extra per person, and collecting everyone takes up to an hour",
+              "Con: the guide talks to the whole bus; there is little room for questions or for your own interests",
+            ],
+          },
+          {
+            heading: "Rental car: pros and cons",
+            paragraphs: [
+              "A rental car gives freedom, and for experienced drivers on a long stay it is a good option. But the daily price on the booking site is not the full cost.",
+            ],
+            list: [
+              "Pro: freedom over the route, the timing and the number of days",
+              "Con: the basic insurance usually leaves an excess of €800–1,500 — a scratch in a tight car park or on a stone wall can cost that much",
+              "Con: the company blocks a deposit on your card, often several hundred euros, until the car is returned",
+              "Con: gradients of 15–20%, hairpins and single-lane village streets; a weak car struggles uphill, and hill starts are stressful in a manual",
+              "Con: popular viewpoints have small car parks that fill early; fog in the mountains appears within minutes",
+              "Con: the driver watches the road, not the views, and has to plan, navigate and keep to trail time slots",
+            ],
+          },
+          {
+            heading: "Private guide: pros and cons",
+            paragraphs: [
+              "With a private guide you pay for the car, not per seat: the price is the same for one guest or four.",
+            ],
+            list: [
+              "Pro: only your group in the car; pick-up from any hotel or from the cruise port",
+              "Pro: the route is adjusted to the weather on the day — if the north is in cloud, we go where the sun is",
+              "Pro: narrow roads to viewpoints and villages that buses do not reach; no time wasted parking",
+              "Pro: your pace — stops for photos, children, a coffee or a swim when you want them",
+              "Pro: a local who answers your questions, books trail slots and knows where to eat",
+              "Con: for one or two people it costs more than a seat on a bus",
+              "Con: it needs booking in advance; in high season dates fill up",
+            ],
+          },
+          {
+            heading: "What a day in the west costs for four people",
+            paragraphs: [
+              "Example: a full day with Cabo Girão, Porto Moniz and Seixal for a family of four staying outside central Funchal.",
+            ],
+            list: [
+              "Group bus tour: 4 × €36–60 = €144–240, plus pick-up of €10–20 per person outside Funchal — up to about €320",
+              "Rental car: the daily rate plus full insurance and fuel, a deposit blocked on the card, and the risk of an excess if something happens",
+              "Pavel’s private tour to Porto Moniz and Seixal: €240 per car for up to 4 guests, hotel pick-up included, no prepayment",
+            ],
+          },
+          {
+            heading: "Safety and nerves",
+            paragraphs: [
+              "Most roads on Madeira are good, but the island is steep everywhere. On mountain roads you meet buses on bends, fog appears in minutes, and in winter the summit road can be icy at dawn. A local driver knows which road to take in which weather and where to stop safely. For many families this calm is the main reason to choose a guide.",
+            ],
+          },
+          {
+            heading: "How to choose",
+            paragraphs: [
+              "Count the people in your group and divide the price of a private tour by them; compare it with a bus seat plus pick-up. If the difference is small, choose the format where you control the pace. If you only have one or two days, do not spend them learning the roads. If you love driving and have a week, rent a car with full insurance and book a guide for the hardest day — the sunrise on Pico do Areeiro or the one-way PR1 hike.",
+            ],
+          },
+        ],
+        cta: "Send your dates and the number of guests — Pavel will suggest a route for the weather and give an exact price per car.",
+      },
+      de: {
+        title: "Busausflug, Mietwagen oder privater Guide auf Madeira: ein ehrlicher Vergleich",
+        seoTitle: "Madeira: Busausflug vs. Mietwagen vs. privater Guide – ehrlicher Vergleich",
+        description:
+          "Was ein Gruppen-Busausflug, ein Mietwagen und ein privater Guide auf Madeira wirklich kosten, welche versteckten Kosten und Risiken es gibt und was zu wem passt.",
+        lead: "Es gibt drei Wege, Madeira an einem Tag zu sehen: Gruppen-Busausflug, Mietwagen oder privater Guide mit Auto. Jeder hat einen echten Preis und echte Grenzen. Hier ein ehrlicher Vergleich von einem Guide, der diese Straßen jede Woche fährt – auch mit den Fällen, in denen ein Guide nicht die beste Wahl ist.",
+        sections: [
+          {
+            heading: "Kurze Antwort",
+            paragraphs: [],
+            list: [
+              "Allein oder zu zweit mit knappem Budget: Ein Gruppen-Busausflug ist der günstigste Weg zu den Hauptsehenswürdigkeiten",
+              "Sichere Fahrer mit mehreren Tagen, die alles selbst planen: Mietwagen mit Vollkasko",
+              "Gruppe von 3–4, Kinder, ältere Eltern, Kreuzfahrtstopp oder erster Besuch: Ein privater Guide kostet pro Person etwa so viel wie ein Busausflug und nimmt den Stress",
+            ],
+          },
+          {
+            heading: "Gruppen-Busausflug: Vor- und Nachteile",
+            paragraphs: [
+              "Ein ganztägiger Busausflug in den Westen der Insel beginnt bei etwa 36–60 € pro Person. Der Preis ist niedrig, weil sich Dutzende Menschen den Bus teilen – das erklärt auch die Grenzen.",
+            ],
+            list: [
+              "Vorteil: der niedrigste Preis für eine oder zwei Personen",
+              "Vorteil: Sie fahren nicht und planen nicht",
+              "Nachteil: feste Route und Zeitplan – 20–30 Minuten pro Halt, egal bei welchem Wetter",
+              "Nachteil: Große Busse kommen nicht auf schmale Bergstraßen, viele Aussichtspunkte und Dörfer bleiben unerreichbar",
+              "Nachteil: Abholung außerhalb von Funchal kostet oft 10–20 € extra pro Person, und das Einsammeln aller Gäste dauert bis zu einer Stunde",
+              "Nachteil: Der Guide spricht zum ganzen Bus; für Fragen und eigene Interessen bleibt wenig Raum",
+            ],
+          },
+          {
+            heading: "Mietwagen: Vor- und Nachteile",
+            paragraphs: [
+              "Ein Mietwagen bietet Freiheit und ist für erfahrene Fahrer bei längerem Aufenthalt eine gute Option. Doch der Tagespreis auf der Buchungsseite ist nicht der volle Preis.",
+            ],
+            list: [
+              "Vorteil: Freiheit bei Route, Zeit und Anzahl der Tage",
+              "Nachteil: Die Basisversicherung lässt meist eine Selbstbeteiligung von 800–1.500 € – ein Kratzer auf einem engen Parkplatz oder an einer Steinmauer kann so viel kosten",
+              "Nachteil: Die Firma blockiert eine Kaution auf Ihrer Karte, oft mehrere hundert Euro, bis zur Rückgabe",
+              "Nachteil: Steigungen von 15–20 %, Haarnadelkurven und einspurige Dorfstraßen; ein schwacher Wagen kämpft bergauf, Anfahren am Berg mit Schaltung ist Stress",
+              "Nachteil: Beliebte Aussichtspunkte haben kleine Parkplätze, die früh voll sind; Nebel in den Bergen kommt binnen Minuten",
+              "Nachteil: Der Fahrer sieht die Straße, nicht die Aussicht, und muss planen, navigieren und Zeitfenster für Wanderwege einhalten",
+            ],
+          },
+          {
+            heading: "Privater Guide: Vor- und Nachteile",
+            paragraphs: [
+              "Beim privaten Guide zahlen Sie für das Auto, nicht pro Platz: Der Preis ist für einen Gast so hoch wie für vier.",
+            ],
+            list: [
+              "Vorteil: nur Ihre Gruppe im Auto; Abholung an jedem Hotel oder am Kreuzfahrthafen",
+              "Vorteil: Die Route richtet sich nach dem Wetter des Tages – liegt der Norden in Wolken, fahren wir dorthin, wo die Sonne scheint",
+              "Vorteil: schmale Straßen zu Aussichtspunkten und Dörfern, die Busse nicht erreichen; keine Zeit fürs Parken verloren",
+              "Vorteil: Ihr Tempo – Stopps für Fotos, Kinder, Kaffee oder Baden, wann Sie möchten",
+              "Vorteil: ein Ortskundiger, der Fragen beantwortet, Zeitfenster für Wanderwege bucht und weiß, wo man gut isst; die Tour findet auf Englisch statt",
+              "Nachteil: Für eine oder zwei Personen kostet es mehr als ein Platz im Bus",
+              "Nachteil: Man muss vorab buchen; in der Hochsaison sind Termine schnell weg",
+            ],
+          },
+          {
+            heading: "Was ein Tag im Westen für vier Personen kostet",
+            paragraphs: [
+              "Beispiel: ein ganzer Tag mit Cabo Girão, Porto Moniz und Seixal für eine vierköpfige Familie, die außerhalb des Zentrums von Funchal wohnt.",
+            ],
+            list: [
+              "Gruppen-Busausflug: 4 × 36–60 € = 144–240 €, plus Abholung außerhalb von Funchal für 10–20 € pro Person – bis etwa 320 €",
+              "Mietwagen: Tagespreis plus Vollkasko und Benzin, eine auf der Karte blockierte Kaution und das Risiko der Selbstbeteiligung, falls etwas passiert",
+              "Pavels private Tour nach Porto Moniz und Seixal: 240 € pro Auto für bis zu 4 Gäste, Abholung am Hotel inklusive, keine Vorauszahlung",
+            ],
+          },
+          {
+            heading: "Sicherheit und Nerven",
+            paragraphs: [
+              "Die meisten Straßen Madeiras sind gut, aber die Insel ist überall steil. Auf Bergstraßen begegnet man Bussen in Kurven, Nebel kommt binnen Minuten, und im Winter kann die Gipfelstraße bei Sonnenaufgang glatt sein. Ein ortskundiger Fahrer weiß, welche Straße bei welchem Wetter sinnvoll ist und wo man sicher hält. Für viele Familien ist diese Ruhe der Hauptgrund für einen Guide.",
+            ],
+          },
+          {
+            heading: "So entscheiden Sie",
+            paragraphs: [
+              "Zählen Sie die Personen Ihrer Gruppe und teilen Sie den Preis einer privaten Tour durch sie; vergleichen Sie das mit einem Busplatz plus Abholung. Ist der Unterschied klein, wählen Sie das Format, bei dem Sie das Tempo bestimmen. Haben Sie nur ein oder zwei Tage, verbringen Sie sie nicht damit, die Straßen kennenzulernen. Fahren Sie gern und haben eine Woche, mieten Sie ein Auto mit Vollkasko und buchen Sie einen Guide für den schwierigsten Tag – den Sonnenaufgang am Pico do Areeiro oder die Einbahn-Wanderung PR1.",
+            ],
+          },
+        ],
+        cta: "Schicken Sie Ihre Daten und die Zahl der Gäste – Pavel schlägt eine Route passend zum Wetter vor und nennt einen genauen Preis pro Auto.",
+      },
+      fr: {
+        title:
+          "Excursion en bus, voiture de location ou guide privé à Madère : une comparaison honnête",
+        seoTitle: "Madère : bus, voiture de location ou guide privé — comparaison honnête",
+        description:
+          "Ce que coûtent vraiment une excursion en bus, une voiture de location et un guide privé à Madère, les coûts cachés et les risques, et quelle option convient à qui.",
+        lead: "Il y a trois façons de voir Madère en une journée : une excursion en bus de groupe, une voiture de location ou un guide privé avec voiture. Chacune a un vrai prix et de vraies limites. Voici une comparaison honnête par un guide qui roule sur ces routes chaque semaine, y compris les cas où un guide n’est pas le meilleur choix.",
+        sections: [
+          {
+            heading: "Réponse courte",
+            paragraphs: [],
+            list: [
+              "Seul ou à deux avec un petit budget : l’excursion en bus de groupe est la façon la moins chère de voir l’essentiel",
+              "Conducteur à l’aise, plusieurs jours, envie de tout organiser soi-même : une voiture de location avec assurance tous risques",
+              "Groupe de 3–4, enfants, parents âgés, escale de croisière ou premier séjour : un guide privé coûte par personne à peu près autant qu’un bus et enlève le stress",
+            ],
+          },
+          {
+            heading: "Excursion en bus : pour et contre",
+            paragraphs: [
+              "Une excursion en bus d’une journée dans l’ouest de l’île commence vers 36–60 € par personne. Le prix est bas parce que des dizaines de personnes partagent le bus, et cela explique aussi ses limites.",
+            ],
+            list: [
+              "Pour : le prix le plus bas pour une ou deux personnes",
+              "Pour : vous ne conduisez pas et n’organisez rien",
+              "Contre : itinéraire et horaires fixes — 20 à 30 minutes par arrêt, quel que soit le temps",
+              "Contre : les grands bus ne passent pas sur les routes de montagne étroites, beaucoup de belvédères et de villages restent hors de portée",
+              "Contre : la prise en charge hors de Funchal coûte souvent 10–20 € de plus par personne, et ramasser tout le monde prend jusqu’à une heure",
+              "Contre : le guide parle à tout le bus ; peu de place pour vos questions et vos envies",
+            ],
+          },
+          {
+            heading: "Voiture de location : pour et contre",
+            paragraphs: [
+              "Une voiture de location donne de la liberté et convient bien aux conducteurs expérimentés pour un long séjour. Mais le prix journalier affiché n’est pas le coût total.",
+            ],
+            list: [
+              "Pour : liberté d’itinéraire, d’horaires et de nombre de jours",
+              "Contre : l’assurance de base laisse en général une franchise de 800 à 1 500 € — une rayure sur un parking étroit ou contre un muret peut coûter autant",
+              "Contre : le loueur bloque une caution sur votre carte, souvent plusieurs centaines d’euros, jusqu’au retour",
+              "Contre : pentes de 15 à 20 %, épingles et rues de village à voie unique ; une petite motorisation peine en montée, et démarrer en côte en boîte manuelle est stressant",
+              "Contre : les belvédères connus ont de petits parkings vite pleins ; le brouillard en montagne arrive en quelques minutes",
+              "Contre : le conducteur regarde la route, pas le paysage, et doit planifier, naviguer et respecter les créneaux des sentiers",
+            ],
+          },
+          {
+            heading: "Guide privé : pour et contre",
+            paragraphs: [
+              "Avec un guide privé, vous payez la voiture, pas la place : le prix est le même pour une personne ou pour quatre.",
+            ],
+            list: [
+              "Pour : seulement votre groupe dans la voiture ; prise en charge à n’importe quel hôtel ou au port de croisière",
+              "Pour : l’itinéraire suit la météo du jour — si le nord est dans les nuages, on va là où il fait beau",
+              "Pour : des routes étroites vers des belvédères et villages inaccessibles aux bus ; pas de temps perdu à se garer",
+              "Pour : votre rythme — arrêts photo, pauses pour les enfants, café ou baignade quand vous le souhaitez",
+              "Pour : un habitant qui répond à vos questions, réserve les créneaux des sentiers et sait où bien manger ; l’excursion se déroule en anglais",
+              "Contre : pour une ou deux personnes, c’est plus cher qu’une place dans un bus",
+              "Contre : il faut réserver à l’avance ; en haute saison, les dates partent vite",
+            ],
+          },
+          {
+            heading: "Combien coûte une journée dans l’ouest pour quatre",
+            paragraphs: [
+              "Exemple : une journée avec Cabo Girão, Porto Moniz et Seixal pour une famille de quatre logée hors du centre de Funchal.",
+            ],
+            list: [
+              "Excursion en bus : 4 × 36–60 € = 144–240 €, plus 10–20 € par personne de prise en charge hors de Funchal — jusqu’à environ 320 €",
+              "Voiture de location : le tarif du jour plus l’assurance tous risques et l’essence, une caution bloquée sur la carte et le risque de franchise en cas de problème",
+              "Excursion privée de Pavel à Porto Moniz et Seixal : 240 € par voiture jusqu’à 4 personnes, prise en charge à l’hôtel incluse, sans prépaiement",
+            ],
+          },
+          {
+            heading: "Sécurité et nerfs",
+            paragraphs: [
+              "La plupart des routes de Madère sont bonnes, mais l’île est raide partout. Sur les routes de montagne, on croise des bus dans les virages, le brouillard tombe en quelques minutes, et en hiver la route des sommets peut être glissante à l’aube. Un conducteur local sait quelle route prendre selon le temps et où s’arrêter en sécurité. Pour beaucoup de familles, ce calme est la raison principale de choisir un guide.",
+            ],
+          },
+          {
+            heading: "Comment choisir",
+            paragraphs: [
+              "Comptez les personnes de votre groupe et divisez le prix d’une excursion privée par ce nombre ; comparez avec une place de bus plus la prise en charge. Si l’écart est faible, choisissez la formule où vous maîtrisez le rythme. Si vous n’avez qu’un ou deux jours, ne les passez pas à apprendre les routes. Si vous aimez conduire et avez une semaine, louez une voiture avec assurance tous risques et réservez un guide pour la journée la plus difficile — le lever du soleil au Pico do Areeiro ou la randonnée à sens unique PR1.",
+            ],
+          },
+        ],
+        cta: "Envoyez vos dates et le nombre de personnes : Pavel proposera un itinéraire adapté à la météo et un prix exact par voiture.",
+      },
+      be: {
+        title:
+          "Аўтобусная экскурсія, арэнда машыны ці асабісты гід на Мадэйры: сумленнае параўнанне",
+        seoTitle: "Мадэйра: аўтобус, арэнда машыны ці асабісты гід — сумленнае параўнанне",
+        description:
+          "Колькі насамрэч каштуюць групавая аўтобусная экскурсія, арэнда машыны і асабісты гід на Мадэйры, якія схаваныя выдаткі і рызыкі і што каму падыходзіць.",
+        lead: "Ёсць тры спосабы ўбачыць Мадэйру за дзень: групавая аўтобусная экскурсія, арэндаваная машына або асабісты гід з машынай. У кожнага ёсць рэальная цана і рэальныя абмежаванні. Вось сумленнае параўнанне ад гіда, які ездзіць па гэтых дарогах кожны тыдзень, — у тым ліку з выпадкамі, калі гід не лепшы выбар.",
+        sections: [
+          {
+            heading: "Кароткі адказ",
+            paragraphs: [],
+            list: [
+              "Адзін ці ўдваіх з сціплым бюджэтам: групавая аўтобусная экскурсія — самы танны спосаб убачыць галоўнае",
+              "Упэўнены вадзіцель, некалькі дзён, гатовы ўсё планаваць сам: арэнда машыны з поўнай страхоўкай",
+              "Група з 3–4 чалавек, дзеці, пажылыя бацькі, стаянка круізнага лайнера ці першы прыезд: асабісты гід каштуе на чалавека прыкладна як аўтобус і здымае стрэс",
+            ],
+          },
+          {
+            heading: "Аўтобусная экскурсія: плюсы і мінусы",
+            paragraphs: [
+              "Аўтобусная экскурсія на дзень па захадзе выспы каштуе прыкладна ад 36–60 € з чалавека. Цана нізкая, бо аўтобус дзеляць дзясяткі людзей, — гэтым жа тлумачацца і абмежаванні.",
+            ],
+            list: [
+              "Плюс: самая нізкая цана для аднаго ці двух чалавек",
+              "Плюс: не трэба кіраваць і планаваць",
+              "Мінус: фіксаваны маршрут і расклад — 20–30 хвілін на кожнай кропцы, якім бы ні было надвор’е",
+              "Мінус: вялікія аўтобусы не праязджаюць па вузкіх горных дарогах, многія аглядныя пляцоўкі і вёскі недаступныя",
+              "Мінус: збор па-за Фуншалам часта каштуе дадаткова 10–20 € з чалавека, а аб’езд усіх гатэляў займае да гадзіны",
+              "Мінус: гід звяртаецца да ўсяго аўтобуса; для пытанняў і вашых інтарэсаў месца мала",
+            ],
+          },
+          {
+            heading: "Арэнда машыны: плюсы і мінусы",
+            paragraphs: [
+              "Арэнда дае свабоду і для вопытных вадзіцеляў на доўгі адпачынак — добры варыянт. Але цана за дзень на сайце браніравання — не ўся цана.",
+            ],
+            list: [
+              "Плюс: свабода ў маршруце, часе і колькасці дзён",
+              "Мінус: базавая страхоўка звычайна пакідае франшызу 800–1500 € — драпіна на цеснай стаянцы ці аб каменную сценку можа каштаваць столькі ж",
+              "Мінус: кампанія блакуе на картцы дэпазіт, часта некалькі сотняў еўра, да вяртання машыны",
+              "Мінус: ухілы 15–20 %, серпанціны і вузкія вясковыя вуліцы ў адну паласу; слабая машына цяжка ідзе ўгору, а старт на ўздыме з механікай — стрэс",
+              "Мінус: на папулярных аглядных пляцоўках маленькія стаянкі, якія рана запаўняюцца; туман у гарах з’яўляецца за некалькі хвілін",
+              "Мінус: вадзіцель глядзіць на дарогу, а не на краявіды, і павінен планаваць, шукаць дарогу і трапляць у слоты на сцежкі",
+            ],
+          },
+          {
+            heading: "Асабісты гід: плюсы і мінусы",
+            paragraphs: [
+              "З асабістым гідам вы плаціце за машыну, а не за месца: цана аднолькавая для аднаго госця і для чатырох.",
+            ],
+            list: [
+              "Плюс: у машыне толькі ваша група; забор з любога гатэля або з круізнага порта",
+              "Плюс: маршрут падладжваецца пад надвор’е дня — калі поўнач у хмарах, едзем туды, дзе сонца",
+              "Плюс: вузкія дарогі да аглядных пляцовак і вёсак, куды не дабяруцца аўтобусы; ніякага часу на пошук паркоўкі",
+              "Плюс: ваш тэмп — прыпынкі для фота, дзяцей, кавы ці купання, калі хочаце",
+              "Плюс: мясцовы чалавек, які адказвае на пытанні, браніруе слоты на сцежкі і ведае, дзе смачна паесці",
+              "Мінус: для аднаго ці двух чалавек гэта даражэй за месца ў аўтобусе",
+              "Мінус: трэба браніраваць загадзя; у высокі сезон даты хутка заканчваюцца",
+            ],
+          },
+          {
+            heading: "Колькі каштуе дзень на захадзе для чатырох",
+            paragraphs: [
+              "Прыклад: увесь дзень з Кабу-Жыран, Порту-Монішам і Сейшалам для сям’і з чатырох чалавек, якая жыве не ў цэнтры Фуншала.",
+            ],
+            list: [
+              "Аўтобусная экскурсія: 4 × 36–60 € = 144–240 €, плюс збор па-за Фуншалам па 10–20 € з чалавека — да прыкладна 320 €",
+              "Арэнда машыны: цана дня плюс поўная страхоўка і паліва, заблакаваны на картцы дэпазіт і рызыка франшызы, калі нешта здарыцца",
+              "Асабісты тур Паўла ў Порту-Моніш і Сейшал: 240 € за машыну да 4 гасцей, забор з гатэля ўключаны, без перадаплаты",
+            ],
+          },
+          {
+            heading: "Бяспека і нервы",
+            paragraphs: [
+              "Большасць дарог на Мадэйры добрыя, але выспа стромкая ўсюды. На горных дарогах сустракаеш аўтобусы на паваротах, туман з’яўляецца за хвіліны, а зімой дарога да вяршынь на світанку можа быць слізкай. Мясцовы вадзіцель ведае, якой дарогай ехаць у якое надвор’е і дзе бяспечна спыніцца. Для многіх сем’яў менавіта гэты спакой — галоўная прычына выбраць гіда.",
+            ],
+          },
+          {
+            heading: "Як выбраць",
+            paragraphs: [
+              "Палічыце, колькі вас, і падзяліце цану асабістага тура на гэтую лічбу; параўнайце з месцам у аўтобусе плюс збор. Калі розніца невялікая, выбірайце фармат, дзе тэмп кіруеце вы. Калі ў вас адзін-два дні, не марнуйце іх на вывучэнне дарог. Калі любіце кіраваць і маеце тыдзень, бярыце машыну з поўнай страхоўкай, а гіда — на самы складаны дзень: світанак на Піку-ду-Арейру або паход PR1 у адзін бок.",
+            ],
+          },
+        ],
+        cta: "Напішыце даты і колькасць гасцей — Павел прапануе маршрут пад надвор’е і назаве дакладную цану за машыну.",
+      },
+      uk: {
+        title: "Автобусна екскурсія, оренда авто чи персональний гід на Мадейрі: чесне порівняння",
+        seoTitle: "Мадейра: автобус, оренда авто чи персональний гід — чесне порівняння",
+        description:
+          "Скільки насправді коштують групова автобусна екскурсія, оренда авто й персональний гід на Мадейрі, які приховані витрати й ризики та що кому підходить.",
+        lead: "Є три способи побачити Мадейру за день: групова автобусна екскурсія, орендоване авто або персональний гід з машиною. У кожного є реальна ціна й реальні обмеження. Ось чесне порівняння від гіда, який їздить цими дорогами щотижня, — зокрема з випадками, коли гід не найкращий вибір.",
+        sections: [
+          {
+            heading: "Коротка відповідь",
+            paragraphs: [],
+            list: [
+              "Сам або вдвох зі скромним бюджетом: групова автобусна екскурсія — найдешевший спосіб побачити головне",
+              "Впевнений водій, кілька днів, готовий усе планувати сам: оренда авто з повною страховкою",
+              "Група з 3–4 людей, діти, літні батьки, стоянка круїзного лайнера чи перший приїзд: персональний гід коштує на людину приблизно як автобус і знімає стрес",
+            ],
+          },
+          {
+            heading: "Автобусна екскурсія: плюси й мінуси",
+            paragraphs: [
+              "Автобусна екскурсія на день заходом острова коштує приблизно від 36–60 € з людини. Ціна низька, бо автобус ділять десятки людей, — цим же пояснюються й обмеження.",
+            ],
+            list: [
+              "Плюс: найнижча ціна для однієї чи двох людей",
+              "Плюс: не треба кермувати й планувати",
+              "Мінус: фіксований маршрут і розклад — 20–30 хвилин на кожній точці, хоч яка погода",
+              "Мінус: великі автобуси не проїжджають вузькими гірськими дорогами, багато оглядових майданчиків і сіл недоступні",
+              "Мінус: збір за межами Фуншала часто коштує додатково 10–20 € з людини, а об’їзд усіх готелів триває до години",
+              "Мінус: гід звертається до всього автобуса; для запитань і ваших інтересів місця мало",
+            ],
+          },
+          {
+            heading: "Оренда авто: плюси й мінуси",
+            paragraphs: [
+              "Оренда дає свободу, і для досвідчених водіїв на довгий відпочинок це добрий варіант. Але ціна за день на сайті бронювання — не вся ціна.",
+            ],
+            list: [
+              "Плюс: свобода в маршруті, часі й кількості днів",
+              "Мінус: базова страховка зазвичай лишає франшизу 800–1500 € — подряпина на тісній стоянці чи об кам’яну стінку може коштувати стільки ж",
+              "Мінус: компанія блокує на картці депозит, часто кілька сотень євро, до повернення авто",
+              "Мінус: ухили 15–20 %, серпантини й вузькі сільські вулиці в одну смугу; слабке авто важко йде вгору, а старт на підйомі з механікою — стрес",
+              "Мінус: на популярних оглядових майданчиках маленькі стоянки, що рано заповнюються; туман у горах з’являється за кілька хвилин",
+              "Мінус: водій дивиться на дорогу, а не на краєвиди, і мусить планувати, шукати дорогу й встигати в слоти на стежки",
+            ],
+          },
+          {
+            heading: "Персональний гід: плюси й мінуси",
+            paragraphs: [
+              "З персональним гідом ви платите за машину, а не за місце: ціна однакова для одного гостя й для чотирьох.",
+            ],
+            list: [
+              "Плюс: у машині лише ваша група; забір з будь-якого готелю або з круїзного порту",
+              "Плюс: маршрут підлаштовується під погоду дня — якщо північ у хмарах, їдемо туди, де сонце",
+              "Плюс: вузькі дороги до оглядових майданчиків і сіл, куди не дістануться автобуси; жодного часу на пошук паркування",
+              "Плюс: ваш темп — зупинки для фото, дітей, кави чи купання, коли хочете",
+              "Плюс: місцевий, який відповідає на запитання, бронює слоти на стежки й знає, де смачно поїсти",
+              "Мінус: для однієї чи двох людей це дорожче за місце в автобусі",
+              "Мінус: треба бронювати заздалегідь; у високий сезон дати швидко закінчуються",
+            ],
+          },
+          {
+            heading: "Скільки коштує день на заході для чотирьох",
+            paragraphs: [
+              "Приклад: цілий день із Кабу-Жиран, Порту-Монішем і Сейшалом для родини з чотирьох людей, яка живе не в центрі Фуншала.",
+            ],
+            list: [
+              "Автобусна екскурсія: 4 × 36–60 € = 144–240 €, плюс збір за межами Фуншала по 10–20 € з людини — до приблизно 320 €",
+              "Оренда авто: ціна дня плюс повна страховка й пальне, заблокований на картці депозит і ризик франшизи, якщо щось станеться",
+              "Персональний тур Павла в Порту-Моніш і Сейшал: 240 € за машину до 4 гостей, забір з готелю включено, без передоплати",
+            ],
+          },
+          {
+            heading: "Безпека й нерви",
+            paragraphs: [
+              "Більшість доріг на Мадейрі добрі, але острів крутий усюди. На гірських дорогах зустрічаєш автобуси на поворотах, туман з’являється за хвилини, а взимку дорога до вершин на світанку може бути слизькою. Місцевий водій знає, якою дорогою їхати в яку погоду й де безпечно зупинитися. Для багатьох родин саме цей спокій — головна причина обрати гіда.",
+            ],
+          },
+          {
+            heading: "Як обрати",
+            paragraphs: [
+              "Порахуйте, скільки вас, і поділіть ціну персонального туру на це число; порівняйте з місцем в автобусі плюс збір. Якщо різниця невелика, обирайте формат, де темп задаєте ви. Якщо у вас один-два дні, не витрачайте їх на вивчення доріг. Якщо любите кермувати й маєте тиждень, беріть авто з повною страховкою, а гіда — на найскладніший день: світанок на Піку-ду-Арейру або похід PR1 в один бік.",
+            ],
+          },
+        ],
+        cta: "Напишіть дати й кількість гостей — Павло запропонує маршрут під погоду й назве точну ціну за машину.",
+      },
+      ru: {
+        title: "Автобусная экскурсия, аренда машины или личный гид на Мадейре: честное сравнение",
+        seoTitle: "Мадейра: автобусный тур, аренда авто или личный гид — честное сравнение",
+        description:
+          "Сколько на самом деле стоят групповая автобусная экскурсия, аренда машины и личный гид на Мадейре, какие скрытые расходы и риски и что кому подходит.",
+        lead: "Есть три способа увидеть Мадейру за день: групповая автобусная экскурсия, арендованная машина или личный гид с машиной. У каждого есть реальная цена и реальные ограничения. Вот честное сравнение от гида, который ездит по этим дорогам каждую неделю, — в том числе со случаями, когда гид не лучший выбор.",
+        sections: [
+          {
+            heading: "Короткий ответ",
+            paragraphs: [],
+            list: [
+              "Один или вдвоём со скромным бюджетом: групповая автобусная экскурсия — самый дешёвый способ увидеть главное",
+              "Уверенный водитель, несколько дней, готовы всё планировать сами: аренда машины с полной страховкой",
+              "Группа из 3–4 человек, дети, пожилые родители, стоянка круизного лайнера или первый приезд: личный гид стоит на человека примерно как автобус и снимает стресс",
+            ],
+          },
+          {
+            heading: "Автобусная экскурсия: плюсы и минусы",
+            paragraphs: [
+              "Автобусная экскурсия на день по западу острова стоит примерно от 36–60 € с человека. Цена низкая, потому что автобус делят десятки людей, — этим же объясняются и ограничения.",
+            ],
+            list: [
+              "Плюс: самая низкая цена для одного или двух человек",
+              "Плюс: не нужно рулить и планировать",
+              "Минус: фиксированный маршрут и расписание — 20–30 минут на каждой точке, какой бы ни была погода",
+              "Минус: большие автобусы не проезжают по узким горным дорогам, многие смотровые площадки и деревни недоступны",
+              "Минус: сбор за пределами Фуншала часто стоит дополнительно 10–20 € с человека, а объезд всех отелей занимает до часа",
+              "Минус: гид обращается ко всему автобусу; для вопросов и ваших интересов места мало",
+            ],
+          },
+          {
+            heading: "Аренда машины: плюсы и минусы",
+            paragraphs: [
+              "Аренда даёт свободу, и для опытных водителей на долгий отдых это хороший вариант. Но цена за день на сайте бронирования — не вся цена.",
+            ],
+            list: [
+              "Плюс: свобода в маршруте, времени и количестве дней",
+              "Минус: базовая страховка обычно оставляет франшизу 800–1500 € — царапина на тесной стоянке или о каменную стенку может стоить столько же",
+              "Минус: компания блокирует на карте депозит, часто несколько сотен евро, до возврата машины",
+              "Минус: уклоны 15–20 %, серпантины и узкие деревенские улицы в одну полосу; слабая машина тяжело идёт в гору, а старт на подъёме на механике — стресс",
+              "Минус: на популярных смотровых площадках маленькие стоянки, которые рано заполняются; туман в горах появляется за несколько минут",
+              "Минус: водитель смотрит на дорогу, а не на виды, и должен планировать, искать дорогу и попадать в слоты на тропы",
+            ],
+          },
+          {
+            heading: "Личный гид: плюсы и минусы",
+            paragraphs: [
+              "С личным гидом вы платите за машину, а не за место: цена одинакова для одного гостя и для четырёх.",
+            ],
+            list: [
+              "Плюс: в машине только ваша группа; забор из любого отеля или из круизного порта",
+              "Плюс: маршрут подстраивается под погоду дня — если север в облаках, едем туда, где солнце",
+              "Плюс: узкие дороги к смотровым площадкам и деревням, куда не доберутся автобусы; никакого времени на поиск парковки",
+              "Плюс: ваш темп — остановки для фото, детей, кофе или купания, когда хотите",
+              "Плюс: местный житель, который отвечает на вопросы, бронирует слоты на тропы и знает, где вкусно поесть",
+              "Минус: для одного или двух человек это дороже места в автобусе",
+              "Минус: нужно бронировать заранее; в высокий сезон даты быстро заканчиваются",
+            ],
+          },
+          {
+            heading: "Сколько стоит день на западе для четверых",
+            paragraphs: [
+              "Пример: целый день с Кабу-Жиран, Порту-Монишем и Сейшалом для семьи из четырёх человек, которая живёт не в центре Фуншала.",
+            ],
+            list: [
+              "Автобусная экскурсия: 4 × 36–60 € = 144–240 €, плюс сбор за пределами Фуншала по 10–20 € с человека — до примерно 320 €",
+              "Аренда машины: цена дня плюс полная страховка и бензин, заблокированный на карте депозит и риск франшизы, если что-то случится",
+              "Личный тур Павла в Порту-Мониш и Сейшал: 240 € за машину до 4 гостей, забор из отеля включён, без предоплаты",
+            ],
+          },
+          {
+            heading: "Безопасность и нервы",
+            paragraphs: [
+              "Большинство дорог на Мадейре хорошие, но остров крутой везде. На горных дорогах встречаешь автобусы на поворотах, туман появляется за минуты, а зимой дорога к вершинам на рассвете может быть скользкой. Местный водитель знает, какой дорогой ехать в какую погоду и где безопасно остановиться. Для многих семей именно это спокойствие — главная причина выбрать гида.",
+            ],
+          },
+          {
+            heading: "Как выбрать",
+            paragraphs: [
+              "Посчитайте, сколько вас, и разделите цену личного тура на это число; сравните с местом в автобусе плюс сбор. Если разница небольшая, выбирайте формат, где темп задаёте вы. Если у вас один-два дня, не тратьте их на изучение дорог. Если любите водить и у вас неделя, берите машину с полной страховкой, а гида — на самый сложный день: рассвет на Пику-ду-Арейру или поход PR1 в одну сторону.",
+            ],
+          },
+        ],
+        cta: "Напишите даты и количество гостей — Павел предложит маршрут под погоду и назовёт точную цену за машину.",
+      },
+    },
+  },
 ];
 
 export function getArticle(slug: string) {
