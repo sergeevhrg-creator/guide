@@ -107,12 +107,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content: "Private Madeira tours, island experiences and a practical guide.",
       },
       { property: "og:type", content: "website" },
-      { property: "og:image", content: "https://privateguidemadeira.com/assets/home-coast.webp" },
-      { property: "og:image:alt", content: "Madeira coast and Atlantic Ocean" },
+      { property: "og:image", content: "https://privateguidemadeira.com/og-pavel.jpg" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { property: "og:image:type", content: "image/jpeg" },
+      { property: "og:image:alt", content: "Pavel, your private guide in Madeira" },
       { name: "twitter:card", content: "summary_large_image" },
       {
         name: "twitter:image",
-        content: "https://privateguidemadeira.com/assets/home-coast.webp",
+        content: "https://privateguidemadeira.com/og-pavel.jpg",
       },
     ],
     links: [
