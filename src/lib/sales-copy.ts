@@ -252,4 +252,12 @@ export const salesDescriptions: Record<string, Record<Lang, string>> = {
     "Ein ganzer Tag rund um die Insel: Cabo Girão, die Hochebene Paul da Serra, die Lavapools von Porto Moniz, die Nordküste und Santana. Etwa 10 Stunden, überwiegend mit dem Auto und kurzen Stopps.",
     "Une journée complète autour de l’île : Cabo Girão, le plateau de Paul da Serra, les piscines de lave de Porto Moniz, la côte nord et Santana. Environ 10 heures, surtout en voiture avec de courts arrêts.",
   ),
+  "christmas-lights": l(
+    "An evening along the south coast while the Christmas lights are on: Machico, Santa Cruz, Funchal, Câmara de Lobos and Ribeira Brava. Photo stops, Christmas markets and a church with a large nativity installation.",
+    "Вечар уздоўж паўднёвага ўзбярэжжа, пакуль гараць калядныя агні: Машыку, Санта-Крус, Фуншал, Камара-дэ-Лобуш і Рыбейра-Брава. Прыпынкі для фота, калядныя кірмашы і храм з вялікай калядной інсталяцыяй.",
+    "Вечір уздовж південного узбережжя, поки горять різдвяні вогні: Машику, Санта-Круш, Фуншал, Камара-де-Лобуш і Рібейра-Брава. Зупинки для фото, різдвяні ярмарки й храм із великою різдвяною інсталяцією.",
+    "Вечер вдоль южного побережья, пока горят рождественские огни: Машику, Санта-Круш, Фуншал, Камара-де-Лобуш и Рибейра-Брава. Остановки для фото, рождественские ярмарки и храм с большой рождественской инсталляцией.",
+    "Ein Abend entlang der Südküste, solange die Weihnachtslichter brennen: Machico, Santa Cruz, Funchal, Câmara de Lobos und Ribeira Brava. Fotostopps, Weihnachtsmärkte und eine Kirche mit großer Krippeninstallation.",
+    "Une soirée le long de la côte sud pendant les illuminations de Noël : Machico, Santa Cruz, Funchal, Câmara de Lobos et Ribeira Brava. Arrêts photo, marchés de Noël et une église avec une grande crèche.",
+  ),
 };

@@ -32,7 +32,7 @@ export const articles: Article[] = [
     slug: "new-year-madeira",
     updated: "2026-12-10",
     imageId: "fireworks",
-    relatedTours: ["funchal", "sunrise", "whole-island", "east-north"],
+    relatedTours: ["christmas-lights", "funchal", "sunrise", "whole-island"],
     sources: [
       {
         label: "Visit Madeira — Natal e Fim de Ano",
@@ -4550,6 +4550,753 @@ export const articles: Article[] = [
           },
         ],
         cta: "Планируете Мадейру без машины? Напишите даты и места, которые хотите увидеть, — Павел подскажет, какие дни можно сделать на автобусе, а где стоит взять день с водителем.",
+      },
+    },
+  },
+  {
+    slug: "christmas-madeira-lights-markets-villages",
+    updated: "2026-12-10",
+    imageId: "fireworks",
+    relatedTours: ["christmas-lights", "funchal", "camara"],
+    sources: [
+      {
+        label: "DNOTICIAS — Funchal Christmas lights schedule 2026/27",
+        url: "https://www.dnoticias.pt/2026/11/29/514676-iluminacao-de-natal-no-funchal-acende-se-as-19-horas-de-1-de-dezembro/",
+      },
+      {
+        label: "Funchal Notícias — €4.7 million programme, Christmas market and nativity scenes",
+        url: "https://funchalnoticias.net/2026/11/30/albuquerque-visita-amanha-mercadinho-de-natal-presepio-e-aldeia-etnografica/",
+      },
+      {
+        label: "Funchal Notícias — €2.69 million for decorative lighting 2026–2028",
+        url: "https://funchalnoticias.net/2026/11/24/iluminacoes-na-madeira-27-milhoes-de-euros-para-repetir-sempre-a-mesma-musica/",
+      },
+      {
+        label: "Visit Madeira — municipal Christmas programmes 2026/27 (PDF)",
+        url: "https://visitmadeira.com/media/yjtosroj/iniciativas-municipios-2026-27_pt.pdf",
+      },
+      {
+        label: "Madeira Web — Christmas lights in Santa Cruz 2026",
+        url: "https://www.madeira-web.com/en/news/santa-cruz-invests-heavily-in-christmas-lights.html",
+      },
+      {
+        label: "DNOTICIAS — Câmara de Lobos opens Christmas with fireworks",
+        url: "https://www.dnoticias.pt/2026/11/27/514511-camara-de-lobos-estreia-fogo-de-artificio-em-tres-locais-para-assinalar-o-arranque-do-natal/",
+      },
+      {
+        label: "DNOTICIAS — Vila Natal in Ponta do Sol",
+        url: "https://www.dnoticias.pt/2026/12/4/515266-ja-e-natal-na-ponta-do-sol/",
+      },
+      {
+        label: "DNOTICIAS — Ribeira Brava opens Christmas with video mapping",
+        url: "https://www.dnoticias.pt/2026/11/28/514597-ribeira-brava-inaugura-natal-com-espectaculo-de-videomapping/",
+      },
+      {
+        label: "DNOTICIAS — 19th Presépio Ecológico contest",
+        url: "https://www.dnoticias.pt/2025/12/3/472691-cmf-entrega-29-premios-no-19o-concurso-presepio-ecologico/",
+      },
+    ],
+    copy: {
+      en: {
+        title:
+          "Christmas on Madeira 2026: lights, Christmas villages, markets and nativity scenes across the island",
+        seoTitle: "Christmas on Madeira 2026: Lights, Markets, Christmas Villages",
+        description:
+          "When the lights are on in Funchal, which towns have Christmas villages and markets, where to see the best nativity scenes, meet Santa and taste local liqueurs — and how to see it all in one evening.",
+        lead: "Madeira celebrates Christmas from late November to mid-January: Funchal’s amphitheatre glows, every town opens its own Christmas village or market, and churches and squares fill with nativity scenes. Here is the 2026/27 season town by town, with dates, times and tips on how to see the most in one evening.",
+        sections: [
+          {
+            heading: "The essentials",
+            paragraphs: [],
+            list: [
+              "Regional programme: 1 December 2026 – 10 January 2027",
+              "Funchal lights: every evening from 18:00 to 01:00, longer around Christmas and New Year",
+              "Funchal Christmas market: Avenida Arriaga, 25 thatched stalls, 1 December – 10 January",
+              "Market Night (Noite do Mercado): 23 December at Mercado dos Lavradores",
+              "Santa Cruz and Câmara de Lobos light up earliest, in late November",
+            ],
+          },
+          {
+            heading: "When the lights are on",
+            paragraphs: [
+              "In Funchal the lights cover the city centre and the whole amphitheatre of hills: streets, squares, churches, fortresses, the quay and gardens. Highlights include Praça do Povo, the quay, Praça de Colombo, Largo do Chafariz, Largo do Phelps, Rua Fernão de Ornelas and Rua Câmara Pestana.",
+            ],
+            list: [
+              "Every evening: 18:00 – 01:00, until 10 January 2027",
+              "25 and 30 December: until 04:00",
+              "23, 24 and 31 December: until 06:00",
+              "Porto Santo (Vila Baleira): 18:00 – 01:00, until 04:00 on 24 and 31 December",
+            ],
+          },
+          {
+            heading: "How much the island spends",
+            paragraphs: [
+              "Christmas lights are one of Madeira’s biggest tourist draws, and the budgets are serious.",
+            ],
+            list: [
+              "The regional Christmas and New Year programme: about €4.7 million (including Carnival lights), with 2,900 people involved",
+              "Decorative lighting for 2026/27 and 2027/28: about €2.69 million; the quay alone over €451,000 and central Funchal over €401,000",
+              "Santa Cruz: about 500,000 lamps and nearly 40 km of string lights across five parishes",
+              "Funchal city council in 2025: €310,000 for its own Christmas programme, on top of the regional budget",
+            ],
+          },
+          {
+            heading: "Funchal: what to see",
+            paragraphs: [],
+            list: [
+              "Christmas market (Mercadinho de Natal) on the central walkway of Avenida Arriaga: 25 thatched stalls with crafts, regional food, plants and cane honey",
+              "Life-size nativity scene next to the Cathedral (Sé)",
+              "Ethnographic village and a giant nativity scene over the fountain in Largo da Restauração",
+              "Aldeia Natal for children in Praça do Município: 4 December – 6 January, 10:00 – 20:00, with a small train and games",
+              "Natal na Praça at Mercado dos Lavradores: 6, 13 and 20 December, 09:00 – 20:00",
+              "Market Night on 23 December: the market and surrounding streets stay open late, with music, food and crowds",
+            ],
+          },
+          {
+            heading: "Christmas villages and markets around the island",
+            paragraphs: [
+              "Each municipality runs its own programme, and the smaller towns often feel more traditional than Funchal.",
+            ],
+            list: [
+              "Santa Cruz: the first town to light up (21 November), with video mapping on the town hall and lights in all five parishes",
+              "Camacha: Market Day on 13 December with live cooking, folk music and Santa arriving at 16:00",
+              "Câmara de Lobos: lights since 28 November, opened with fireworks from three points; Christmas in the Market with sweets, liqueurs and crafts; programme until 17 January",
+              "Estreito de Câmara de Lobos: its own Market Night on 22 December from 20:00",
+              "Ponta do Sol: Vila Natal from 4 December, a market with more than 40 artisans, concerts on Fridays and Saturdays and workshops for children",
+              "Ribeira Brava: Christmas opened with video mapping on the town hall; seafront market until 9 January",
+              "Calheta: the municipal nativity scene and lights from 4 December",
+            ],
+          },
+          {
+            heading: "Nativity scenes (lapinhas) and the nativity contest",
+            paragraphs: [
+              "Building a nativity scene is one of the most loved Madeiran Christmas traditions. Traditional island versions include the lapinha de escadinha (on steps) and the rochinha, a small rocky landscape inspired by the island’s mountains, decorated with greenery and fruit.",
+            ],
+            list: [
+              "Presépio Ecológico in the atrium of Funchal city hall: a contest of nativity scenes made from reused materials; in 2025 its 19th edition had 61 scenes and 1,022 participants",
+              "The life-size nativity next to the Cathedral and the giant one in Largo da Restauração",
+              "Municipal nativity scenes in Calheta and other towns, and scenes in parish churches across the island",
+            ],
+          },
+          {
+            heading: "Santa, children and fun",
+            paragraphs: [],
+            list: [
+              "Aldeia Natal in Funchal opened with Santa’s arrival on 4 December and runs until 6 January",
+              "Camacha: Santa arrives on 13 December at 16:00",
+              "Ponta do Sol: letters to Santa, ornament workshops and Santa’s arrival during Vila Natal",
+              "Câmara de Lobos: Santa’s arrival and Christmas in the Square with a market and music",
+            ],
+          },
+          {
+            heading: "Liqueurs, poncha and Madeira wine",
+            paragraphs: [
+              "Madeiran Christmas markets are less about mulled wine and more about local drinks: homemade fruit liqueurs, poncha and Madeira wine, alongside honey cake (bolo de mel) and other seasonal sweets. Stalls at the markets in Funchal, Câmara de Lobos and Ponta do Sol usually offer small tastings. For a proper tasting, combine an evening in the centre with a visit to Blandy’s Wine Lodge in Funchal.",
+            ],
+          },
+          {
+            heading: "How to see the most",
+            paragraphs: [],
+            list: [
+              "Start at dusk, around 18:00, when the lights come on: walk Avenida Arriaga, the Cathedral and Largo da Restauração",
+              "Go up to a viewpoint above the city, such as Pico dos Barcelos, to see the whole lit amphitheatre and the bay",
+              "Weekday evenings are much calmer than weekends and the days around 23 and 31 December",
+              "Combine Funchal with Câmara de Lobos or Santa Cruz: both are 20–30 minutes away by car",
+              "Around Market Night and New Year many streets are closed to traffic, and parking in the centre is very hard",
+            ],
+          },
+          {
+            heading: "Christmas lights tour with Pavel",
+            paragraphs: [
+              "Pavel runs a 5-hour Christmas lights tour along the south coast: Machico, Santa Cruz, Funchal, Câmara de Lobos and Ribeira Brava in one evening. There are stops for photos and the Christmas markets, and in Câmara de Lobos a visit to the church with a beautiful nativity installation: figures, a water mill and many small details. Pavel chooses the start time so the lights are already on, deals with closed streets and parking, and brings you back to your hotel.",
+            ],
+          },
+        ],
+        cta: "Want to see the Christmas lights of several towns in one evening? Send your date — Pavel will suggest a route and the best time to start.",
+      },
+      de: {
+        title:
+          "Weihnachten auf Madeira 2026: Lichter, Weihnachtsdörfer, Märkte und Krippen auf der ganzen Insel",
+        seoTitle: "Weihnachten auf Madeira 2026: Lichter, Märkte, Weihnachtsdörfer",
+        description:
+          "Wann in Funchal die Lichter brennen, welche Orte Weihnachtsdörfer und Märkte haben, wo man die schönsten Krippen sieht, den Weihnachtsmann trifft und Liköre probiert – und wie man alles an einem Abend sieht.",
+        lead: "Madeira feiert Weihnachten von Ende November bis Mitte Januar: Funchals Amphitheater leuchtet, jede Gemeinde eröffnet ihr eigenes Weihnachtsdorf oder ihren Markt, Kirchen und Plätze füllen sich mit Krippen. Hier die Saison 2026/27 Ort für Ort, mit Daten, Uhrzeiten und Tipps, wie man an einem Abend am meisten sieht.",
+        sections: [
+          {
+            heading: "Das Wichtigste",
+            paragraphs: [],
+            list: [
+              "Regionales Programm: 1. Dezember 2026 – 10. Januar 2027",
+              "Lichter in Funchal: jeden Abend von 18:00 bis 01:00, rund um Weihnachten und Silvester länger",
+              "Weihnachtsmarkt in Funchal: Avenida Arriaga, 25 strohgedeckte Hütten, 1. Dezember – 10. Januar",
+              "Marktnacht (Noite do Mercado): 23. Dezember im Mercado dos Lavradores",
+              "Santa Cruz und Câmara de Lobos leuchten am frühesten, Ende November",
+            ],
+          },
+          {
+            heading: "Wann die Lichter brennen",
+            paragraphs: [
+              "In Funchal reichen die Lichter vom Zentrum über das ganze Amphitheater der Hügel: Straßen, Plätze, Kirchen, Festungen, Kai und Gärten. Höhepunkte sind die Praça do Povo, der Kai, die Praça de Colombo, der Largo do Chafariz, der Largo do Phelps, die Rua Fernão de Ornelas und die Rua Câmara Pestana.",
+            ],
+            list: [
+              "Jeden Abend: 18:00 – 01:00, bis 10. Januar 2027",
+              "25. und 30. Dezember: bis 04:00",
+              "23., 24. und 31. Dezember: bis 06:00",
+              "Porto Santo (Vila Baleira): 18:00 – 01:00, am 24. und 31. Dezember bis 04:00",
+            ],
+          },
+          {
+            heading: "Was die Insel ausgibt",
+            paragraphs: [
+              "Die Weihnachtsbeleuchtung ist einer der größten touristischen Magneten Madeiras, und die Budgets sind beachtlich.",
+            ],
+            list: [
+              "Regionales Weihnachts- und Silvesterprogramm: etwa 4,7 Mio. € (inklusive Karnevalsbeleuchtung), 2.900 Beteiligte",
+              "Dekorative Beleuchtung 2026/27 und 2027/28: etwa 2,69 Mio. €; allein der Kai über 451.000 €, das Zentrum Funchals über 401.000 €",
+              "Santa Cruz: etwa 500.000 Lampen und fast 40 km Lichterketten in fünf Gemeindeteilen",
+              "Stadt Funchal 2025: 310.000 € für das eigene Weihnachtsprogramm, zusätzlich zum regionalen Budget",
+            ],
+          },
+          {
+            heading: "Funchal: was man sehen sollte",
+            paragraphs: [],
+            list: [
+              "Weihnachtsmarkt (Mercadinho de Natal) auf dem Mittelstreifen der Avenida Arriaga: 25 strohgedeckte Hütten mit Kunsthandwerk, regionalen Speisen, Pflanzen und Zuckerrohrhonig",
+              "Lebensgroße Krippe neben der Kathedrale (Sé)",
+              "Ethnografisches Dorf und eine riesige Krippe über dem Brunnen am Largo da Restauração",
+              "Aldeia Natal für Kinder auf der Praça do Município: 4. Dezember – 6. Januar, 10:00 – 20:00, mit Bähnchen und Spielen",
+              "Natal na Praça im Mercado dos Lavradores: 6., 13. und 20. Dezember, 09:00 – 20:00",
+              "Marktnacht am 23. Dezember: Markt und umliegende Straßen bleiben lange offen, mit Musik, Essen und vielen Menschen",
+            ],
+          },
+          {
+            heading: "Weihnachtsdörfer und Märkte auf der Insel",
+            paragraphs: [
+              "Jede Gemeinde hat ihr eigenes Programm, und kleinere Orte wirken oft traditioneller als Funchal.",
+            ],
+            list: [
+              "Santa Cruz: der erste Ort mit Lichtern (21. November), mit Video-Mapping am Rathaus und Lichtern in allen fünf Gemeindeteilen",
+              "Camacha: Markttag am 13. Dezember mit Live-Kochen, Folklore und Ankunft des Weihnachtsmanns um 16:00",
+              "Câmara de Lobos: Lichter seit 28. November, eröffnet mit Feuerwerk von drei Punkten; Weihnachten im Markt mit Süßem, Likören und Kunsthandwerk; Programm bis 17. Januar",
+              "Estreito de Câmara de Lobos: eigene Marktnacht am 22. Dezember ab 20:00",
+              "Ponta do Sol: Vila Natal ab 4. Dezember, Markt mit über 40 Kunsthandwerkern, Konzerte freitags und samstags, Workshops für Kinder",
+              "Ribeira Brava: Weihnachtsauftakt mit Video-Mapping am Rathaus; Markt an der Uferpromenade bis 9. Januar",
+              "Calheta: Gemeindekrippe und Lichter ab 4. Dezember",
+            ],
+          },
+          {
+            heading: "Krippen (Lapinhas) und der Krippenwettbewerb",
+            paragraphs: [
+              "Der Krippenbau gehört zu den beliebtesten Weihnachtstraditionen Madeiras. Typische Inselformen sind die Lapinha de escadinha (auf Stufen) und die Rochinha, eine kleine Felslandschaft nach dem Vorbild der Berge, geschmückt mit Grün und Früchten.",
+            ],
+            list: [
+              "Presépio Ecológico im Foyer des Rathauses von Funchal: ein Wettbewerb von Krippen aus wiederverwendeten Materialien; 2025 hatte die 19. Ausgabe 61 Krippen und 1.022 Teilnehmer",
+              "Die lebensgroße Krippe neben der Kathedrale und die riesige am Largo da Restauração",
+              "Gemeindekrippen in Calheta und anderen Orten sowie Krippen in Pfarrkirchen auf der ganzen Insel",
+            ],
+          },
+          {
+            heading: "Weihnachtsmann, Kinder und Spaß",
+            paragraphs: [],
+            list: [
+              "Die Aldeia Natal in Funchal wurde am 4. Dezember mit der Ankunft des Weihnachtsmanns eröffnet und läuft bis 6. Januar",
+              "Camacha: Der Weihnachtsmann kommt am 13. Dezember um 16:00",
+              "Ponta do Sol: Briefe an den Weihnachtsmann, Bastelwerkstätten und seine Ankunft während der Vila Natal",
+              "Câmara de Lobos: Ankunft des Weihnachtsmanns und Weihnachten auf dem Platz mit Markt und Musik",
+            ],
+          },
+          {
+            heading: "Liköre, Poncha und Madeirawein",
+            paragraphs: [
+              "Auf Madeiras Weihnachtsmärkten geht es weniger um Glühwein als um lokale Getränke: hausgemachte Fruchtliköre, Poncha und Madeirawein, dazu Honigkuchen (Bolo de mel) und anderes Saisongebäck. An den Ständen in Funchal, Câmara de Lobos und Ponta do Sol kann man meist kleine Kostproben bekommen. Für eine richtige Verkostung verbinden Sie den Abend im Zentrum mit einem Besuch in Blandy’s Wine Lodge in Funchal.",
+            ],
+          },
+          {
+            heading: "So sieht man am meisten",
+            paragraphs: [],
+            list: [
+              "Beginnen Sie in der Dämmerung gegen 18:00, wenn die Lichter angehen: Avenida Arriaga, Kathedrale und Largo da Restauração",
+              "Fahren Sie zu einem Aussichtspunkt über der Stadt, etwa Pico dos Barcelos, um das ganze leuchtende Amphitheater und die Bucht zu sehen",
+              "Abende unter der Woche sind viel ruhiger als Wochenenden und die Tage um den 23. und 31. Dezember",
+              "Verbinden Sie Funchal mit Câmara de Lobos oder Santa Cruz: beide liegen 20–30 Minuten mit dem Auto entfernt",
+              "Rund um die Marktnacht und Silvester sind viele Straßen gesperrt, Parken im Zentrum ist sehr schwierig",
+            ],
+          },
+          {
+            heading: "Weihnachtslichter-Tour mit Pavel",
+            paragraphs: [
+              "Pavel bietet eine 5-stündige Weihnachtslichter-Tour entlang der Südküste an: Machico, Santa Cruz, Funchal, Câmara de Lobos und Ribeira Brava an einem Abend. Es gibt Stopps für Fotos und die Weihnachtsmärkte, in Câmara de Lobos besuchen wir die Kirche mit einer schönen Krippeninstallation: Figuren, eine Wassermühle und viele Details. Pavel wählt die Startzeit so, dass die Lichter schon brennen, kümmert sich um gesperrte Straßen und Parkplätze und bringt Sie zurück zum Hotel; die Tour findet auf Englisch statt.",
+            ],
+          },
+        ],
+        cta: "Möchten Sie die Weihnachtslichter mehrerer Orte an einem Abend sehen? Schicken Sie Ihr Datum – Pavel schlägt eine Route und die beste Startzeit vor.",
+      },
+      fr: {
+        title:
+          "Noël à Madère 2026 : illuminations, villages de Noël, marchés et crèches dans toute l’île",
+        seoTitle: "Noël à Madère 2026 : illuminations, marchés, villages de Noël",
+        description:
+          "Quand Funchal s’illumine, quelles villes ont un village ou un marché de Noël, où voir les plus belles crèches, rencontrer le Père Noël et goûter les liqueurs locales — et comment tout voir en une soirée.",
+        lead: "Madère fête Noël de fin novembre à mi-janvier : l’amphithéâtre de Funchal s’illumine, chaque commune ouvre son village ou son marché de Noël, et les églises et places se remplissent de crèches. Voici la saison 2026/27 ville par ville, avec dates, horaires et conseils pour en voir le plus en une soirée.",
+        sections: [
+          {
+            heading: "L’essentiel",
+            paragraphs: [],
+            list: [
+              "Programme régional : 1er décembre 2026 – 10 janvier 2027",
+              "Illuminations de Funchal : chaque soir de 18 h à 1 h, plus tard autour de Noël et du Nouvel An",
+              "Marché de Noël de Funchal : avenue Arriaga, 25 chalets au toit de chaume, 1er décembre – 10 janvier",
+              "Nuit du Marché (Noite do Mercado) : 23 décembre au Mercado dos Lavradores",
+              "Santa Cruz et Câmara de Lobos s’illuminent les premières, fin novembre",
+            ],
+          },
+          {
+            heading: "Quand les lumières sont allumées",
+            paragraphs: [
+              "À Funchal, les illuminations couvrent le centre et tout l’amphithéâtre des collines : rues, places, églises, forteresses, quai et jardins. Points forts : Praça do Povo, le quai, Praça de Colombo, Largo do Chafariz, Largo do Phelps, rue Fernão de Ornelas et rue Câmara Pestana.",
+            ],
+            list: [
+              "Chaque soir : 18 h – 1 h, jusqu’au 10 janvier 2027",
+              "25 et 30 décembre : jusqu’à 4 h",
+              "23, 24 et 31 décembre : jusqu’à 6 h",
+              "Porto Santo (Vila Baleira) : 18 h – 1 h, jusqu’à 4 h les 24 et 31 décembre",
+            ],
+          },
+          {
+            heading: "Combien l’île dépense",
+            paragraphs: [
+              "Les illuminations de Noël sont l’un des grands atouts touristiques de Madère, et les budgets sont conséquents.",
+            ],
+            list: [
+              "Programme régional de Noël et Nouvel An : environ 4,7 millions € (illuminations du Carnaval comprises), 2 900 personnes mobilisées",
+              "Illuminations décoratives 2026/27 et 2027/28 : environ 2,69 millions € ; le quai seul plus de 451 000 €, le centre de Funchal plus de 401 000 €",
+              "Santa Cruz : environ 500 000 lampes et près de 40 km de guirlandes dans cinq paroisses",
+              "Ville de Funchal en 2025 : 310 000 € pour son propre programme de Noël, en plus du budget régional",
+            ],
+          },
+          {
+            heading: "Funchal : à voir",
+            paragraphs: [],
+            list: [
+              "Marché de Noël (Mercadinho de Natal) sur le terre-plein de l’avenue Arriaga : 25 chalets au toit de chaume avec artisanat, produits régionaux, plantes et miel de canne",
+              "Crèche grandeur nature à côté de la cathédrale (Sé)",
+              "Village ethnographique et crèche géante sur la fontaine du Largo da Restauração",
+              "Aldeia Natal pour les enfants, Praça do Município : 4 décembre – 6 janvier, 10 h – 20 h, avec petit train et jeux",
+              "Natal na Praça au Mercado dos Lavradores : 6, 13 et 20 décembre, 9 h – 20 h",
+              "Nuit du Marché le 23 décembre : le marché et les rues voisines restent ouverts tard, avec musique, nourriture et foule",
+            ],
+          },
+          {
+            heading: "Villages et marchés de Noël dans l’île",
+            paragraphs: [
+              "Chaque commune a son programme, et les petites villes paraissent souvent plus traditionnelles que Funchal.",
+            ],
+            list: [
+              "Santa Cruz : première ville illuminée (21 novembre), avec vidéo-mapping sur la mairie et des lumières dans les cinq paroisses",
+              "Camacha : Jour du Marché le 13 décembre avec cuisine en direct, folklore et arrivée du Père Noël à 16 h",
+              "Câmara de Lobos : illuminée depuis le 28 novembre, ouverture avec feu d’artifice depuis trois points ; Noël au Marché avec douceurs, liqueurs et artisanat ; programme jusqu’au 17 janvier",
+              "Estreito de Câmara de Lobos : sa propre Nuit du Marché le 22 décembre dès 20 h",
+              "Ponta do Sol : Vila Natal dès le 4 décembre, marché de plus de 40 artisans, concerts les vendredis et samedis, ateliers pour enfants",
+              "Ribeira Brava : ouverture de Noël avec vidéo-mapping sur la mairie ; marché sur le front de mer jusqu’au 9 janvier",
+              "Calheta : crèche municipale et illuminations dès le 4 décembre",
+            ],
+          },
+          {
+            heading: "Crèches (lapinhas) et concours de crèches",
+            paragraphs: [
+              "Monter la crèche est l’une des traditions de Noël les plus aimées à Madère. Les formes insulaires typiques sont la lapinha de escadinha (en gradins) et la rochinha, un petit paysage rocheux inspiré des montagnes, décoré de verdure et de fruits.",
+            ],
+            list: [
+              "Presépio Ecológico dans le hall de la mairie de Funchal : concours de crèches en matériaux réutilisés ; en 2025, la 19e édition a réuni 61 crèches et 1 022 participants",
+              "La crèche grandeur nature près de la cathédrale et la crèche géante du Largo da Restauração",
+              "Crèches municipales à Calheta et ailleurs, et crèches dans les églises paroissiales de toute l’île",
+            ],
+          },
+          {
+            heading: "Père Noël, enfants et animations",
+            paragraphs: [],
+            list: [
+              "L’Aldeia Natal de Funchal a ouvert avec l’arrivée du Père Noël le 4 décembre et dure jusqu’au 6 janvier",
+              "Camacha : le Père Noël arrive le 13 décembre à 16 h",
+              "Ponta do Sol : lettres au Père Noël, ateliers de décorations et son arrivée pendant la Vila Natal",
+              "Câmara de Lobos : arrivée du Père Noël et Noël sur la place avec marché et musique",
+            ],
+          },
+          {
+            heading: "Liqueurs, poncha et vin de Madère",
+            paragraphs: [
+              "Les marchés de Noël de Madère misent moins sur le vin chaud que sur les boissons locales : liqueurs de fruits maison, poncha et vin de Madère, avec le gâteau au miel (bolo de mel) et d’autres douceurs de saison. Les stands de Funchal, Câmara de Lobos et Ponta do Sol proposent souvent de petites dégustations. Pour une vraie dégustation, associez la soirée au centre à une visite de la Blandy’s Wine Lodge à Funchal.",
+            ],
+          },
+          {
+            heading: "Comment en voir le plus",
+            paragraphs: [],
+            list: [
+              "Commencez au crépuscule, vers 18 h, quand les lumières s’allument : avenue Arriaga, cathédrale et Largo da Restauração",
+              "Montez à un belvédère au-dessus de la ville, comme Pico dos Barcelos, pour voir tout l’amphithéâtre illuminé et la baie",
+              "Les soirs de semaine sont bien plus calmes que le week-end et les jours autour des 23 et 31 décembre",
+              "Associez Funchal à Câmara de Lobos ou Santa Cruz : chacune est à 20–30 minutes en voiture",
+              "Autour de la Nuit du Marché et du Nouvel An, beaucoup de rues sont fermées et se garer au centre est très difficile",
+            ],
+          },
+          {
+            heading: "Excursion des illuminations avec Pavel",
+            paragraphs: [
+              "Pavel propose une excursion de 5 heures sur les illuminations de Noël le long de la côte sud : Machico, Santa Cruz, Funchal, Câmara de Lobos et Ribeira Brava en une soirée. Arrêts photo et marchés de Noël, et à Câmara de Lobos la visite de l’église avec une belle crèche : figurines, moulin à eau et mille détails. Pavel choisit l’heure de départ pour que les lumières soient déjà allumées, gère les rues fermées et le stationnement et vous ramène à l’hôtel ; l’excursion se déroule en anglais.",
+            ],
+          },
+        ],
+        cta: "Envie de voir les illuminations de plusieurs villes en une soirée ? Envoyez votre date : Pavel proposera un itinéraire et la meilleure heure de départ.",
+      },
+      be: {
+        title: "Каляды на Мадэйры 2026: агні, калядныя вёскі, кірмашы і батлейкі па ўсёй выспе",
+        seoTitle: "Каляды на Мадэйры 2026: агні, кірмашы, калядныя вёскі",
+        description:
+          "Калі ў Фуншале гараць агні, у якіх гарадах калядныя вёскі і кірмашы, дзе глядзець лепшыя батлейкі, сустрэць Дзеда Мароза і пакаштаваць мясцовыя лікёры — і як убачыць усё за адзін вечар.",
+        lead: "Мадэйра святкуе Каляды з канца лістапада да сярэдзіны студзеня: амфітэатр Фуншала свеціцца, кожны горад адкрывае сваю калядную вёску ці кірмаш, а цэрквы і плошчы напаўняюцца батлейкамі. Вось сезон 2026/27 горад за горадам — з датамі, часам і парадамі, як убачыць найбольш за адзін вечар.",
+        sections: [
+          {
+            heading: "Галоўнае",
+            paragraphs: [],
+            list: [
+              "Рэгіянальная праграма: 1 снежня 2026 — 10 студзеня 2027",
+              "Агні Фуншала: кожны вечар з 18:00 да 01:00, вакол Калядаў і Новага года — даўжэй",
+              "Калядны кірмаш Фуншала: праспект Арыяга, 25 домікаў пад саламяным дахам, 1 снежня — 10 студзеня",
+              "Ноч рынку (Noite do Mercado): 23 снежня на рынку Mercado dos Lavradores",
+              "Санта-Крус і Камара-дэ-Лобуш запальваюць агні першымі, у канцы лістапада",
+            ],
+          },
+          {
+            heading: "Калі гараць агні",
+            paragraphs: [
+              "У Фуншале агні ахопліваюць цэнтр і ўвесь амфітэатр пагоркаў: вуліцы, плошчы, цэрквы, крэпасці, набярэжную і сады. Самыя прыгожыя месцы — Praça do Povo, набярэжная, Praça de Colombo, Largo do Chafariz, Largo do Phelps, вуліцы Fernão de Ornelas і Câmara Pestana.",
+            ],
+            list: [
+              "Кожны вечар: 18:00 — 01:00, да 10 студзеня 2027",
+              "25 і 30 снежня: да 04:00",
+              "23, 24 і 31 снежня: да 06:00",
+              "Порту-Санту (Віла-Бальейра): 18:00 — 01:00, 24 і 31 снежня да 04:00",
+            ],
+          },
+          {
+            heading: "Колькі выдаткоўвае выспа",
+            paragraphs: [
+              "Калядная ілюмінацыя — адна з галоўных турыстычных прывабнасцей Мадэйры, і бюджэты сур’ёзныя.",
+            ],
+            list: [
+              "Рэгіянальная праграма Калядаў і Новага года: каля 4,7 млн € (разам з ілюмінацыяй карнавала), задзейнічана 2900 чалавек",
+              "Дэкаратыўная ілюмінацыя на 2026/27 і 2027/28: каля 2,69 млн €; адна набярэжная — больш за 451 000 €, цэнтр Фуншала — больш за 401 000 €",
+              "Санта-Крус: каля 500 000 лямпаў і амаль 40 км гірлянд у пяці парафіях",
+              "Гарадская рада Фуншала ў 2025 годзе: 310 000 € на ўласную калядную праграму, акрамя рэгіянальнага бюджэту",
+            ],
+          },
+          {
+            heading: "Фуншал: што паглядзець",
+            paragraphs: [],
+            list: [
+              "Калядны кірмаш (Mercadinho de Natal) на цэнтральнай алеі праспекта Арыяга: 25 домікаў пад саламяным дахам з рамёствамі, мясцовымі прысмакамі, раслінамі і трысняговым мёдам",
+              "Батлейка ў натуральную велічыню каля кафедральнага сабора (Sé)",
+              "Этнаграфічная вёска і гіганцкая батлейка над фантанам на Largo da Restauração",
+              "Aldeia Natal для дзяцей на Praça do Município: 4 снежня — 6 студзеня, 10:00 — 20:00, з цягніком і гульнямі",
+              "Natal na Praça на рынку Mercado dos Lavradores: 6, 13 і 20 снежня, 09:00 — 20:00",
+              "Ноч рынку 23 снежня: рынак і вуліцы вакол працуюць дапазна, з музыкай, ежай і натоўпам",
+            ],
+          },
+          {
+            heading: "Калядныя вёскі і кірмашы па выспе",
+            paragraphs: [
+              "У кожнага муніцыпалітэта свая праграма, і невялікія гарады часта выглядаюць больш традыцыйна, чым Фуншал.",
+            ],
+            list: [
+              "Санта-Крус: першы горад з агнямі (21 лістапада), відэамапінг на будынку ратушы і агні ва ўсіх пяці парафіях",
+              "Камача: Дзень кірмашу 13 снежня — кулінарыя ўжывую, фальклор і прыезд Дзеда Мароза ў 16:00",
+              "Камара-дэ-Лобуш: агні з 28 лістапада, адкрыццё з феерверкам з трох кропак; «Каляды на рынку» з прысмакамі, лікёрамі і рамёствамі; праграма да 17 студзеня",
+              "Эштрэйту-дэ-Камара-дэ-Лобуш: свая Ноч рынку 22 снежня з 20:00",
+              "Понта-ду-Сол: Vila Natal з 4 снежня, кірмаш больш чым з 40 рамеснікамі, канцэрты па пятніцах і суботах, майстэрні для дзяцей",
+              "Рыбейра-Брава: адкрыццё Калядаў з відэамапінгам на ратушы; кірмаш на набярэжнай да 9 студзеня",
+              "Калейта: муніцыпальная батлейка і агні з 4 снежня",
+            ],
+          },
+          {
+            heading: "Батлейкі (лапіньяш) і конкурс батлеек",
+            paragraphs: [
+              "Збіраць батлейку — адна з самых любімых калядных традыцый Мадэйры. Тыповыя мясцовыя формы — lapinha de escadinha (на прыступках) і rochinha, маленькі скалісты пейзаж паводле гор выспы, упрыгожаны зелянінай і садавінай.",
+            ],
+            list: [
+              "Presépio Ecológico у вестыбюлі ратушы Фуншала: конкурс батлеек з другасных матэрыялаў; у 2025 годзе 19-ы конкурс сабраў 61 батлейку і 1022 удзельнікі",
+              "Батлейка ў натуральную велічыню каля сабора і гіганцкая на Largo da Restauração",
+              "Муніцыпальныя батлейкі ў Калейце і іншых гарадах і батлейкі ў парафіяльных цэрквах па ўсёй выспе",
+            ],
+          },
+          {
+            heading: "Дзед Мароз, дзеці і забавы",
+            paragraphs: [],
+            list: [
+              "Aldeia Natal у Фуншале адкрылася прыездам Дзеда Мароза 4 снежня і працуе да 6 студзеня",
+              "Камача: Дзед Мароз прыязджае 13 снежня ў 16:00",
+              "Понта-ду-Сол: лісты Дзеду Марозу, майстэрні ўпрыгожванняў і яго прыезд падчас Vila Natal",
+              "Камара-дэ-Лобуш: прыезд Дзеда Мароза і «Каляды на плошчы» з кірмашом і музыкай",
+            ],
+          },
+          {
+            heading: "Лікёры, понча і мадэра",
+            paragraphs: [
+              "На калядных кірмашах Мадэйры менш глінтвейну і больш мясцовых напояў: хатнія садавінныя лікёры, понча і віно мадэра, а да іх мядовы пірог (bolo de mel) і іншыя сезонныя прысмакі. На кірмашах Фуншала, Камара-дэ-Лобуша і Понта-ду-Сола звычайна можна пакаштаваць патрошку. Для сапраўднай дэгустацыі спалучыце вечар у цэнтры з візітам у Blandy’s Wine Lodge у Фуншале.",
+            ],
+          },
+          {
+            heading: "Як убачыць найбольш",
+            paragraphs: [],
+            list: [
+              "Пачынайце ў прыцемках, каля 18:00, калі запальваюцца агні: праспект Арыяга, сабор і Largo da Restauração",
+              "Падніміцеся на аглядную пляцоўку над горадам, напрыклад Піку-дуж-Барселуш, каб убачыць увесь асветлены амфітэатр і заліў",
+              "Будні вечар значна спакайнейшы за выхадныя і дні каля 23 і 31 снежня",
+              "Спалучыце Фуншал з Камара-дэ-Лобушам ці Санта-Крусам: абодва за 20–30 хвілін на машыне",
+              "Каля Ночы рынку і Новага года многія вуліцы перакрыты, а прыпаркавацца ў цэнтры вельмі цяжка",
+            ],
+          },
+          {
+            heading: "Экскурсія «Калядныя агні» з Паўлам",
+            paragraphs: [
+              "Павел праводзіць 5-гадзінную экскурсію па калядных агнях уздоўж паўднёвага ўзбярэжжа: Машыку, Санта-Крус, Фуншал, Камара-дэ-Лобуш і Рыбейра-Брава за адзін вечар. Прыпынкі для фота і калядных кірмашоў, а ў Камара-дэ-Лобушы — храм з прыгожай калядной інсталяцыяй: фігуркі, вадзяны млын і мноства дэталяў. Павел падбярэ час старту, каб агні ўжо гарэлі, возьме на сябе перакрытыя вуліцы і паркоўку і прывязе вас назад да гатэля.",
+            ],
+          },
+        ],
+        cta: "Хочаце ўбачыць калядныя агні некалькіх гарадоў за адзін вечар? Напішыце дату — Павел прапануе маршрут і лепшы час старту.",
+      },
+      uk: {
+        title:
+          "Різдво на Мадейрі 2026: вогні, різдвяні містечка, ярмарки й вертепи по всьому острову",
+        seoTitle: "Різдво на Мадейрі 2026: вогні, ярмарки, різдвяні містечка",
+        description:
+          "Коли у Фуншалі горять вогні, у яких містах різдвяні містечка й ярмарки, де дивитися найкращі вертепи, зустріти Санта-Клауса й скуштувати місцеві лікери — і як побачити все за один вечір.",
+        lead: "Мадейра святкує Різдво з кінця листопада до середини січня: амфітеатр Фуншала світиться, кожне місто відкриває своє різдвяне містечко чи ярмарок, а церкви й площі наповнюються вертепами. Ось сезон 2026/27 місто за містом — з датами, часом і порадами, як побачити найбільше за один вечір.",
+        sections: [
+          {
+            heading: "Головне",
+            paragraphs: [],
+            list: [
+              "Регіональна програма: 1 грудня 2026 — 10 січня 2027",
+              "Вогні Фуншала: щовечора з 18:00 до 01:00, довкола Різдва й Нового року — довше",
+              "Різдвяний ярмарок Фуншала: проспект Арріага, 25 будиночків під солом’яним дахом, 1 грудня — 10 січня",
+              "Ніч ринку (Noite do Mercado): 23 грудня на ринку Mercado dos Lavradores",
+              "Санта-Круш і Камара-де-Лобуш запалюють вогні першими, наприкінці листопада",
+            ],
+          },
+          {
+            heading: "Коли горять вогні",
+            paragraphs: [
+              "У Фуншалі вогні охоплюють центр і весь амфітеатр пагорбів: вулиці, площі, церкви, фортеці, набережну й сади. Найгарніші місця — Praça do Povo, набережна, Praça de Colombo, Largo do Chafariz, Largo do Phelps, вулиці Fernão de Ornelas і Câmara Pestana.",
+            ],
+            list: [
+              "Щовечора: 18:00 — 01:00, до 10 січня 2027",
+              "25 і 30 грудня: до 04:00",
+              "23, 24 і 31 грудня: до 06:00",
+              "Порту-Санту (Віла-Балейра): 18:00 — 01:00, 24 і 31 грудня до 04:00",
+            ],
+          },
+          {
+            heading: "Скільки витрачає острів",
+            paragraphs: [
+              "Різдвяна ілюмінація — одна з головних туристичних принад Мадейри, і бюджети серйозні.",
+            ],
+            list: [
+              "Регіональна програма Різдва й Нового року: близько 4,7 млн € (разом з ілюмінацією карнавалу), задіяно 2900 людей",
+              "Декоративна ілюмінація на 2026/27 і 2027/28: близько 2,69 млн €; сама набережна — понад 451 000 €, центр Фуншала — понад 401 000 €",
+              "Санта-Круш: близько 500 000 ламп і майже 40 км гірлянд у п’яти парафіях",
+              "Міська рада Фуншала у 2025 році: 310 000 € на власну різдвяну програму, окрім регіонального бюджету",
+            ],
+          },
+          {
+            heading: "Фуншал: що подивитися",
+            paragraphs: [],
+            list: [
+              "Різдвяний ярмарок (Mercadinho de Natal) на центральній алеї проспекту Арріага: 25 будиночків під солом’яним дахом із ремеслами, місцевими смаколиками, рослинами й тростинним медом",
+              "Вертеп у натуральну величину біля кафедрального собору (Sé)",
+              "Етнографічне містечко й гігантський вертеп над фонтаном на Largo da Restauração",
+              "Aldeia Natal для дітей на Praça do Município: 4 грудня — 6 січня, 10:00 — 20:00, з потягом та іграми",
+              "Natal na Praça на ринку Mercado dos Lavradores: 6, 13 і 20 грудня, 09:00 — 20:00",
+              "Ніч ринку 23 грудня: ринок і вулиці довкола працюють допізна, з музикою, їжею й натовпом",
+            ],
+          },
+          {
+            heading: "Різдвяні містечка й ярмарки острова",
+            paragraphs: [
+              "Кожен муніципалітет має свою програму, і невеликі міста часто виглядають традиційніше за Фуншал.",
+            ],
+            list: [
+              "Санта-Круш: перше місто з вогнями (21 листопада), відеомапінг на будівлі ратуші й вогні в усіх п’яти парафіях",
+              "Камача: День ярмарку 13 грудня — кулінарія наживо, фольклор і приїзд Санта-Клауса о 16:00",
+              "Камара-де-Лобуш: вогні з 28 листопада, відкриття з феєрверком із трьох точок; «Різдво на ринку» з солодощами, лікерами й ремеслами; програма до 17 січня",
+              "Ештрейту-де-Камара-де-Лобуш: своя Ніч ринку 22 грудня з 20:00",
+              "Понта-ду-Сол: Vila Natal з 4 грудня, ярмарок із понад 40 ремісниками, концерти по п’ятницях і суботах, майстерні для дітей",
+              "Рібейра-Брава: відкриття Різдва з відеомапінгом на ратуші; ярмарок на набережній до 9 січня",
+              "Калейта: муніципальний вертеп і вогні з 4 грудня",
+            ],
+          },
+          {
+            heading: "Вертепи (лапіньяш) і конкурс вертепів",
+            paragraphs: [
+              "Складати вертеп — одна з найулюбленіших різдвяних традицій Мадейри. Типові місцеві форми — lapinha de escadinha (на сходинках) і rochinha, маленький скелястий пейзаж за мотивами гір острова, прикрашений зеленню й фруктами.",
+            ],
+            list: [
+              "Presépio Ecológico у вестибюлі ратуші Фуншала: конкурс вертепів із вторинних матеріалів; у 2025 році 19-й конкурс зібрав 61 вертеп і 1022 учасники",
+              "Вертеп у натуральну величину біля собору й гігантський на Largo da Restauração",
+              "Муніципальні вертепи в Калейті та інших містах і вертепи в парафіяльних церквах по всьому острову",
+            ],
+          },
+          {
+            heading: "Санта-Клаус, діти й розваги",
+            paragraphs: [],
+            list: [
+              "Aldeia Natal у Фуншалі відкрилася приїздом Санта-Клауса 4 грудня й працює до 6 січня",
+              "Камача: Санта-Клаус приїжджає 13 грудня о 16:00",
+              "Понта-ду-Сол: листи Санта-Клаусу, майстерні прикрас і його приїзд під час Vila Natal",
+              "Камара-де-Лобуш: приїзд Санта-Клауса й «Різдво на площі» з ярмарком і музикою",
+            ],
+          },
+          {
+            heading: "Лікери, понча й мадера",
+            paragraphs: [
+              "На різдвяних ярмарках Мадейри менше глінтвейну й більше місцевих напоїв: домашні фруктові лікери, понча й вино мадера, а до них медовий пиріг (bolo de mel) та інші сезонні солодощі. На ярмарках Фуншала, Камара-де-Лобуша й Понта-ду-Сола зазвичай можна скуштувати потроху. Для справжньої дегустації поєднайте вечір у центрі з візитом до Blandy’s Wine Lodge у Фуншалі.",
+            ],
+          },
+          {
+            heading: "Як побачити найбільше",
+            paragraphs: [],
+            list: [
+              "Починайте в сутінках, близько 18:00, коли запалюються вогні: проспект Арріага, собор і Largo da Restauração",
+              "Підніміться на оглядовий майданчик над містом, наприклад Піку-душ-Барселуш, щоб побачити весь освітлений амфітеатр і затоку",
+              "Вечори буднів значно спокійніші за вихідні й дні довкола 23 і 31 грудня",
+              "Поєднайте Фуншал із Камара-де-Лобушем чи Санта-Крушем: обидва за 20–30 хвилин автомобілем",
+              "Довкола Ночі ринку й Нового року багато вулиць перекрито, а припаркуватися в центрі дуже важко",
+            ],
+          },
+          {
+            heading: "Екскурсія «Різдвяні вогні» з Павлом",
+            paragraphs: [
+              "Павло проводить 5-годинну екскурсію різдвяними вогнями вздовж південного узбережжя: Машику, Санта-Круш, Фуншал, Камара-де-Лобуш і Рібейра-Брава за один вечір. Зупинки для фото й різдвяних ярмарків, а в Камара-де-Лобуші — храм із гарною різдвяною інсталяцією: фігурки, водяний млин і безліч деталей. Павло підбере час старту, щоб вогні вже горіли, візьме на себе перекриті вулиці й паркування та привезе вас назад до готелю.",
+            ],
+          },
+        ],
+        cta: "Хочете побачити різдвяні вогні кількох міст за один вечір? Напишіть дату — Павло запропонує маршрут і найкращий час старту.",
+      },
+      ru: {
+        title:
+          "Рождество на Мадейре 2026: огни, рождественские деревни, ярмарки и вертепы по всему острову",
+        seoTitle: "Рождество на Мадейре 2026: огни, ярмарки, рождественские деревни",
+        description:
+          "Когда в Фуншале горят огни, в каких городах рождественские деревни и ярмарки, где смотреть лучшие вертепы, встретить Санта-Клауса и попробовать местные ликёры — и как увидеть всё за один вечер.",
+        lead: "Мадейра празднует Рождество с конца ноября до середины января: амфитеатр Фуншала светится, каждый город открывает свою рождественскую деревню или ярмарку, а церкви и площади наполняются вертепами. Вот сезон 2026/27 город за городом — с датами, временем и советами, как увидеть больше всего за один вечер.",
+        sections: [
+          {
+            heading: "Главное",
+            paragraphs: [],
+            list: [
+              "Региональная программа: 1 декабря 2026 — 10 января 2027",
+              "Огни Фуншала: каждый вечер с 18:00 до 01:00, вокруг Рождества и Нового года — дольше",
+              "Рождественская ярмарка Фуншала: проспект Арриага, 25 домиков под соломенной крышей, 1 декабря — 10 января",
+              "Ночь рынка (Noite do Mercado): 23 декабря на рынке Mercado dos Lavradores",
+              "Санта-Круш и Камара-де-Лобуш зажигают огни первыми, в конце ноября",
+            ],
+          },
+          {
+            heading: "Когда горят огни",
+            paragraphs: [
+              "В Фуншале огни охватывают центр и весь амфитеатр холмов: улицы, площади, церкви, крепости, набережную и сады. Самые красивые места — Praça do Povo, набережная, Praça de Colombo, Largo do Chafariz, Largo do Phelps, улицы Fernão de Ornelas и Câmara Pestana.",
+            ],
+            list: [
+              "Каждый вечер: 18:00 — 01:00, до 10 января 2027",
+              "25 и 30 декабря: до 04:00",
+              "23, 24 и 31 декабря: до 06:00",
+              "Порту-Санту (Вила-Балейра): 18:00 — 01:00, 24 и 31 декабря до 04:00",
+            ],
+          },
+          {
+            heading: "Сколько тратит остров",
+            paragraphs: [
+              "Рождественская иллюминация — одна из главных туристических приманок Мадейры, и бюджеты серьёзные.",
+            ],
+            list: [
+              "Региональная программа Рождества и Нового года: около 4,7 млн € (вместе с иллюминацией карнавала), задействовано 2900 человек",
+              "Декоративная иллюминация на 2026/27 и 2027/28: около 2,69 млн €; одна набережная — больше 451 000 €, центр Фуншала — больше 401 000 €",
+              "Санта-Круш: около 500 000 ламп и почти 40 км гирлянд в пяти приходах",
+              "Мэрия Фуншала в 2025 году: 310 000 € на собственную рождественскую программу, сверх регионального бюджета",
+            ],
+          },
+          {
+            heading: "Фуншал: что посмотреть",
+            paragraphs: [],
+            list: [
+              "Рождественская ярмарка (Mercadinho de Natal) на центральной аллее проспекта Арриага: 25 домиков под соломенной крышей с ремёслами, местными угощениями, растениями и тростниковым мёдом",
+              "Вертеп в натуральную величину у кафедрального собора (Sé)",
+              "Этнографическая деревня и гигантский вертеп над фонтаном на Largo da Restauração",
+              "Aldeia Natal для детей на Praça do Município: 4 декабря — 6 января, 10:00 — 20:00, с паровозиком и играми",
+              "Natal na Praça на рынке Mercado dos Lavradores: 6, 13 и 20 декабря, 09:00 — 20:00",
+              "Ночь рынка 23 декабря: рынок и улицы вокруг работают допоздна, с музыкой, едой и толпой",
+            ],
+          },
+          {
+            heading: "Рождественские деревни и ярмарки острова",
+            paragraphs: [
+              "У каждого муниципалитета своя программа, и небольшие города часто выглядят традиционнее Фуншала.",
+            ],
+            list: [
+              "Санта-Круш: первый город с огнями (21 ноября), видеомаппинг на здании мэрии и огни во всех пяти приходах",
+              "Камаша: День ярмарки 13 декабря — живая кулинария, фольклор и приезд Санта-Клауса в 16:00",
+              "Камара-де-Лобуш: огни с 28 ноября, открытие с фейерверком из трёх точек; «Рождество на рынке» со сладостями, ликёрами и ремёслами; программа до 17 января",
+              "Эштрейту-де-Камара-де-Лобуш: своя Ночь рынка 22 декабря с 20:00",
+              "Понта-ду-Сол: Vila Natal с 4 декабря, ярмарка с более чем 40 мастерами, концерты по пятницам и субботам, мастер-классы для детей",
+              "Рибейра-Брава: открытие Рождества с видеомаппингом на мэрии; ярмарка на набережной до 9 января",
+              "Калета: муниципальный вертеп и огни с 4 декабря",
+            ],
+          },
+          {
+            heading: "Вертепы (лапиньяш) и конкурс вертепов",
+            paragraphs: [
+              "Собирать вертеп — одна из самых любимых рождественских традиций Мадейры. Типичные местные формы — lapinha de escadinha (на ступенях) и rochinha, маленький скалистый пейзаж по мотивам гор острова, украшенный зеленью и фруктами.",
+            ],
+            list: [
+              "Presépio Ecológico в вестибюле мэрии Фуншала: конкурс вертепов из вторичных материалов; в 2025 году 19-й конкурс собрал 61 вертеп и 1022 участника",
+              "Вертеп в натуральную величину у собора и гигантский на Largo da Restauração",
+              "Муниципальные вертепы в Калете и других городах и вертепы в приходских церквях по всему острову",
+            ],
+          },
+          {
+            heading: "Санта-Клаус, дети и развлечения",
+            paragraphs: [],
+            list: [
+              "Aldeia Natal в Фуншале открылась приездом Санта-Клауса 4 декабря и работает до 6 января",
+              "Камаша: Санта-Клаус приезжает 13 декабря в 16:00",
+              "Понта-ду-Сол: письма Санта-Клаусу, мастер-классы украшений и его приезд во время Vila Natal",
+              "Камара-де-Лобуш: приезд Санта-Клауса и «Рождество на площади» с ярмаркой и музыкой",
+            ],
+          },
+          {
+            heading: "Ликёры, понча и мадера",
+            paragraphs: [
+              "На рождественских ярмарках Мадейры меньше глинтвейна и больше местных напитков: домашние фруктовые ликёры, понча и вино мадера, а к ним медовый пирог (bolo de mel) и другие сезонные сладости. На ярмарках Фуншала, Камара-де-Лобуша и Понта-ду-Сола обычно можно попробовать понемногу. Для настоящей дегустации совместите вечер в центре с визитом в Blandy’s Wine Lodge в Фуншале.",
+            ],
+          },
+          {
+            heading: "Как увидеть больше всего",
+            paragraphs: [],
+            list: [
+              "Начинайте в сумерках, около 18:00, когда зажигаются огни: проспект Арриага, собор и Largo da Restauração",
+              "Поднимитесь на смотровую площадку над городом, например Пику-душ-Барселуш, чтобы увидеть весь освещённый амфитеатр и залив",
+              "Вечера будней намного спокойнее выходных и дней около 23 и 31 декабря",
+              "Совместите Фуншал с Камара-де-Лобушем или Санта-Крушем: оба в 20–30 минутах на машине",
+              "Вокруг Ночи рынка и Нового года многие улицы перекрыты, а припарковаться в центре очень трудно",
+            ],
+          },
+          {
+            heading: "Экскурсия «Рождественские огни» с Павлом",
+            paragraphs: [
+              "Павел проводит 5-часовую экскурсию по рождественским огням вдоль южного побережья: Машику, Санта-Круш, Фуншал, Камара-де-Лобуш и Рибейра-Брава за один вечер. Остановки для фото и рождественских ярмарок, а в Камара-де-Лобуше — храм с очень красивой рождественской инсталляцией: фигурки, водяная мельница и множество деталей. Павел подберёт время старта, чтобы огни уже горели, возьмёт на себя перекрытые улицы и парковку и привезёт вас обратно к отелю.",
+            ],
+          },
+        ],
+        cta: "Хотите увидеть рождественские огни нескольких городов за один вечер? Напишите дату — Павел предложит маршрут и лучшее время старта.",
       },
     },
   },

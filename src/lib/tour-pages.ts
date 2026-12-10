@@ -23,7 +23,8 @@ export type TourPageId =
   | "levada-25-fontes"
   | "pico-ruivo"
   | "caldeirao-verde"
-  | "whole-island";
+  | "whole-island"
+  | "christmas-lights";
 
 export type TourPageConfig = {
   tourId: TourPageId;
@@ -515,6 +516,29 @@ export const tourPages = [
       de: "Madeira Inseltour an einem Tag, ganz Madeira Tour, private Tagestour Madeira",
       fr: "tour de Madère en une journée, tour complet de Madère, excursion privée journée Madère",
       ru: "вся Мадейра за один день, экскурсия вокруг Мадейры, обзорная экскурсия Мадейра",
+    },
+  },
+  {
+    tourId: "christmas-lights",
+    slug: "christmas-lights-tour-madeira",
+    imageId: "fireworks",
+    h1: {
+      en: "Madeira Christmas Lights Tour — Machico to Ribeira Brava",
+      de: "Weihnachtslichter-Tour auf Madeira — von Machico bis Ribeira Brava",
+      fr: "Tour des illuminations de Noël à Madère — de Machico à Ribeira Brava",
+      ru: "Рождественские огни Мадейры — экскурсия от Машику до Рибейра-Брава",
+    },
+    seoTitle: {
+      en: "Madeira Christmas Lights Tour: 5 Towns in One Evening",
+      de: "Weihnachtslichter Madeira: 5 Orte an einem Abend",
+      fr: "Illuminations de Noël à Madère : 5 villes en une soirée",
+      ru: "Рождество на Мадейре — экскурсия по огням 5 городов",
+    },
+    keywords: {
+      en: "Madeira Christmas lights tour, Funchal Christmas lights, Christmas in Madeira private tour",
+      de: "Weihnachtslichter Madeira Tour, Weihnachtsbeleuchtung Funchal, Weihnachten auf Madeira Ausflug",
+      fr: "illuminations de Noël Madère excursion, lumières de Noël Funchal, Noël à Madère visite privée",
+      ru: "рождество на Мадейре экскурсия, рождественская подсветка Фуншал, новогодние огни Мадейры",
     },
   },
 ] as const satisfies readonly TourPageConfig[];

@@ -88,7 +88,7 @@ test("catalogue tour prices follow the 30 EUR hourly rate", async (t) => {
   });
 
   await t.test("Russian editorial data contains no hard-coded numeric prices", () => {
-    assert.equal(Object.keys(salesEditorialRu).length, 20);
+    assert.equal(Object.keys(salesEditorialRu).length, 21);
     for (const tour of Object.values(salesEditorialRu)) {
       assert.doesNotMatch(`${tour.title}\n${tour.short}\n${tour.full}`, /€|€35\/час/);
     }

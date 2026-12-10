@@ -43,6 +43,7 @@ export const TOUR_HOURS: Record<string, number> = {
   "pico-ruivo": 8,
   "caldeirao-verde": 7,
   "whole-island": 10,
+  "christmas-lights": 5,
 };
 
 // Extra fee on top of the hourly rate (photographer's work for the photo tour).

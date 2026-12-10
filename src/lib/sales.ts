@@ -524,4 +524,27 @@ export const salesTours: SalesTour[] = [
     position: "",
     category: "drive",
   },
+  {
+    id: "christmas-lights",
+    title: {
+      en: "Madeira Christmas lights: Machico to Ribeira Brava",
+      de: "Weihnachtslichter auf Madeira: von Machico bis Ribeira Brava",
+      fr: "Illuminations de Noël à Madère : de Machico à Ribeira Brava",
+      be: "Калядныя агні Мадэйры: ад Машыку да Рыбейра-Бравы",
+      uk: "Різдвяні вогні Мадейри: від Машику до Рібейра-Брави",
+      ru: "Рождественские огни Мадейры: от Машику до Рибейра-Брава",
+    },
+    route: {
+      en: "Machico · Santa Cruz · Funchal · Câmara de Lobos · Ribeira Brava",
+      de: "Machico · Santa Cruz · Funchal · Câmara de Lobos · Ribeira Brava",
+      fr: "Machico · Santa Cruz · Funchal · Câmara de Lobos · Ribeira Brava",
+      be: "Машыку · Санта-Крус · Фуншал · Камара-дэ-Лобуш · Рыбейра-Брава",
+      uk: "Машику · Санта-Круш · Фуншал · Камара-де-Лобуш · Рібейра-Брава",
+      ru: "Машику · Санта-Круш · Фуншал · Камара-де-Лобуш · Рибейра-Брава",
+    },
+    hours: 5,
+    price: 150,
+    position: "",
+    category: "festivals",
+  },
 ];
