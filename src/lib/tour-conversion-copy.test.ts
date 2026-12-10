@@ -27,6 +27,7 @@ const tourIds = [
   "pico-ruivo",
   "caldeirao-verde",
   "whole-island",
+  "christmas-lights",
 ] as const;
 
 const languages = ["en", "de", "fr", "be", "uk", "ru"] as const;
@@ -35,7 +36,7 @@ const blockingCopy =
   /paid separately|not included|not promised|not guaranteed|not a booking|send it yourself|оплач\S*\s+отдельно|не\s+включ\S*|не\s+обещ\S*|не\s+гарант\S*|окремо\s+оплач\S*|сплач\S*\s+асобна|separat\s+bezahlt|nicht\s+inbegriffen|nicht\s+garantiert|payé\S*\s+séparément|non\s+inclus|non\s+garanti\S*|€35/i;
 
 test("tour sales copy stays complete and conversion-friendly", async (t) => {
-  await t.test("all 20 tours have Russian and English editorial copy", () => {
+  await t.test("all 21 tours have Russian and English editorial copy", () => {
     assert.deepEqual(Object.keys(salesEditorialRu).sort(), [...tourIds].sort());
     assert.deepEqual(Object.keys(salesEditorialEn).sort(), [...tourIds].sort());
   });

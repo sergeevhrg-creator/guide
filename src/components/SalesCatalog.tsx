@@ -223,6 +223,7 @@ const neutralPhotos: Record<string, ImageId> = {
   "pico-ruivo": "pico-arieiro",
   "caldeirao-verde": "balcoes",
   "whole-island": "home-coast",
+  "christmas-lights": "fireworks",
 };
 const photoTourArtCopy: Record<
   Lang,

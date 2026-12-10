@@ -32,7 +32,7 @@ export const articles: Article[] = [
     slug: "new-year-madeira",
     updated: "2026-12-10",
     imageId: "fireworks",
-    relatedTours: ["funchal", "sunrise", "whole-island", "east-north"],
+    relatedTours: ["christmas-lights", "funchal", "sunrise", "whole-island"],
     sources: [
       {
         label: "Visit Madeira — Natal e Fim de Ano",
@@ -3542,6 +3542,1761 @@ export const articles: Article[] = [
           },
         ],
         cta: "Хотите пройти PR1 и не думать о дороге назад? Напишите даты — Павел проверит статус тропы и предложит слот.",
+      },
+    },
+  },
+  {
+    slug: "private-guide-vs-bus-tour-vs-rental-car",
+    updated: "2026-12-10",
+    imageId: "vw-t-cross",
+    relatedTours: ["family-west", "whole-island", "east-north"],
+    sources: [
+      {
+        label: "Civitatis — West Madeira bus tour",
+        url: "https://www.civitatis.com/en/funchal/west-madeira-tour/",
+      },
+      {
+        label: "Musement / TUI — Full-day Madeira Island West tour with a stop in Porto Moniz",
+        url: "https://www.musement.com/us/madeira/tagesausflug-durch-den-westen-der-insel-madeira-mit-einem-zwischenstopp-in-porto-moniz-424206/",
+      },
+      {
+        label: "Madeira Seekers — West Island full-day shared tour",
+        url: "https://www.ebookers.fi/things-to-do/a.a5207867.activity-details",
+      },
+      {
+        label: "Beyond Madeira — Car rental guide 2026",
+        url: "https://beyondmadeira.com/car-rental-guide-2026",
+      },
+      {
+        label: "Beyond Madeira — 12 practical tips for renting a car in 2026",
+        url: "https://beyondmadeira.com/?p=29604",
+      },
+    ],
+    copy: {
+      en: {
+        title: "Bus tour, rental car or private guide on Madeira: an honest comparison",
+        seoTitle: "Madeira: Bus Tour vs Rental Car vs Private Guide — Honest Comparison",
+        description:
+          "What a group bus tour, a rental car and a private guide really cost on Madeira, what the hidden costs and risks are, and which option suits whom.",
+        lead: "There are three ways to see Madeira in a day: a group bus tour, a rental car or a private guide with a car. Each has a real price and real limits. Here is an honest comparison from a guide who drives these roads every week, including the cases where a guide is not the best choice.",
+        sections: [
+          {
+            heading: "Short answer",
+            paragraphs: [],
+            list: [
+              "Travelling alone or as a couple on a tight budget: a group bus tour is the cheapest way to see the main sights",
+              "Confident driver, several days, happy to plan everything yourself: a rental car with full insurance",
+              "Group of 3–4, children, older parents, cruise stop or first time on the island: a private guide costs about the same per person as a bus tour and removes the stress",
+            ],
+          },
+          {
+            heading: "Group bus tour: pros and cons",
+            paragraphs: [
+              "A full-day bus tour to the west of the island starts at about €36–60 per person. The price is low because the bus is shared by dozens of people, and that also explains the limits.",
+            ],
+            list: [
+              "Pro: the lowest price for one or two people",
+              "Pro: you do not drive and do not plan",
+              "Con: a fixed route and timetable — 20–30 minutes at each stop, whatever the weather",
+              "Con: big buses cannot use narrow mountain roads, so many viewpoints and villages are out of reach",
+              "Con: pick-ups outside Funchal often cost €10–20 extra per person, and collecting everyone takes up to an hour",
+              "Con: the guide talks to the whole bus; there is little room for questions or for your own interests",
+            ],
+          },
+          {
+            heading: "Rental car: pros and cons",
+            paragraphs: [
+              "A rental car gives freedom, and for experienced drivers on a long stay it is a good option. But the daily price on the booking site is not the full cost.",
+            ],
+            list: [
+              "Pro: freedom over the route, the timing and the number of days",
+              "Con: the basic insurance usually leaves an excess of €800–1,500 — a scratch in a tight car park or on a stone wall can cost that much",
+              "Con: the company blocks a deposit on your card, often several hundred euros, until the car is returned",
+              "Con: gradients of 15–20%, hairpins and single-lane village streets; a weak car struggles uphill, and hill starts are stressful in a manual",
+              "Con: popular viewpoints have small car parks that fill early; fog in the mountains appears within minutes",
+              "Con: the driver watches the road, not the views, and has to plan, navigate and keep to trail time slots",
+            ],
+          },
+          {
+            heading: "Private guide: pros and cons",
+            paragraphs: [
+              "With a private guide you pay for the car, not per seat: the price is the same for one guest or four.",
+            ],
+            list: [
+              "Pro: only your group in the car; pick-up from any hotel or from the cruise port",
+              "Pro: the route is adjusted to the weather on the day — if the north is in cloud, we go where the sun is",
+              "Pro: narrow roads to viewpoints and villages that buses do not reach; no time wasted parking",
+              "Pro: your pace — stops for photos, children, a coffee or a swim when you want them",
+              "Pro: a local who answers your questions, books trail slots and knows where to eat",
+              "Con: for one or two people it costs more than a seat on a bus",
+              "Con: it needs booking in advance; in high season dates fill up",
+            ],
+          },
+          {
+            heading: "What a day in the west costs for four people",
+            paragraphs: [
+              "Example: a full day with Cabo Girão, Porto Moniz and Seixal for a family of four staying outside central Funchal.",
+            ],
+            list: [
+              "Group bus tour: 4 × €36–60 = €144–240, plus pick-up of €10–20 per person outside Funchal — up to about €320",
+              "Rental car: the daily rate plus full insurance and fuel, a deposit blocked on the card, and the risk of an excess if something happens",
+              "Pavel’s private tour to Porto Moniz and Seixal: €240 per car for up to 4 guests, hotel pick-up included, no prepayment",
+            ],
+          },
+          {
+            heading: "Safety and nerves",
+            paragraphs: [
+              "Most roads on Madeira are good, but the island is steep everywhere. On mountain roads you meet buses on bends, fog appears in minutes, and in winter the summit road can be icy at dawn. A local driver knows which road to take in which weather and where to stop safely. For many families this calm is the main reason to choose a guide.",
+            ],
+          },
+          {
+            heading: "How to choose",
+            paragraphs: [
+              "Count the people in your group and divide the price of a private tour by them; compare it with a bus seat plus pick-up. If the difference is small, choose the format where you control the pace. If you only have one or two days, do not spend them learning the roads. If you love driving and have a week, rent a car with full insurance and book a guide for the hardest day — the sunrise on Pico do Areeiro or the one-way PR1 hike.",
+            ],
+          },
+        ],
+        cta: "Send your dates and the number of guests — Pavel will suggest a route for the weather and give an exact price per car.",
+      },
+      de: {
+        title: "Busausflug, Mietwagen oder privater Guide auf Madeira: ein ehrlicher Vergleich",
+        seoTitle: "Madeira: Busausflug vs. Mietwagen vs. privater Guide – ehrlicher Vergleich",
+        description:
+          "Was ein Gruppen-Busausflug, ein Mietwagen und ein privater Guide auf Madeira wirklich kosten, welche versteckten Kosten und Risiken es gibt und was zu wem passt.",
+        lead: "Es gibt drei Wege, Madeira an einem Tag zu sehen: Gruppen-Busausflug, Mietwagen oder privater Guide mit Auto. Jeder hat einen echten Preis und echte Grenzen. Hier ein ehrlicher Vergleich von einem Guide, der diese Straßen jede Woche fährt – auch mit den Fällen, in denen ein Guide nicht die beste Wahl ist.",
+        sections: [
+          {
+            heading: "Kurze Antwort",
+            paragraphs: [],
+            list: [
+              "Allein oder zu zweit mit knappem Budget: Ein Gruppen-Busausflug ist der günstigste Weg zu den Hauptsehenswürdigkeiten",
+              "Sichere Fahrer mit mehreren Tagen, die alles selbst planen: Mietwagen mit Vollkasko",
+              "Gruppe von 3–4, Kinder, ältere Eltern, Kreuzfahrtstopp oder erster Besuch: Ein privater Guide kostet pro Person etwa so viel wie ein Busausflug und nimmt den Stress",
+            ],
+          },
+          {
+            heading: "Gruppen-Busausflug: Vor- und Nachteile",
+            paragraphs: [
+              "Ein ganztägiger Busausflug in den Westen der Insel beginnt bei etwa 36–60 € pro Person. Der Preis ist niedrig, weil sich Dutzende Menschen den Bus teilen – das erklärt auch die Grenzen.",
+            ],
+            list: [
+              "Vorteil: der niedrigste Preis für eine oder zwei Personen",
+              "Vorteil: Sie fahren nicht und planen nicht",
+              "Nachteil: feste Route und Zeitplan – 20–30 Minuten pro Halt, egal bei welchem Wetter",
+              "Nachteil: Große Busse kommen nicht auf schmale Bergstraßen, viele Aussichtspunkte und Dörfer bleiben unerreichbar",
+              "Nachteil: Abholung außerhalb von Funchal kostet oft 10–20 € extra pro Person, und das Einsammeln aller Gäste dauert bis zu einer Stunde",
+              "Nachteil: Der Guide spricht zum ganzen Bus; für Fragen und eigene Interessen bleibt wenig Raum",
+            ],
+          },
+          {
+            heading: "Mietwagen: Vor- und Nachteile",
+            paragraphs: [
+              "Ein Mietwagen bietet Freiheit und ist für erfahrene Fahrer bei längerem Aufenthalt eine gute Option. Doch der Tagespreis auf der Buchungsseite ist nicht der volle Preis.",
+            ],
+            list: [
+              "Vorteil: Freiheit bei Route, Zeit und Anzahl der Tage",
+              "Nachteil: Die Basisversicherung lässt meist eine Selbstbeteiligung von 800–1.500 € – ein Kratzer auf einem engen Parkplatz oder an einer Steinmauer kann so viel kosten",
+              "Nachteil: Die Firma blockiert eine Kaution auf Ihrer Karte, oft mehrere hundert Euro, bis zur Rückgabe",
+              "Nachteil: Steigungen von 15–20 %, Haarnadelkurven und einspurige Dorfstraßen; ein schwacher Wagen kämpft bergauf, Anfahren am Berg mit Schaltung ist Stress",
+              "Nachteil: Beliebte Aussichtspunkte haben kleine Parkplätze, die früh voll sind; Nebel in den Bergen kommt binnen Minuten",
+              "Nachteil: Der Fahrer sieht die Straße, nicht die Aussicht, und muss planen, navigieren und Zeitfenster für Wanderwege einhalten",
+            ],
+          },
+          {
+            heading: "Privater Guide: Vor- und Nachteile",
+            paragraphs: [
+              "Beim privaten Guide zahlen Sie für das Auto, nicht pro Platz: Der Preis ist für einen Gast so hoch wie für vier.",
+            ],
+            list: [
+              "Vorteil: nur Ihre Gruppe im Auto; Abholung an jedem Hotel oder am Kreuzfahrthafen",
+              "Vorteil: Die Route richtet sich nach dem Wetter des Tages – liegt der Norden in Wolken, fahren wir dorthin, wo die Sonne scheint",
+              "Vorteil: schmale Straßen zu Aussichtspunkten und Dörfern, die Busse nicht erreichen; keine Zeit fürs Parken verloren",
+              "Vorteil: Ihr Tempo – Stopps für Fotos, Kinder, Kaffee oder Baden, wann Sie möchten",
+              "Vorteil: ein Ortskundiger, der Fragen beantwortet, Zeitfenster für Wanderwege bucht und weiß, wo man gut isst; die Tour findet auf Englisch statt",
+              "Nachteil: Für eine oder zwei Personen kostet es mehr als ein Platz im Bus",
+              "Nachteil: Man muss vorab buchen; in der Hochsaison sind Termine schnell weg",
+            ],
+          },
+          {
+            heading: "Was ein Tag im Westen für vier Personen kostet",
+            paragraphs: [
+              "Beispiel: ein ganzer Tag mit Cabo Girão, Porto Moniz und Seixal für eine vierköpfige Familie, die außerhalb des Zentrums von Funchal wohnt.",
+            ],
+            list: [
+              "Gruppen-Busausflug: 4 × 36–60 € = 144–240 €, plus Abholung außerhalb von Funchal für 10–20 € pro Person – bis etwa 320 €",
+              "Mietwagen: Tagespreis plus Vollkasko und Benzin, eine auf der Karte blockierte Kaution und das Risiko der Selbstbeteiligung, falls etwas passiert",
+              "Pavels private Tour nach Porto Moniz und Seixal: 240 € pro Auto für bis zu 4 Gäste, Abholung am Hotel inklusive, keine Vorauszahlung",
+            ],
+          },
+          {
+            heading: "Sicherheit und Nerven",
+            paragraphs: [
+              "Die meisten Straßen Madeiras sind gut, aber die Insel ist überall steil. Auf Bergstraßen begegnet man Bussen in Kurven, Nebel kommt binnen Minuten, und im Winter kann die Gipfelstraße bei Sonnenaufgang glatt sein. Ein ortskundiger Fahrer weiß, welche Straße bei welchem Wetter sinnvoll ist und wo man sicher hält. Für viele Familien ist diese Ruhe der Hauptgrund für einen Guide.",
+            ],
+          },
+          {
+            heading: "So entscheiden Sie",
+            paragraphs: [
+              "Zählen Sie die Personen Ihrer Gruppe und teilen Sie den Preis einer privaten Tour durch sie; vergleichen Sie das mit einem Busplatz plus Abholung. Ist der Unterschied klein, wählen Sie das Format, bei dem Sie das Tempo bestimmen. Haben Sie nur ein oder zwei Tage, verbringen Sie sie nicht damit, die Straßen kennenzulernen. Fahren Sie gern und haben eine Woche, mieten Sie ein Auto mit Vollkasko und buchen Sie einen Guide für den schwierigsten Tag – den Sonnenaufgang am Pico do Areeiro oder die Einbahn-Wanderung PR1.",
+            ],
+          },
+        ],
+        cta: "Schicken Sie Ihre Daten und die Zahl der Gäste – Pavel schlägt eine Route passend zum Wetter vor und nennt einen genauen Preis pro Auto.",
+      },
+      fr: {
+        title:
+          "Excursion en bus, voiture de location ou guide privé à Madère : une comparaison honnête",
+        seoTitle: "Madère : bus, voiture de location ou guide privé — comparaison honnête",
+        description:
+          "Ce que coûtent vraiment une excursion en bus, une voiture de location et un guide privé à Madère, les coûts cachés et les risques, et quelle option convient à qui.",
+        lead: "Il y a trois façons de voir Madère en une journée : une excursion en bus de groupe, une voiture de location ou un guide privé avec voiture. Chacune a un vrai prix et de vraies limites. Voici une comparaison honnête par un guide qui roule sur ces routes chaque semaine, y compris les cas où un guide n’est pas le meilleur choix.",
+        sections: [
+          {
+            heading: "Réponse courte",
+            paragraphs: [],
+            list: [
+              "Seul ou à deux avec un petit budget : l’excursion en bus de groupe est la façon la moins chère de voir l’essentiel",
+              "Conducteur à l’aise, plusieurs jours, envie de tout organiser soi-même : une voiture de location avec assurance tous risques",
+              "Groupe de 3–4, enfants, parents âgés, escale de croisière ou premier séjour : un guide privé coûte par personne à peu près autant qu’un bus et enlève le stress",
+            ],
+          },
+          {
+            heading: "Excursion en bus : pour et contre",
+            paragraphs: [
+              "Une excursion en bus d’une journée dans l’ouest de l’île commence vers 36–60 € par personne. Le prix est bas parce que des dizaines de personnes partagent le bus, et cela explique aussi ses limites.",
+            ],
+            list: [
+              "Pour : le prix le plus bas pour une ou deux personnes",
+              "Pour : vous ne conduisez pas et n’organisez rien",
+              "Contre : itinéraire et horaires fixes — 20 à 30 minutes par arrêt, quel que soit le temps",
+              "Contre : les grands bus ne passent pas sur les routes de montagne étroites, beaucoup de belvédères et de villages restent hors de portée",
+              "Contre : la prise en charge hors de Funchal coûte souvent 10–20 € de plus par personne, et ramasser tout le monde prend jusqu’à une heure",
+              "Contre : le guide parle à tout le bus ; peu de place pour vos questions et vos envies",
+            ],
+          },
+          {
+            heading: "Voiture de location : pour et contre",
+            paragraphs: [
+              "Une voiture de location donne de la liberté et convient bien aux conducteurs expérimentés pour un long séjour. Mais le prix journalier affiché n’est pas le coût total.",
+            ],
+            list: [
+              "Pour : liberté d’itinéraire, d’horaires et de nombre de jours",
+              "Contre : l’assurance de base laisse en général une franchise de 800 à 1 500 € — une rayure sur un parking étroit ou contre un muret peut coûter autant",
+              "Contre : le loueur bloque une caution sur votre carte, souvent plusieurs centaines d’euros, jusqu’au retour",
+              "Contre : pentes de 15 à 20 %, épingles et rues de village à voie unique ; une petite motorisation peine en montée, et démarrer en côte en boîte manuelle est stressant",
+              "Contre : les belvédères connus ont de petits parkings vite pleins ; le brouillard en montagne arrive en quelques minutes",
+              "Contre : le conducteur regarde la route, pas le paysage, et doit planifier, naviguer et respecter les créneaux des sentiers",
+            ],
+          },
+          {
+            heading: "Guide privé : pour et contre",
+            paragraphs: [
+              "Avec un guide privé, vous payez la voiture, pas la place : le prix est le même pour une personne ou pour quatre.",
+            ],
+            list: [
+              "Pour : seulement votre groupe dans la voiture ; prise en charge à n’importe quel hôtel ou au port de croisière",
+              "Pour : l’itinéraire suit la météo du jour — si le nord est dans les nuages, on va là où il fait beau",
+              "Pour : des routes étroites vers des belvédères et villages inaccessibles aux bus ; pas de temps perdu à se garer",
+              "Pour : votre rythme — arrêts photo, pauses pour les enfants, café ou baignade quand vous le souhaitez",
+              "Pour : un habitant qui répond à vos questions, réserve les créneaux des sentiers et sait où bien manger ; l’excursion se déroule en anglais",
+              "Contre : pour une ou deux personnes, c’est plus cher qu’une place dans un bus",
+              "Contre : il faut réserver à l’avance ; en haute saison, les dates partent vite",
+            ],
+          },
+          {
+            heading: "Combien coûte une journée dans l’ouest pour quatre",
+            paragraphs: [
+              "Exemple : une journée avec Cabo Girão, Porto Moniz et Seixal pour une famille de quatre logée hors du centre de Funchal.",
+            ],
+            list: [
+              "Excursion en bus : 4 × 36–60 € = 144–240 €, plus 10–20 € par personne de prise en charge hors de Funchal — jusqu’à environ 320 €",
+              "Voiture de location : le tarif du jour plus l’assurance tous risques et l’essence, une caution bloquée sur la carte et le risque de franchise en cas de problème",
+              "Excursion privée de Pavel à Porto Moniz et Seixal : 240 € par voiture jusqu’à 4 personnes, prise en charge à l’hôtel incluse, sans prépaiement",
+            ],
+          },
+          {
+            heading: "Sécurité et nerfs",
+            paragraphs: [
+              "La plupart des routes de Madère sont bonnes, mais l’île est raide partout. Sur les routes de montagne, on croise des bus dans les virages, le brouillard tombe en quelques minutes, et en hiver la route des sommets peut être glissante à l’aube. Un conducteur local sait quelle route prendre selon le temps et où s’arrêter en sécurité. Pour beaucoup de familles, ce calme est la raison principale de choisir un guide.",
+            ],
+          },
+          {
+            heading: "Comment choisir",
+            paragraphs: [
+              "Comptez les personnes de votre groupe et divisez le prix d’une excursion privée par ce nombre ; comparez avec une place de bus plus la prise en charge. Si l’écart est faible, choisissez la formule où vous maîtrisez le rythme. Si vous n’avez qu’un ou deux jours, ne les passez pas à apprendre les routes. Si vous aimez conduire et avez une semaine, louez une voiture avec assurance tous risques et réservez un guide pour la journée la plus difficile — le lever du soleil au Pico do Areeiro ou la randonnée à sens unique PR1.",
+            ],
+          },
+        ],
+        cta: "Envoyez vos dates et le nombre de personnes : Pavel proposera un itinéraire adapté à la météo et un prix exact par voiture.",
+      },
+      be: {
+        title:
+          "Аўтобусная экскурсія, арэнда машыны ці асабісты гід на Мадэйры: сумленнае параўнанне",
+        seoTitle: "Мадэйра: аўтобус, арэнда машыны ці асабісты гід — сумленнае параўнанне",
+        description:
+          "Колькі насамрэч каштуюць групавая аўтобусная экскурсія, арэнда машыны і асабісты гід на Мадэйры, якія схаваныя выдаткі і рызыкі і што каму падыходзіць.",
+        lead: "Ёсць тры спосабы ўбачыць Мадэйру за дзень: групавая аўтобусная экскурсія, арэндаваная машына або асабісты гід з машынай. У кожнага ёсць рэальная цана і рэальныя абмежаванні. Вось сумленнае параўнанне ад гіда, які ездзіць па гэтых дарогах кожны тыдзень, — у тым ліку з выпадкамі, калі гід не лепшы выбар.",
+        sections: [
+          {
+            heading: "Кароткі адказ",
+            paragraphs: [],
+            list: [
+              "Адзін ці ўдваіх з сціплым бюджэтам: групавая аўтобусная экскурсія — самы танны спосаб убачыць галоўнае",
+              "Упэўнены вадзіцель, некалькі дзён, гатовы ўсё планаваць сам: арэнда машыны з поўнай страхоўкай",
+              "Група з 3–4 чалавек, дзеці, пажылыя бацькі, стаянка круізнага лайнера ці першы прыезд: асабісты гід каштуе на чалавека прыкладна як аўтобус і здымае стрэс",
+            ],
+          },
+          {
+            heading: "Аўтобусная экскурсія: плюсы і мінусы",
+            paragraphs: [
+              "Аўтобусная экскурсія на дзень па захадзе выспы каштуе прыкладна ад 36–60 € з чалавека. Цана нізкая, бо аўтобус дзеляць дзясяткі людзей, — гэтым жа тлумачацца і абмежаванні.",
+            ],
+            list: [
+              "Плюс: самая нізкая цана для аднаго ці двух чалавек",
+              "Плюс: не трэба кіраваць і планаваць",
+              "Мінус: фіксаваны маршрут і расклад — 20–30 хвілін на кожнай кропцы, якім бы ні было надвор’е",
+              "Мінус: вялікія аўтобусы не праязджаюць па вузкіх горных дарогах, многія аглядныя пляцоўкі і вёскі недаступныя",
+              "Мінус: збор па-за Фуншалам часта каштуе дадаткова 10–20 € з чалавека, а аб’езд усіх гатэляў займае да гадзіны",
+              "Мінус: гід звяртаецца да ўсяго аўтобуса; для пытанняў і вашых інтарэсаў месца мала",
+            ],
+          },
+          {
+            heading: "Арэнда машыны: плюсы і мінусы",
+            paragraphs: [
+              "Арэнда дае свабоду і для вопытных вадзіцеляў на доўгі адпачынак — добры варыянт. Але цана за дзень на сайце браніравання — не ўся цана.",
+            ],
+            list: [
+              "Плюс: свабода ў маршруце, часе і колькасці дзён",
+              "Мінус: базавая страхоўка звычайна пакідае франшызу 800–1500 € — драпіна на цеснай стаянцы ці аб каменную сценку можа каштаваць столькі ж",
+              "Мінус: кампанія блакуе на картцы дэпазіт, часта некалькі сотняў еўра, да вяртання машыны",
+              "Мінус: ухілы 15–20 %, серпанціны і вузкія вясковыя вуліцы ў адну паласу; слабая машына цяжка ідзе ўгору, а старт на ўздыме з механікай — стрэс",
+              "Мінус: на папулярных аглядных пляцоўках маленькія стаянкі, якія рана запаўняюцца; туман у гарах з’яўляецца за некалькі хвілін",
+              "Мінус: вадзіцель глядзіць на дарогу, а не на краявіды, і павінен планаваць, шукаць дарогу і трапляць у слоты на сцежкі",
+            ],
+          },
+          {
+            heading: "Асабісты гід: плюсы і мінусы",
+            paragraphs: [
+              "З асабістым гідам вы плаціце за машыну, а не за месца: цана аднолькавая для аднаго госця і для чатырох.",
+            ],
+            list: [
+              "Плюс: у машыне толькі ваша група; забор з любога гатэля або з круізнага порта",
+              "Плюс: маршрут падладжваецца пад надвор’е дня — калі поўнач у хмарах, едзем туды, дзе сонца",
+              "Плюс: вузкія дарогі да аглядных пляцовак і вёсак, куды не дабяруцца аўтобусы; ніякага часу на пошук паркоўкі",
+              "Плюс: ваш тэмп — прыпынкі для фота, дзяцей, кавы ці купання, калі хочаце",
+              "Плюс: мясцовы чалавек, які адказвае на пытанні, браніруе слоты на сцежкі і ведае, дзе смачна паесці",
+              "Мінус: для аднаго ці двух чалавек гэта даражэй за месца ў аўтобусе",
+              "Мінус: трэба браніраваць загадзя; у высокі сезон даты хутка заканчваюцца",
+            ],
+          },
+          {
+            heading: "Колькі каштуе дзень на захадзе для чатырох",
+            paragraphs: [
+              "Прыклад: увесь дзень з Кабу-Жыран, Порту-Монішам і Сейшалам для сям’і з чатырох чалавек, якая жыве не ў цэнтры Фуншала.",
+            ],
+            list: [
+              "Аўтобусная экскурсія: 4 × 36–60 € = 144–240 €, плюс збор па-за Фуншалам па 10–20 € з чалавека — да прыкладна 320 €",
+              "Арэнда машыны: цана дня плюс поўная страхоўка і паліва, заблакаваны на картцы дэпазіт і рызыка франшызы, калі нешта здарыцца",
+              "Асабісты тур Паўла ў Порту-Моніш і Сейшал: 240 € за машыну да 4 гасцей, забор з гатэля ўключаны, без перадаплаты",
+            ],
+          },
+          {
+            heading: "Бяспека і нервы",
+            paragraphs: [
+              "Большасць дарог на Мадэйры добрыя, але выспа стромкая ўсюды. На горных дарогах сустракаеш аўтобусы на паваротах, туман з’яўляецца за хвіліны, а зімой дарога да вяршынь на світанку можа быць слізкай. Мясцовы вадзіцель ведае, якой дарогай ехаць у якое надвор’е і дзе бяспечна спыніцца. Для многіх сем’яў менавіта гэты спакой — галоўная прычына выбраць гіда.",
+            ],
+          },
+          {
+            heading: "Як выбраць",
+            paragraphs: [
+              "Палічыце, колькі вас, і падзяліце цану асабістага тура на гэтую лічбу; параўнайце з месцам у аўтобусе плюс збор. Калі розніца невялікая, выбірайце фармат, дзе тэмп кіруеце вы. Калі ў вас адзін-два дні, не марнуйце іх на вывучэнне дарог. Калі любіце кіраваць і маеце тыдзень, бярыце машыну з поўнай страхоўкай, а гіда — на самы складаны дзень: світанак на Піку-ду-Арейру або паход PR1 у адзін бок.",
+            ],
+          },
+        ],
+        cta: "Напішыце даты і колькасць гасцей — Павел прапануе маршрут пад надвор’е і назаве дакладную цану за машыну.",
+      },
+      uk: {
+        title: "Автобусна екскурсія, оренда авто чи персональний гід на Мадейрі: чесне порівняння",
+        seoTitle: "Мадейра: автобус, оренда авто чи персональний гід — чесне порівняння",
+        description:
+          "Скільки насправді коштують групова автобусна екскурсія, оренда авто й персональний гід на Мадейрі, які приховані витрати й ризики та що кому підходить.",
+        lead: "Є три способи побачити Мадейру за день: групова автобусна екскурсія, орендоване авто або персональний гід з машиною. У кожного є реальна ціна й реальні обмеження. Ось чесне порівняння від гіда, який їздить цими дорогами щотижня, — зокрема з випадками, коли гід не найкращий вибір.",
+        sections: [
+          {
+            heading: "Коротка відповідь",
+            paragraphs: [],
+            list: [
+              "Сам або вдвох зі скромним бюджетом: групова автобусна екскурсія — найдешевший спосіб побачити головне",
+              "Впевнений водій, кілька днів, готовий усе планувати сам: оренда авто з повною страховкою",
+              "Група з 3–4 людей, діти, літні батьки, стоянка круїзного лайнера чи перший приїзд: персональний гід коштує на людину приблизно як автобус і знімає стрес",
+            ],
+          },
+          {
+            heading: "Автобусна екскурсія: плюси й мінуси",
+            paragraphs: [
+              "Автобусна екскурсія на день заходом острова коштує приблизно від 36–60 € з людини. Ціна низька, бо автобус ділять десятки людей, — цим же пояснюються й обмеження.",
+            ],
+            list: [
+              "Плюс: найнижча ціна для однієї чи двох людей",
+              "Плюс: не треба кермувати й планувати",
+              "Мінус: фіксований маршрут і розклад — 20–30 хвилин на кожній точці, хоч яка погода",
+              "Мінус: великі автобуси не проїжджають вузькими гірськими дорогами, багато оглядових майданчиків і сіл недоступні",
+              "Мінус: збір за межами Фуншала часто коштує додатково 10–20 € з людини, а об’їзд усіх готелів триває до години",
+              "Мінус: гід звертається до всього автобуса; для запитань і ваших інтересів місця мало",
+            ],
+          },
+          {
+            heading: "Оренда авто: плюси й мінуси",
+            paragraphs: [
+              "Оренда дає свободу, і для досвідчених водіїв на довгий відпочинок це добрий варіант. Але ціна за день на сайті бронювання — не вся ціна.",
+            ],
+            list: [
+              "Плюс: свобода в маршруті, часі й кількості днів",
+              "Мінус: базова страховка зазвичай лишає франшизу 800–1500 € — подряпина на тісній стоянці чи об кам’яну стінку може коштувати стільки ж",
+              "Мінус: компанія блокує на картці депозит, часто кілька сотень євро, до повернення авто",
+              "Мінус: ухили 15–20 %, серпантини й вузькі сільські вулиці в одну смугу; слабке авто важко йде вгору, а старт на підйомі з механікою — стрес",
+              "Мінус: на популярних оглядових майданчиках маленькі стоянки, що рано заповнюються; туман у горах з’являється за кілька хвилин",
+              "Мінус: водій дивиться на дорогу, а не на краєвиди, і мусить планувати, шукати дорогу й встигати в слоти на стежки",
+            ],
+          },
+          {
+            heading: "Персональний гід: плюси й мінуси",
+            paragraphs: [
+              "З персональним гідом ви платите за машину, а не за місце: ціна однакова для одного гостя й для чотирьох.",
+            ],
+            list: [
+              "Плюс: у машині лише ваша група; забір з будь-якого готелю або з круїзного порту",
+              "Плюс: маршрут підлаштовується під погоду дня — якщо північ у хмарах, їдемо туди, де сонце",
+              "Плюс: вузькі дороги до оглядових майданчиків і сіл, куди не дістануться автобуси; жодного часу на пошук паркування",
+              "Плюс: ваш темп — зупинки для фото, дітей, кави чи купання, коли хочете",
+              "Плюс: місцевий, який відповідає на запитання, бронює слоти на стежки й знає, де смачно поїсти",
+              "Мінус: для однієї чи двох людей це дорожче за місце в автобусі",
+              "Мінус: треба бронювати заздалегідь; у високий сезон дати швидко закінчуються",
+            ],
+          },
+          {
+            heading: "Скільки коштує день на заході для чотирьох",
+            paragraphs: [
+              "Приклад: цілий день із Кабу-Жиран, Порту-Монішем і Сейшалом для родини з чотирьох людей, яка живе не в центрі Фуншала.",
+            ],
+            list: [
+              "Автобусна екскурсія: 4 × 36–60 € = 144–240 €, плюс збір за межами Фуншала по 10–20 € з людини — до приблизно 320 €",
+              "Оренда авто: ціна дня плюс повна страховка й пальне, заблокований на картці депозит і ризик франшизи, якщо щось станеться",
+              "Персональний тур Павла в Порту-Моніш і Сейшал: 240 € за машину до 4 гостей, забір з готелю включено, без передоплати",
+            ],
+          },
+          {
+            heading: "Безпека й нерви",
+            paragraphs: [
+              "Більшість доріг на Мадейрі добрі, але острів крутий усюди. На гірських дорогах зустрічаєш автобуси на поворотах, туман з’являється за хвилини, а взимку дорога до вершин на світанку може бути слизькою. Місцевий водій знає, якою дорогою їхати в яку погоду й де безпечно зупинитися. Для багатьох родин саме цей спокій — головна причина обрати гіда.",
+            ],
+          },
+          {
+            heading: "Як обрати",
+            paragraphs: [
+              "Порахуйте, скільки вас, і поділіть ціну персонального туру на це число; порівняйте з місцем в автобусі плюс збір. Якщо різниця невелика, обирайте формат, де темп задаєте ви. Якщо у вас один-два дні, не витрачайте їх на вивчення доріг. Якщо любите кермувати й маєте тиждень, беріть авто з повною страховкою, а гіда — на найскладніший день: світанок на Піку-ду-Арейру або похід PR1 в один бік.",
+            ],
+          },
+        ],
+        cta: "Напишіть дати й кількість гостей — Павло запропонує маршрут під погоду й назве точну ціну за машину.",
+      },
+      ru: {
+        title: "Автобусная экскурсия, аренда машины или личный гид на Мадейре: честное сравнение",
+        seoTitle: "Мадейра: автобусный тур, аренда авто или личный гид — честное сравнение",
+        description:
+          "Сколько на самом деле стоят групповая автобусная экскурсия, аренда машины и личный гид на Мадейре, какие скрытые расходы и риски и что кому подходит.",
+        lead: "Есть три способа увидеть Мадейру за день: групповая автобусная экскурсия, арендованная машина или личный гид с машиной. У каждого есть реальная цена и реальные ограничения. Вот честное сравнение от гида, который ездит по этим дорогам каждую неделю, — в том числе со случаями, когда гид не лучший выбор.",
+        sections: [
+          {
+            heading: "Короткий ответ",
+            paragraphs: [],
+            list: [
+              "Один или вдвоём со скромным бюджетом: групповая автобусная экскурсия — самый дешёвый способ увидеть главное",
+              "Уверенный водитель, несколько дней, готовы всё планировать сами: аренда машины с полной страховкой",
+              "Группа из 3–4 человек, дети, пожилые родители, стоянка круизного лайнера или первый приезд: личный гид стоит на человека примерно как автобус и снимает стресс",
+            ],
+          },
+          {
+            heading: "Автобусная экскурсия: плюсы и минусы",
+            paragraphs: [
+              "Автобусная экскурсия на день по западу острова стоит примерно от 36–60 € с человека. Цена низкая, потому что автобус делят десятки людей, — этим же объясняются и ограничения.",
+            ],
+            list: [
+              "Плюс: самая низкая цена для одного или двух человек",
+              "Плюс: не нужно рулить и планировать",
+              "Минус: фиксированный маршрут и расписание — 20–30 минут на каждой точке, какой бы ни была погода",
+              "Минус: большие автобусы не проезжают по узким горным дорогам, многие смотровые площадки и деревни недоступны",
+              "Минус: сбор за пределами Фуншала часто стоит дополнительно 10–20 € с человека, а объезд всех отелей занимает до часа",
+              "Минус: гид обращается ко всему автобусу; для вопросов и ваших интересов места мало",
+            ],
+          },
+          {
+            heading: "Аренда машины: плюсы и минусы",
+            paragraphs: [
+              "Аренда даёт свободу, и для опытных водителей на долгий отдых это хороший вариант. Но цена за день на сайте бронирования — не вся цена.",
+            ],
+            list: [
+              "Плюс: свобода в маршруте, времени и количестве дней",
+              "Минус: базовая страховка обычно оставляет франшизу 800–1500 € — царапина на тесной стоянке или о каменную стенку может стоить столько же",
+              "Минус: компания блокирует на карте депозит, часто несколько сотен евро, до возврата машины",
+              "Минус: уклоны 15–20 %, серпантины и узкие деревенские улицы в одну полосу; слабая машина тяжело идёт в гору, а старт на подъёме на механике — стресс",
+              "Минус: на популярных смотровых площадках маленькие стоянки, которые рано заполняются; туман в горах появляется за несколько минут",
+              "Минус: водитель смотрит на дорогу, а не на виды, и должен планировать, искать дорогу и попадать в слоты на тропы",
+            ],
+          },
+          {
+            heading: "Личный гид: плюсы и минусы",
+            paragraphs: [
+              "С личным гидом вы платите за машину, а не за место: цена одинакова для одного гостя и для четырёх.",
+            ],
+            list: [
+              "Плюс: в машине только ваша группа; забор из любого отеля или из круизного порта",
+              "Плюс: маршрут подстраивается под погоду дня — если север в облаках, едем туда, где солнце",
+              "Плюс: узкие дороги к смотровым площадкам и деревням, куда не доберутся автобусы; никакого времени на поиск парковки",
+              "Плюс: ваш темп — остановки для фото, детей, кофе или купания, когда хотите",
+              "Плюс: местный житель, который отвечает на вопросы, бронирует слоты на тропы и знает, где вкусно поесть",
+              "Минус: для одного или двух человек это дороже места в автобусе",
+              "Минус: нужно бронировать заранее; в высокий сезон даты быстро заканчиваются",
+            ],
+          },
+          {
+            heading: "Сколько стоит день на западе для четверых",
+            paragraphs: [
+              "Пример: целый день с Кабу-Жиран, Порту-Монишем и Сейшалом для семьи из четырёх человек, которая живёт не в центре Фуншала.",
+            ],
+            list: [
+              "Автобусная экскурсия: 4 × 36–60 € = 144–240 €, плюс сбор за пределами Фуншала по 10–20 € с человека — до примерно 320 €",
+              "Аренда машины: цена дня плюс полная страховка и бензин, заблокированный на карте депозит и риск франшизы, если что-то случится",
+              "Личный тур Павла в Порту-Мониш и Сейшал: 240 € за машину до 4 гостей, забор из отеля включён, без предоплаты",
+            ],
+          },
+          {
+            heading: "Безопасность и нервы",
+            paragraphs: [
+              "Большинство дорог на Мадейре хорошие, но остров крутой везде. На горных дорогах встречаешь автобусы на поворотах, туман появляется за минуты, а зимой дорога к вершинам на рассвете может быть скользкой. Местный водитель знает, какой дорогой ехать в какую погоду и где безопасно остановиться. Для многих семей именно это спокойствие — главная причина выбрать гида.",
+            ],
+          },
+          {
+            heading: "Как выбрать",
+            paragraphs: [
+              "Посчитайте, сколько вас, и разделите цену личного тура на это число; сравните с местом в автобусе плюс сбор. Если разница небольшая, выбирайте формат, где темп задаёте вы. Если у вас один-два дня, не тратьте их на изучение дорог. Если любите водить и у вас неделя, берите машину с полной страховкой, а гида — на самый сложный день: рассвет на Пику-ду-Арейру или поход PR1 в одну сторону.",
+            ],
+          },
+        ],
+        cta: "Напишите даты и количество гостей — Павел предложит маршрут под погоду и назовёт точную цену за машину.",
+      },
+    },
+  },
+  {
+    slug: "madeira-without-a-car-bus-taxi-uber-bolt",
+    updated: "2026-12-10",
+    imageId: "home-coast",
+    relatedTours: ["whole-island", "fanal", "sunrise"],
+    sources: [
+      {
+        label: "SIGA — new route numbers from 9 March 2026",
+        url: "https://siga.madeira.gov.pt/noticias/download/2181",
+      },
+      {
+        label: "SIGA — FAQ about the regional bus network",
+        url: "https://siga.madeira.gov.pt/public/faq",
+      },
+      {
+        label: "Visit Madeira — Getting around Madeira",
+        url: "https://visitmadeira.com/en/blog/visit-madeira/everything-you-need-to-know-about-getting-around-madeira/",
+      },
+      {
+        label: "Times of Madeira — public transport fares",
+        url: "https://timesofmadeira.com/public-transportation-in-madeira",
+      },
+      {
+        label: "Yellow Bus Madeira — hop-on hop-off routes",
+        url: "https://www.headout.com/hop-on-hop-off-tours-funchal-sc-1011~23529",
+      },
+      {
+        label: "Welcome Pickups — Madeira taxi prices",
+        url: "https://www.welcomepickups.com/madeira/taxi/",
+      },
+    ],
+    copy: {
+      en: {
+        title: "Madeira without a car: buses, hop-on hop-off, taxi, Uber and Bolt",
+        seoTitle: "Madeira Without a Car: Buses, Taxi, Uber & Bolt — 2026 Guide",
+        description:
+          "How Madeira’s buses work after the 2026 renumbering, what the open-top sightseeing buses offer, how taxis, Uber and Bolt work, and where each option stops working.",
+        lead: "You can see a lot of Madeira without a car: the island has a regional bus network, open-top sightseeing buses in Funchal, metered taxis and the Uber and Bolt apps. Here is how each works, what it costs, and where it stops being practical — from someone who drives the island every day.",
+        sections: [
+          {
+            heading: "Short answer",
+            paragraphs: [],
+            list: [
+              "Funchal, Câmara de Lobos, Cabo Girão and the south coast: buses and the sightseeing bus are enough",
+              "Short rides in and around Funchal and the airport: taxi, Uber or Bolt",
+              "Pico do Areeiro at sunrise, Fanal, the north coast and several places in one day: buses do not get there in time, and taxis become expensive — this is where a private day with a driver makes sense",
+            ],
+          },
+          {
+            heading: "Public buses: how the network works",
+            paragraphs: [
+              "Today the island’s buses run under one brand, SIGA, with three operators: Horários do Funchal for the city and the central mountains, SIGA Rodoeste for the west and the north-west coast, and CAM for the east and the airport. A single ride costs about €1.95 within one municipality and €2.60 between municipalities; the airport bus has its own fare.",
+              "Buses are the cheapest way to travel, and the coastal routes are beautiful: the road from Funchal to Ribeira Brava and on to the west runs above the ocean.",
+            ],
+            list: [
+              "Funchal → Câmara de Lobos: frequent buses, about 20 minutes",
+              "Funchal → Machico and the east: regular service, about 45 minutes",
+              "Funchal → Santana: about 1.5 hours",
+              "Funchal → Porto Moniz: 2.5–3 hours, only a few departures a day",
+            ],
+          },
+          {
+            heading: "Open-top sightseeing buses",
+            paragraphs: [
+              "In Funchal two companies run hop-on hop-off double-deckers, Yellow Bus and City Sightseeing. The open upper deck gives wide views of the bay, the old town and the hills; an audio guide runs in many languages, including Russian. Routes cover Funchal, Câmara de Lobos and Cabo Girão, and tickets start at about €19–26 for one or two days. For a first day in Funchal this is a pleasant, relaxed option.",
+            ],
+          },
+          {
+            heading: "Taxi, Uber and Bolt",
+            paragraphs: [
+              "Metered taxis wait at ranks in Funchal and at the airport; a ride from the airport to Funchal costs about €30. Uber and Bolt work in Funchal and the surrounding area: the price is shown before the ride and you pay by card. For a ride across town or back to the hotel after dinner, this is the fastest option.",
+            ],
+          },
+          {
+            heading: "What to watch out for on buses",
+            paragraphs: [
+              "On 9 March 2026 all island routes were given new numbers: for example, route 80 to Porto Moniz via Calheta became 380. Google Maps, older guides and some stops still show the old numbers and timetables, so a bus you are waiting for may no longer exist under that number.",
+            ],
+            list: [
+              "Check the timetable on the SIGA website on the day of travel, not only in Google Maps",
+              "Outside the south coast there are few departures; the last bus back from the north leaves early, and missing it can mean a long, expensive taxi",
+              "On Sundays and public holidays services run less often",
+              "Buses do not go to the summit of Pico do Areeiro, Fanal or the Paul da Serra plateau",
+            ],
+          },
+          {
+            heading: "What to watch out for with taxis and apps",
+            paragraphs: [],
+            list: [
+              "In high season and at peak times you may wait a long time for a car",
+              "Outside Funchal there are few cars: in villages in the north you may be the only one calling, and a car has to come from far away",
+              "In our experience app drivers often decline or cancel long trips into the mountains, where the return journey is empty",
+              "Waiting time is charged — about €15 per hour — so keeping a taxi while you walk or swim quickly adds up",
+            ],
+          },
+          {
+            heading: "When a day with a driver is the better deal",
+            paragraphs: [
+              "If you want to see two to four places in one day — for example Cabo Girão, Fanal, Porto Moniz and Seixal — buses cannot connect them in time, and with taxis you pay for every leg, for waiting and for the empty return from remote places. Pavel’s day to Porto Moniz and Seixal costs €240 per car for up to 4 guests, with hotel pick-up, waiting at every stop and a route adjusted to the weather. For three or four people this is usually comparable to or cheaper than a string of taxi rides, and calmer.",
+            ],
+          },
+        ],
+        cta: "Planning Madeira without a car? Send your dates and the places you want to see — Pavel will tell you which days you can do by bus and where a day with a driver is worth it.",
+      },
+      de: {
+        title: "Madeira ohne Auto: Busse, Hop-on-Hop-off, Taxi, Uber und Bolt",
+        seoTitle: "Madeira ohne Auto: Bus, Taxi, Uber & Bolt — Ratgeber 2026",
+        description:
+          "Wie Madeiras Busse nach der Neunummerierung 2026 funktionieren, was die offenen Sightseeing-Busse bieten, wie Taxi, Uber und Bolt funktionieren und wo jede Option an Grenzen stößt.",
+        lead: "Vieles auf Madeira lässt sich ohne Auto sehen: Es gibt ein regionales Busnetz, offene Sightseeing-Busse in Funchal, Taxis mit Taxameter sowie die Apps Uber und Bolt. Hier steht, wie jede Option funktioniert, was sie kostet und wo sie unpraktisch wird – von jemandem, der täglich auf der Insel fährt.",
+        sections: [
+          {
+            heading: "Kurze Antwort",
+            paragraphs: [],
+            list: [
+              "Funchal, Câmara de Lobos, Cabo Girão und die Südküste: Busse und Sightseeing-Bus reichen aus",
+              "Kurze Fahrten in und um Funchal und zum Flughafen: Taxi, Uber oder Bolt",
+              "Sonnenaufgang am Pico do Areeiro, Fanal, Nordküste und mehrere Orte an einem Tag: Busse schaffen das nicht rechtzeitig und Taxis werden teuer – hier lohnt ein privater Tag mit Fahrer",
+            ],
+          },
+          {
+            heading: "Linienbusse: So funktioniert das Netz",
+            paragraphs: [
+              "Heute fahren die Busse der Insel unter einer Marke, SIGA, mit drei Betreibern: Horários do Funchal für die Stadt und die zentralen Berge, SIGA Rodoeste für den Westen und die Nordwestküste und CAM für den Osten und den Flughafen. Eine Einzelfahrt kostet etwa 1,95 € innerhalb einer Gemeinde und 2,60 € zwischen Gemeinden; der Flughafenbus hat einen eigenen Tarif.",
+              "Busse sind die günstigste Art zu reisen, und die Küstenstrecken sind schön: Die Straße von Funchal nach Ribeira Brava und weiter in den Westen verläuft hoch über dem Ozean.",
+            ],
+            list: [
+              "Funchal → Câmara de Lobos: häufige Busse, etwa 20 Minuten",
+              "Funchal → Machico und der Osten: regelmäßiger Verkehr, etwa 45 Minuten",
+              "Funchal → Santana: etwa 1,5 Stunden",
+              "Funchal → Porto Moniz: 2,5–3 Stunden, nur wenige Abfahrten am Tag",
+            ],
+          },
+          {
+            heading: "Offene Sightseeing-Busse",
+            paragraphs: [
+              "In Funchal fahren zwei Firmen Hop-on-Hop-off-Doppeldecker, Yellow Bus und City Sightseeing. Das offene Oberdeck bietet weite Blicke auf die Bucht, die Altstadt und die Hügel; ein Audioguide läuft in vielen Sprachen. Die Routen umfassen Funchal, Câmara de Lobos und Cabo Girão, Tickets beginnen bei etwa 19–26 € für einen oder zwei Tage. Für den ersten Tag in Funchal ist das eine angenehme, entspannte Option.",
+            ],
+          },
+          {
+            heading: "Taxi, Uber und Bolt",
+            paragraphs: [
+              "Taxis mit Taxameter warten an Ständen in Funchal und am Flughafen; eine Fahrt vom Flughafen nach Funchal kostet etwa 30 €. Uber und Bolt funktionieren in Funchal und Umgebung: Der Preis wird vor der Fahrt angezeigt, bezahlt wird per Karte. Für eine Fahrt durch die Stadt oder zurück ins Hotel nach dem Abendessen ist das die schnellste Option.",
+            ],
+          },
+          {
+            heading: "Worauf man bei Bussen achten muss",
+            paragraphs: [
+              "Am 9. März 2026 bekamen alle Linien der Insel neue Nummern: Zum Beispiel wurde die Linie 80 nach Porto Moniz über Calheta zur 380. Google Maps, ältere Reiseführer und manche Haltestellen zeigen noch die alten Nummern und Fahrpläne – der Bus, auf den Sie warten, existiert unter dieser Nummer vielleicht nicht mehr.",
+            ],
+            list: [
+              "Prüfen Sie den Fahrplan am Reisetag auf der SIGA-Website, nicht nur in Google Maps",
+              "Abseits der Südküste gibt es wenige Abfahrten; der letzte Bus aus dem Norden fährt früh, und wer ihn verpasst, braucht ein langes, teures Taxi",
+              "An Sonn- und Feiertagen fahren die Busse seltener",
+              "Busse fahren nicht auf den Gipfel des Pico do Areeiro, nach Fanal oder auf die Hochebene Paul da Serra",
+            ],
+          },
+          {
+            heading: "Worauf man bei Taxi und Apps achten muss",
+            paragraphs: [],
+            list: [
+              "In der Hochsaison und zu Stoßzeiten kann man lange auf ein Auto warten",
+              "Außerhalb von Funchal gibt es wenige Autos: In Dörfern im Norden sind Sie vielleicht der einzige Fahrgast, und ein Wagen muss von weit her kommen",
+              "Nach unserer Erfahrung lehnen App-Fahrer lange Fahrten in die Berge mit leerer Rückfahrt oft ab oder stornieren sie",
+              "Wartezeit wird berechnet – etwa 15 € pro Stunde –, ein wartendes Taxi während Wanderung oder Baden summiert sich schnell",
+            ],
+          },
+          {
+            heading: "Wann ein Tag mit Fahrer günstiger ist",
+            paragraphs: [
+              "Wenn Sie an einem Tag zwei bis vier Orte sehen möchten – etwa Cabo Girão, Fanal, Porto Moniz und Seixal –, können Busse sie nicht rechtzeitig verbinden, und beim Taxi zahlen Sie jede Etappe, die Wartezeit und die leere Rückfahrt aus abgelegenen Orten. Pavels Tag nach Porto Moniz und Seixal kostet 240 € pro Auto für bis zu 4 Gäste, mit Abholung am Hotel, Warten an jedem Halt und einer Route passend zum Wetter; die Tour findet auf Englisch statt. Für drei oder vier Personen ist das meist vergleichbar mit oder günstiger als eine Kette von Taxifahrten – und entspannter.",
+            ],
+          },
+        ],
+        cta: "Planen Sie Madeira ohne Auto? Schicken Sie Ihre Daten und die gewünschten Orte – Pavel sagt Ihnen, welche Tage mit dem Bus gehen und wo sich ein Tag mit Fahrer lohnt.",
+      },
+      fr: {
+        title: "Madère sans voiture : bus, hop-on hop-off, taxi, Uber et Bolt",
+        seoTitle: "Madère sans voiture : bus, taxi, Uber et Bolt — guide 2026",
+        description:
+          "Comment fonctionnent les bus de Madère après la renumérotation de 2026, ce qu’offrent les bus touristiques à impériale, comment marchent taxi, Uber et Bolt, et où chaque option atteint ses limites.",
+        lead: "On peut voir beaucoup de Madère sans voiture : l’île a un réseau régional de bus, des bus touristiques à impériale à Funchal, des taxis au compteur et les applications Uber et Bolt. Voici comment chaque option fonctionne, ce qu’elle coûte et où elle devient peu pratique — par quelqu’un qui roule sur l’île tous les jours.",
+        sections: [
+          {
+            heading: "Réponse courte",
+            paragraphs: [],
+            list: [
+              "Funchal, Câmara de Lobos, Cabo Girão et la côte sud : bus et bus touristique suffisent",
+              "Petits trajets dans et autour de Funchal et vers l’aéroport : taxi, Uber ou Bolt",
+              "Lever du soleil au Pico do Areeiro, Fanal, côte nord et plusieurs lieux en une journée : les bus n’y arrivent pas à temps et le taxi devient cher — c’est là qu’une journée privée avec chauffeur a du sens",
+            ],
+          },
+          {
+            heading: "Bus publics : comment fonctionne le réseau",
+            paragraphs: [
+              "Aujourd’hui, les bus de l’île circulent sous une seule marque, SIGA, avec trois opérateurs : Horários do Funchal pour la ville et les montagnes du centre, SIGA Rodoeste pour l’ouest et la côte nord-ouest, et CAM pour l’est et l’aéroport. Un trajet simple coûte environ 1,95 € dans une commune et 2,60 € entre communes ; le bus de l’aéroport a son propre tarif.",
+              "Le bus est le moyen le moins cher, et les lignes côtières sont belles : la route de Funchal à Ribeira Brava puis vers l’ouest surplombe l’océan.",
+            ],
+            list: [
+              "Funchal → Câmara de Lobos : bus fréquents, environ 20 minutes",
+              "Funchal → Machico et l’est : service régulier, environ 45 minutes",
+              "Funchal → Santana : environ 1 h 30",
+              "Funchal → Porto Moniz : 2 h 30 à 3 h, seulement quelques départs par jour",
+            ],
+          },
+          {
+            heading: "Bus touristiques à impériale",
+            paragraphs: [
+              "À Funchal, deux compagnies font rouler des bus hop-on hop-off à impériale : Yellow Bus et City Sightseeing. Le pont supérieur ouvert offre de larges vues sur la baie, la vieille ville et les collines ; un audioguide est disponible en de nombreuses langues. Les circuits couvrent Funchal, Câmara de Lobos et Cabo Girão, et les billets commencent vers 19–26 € pour un ou deux jours. Pour une première journée à Funchal, c’est une option agréable et détendue.",
+            ],
+          },
+          {
+            heading: "Taxi, Uber et Bolt",
+            paragraphs: [
+              "Les taxis au compteur attendent aux stations de Funchal et à l’aéroport ; un trajet de l’aéroport à Funchal coûte environ 30 €. Uber et Bolt fonctionnent à Funchal et aux alentours : le prix s’affiche avant la course et on paie par carte. Pour traverser la ville ou rentrer à l’hôtel après le dîner, c’est l’option la plus rapide.",
+            ],
+          },
+          {
+            heading: "Points de vigilance avec le bus",
+            paragraphs: [
+              "Le 9 mars 2026, toutes les lignes de l’île ont reçu de nouveaux numéros : par exemple, la ligne 80 vers Porto Moniz par Calheta est devenue la 380. Google Maps, les anciens guides et certains arrêts affichent encore les anciens numéros et horaires : le bus que vous attendez n’existe peut-être plus sous ce numéro.",
+            ],
+            list: [
+              "Vérifiez l’horaire le jour même sur le site de SIGA, pas seulement dans Google Maps",
+              "Hors de la côte sud, les départs sont rares ; le dernier bus du nord part tôt, et le manquer peut coûter un long taxi cher",
+              "Les dimanches et jours fériés, les bus passent moins souvent",
+              "Aucun bus ne monte au sommet du Pico do Areeiro, à Fanal ou sur le plateau de Paul da Serra",
+            ],
+          },
+          {
+            heading: "Points de vigilance avec le taxi et les applis",
+            paragraphs: [],
+            list: [
+              "En haute saison et aux heures de pointe, l’attente peut être longue",
+              "Hors de Funchal, il y a peu de voitures : dans les villages du nord, vous êtes peut-être le seul client et la voiture doit venir de loin",
+              "D’après notre expérience, les chauffeurs d’applis refusent ou annulent souvent les longues courses en montagne avec un retour à vide",
+              "L’attente est facturée — environ 15 € de l’heure —, garder un taxi pendant une marche ou une baignade revient vite cher",
+            ],
+          },
+          {
+            heading: "Quand une journée avec chauffeur est plus avantageuse",
+            paragraphs: [
+              "Si vous voulez voir deux à quatre lieux en une journée — par exemple Cabo Girão, Fanal, Porto Moniz et Seixal —, les bus ne peuvent pas les relier à temps, et en taxi vous payez chaque trajet, l’attente et le retour à vide depuis les endroits isolés. La journée de Pavel à Porto Moniz et Seixal coûte 240 € par voiture jusqu’à 4 personnes, avec prise en charge à l’hôtel, attente à chaque arrêt et itinéraire adapté à la météo ; l’excursion se déroule en anglais. Pour trois ou quatre personnes, c’est en général comparable ou moins cher qu’une série de taxis — et plus serein.",
+            ],
+          },
+        ],
+        cta: "Vous préparez Madère sans voiture ? Envoyez vos dates et les lieux souhaités : Pavel vous dira quels jours se font en bus et où une journée avec chauffeur vaut le coup.",
+      },
+      be: {
+        title: "Мадэйра без машыны: аўтобусы, hop-on hop-off, таксі, Uber і Bolt",
+        seoTitle: "Мадэйра без машыны: аўтобусы, таксі, Uber і Bolt — гід 2026",
+        description:
+          "Як працуюць аўтобусы Мадэйры пасля перанумарацыі 2026 года, што даюць двухпавярховыя экскурсійныя аўтобусы, як працуюць таксі, Uber і Bolt і дзе кожны варыянт перастае быць зручным.",
+        lead: "Шмат што на Мадэйры можна ўбачыць без машыны: ёсць рэгіянальная сетка аўтобусаў, адкрытыя экскурсійныя аўтобусы ў Фуншале, таксі з лічыльнікам і праграмы Uber і Bolt. Вось як працуе кожны варыянт, колькі каштуе і дзе становіцца нязручным — ад чалавека, які кожны дзень ездзіць па выспе.",
+        sections: [
+          {
+            heading: "Кароткі адказ",
+            paragraphs: [],
+            list: [
+              "Фуншал, Камара-дэ-Лобуш, Кабу-Жыран і паўднёвае ўзбярэжжа: хопіць аўтобусаў і экскурсійнага аўтобуса",
+              "Кароткія паездкі па Фуншале, наваколлі і ў аэрапорт: таксі, Uber або Bolt",
+              "Світанак на Піку-ду-Арейру, Фанал, паўночнае ўзбярэжжа і некалькі месцаў за дзень: аўтобусы не паспяваюць, а таксі становіцца дарагім — тут мае сэнс асабісты дзень з вадзіцелем",
+            ],
+          },
+          {
+            heading: "Рэйсавыя аўтобусы: як працуе сетка",
+            paragraphs: [
+              "Цяпер аўтобусы выспы ходзяць пад адной маркай SIGA, у якой тры перавозчыкі: Horários do Funchal — горад і цэнтральныя горы, SIGA Rodoeste — захад і паўночна-заходняе ўзбярэжжа, CAM — усход і аэрапорт. Адна паездка каштуе каля 1,95 € у межах аднаго муніцыпалітэта і 2,60 € паміж муніцыпалітэтамі; у аўтобуса ў аэрапорт свой тарыф.",
+              "Аўтобус — самы танны транспарт, а прыбярэжныя маршруты прыгожыя: дарога з Фуншала ў Рыбейру-Браву і далей на захад ідзе высока над акіянам.",
+            ],
+            list: [
+              "Фуншал → Камара-дэ-Лобуш: частыя аўтобусы, каля 20 хвілін",
+              "Фуншал → Машыку і ўсход: рэгулярны рух, каля 45 хвілін",
+              "Фуншал → Сантана: каля 1,5 гадзіны",
+              "Фуншал → Порту-Моніш: 2,5–3 гадзіны, толькі некалькі рэйсаў у дзень",
+            ],
+          },
+          {
+            heading: "Двухпавярховыя экскурсійныя аўтобусы",
+            paragraphs: [
+              "У Фуншале дзве кампаніі вазяць на двухпавярховых аўтобусах hop-on hop-off — Yellow Bus і City Sightseeing. З адкрытага другога паверха шырокі від на заліў, стары горад і пагоркі; аўдыягід працуе на многіх мовах, у тым ліку на рускай. Маршруты ахопліваюць Фуншал, Камара-дэ-Лобуш і Кабу-Жыран, квіткі — прыкладна ад 19–26 € на адзін-два дні. Для першага дня ў Фуншале гэта прыемны і спакойны варыянт.",
+            ],
+          },
+          {
+            heading: "Таксі, Uber і Bolt",
+            paragraphs: [
+              "Таксі з лічыльнікам чакаюць на стаянках у Фуншале і ў аэрапорце; паездка з аэрапорта ў Фуншал каштуе каля 30 €. Uber і Bolt працуюць у Фуншале і наваколлі: цана відаць да паездкі, аплата картай. Каб праехаць праз горад або вярнуцца ў гатэль пасля вячэры — гэта самы хуткі варыянт.",
+            ],
+          },
+          {
+            heading: "На што зважаць з аўтобусамі",
+            paragraphs: [
+              "9 сакавіка 2026 года ўсім маршрутам выспы далі новыя нумары: напрыклад, 80-ы ў Порту-Моніш праз Калейту стаў 380-м. Google Карты, старыя даведнікі і некаторыя прыпынкі яшчэ паказваюць старыя нумары і расклад — аўтобуса, якога вы чакаеце, пад гэтым нумарам можа ўжо не быць.",
+            ],
+            list: [
+              "Правярайце расклад у дзень паездкі на сайце SIGA, а не толькі ў Google Картах",
+              "Па-за паўднёвым узбярэжжам рэйсаў мала; апошні аўтобус з поўначы адыходзіць рана, і калі на яго спазніцца, давядзецца браць доўгае і дарагое таксі",
+              "У нядзелі і святы аўтобусы ходзяць радзей",
+              "Аўтобусы не ходзяць на вяршыню Піку-ду-Арейру, у Фанал і на плато Пол-да-Сера",
+            ],
+          },
+          {
+            heading: "На што зважаць з таксі і праграмамі",
+            paragraphs: [],
+            list: [
+              "У высокі сезон і ў гадзіну пік машыну можна чакаць доўга",
+              "Па-за Фуншалам машын мала: у вёсках на поўначы вы можаце быць адзіным кліентам, і машына едзе здалёк",
+              "Па нашым досведзе вадзіцелі праграм часта адмаўляюцца ці адмяняюць доўгія паездкі ў горы з пустой дарогай назад",
+              "Чаканне платнае — каля 15 € у гадзіну, — таму трымаць таксі, пакуль вы гуляеце ці купаецеся, хутка выходзіць дорага",
+            ],
+          },
+          {
+            heading: "Калі дзень з вадзіцелем выгадней",
+            paragraphs: [
+              "Калі за дзень хочаце ўбачыць два-чатыры месцы — напрыклад, Кабу-Жыран, Фанал, Порту-Моніш і Сейшал, — аўтобусы не звяжуць іх своечасова, а ў таксі вы плаціце за кожны адрэзак, чаканне і пусты зваротны шлях з аддаленых месцаў. Дзень з Паўлам у Порту-Моніш і Сейшал каштуе 240 € за машыну да 4 гасцей, з заборам з гатэля, чаканнем на кожнай кропцы і маршрутам пад надвор’е. Для траіх-чатырох чалавек гэта звычайна параўнальна з ланцужком таксі або танней — і спакайней.",
+            ],
+          },
+        ],
+        cta: "Плануеце Мадэйру без машыны? Напішыце даты і месцы, якія хочаце ўбачыць, — Павел падкажа, якія дні можна зрабіць на аўтобусе, а дзе варта ўзяць дзень з вадзіцелем.",
+      },
+      uk: {
+        title: "Мадейра без авто: автобуси, hop-on hop-off, таксі, Uber і Bolt",
+        seoTitle: "Мадейра без авто: автобуси, таксі, Uber і Bolt — гід 2026",
+        description:
+          "Як працюють автобуси Мадейри після перенумерації 2026 року, що дають двоповерхові екскурсійні автобуси, як працюють таксі, Uber і Bolt і де кожен варіант перестає бути зручним.",
+        lead: "Багато що на Мадейрі можна побачити без авто: є регіональна мережа автобусів, відкриті екскурсійні автобуси у Фуншалі, таксі з лічильником і застосунки Uber та Bolt. Ось як працює кожен варіант, скільки коштує й де стає незручним — від людини, яка щодня їздить островом.",
+        sections: [
+          {
+            heading: "Коротка відповідь",
+            paragraphs: [],
+            list: [
+              "Фуншал, Камара-де-Лобуш, Кабу-Жиран і південне узбережжя: вистачить автобусів та екскурсійного автобуса",
+              "Короткі поїздки Фуншалом, околицями й до аеропорту: таксі, Uber або Bolt",
+              "Світанок на Піку-ду-Арейру, Фанал, північне узбережжя й кілька місць за день: автобуси не встигають, а таксі стає дорогим — тут має сенс персональний день з водієм",
+            ],
+          },
+          {
+            heading: "Рейсові автобуси: як працює мережа",
+            paragraphs: [
+              "Зараз автобуси острова ходять під однією маркою SIGA, у якій три перевізники: Horários do Funchal — місто й центральні гори, SIGA Rodoeste — захід і північно-західне узбережжя, CAM — схід і аеропорт. Одна поїздка коштує близько 1,95 € у межах одного муніципалітету й 2,60 € між муніципалітетами; в автобуса до аеропорту свій тариф.",
+              "Автобус — найдешевший транспорт, а прибережні маршрути гарні: дорога з Фуншала до Рібейри-Брави й далі на захід іде високо над океаном.",
+            ],
+            list: [
+              "Фуншал → Камара-де-Лобуш: часті автобуси, близько 20 хвилин",
+              "Фуншал → Машику й схід: регулярний рух, близько 45 хвилин",
+              "Фуншал → Сантана: близько 1,5 години",
+              "Фуншал → Порту-Моніш: 2,5–3 години, лише кілька рейсів на день",
+            ],
+          },
+          {
+            heading: "Двоповерхові екскурсійні автобуси",
+            paragraphs: [
+              "У Фуншалі дві компанії возять на двоповерхових автобусах hop-on hop-off — Yellow Bus і City Sightseeing. З відкритого другого поверху широкий вид на затоку, старе місто й пагорби; аудіогід працює багатьма мовами. Маршрути охоплюють Фуншал, Камара-де-Лобуш і Кабу-Жиран, квитки — приблизно від 19–26 € на один-два дні. Для першого дня у Фуншалі це приємний і спокійний варіант.",
+            ],
+          },
+          {
+            heading: "Таксі, Uber і Bolt",
+            paragraphs: [
+              "Таксі з лічильником чекають на стоянках у Фуншалі й в аеропорту; поїздка з аеропорту до Фуншала коштує близько 30 €. Uber і Bolt працюють у Фуншалі та околицях: ціну видно до поїздки, оплата карткою. Щоб проїхати містом або повернутися в готель після вечері — це найшвидший варіант.",
+            ],
+          },
+          {
+            heading: "На що зважати з автобусами",
+            paragraphs: [
+              "9 березня 2026 року всім маршрутам острова дали нові номери: наприклад, 80-й до Порту-Моніша через Калейту став 380-м. Google Карти, старі довідники й деякі зупинки ще показують старі номери й розклад — автобуса, на який ви чекаєте, під цим номером може вже не бути.",
+            ],
+            list: [
+              "Перевіряйте розклад у день поїздки на сайті SIGA, а не лише в Google Картах",
+              "Поза південним узбережжям рейсів мало; останній автобус з півночі відходить рано, і якщо на нього запізнитися, доведеться брати довге й дороге таксі",
+              "У неділі та свята автобуси ходять рідше",
+              "Автобуси не їздять на вершину Піку-ду-Арейру, у Фанал і на плато Пол-да-Сера",
+            ],
+          },
+          {
+            heading: "На що зважати з таксі й застосунками",
+            paragraphs: [],
+            list: [
+              "У високий сезон і в години пік машину можна чекати довго",
+              "Поза Фуншалом машин мало: у селах на півночі ви можете бути єдиним клієнтом, і машина їде здалеку",
+              "За нашим досвідом водії застосунків часто відмовляються чи скасовують довгі поїздки в гори з порожньою дорогою назад",
+              "Очікування платне — близько 15 € на годину, — тож тримати таксі, поки ви гуляєте чи купаєтеся, швидко виходить дорого",
+            ],
+          },
+          {
+            heading: "Коли день з водієм вигідніший",
+            paragraphs: [
+              "Якщо за день хочете побачити два-чотири місця — наприклад, Кабу-Жиран, Фанал, Порту-Моніш і Сейшал, — автобуси не з’єднають їх вчасно, а в таксі ви платите за кожен відрізок, очікування й порожню дорогу назад із віддалених місць. День з Павлом у Порту-Моніш і Сейшал коштує 240 € за машину до 4 гостей, із забором з готелю, очікуванням на кожній точці й маршрутом під погоду. Для трьох-чотирьох людей це зазвичай порівнянно з ланцюжком таксі або дешевше — і спокійніше.",
+            ],
+          },
+        ],
+        cta: "Плануєте Мадейру без авто? Напишіть дати й місця, які хочете побачити, — Павло підкаже, які дні можна зробити автобусом, а де варто взяти день з водієм.",
+      },
+      ru: {
+        title: "Мадейра без машины: автобусы, hop-on hop-off, такси, Uber и Bolt",
+        seoTitle: "Мадейра без машины: автобусы, такси, Uber и Bolt — гид 2026",
+        description:
+          "Как работают автобусы Мадейры после перенумерации 2026 года, что дают двухэтажные экскурсионные автобусы, как работают такси, Uber и Bolt и где каждый вариант перестаёт быть удобным.",
+        lead: "Многое на Мадейре можно увидеть без машины: есть региональная сеть автобусов, открытые экскурсионные автобусы в Фуншале, такси со счётчиком и приложения Uber и Bolt. Вот как работает каждый вариант, сколько стоит и где становится неудобным — от человека, который каждый день ездит по острову.",
+        sections: [
+          {
+            heading: "Короткий ответ",
+            paragraphs: [],
+            list: [
+              "Фуншал, Камара-де-Лобуш, Кабу-Жиран и южное побережье: хватит автобусов и экскурсионного автобуса",
+              "Короткие поездки по Фуншалу, окрестностям и в аэропорт: такси, Uber или Bolt",
+              "Рассвет на Пику-ду-Арейру, Фанал, северное побережье и несколько мест за день: автобусы не успевают, а такси становится дорогим — здесь имеет смысл личный день с водителем",
+            ],
+          },
+          {
+            heading: "Рейсовые автобусы: как работает сеть",
+            paragraphs: [
+              "Сейчас автобусы острова ходят под одной маркой SIGA, в которой три перевозчика: Horários do Funchal — город и центральные горы, SIGA Rodoeste — запад и северо-западное побережье, CAM — восток и аэропорт. Одна поездка стоит около 1,95 € в пределах одного муниципалитета и 2,60 € между муниципалитетами; у автобуса в аэропорт свой тариф.",
+              "Автобус — самый дешёвый транспорт, а прибрежные маршруты красивы: дорога из Фуншала в Рибейру-Браву и дальше на запад идёт высоко над океаном.",
+            ],
+            list: [
+              "Фуншал → Камара-де-Лобуш: частые автобусы, около 20 минут",
+              "Фуншал → Машику и восток: регулярное движение, около 45 минут",
+              "Фуншал → Сантана: около 1,5 часа",
+              "Фуншал → Порту-Мониш: 2,5–3 часа, всего несколько рейсов в день",
+            ],
+          },
+          {
+            heading: "Двухэтажные экскурсионные автобусы",
+            paragraphs: [
+              "В Фуншале две компании возят на двухэтажных автобусах hop-on hop-off — Yellow Bus и City Sightseeing. С открытого второго этажа широкий вид на залив, старый город и холмы; аудиогид работает на многих языках, в том числе на русском. Маршруты охватывают Фуншал, Камара-де-Лобуш и Кабу-Жиран, билеты — примерно от 19–26 € на один-два дня. Для первого дня в Фуншале это приятный и спокойный вариант.",
+            ],
+          },
+          {
+            heading: "Такси, Uber и Bolt",
+            paragraphs: [
+              "Такси со счётчиком ждут на стоянках в Фуншале и в аэропорту; поездка из аэропорта в Фуншал стоит около 30 €. Uber и Bolt работают в Фуншале и окрестностях: цена видна до поездки, оплата картой. Чтобы проехать через город или вернуться в отель после ужина — это самый быстрый вариант.",
+            ],
+          },
+          {
+            heading: "На что обратить внимание с автобусами",
+            paragraphs: [
+              "9 марта 2026 года всем маршрутам острова дали новые номера: например, 80-й в Порту-Мониш через Калету стал 380-м. Google Карты, старые путеводители и некоторые остановки ещё показывают старые номера и расписание — автобуса, которого вы ждёте, под этим номером может уже не быть.",
+            ],
+            list: [
+              "Проверяйте расписание в день поездки на сайте SIGA, а не только в Google Картах",
+              "За пределами южного побережья рейсов мало; последний автобус с севера уходит рано, и если на него опоздать, придётся брать долгое и дорогое такси",
+              "В воскресенье и праздники автобусы ходят реже",
+              "Автобусы не ходят на вершину Пику-ду-Арейру, в Фанал и на плато Пол-да-Серра",
+            ],
+          },
+          {
+            heading: "На что обратить внимание с такси и приложениями",
+            paragraphs: [],
+            list: [
+              "В высокий сезон и в час пик машину можно ждать долго",
+              "За пределами Фуншала машин мало: в деревнях на севере вы можете быть единственным клиентом, и машина едет издалека",
+              "По нашему опыту водители приложений часто отказываются или отменяют долгие поездки в горы с пустой дорогой назад",
+              "Ожидание платное — около 15 € в час, — поэтому держать такси, пока вы гуляете или купаетесь, быстро выходит дорого",
+            ],
+          },
+          {
+            heading: "Когда день с водителем выгоднее",
+            paragraphs: [
+              "Если за день хотите увидеть два-четыре места — например, Кабу-Жиран, Фанал, Порту-Мониш и Сейшал, — автобусы не свяжут их вовремя, а в такси вы платите за каждый отрезок, ожидание и пустой обратный путь из удалённых мест. День с Павлом в Порту-Мониш и Сейшал стоит 240 € за машину до 4 гостей, с забором из отеля, ожиданием на каждой точке и маршрутом под погоду. Для троих-четверых это обычно сравнимо с цепочкой такси или дешевле — и спокойнее.",
+            ],
+          },
+        ],
+        cta: "Планируете Мадейру без машины? Напишите даты и места, которые хотите увидеть, — Павел подскажет, какие дни можно сделать на автобусе, а где стоит взять день с водителем.",
+      },
+    },
+  },
+  {
+    slug: "christmas-madeira-lights-markets-villages",
+    updated: "2026-12-10",
+    imageId: "fireworks",
+    relatedTours: ["christmas-lights", "funchal", "camara"],
+    sources: [
+      {
+        label: "DNOTICIAS — Funchal Christmas lights schedule 2026/27",
+        url: "https://www.dnoticias.pt/2026/11/29/514676-iluminacao-de-natal-no-funchal-acende-se-as-19-horas-de-1-de-dezembro/",
+      },
+      {
+        label: "Funchal Notícias — €4.7 million programme, Christmas market and nativity scenes",
+        url: "https://funchalnoticias.net/2026/11/30/albuquerque-visita-amanha-mercadinho-de-natal-presepio-e-aldeia-etnografica/",
+      },
+      {
+        label: "Funchal Notícias — €2.69 million for decorative lighting 2026–2028",
+        url: "https://funchalnoticias.net/2026/11/24/iluminacoes-na-madeira-27-milhoes-de-euros-para-repetir-sempre-a-mesma-musica/",
+      },
+      {
+        label: "Visit Madeira — municipal Christmas programmes 2026/27 (PDF)",
+        url: "https://visitmadeira.com/media/yjtosroj/iniciativas-municipios-2026-27_pt.pdf",
+      },
+      {
+        label: "Madeira Web — Christmas lights in Santa Cruz 2026",
+        url: "https://www.madeira-web.com/en/news/santa-cruz-invests-heavily-in-christmas-lights.html",
+      },
+      {
+        label: "DNOTICIAS — Câmara de Lobos opens Christmas with fireworks",
+        url: "https://www.dnoticias.pt/2026/11/27/514511-camara-de-lobos-estreia-fogo-de-artificio-em-tres-locais-para-assinalar-o-arranque-do-natal/",
+      },
+      {
+        label: "DNOTICIAS — Vila Natal in Ponta do Sol",
+        url: "https://www.dnoticias.pt/2026/12/4/515266-ja-e-natal-na-ponta-do-sol/",
+      },
+      {
+        label: "DNOTICIAS — Ribeira Brava opens Christmas with video mapping",
+        url: "https://www.dnoticias.pt/2026/11/28/514597-ribeira-brava-inaugura-natal-com-espectaculo-de-videomapping/",
+      },
+      {
+        label: "DNOTICIAS — 19th Presépio Ecológico contest",
+        url: "https://www.dnoticias.pt/2025/12/3/472691-cmf-entrega-29-premios-no-19o-concurso-presepio-ecologico/",
+      },
+    ],
+    copy: {
+      en: {
+        title:
+          "Christmas on Madeira 2026: lights, Christmas villages, markets and nativity scenes across the island",
+        seoTitle: "Christmas on Madeira 2026: Lights, Markets, Christmas Villages",
+        description:
+          "When the lights are on in Funchal, which towns have Christmas villages and markets, where to see the best nativity scenes, meet Santa and taste local liqueurs — and how to see it all in one evening.",
+        lead: "Madeira celebrates Christmas from late November to mid-January: Funchal’s amphitheatre glows, every town opens its own Christmas village or market, and churches and squares fill with nativity scenes. Here is the 2026/27 season town by town, with dates, times and tips on how to see the most in one evening.",
+        sections: [
+          {
+            heading: "The essentials",
+            paragraphs: [],
+            list: [
+              "Regional programme: 1 December 2026 – 10 January 2027",
+              "Funchal lights: every evening from 18:00 to 01:00, longer around Christmas and New Year",
+              "Funchal Christmas market: Avenida Arriaga, 25 thatched stalls, 1 December – 10 January",
+              "Market Night (Noite do Mercado): 23 December at Mercado dos Lavradores",
+              "Santa Cruz and Câmara de Lobos light up earliest, in late November",
+            ],
+          },
+          {
+            heading: "When the lights are on",
+            paragraphs: [
+              "In Funchal the lights cover the city centre and the whole amphitheatre of hills: streets, squares, churches, fortresses, the quay and gardens. Highlights include Praça do Povo, the quay, Praça de Colombo, Largo do Chafariz, Largo do Phelps, Rua Fernão de Ornelas and Rua Câmara Pestana.",
+            ],
+            list: [
+              "Every evening: 18:00 – 01:00, until 10 January 2027",
+              "25 and 30 December: until 04:00",
+              "23, 24 and 31 December: until 06:00",
+              "Porto Santo (Vila Baleira): 18:00 – 01:00, until 04:00 on 24 and 31 December",
+            ],
+          },
+          {
+            heading: "How much the island spends",
+            paragraphs: [
+              "Christmas lights are one of Madeira’s biggest tourist draws, and the budgets are serious.",
+            ],
+            list: [
+              "The regional Christmas and New Year programme: about €4.7 million (including Carnival lights), with 2,900 people involved",
+              "Decorative lighting for 2026/27 and 2027/28: about €2.69 million; the quay alone over €451,000 and central Funchal over €401,000",
+              "Santa Cruz: about 500,000 lamps and nearly 40 km of string lights across five parishes",
+              "Funchal city council in 2025: €310,000 for its own Christmas programme, on top of the regional budget",
+            ],
+          },
+          {
+            heading: "Funchal: what to see",
+            paragraphs: [],
+            list: [
+              "Christmas market (Mercadinho de Natal) on the central walkway of Avenida Arriaga: 25 thatched stalls with crafts, regional food, plants and cane honey",
+              "Life-size nativity scene next to the Cathedral (Sé)",
+              "Ethnographic village and a giant nativity scene over the fountain in Largo da Restauração",
+              "Aldeia Natal for children in Praça do Município: 4 December – 6 January, 10:00 – 20:00, with a small train and games",
+              "Natal na Praça at Mercado dos Lavradores: 6, 13 and 20 December, 09:00 – 20:00",
+              "Market Night on 23 December: the market and surrounding streets stay open late, with music, food and crowds",
+            ],
+          },
+          {
+            heading: "Christmas villages and markets around the island",
+            paragraphs: [
+              "Each municipality runs its own programme, and the smaller towns often feel more traditional than Funchal.",
+            ],
+            list: [
+              "Santa Cruz: the first town to light up (21 November), with video mapping on the town hall and lights in all five parishes",
+              "Camacha: Market Day on 13 December with live cooking, folk music and Santa arriving at 16:00",
+              "Câmara de Lobos: lights since 28 November, opened with fireworks from three points; Christmas in the Market with sweets, liqueurs and crafts; programme until 17 January",
+              "Estreito de Câmara de Lobos: its own Market Night on 22 December from 20:00",
+              "Ponta do Sol: Vila Natal from 4 December, a market with more than 40 artisans, concerts on Fridays and Saturdays and workshops for children",
+              "Ribeira Brava: Christmas opened with video mapping on the town hall; seafront market until 9 January",
+              "Calheta: the municipal nativity scene and lights from 4 December",
+            ],
+          },
+          {
+            heading: "Nativity scenes (lapinhas) and the nativity contest",
+            paragraphs: [
+              "Building a nativity scene is one of the most loved Madeiran Christmas traditions. Traditional island versions include the lapinha de escadinha (on steps) and the rochinha, a small rocky landscape inspired by the island’s mountains, decorated with greenery and fruit.",
+            ],
+            list: [
+              "Presépio Ecológico in the atrium of Funchal city hall: a contest of nativity scenes made from reused materials; in 2025 its 19th edition had 61 scenes and 1,022 participants",
+              "The life-size nativity next to the Cathedral and the giant one in Largo da Restauração",
+              "Municipal nativity scenes in Calheta and other towns, and scenes in parish churches across the island",
+            ],
+          },
+          {
+            heading: "Santa, children and fun",
+            paragraphs: [],
+            list: [
+              "Aldeia Natal in Funchal opened with Santa’s arrival on 4 December and runs until 6 January",
+              "Camacha: Santa arrives on 13 December at 16:00",
+              "Ponta do Sol: letters to Santa, ornament workshops and Santa’s arrival during Vila Natal",
+              "Câmara de Lobos: Santa’s arrival and Christmas in the Square with a market and music",
+            ],
+          },
+          {
+            heading: "Liqueurs, poncha and Madeira wine",
+            paragraphs: [
+              "Madeiran Christmas markets are less about mulled wine and more about local drinks: homemade fruit liqueurs, poncha and Madeira wine, alongside honey cake (bolo de mel) and other seasonal sweets. Stalls at the markets in Funchal, Câmara de Lobos and Ponta do Sol usually offer small tastings. For a proper tasting, combine an evening in the centre with a visit to Blandy’s Wine Lodge in Funchal.",
+            ],
+          },
+          {
+            heading: "How to see the most",
+            paragraphs: [],
+            list: [
+              "Start at dusk, around 18:00, when the lights come on: walk Avenida Arriaga, the Cathedral and Largo da Restauração",
+              "Go up to a viewpoint above the city, such as Pico dos Barcelos, to see the whole lit amphitheatre and the bay",
+              "Weekday evenings are much calmer than weekends and the days around 23 and 31 December",
+              "Combine Funchal with Câmara de Lobos or Santa Cruz: both are 20–30 minutes away by car",
+              "Around Market Night and New Year many streets are closed to traffic, and parking in the centre is very hard",
+            ],
+          },
+          {
+            heading: "Christmas lights tour with Pavel",
+            paragraphs: [
+              "Pavel runs a 5-hour Christmas lights tour along the south coast: Machico, Santa Cruz, Funchal, Câmara de Lobos and Ribeira Brava in one evening. There are stops for photos and the Christmas markets, and in Câmara de Lobos a visit to the church with a beautiful nativity installation: figures, a water mill and many small details. Pavel chooses the start time so the lights are already on, deals with closed streets and parking, and brings you back to your hotel.",
+            ],
+          },
+        ],
+        cta: "Want to see the Christmas lights of several towns in one evening? Send your date — Pavel will suggest a route and the best time to start.",
+      },
+      de: {
+        title:
+          "Weihnachten auf Madeira 2026: Lichter, Weihnachtsdörfer, Märkte und Krippen auf der ganzen Insel",
+        seoTitle: "Weihnachten auf Madeira 2026: Lichter, Märkte, Weihnachtsdörfer",
+        description:
+          "Wann in Funchal die Lichter brennen, welche Orte Weihnachtsdörfer und Märkte haben, wo man die schönsten Krippen sieht, den Weihnachtsmann trifft und Liköre probiert – und wie man alles an einem Abend sieht.",
+        lead: "Madeira feiert Weihnachten von Ende November bis Mitte Januar: Funchals Amphitheater leuchtet, jede Gemeinde eröffnet ihr eigenes Weihnachtsdorf oder ihren Markt, Kirchen und Plätze füllen sich mit Krippen. Hier die Saison 2026/27 Ort für Ort, mit Daten, Uhrzeiten und Tipps, wie man an einem Abend am meisten sieht.",
+        sections: [
+          {
+            heading: "Das Wichtigste",
+            paragraphs: [],
+            list: [
+              "Regionales Programm: 1. Dezember 2026 – 10. Januar 2027",
+              "Lichter in Funchal: jeden Abend von 18:00 bis 01:00, rund um Weihnachten und Silvester länger",
+              "Weihnachtsmarkt in Funchal: Avenida Arriaga, 25 strohgedeckte Hütten, 1. Dezember – 10. Januar",
+              "Marktnacht (Noite do Mercado): 23. Dezember im Mercado dos Lavradores",
+              "Santa Cruz und Câmara de Lobos leuchten am frühesten, Ende November",
+            ],
+          },
+          {
+            heading: "Wann die Lichter brennen",
+            paragraphs: [
+              "In Funchal reichen die Lichter vom Zentrum über das ganze Amphitheater der Hügel: Straßen, Plätze, Kirchen, Festungen, Kai und Gärten. Höhepunkte sind die Praça do Povo, der Kai, die Praça de Colombo, der Largo do Chafariz, der Largo do Phelps, die Rua Fernão de Ornelas und die Rua Câmara Pestana.",
+            ],
+            list: [
+              "Jeden Abend: 18:00 – 01:00, bis 10. Januar 2027",
+              "25. und 30. Dezember: bis 04:00",
+              "23., 24. und 31. Dezember: bis 06:00",
+              "Porto Santo (Vila Baleira): 18:00 – 01:00, am 24. und 31. Dezember bis 04:00",
+            ],
+          },
+          {
+            heading: "Was die Insel ausgibt",
+            paragraphs: [
+              "Die Weihnachtsbeleuchtung ist einer der größten touristischen Magneten Madeiras, und die Budgets sind beachtlich.",
+            ],
+            list: [
+              "Regionales Weihnachts- und Silvesterprogramm: etwa 4,7 Mio. € (inklusive Karnevalsbeleuchtung), 2.900 Beteiligte",
+              "Dekorative Beleuchtung 2026/27 und 2027/28: etwa 2,69 Mio. €; allein der Kai über 451.000 €, das Zentrum Funchals über 401.000 €",
+              "Santa Cruz: etwa 500.000 Lampen und fast 40 km Lichterketten in fünf Gemeindeteilen",
+              "Stadt Funchal 2025: 310.000 € für das eigene Weihnachtsprogramm, zusätzlich zum regionalen Budget",
+            ],
+          },
+          {
+            heading: "Funchal: was man sehen sollte",
+            paragraphs: [],
+            list: [
+              "Weihnachtsmarkt (Mercadinho de Natal) auf dem Mittelstreifen der Avenida Arriaga: 25 strohgedeckte Hütten mit Kunsthandwerk, regionalen Speisen, Pflanzen und Zuckerrohrhonig",
+              "Lebensgroße Krippe neben der Kathedrale (Sé)",
+              "Ethnografisches Dorf und eine riesige Krippe über dem Brunnen am Largo da Restauração",
+              "Aldeia Natal für Kinder auf der Praça do Município: 4. Dezember – 6. Januar, 10:00 – 20:00, mit Bähnchen und Spielen",
+              "Natal na Praça im Mercado dos Lavradores: 6., 13. und 20. Dezember, 09:00 – 20:00",
+              "Marktnacht am 23. Dezember: Markt und umliegende Straßen bleiben lange offen, mit Musik, Essen und vielen Menschen",
+            ],
+          },
+          {
+            heading: "Weihnachtsdörfer und Märkte auf der Insel",
+            paragraphs: [
+              "Jede Gemeinde hat ihr eigenes Programm, und kleinere Orte wirken oft traditioneller als Funchal.",
+            ],
+            list: [
+              "Santa Cruz: der erste Ort mit Lichtern (21. November), mit Video-Mapping am Rathaus und Lichtern in allen fünf Gemeindeteilen",
+              "Camacha: Markttag am 13. Dezember mit Live-Kochen, Folklore und Ankunft des Weihnachtsmanns um 16:00",
+              "Câmara de Lobos: Lichter seit 28. November, eröffnet mit Feuerwerk von drei Punkten; Weihnachten im Markt mit Süßem, Likören und Kunsthandwerk; Programm bis 17. Januar",
+              "Estreito de Câmara de Lobos: eigene Marktnacht am 22. Dezember ab 20:00",
+              "Ponta do Sol: Vila Natal ab 4. Dezember, Markt mit über 40 Kunsthandwerkern, Konzerte freitags und samstags, Workshops für Kinder",
+              "Ribeira Brava: Weihnachtsauftakt mit Video-Mapping am Rathaus; Markt an der Uferpromenade bis 9. Januar",
+              "Calheta: Gemeindekrippe und Lichter ab 4. Dezember",
+            ],
+          },
+          {
+            heading: "Krippen (Lapinhas) und der Krippenwettbewerb",
+            paragraphs: [
+              "Der Krippenbau gehört zu den beliebtesten Weihnachtstraditionen Madeiras. Typische Inselformen sind die Lapinha de escadinha (auf Stufen) und die Rochinha, eine kleine Felslandschaft nach dem Vorbild der Berge, geschmückt mit Grün und Früchten.",
+            ],
+            list: [
+              "Presépio Ecológico im Foyer des Rathauses von Funchal: ein Wettbewerb von Krippen aus wiederverwendeten Materialien; 2025 hatte die 19. Ausgabe 61 Krippen und 1.022 Teilnehmer",
+              "Die lebensgroße Krippe neben der Kathedrale und die riesige am Largo da Restauração",
+              "Gemeindekrippen in Calheta und anderen Orten sowie Krippen in Pfarrkirchen auf der ganzen Insel",
+            ],
+          },
+          {
+            heading: "Weihnachtsmann, Kinder und Spaß",
+            paragraphs: [],
+            list: [
+              "Die Aldeia Natal in Funchal wurde am 4. Dezember mit der Ankunft des Weihnachtsmanns eröffnet und läuft bis 6. Januar",
+              "Camacha: Der Weihnachtsmann kommt am 13. Dezember um 16:00",
+              "Ponta do Sol: Briefe an den Weihnachtsmann, Bastelwerkstätten und seine Ankunft während der Vila Natal",
+              "Câmara de Lobos: Ankunft des Weihnachtsmanns und Weihnachten auf dem Platz mit Markt und Musik",
+            ],
+          },
+          {
+            heading: "Liköre, Poncha und Madeirawein",
+            paragraphs: [
+              "Auf Madeiras Weihnachtsmärkten geht es weniger um Glühwein als um lokale Getränke: hausgemachte Fruchtliköre, Poncha und Madeirawein, dazu Honigkuchen (Bolo de mel) und anderes Saisongebäck. An den Ständen in Funchal, Câmara de Lobos und Ponta do Sol kann man meist kleine Kostproben bekommen. Für eine richtige Verkostung verbinden Sie den Abend im Zentrum mit einem Besuch in Blandy’s Wine Lodge in Funchal.",
+            ],
+          },
+          {
+            heading: "So sieht man am meisten",
+            paragraphs: [],
+            list: [
+              "Beginnen Sie in der Dämmerung gegen 18:00, wenn die Lichter angehen: Avenida Arriaga, Kathedrale und Largo da Restauração",
+              "Fahren Sie zu einem Aussichtspunkt über der Stadt, etwa Pico dos Barcelos, um das ganze leuchtende Amphitheater und die Bucht zu sehen",
+              "Abende unter der Woche sind viel ruhiger als Wochenenden und die Tage um den 23. und 31. Dezember",
+              "Verbinden Sie Funchal mit Câmara de Lobos oder Santa Cruz: beide liegen 20–30 Minuten mit dem Auto entfernt",
+              "Rund um die Marktnacht und Silvester sind viele Straßen gesperrt, Parken im Zentrum ist sehr schwierig",
+            ],
+          },
+          {
+            heading: "Weihnachtslichter-Tour mit Pavel",
+            paragraphs: [
+              "Pavel bietet eine 5-stündige Weihnachtslichter-Tour entlang der Südküste an: Machico, Santa Cruz, Funchal, Câmara de Lobos und Ribeira Brava an einem Abend. Es gibt Stopps für Fotos und die Weihnachtsmärkte, in Câmara de Lobos besuchen wir die Kirche mit einer schönen Krippeninstallation: Figuren, eine Wassermühle und viele Details. Pavel wählt die Startzeit so, dass die Lichter schon brennen, kümmert sich um gesperrte Straßen und Parkplätze und bringt Sie zurück zum Hotel; die Tour findet auf Englisch statt.",
+            ],
+          },
+        ],
+        cta: "Möchten Sie die Weihnachtslichter mehrerer Orte an einem Abend sehen? Schicken Sie Ihr Datum – Pavel schlägt eine Route und die beste Startzeit vor.",
+      },
+      fr: {
+        title:
+          "Noël à Madère 2026 : illuminations, villages de Noël, marchés et crèches dans toute l’île",
+        seoTitle: "Noël à Madère 2026 : illuminations, marchés, villages de Noël",
+        description:
+          "Quand Funchal s’illumine, quelles villes ont un village ou un marché de Noël, où voir les plus belles crèches, rencontrer le Père Noël et goûter les liqueurs locales — et comment tout voir en une soirée.",
+        lead: "Madère fête Noël de fin novembre à mi-janvier : l’amphithéâtre de Funchal s’illumine, chaque commune ouvre son village ou son marché de Noël, et les églises et places se remplissent de crèches. Voici la saison 2026/27 ville par ville, avec dates, horaires et conseils pour en voir le plus en une soirée.",
+        sections: [
+          {
+            heading: "L’essentiel",
+            paragraphs: [],
+            list: [
+              "Programme régional : 1er décembre 2026 – 10 janvier 2027",
+              "Illuminations de Funchal : chaque soir de 18 h à 1 h, plus tard autour de Noël et du Nouvel An",
+              "Marché de Noël de Funchal : avenue Arriaga, 25 chalets au toit de chaume, 1er décembre – 10 janvier",
+              "Nuit du Marché (Noite do Mercado) : 23 décembre au Mercado dos Lavradores",
+              "Santa Cruz et Câmara de Lobos s’illuminent les premières, fin novembre",
+            ],
+          },
+          {
+            heading: "Quand les lumières sont allumées",
+            paragraphs: [
+              "À Funchal, les illuminations couvrent le centre et tout l’amphithéâtre des collines : rues, places, églises, forteresses, quai et jardins. Points forts : Praça do Povo, le quai, Praça de Colombo, Largo do Chafariz, Largo do Phelps, rue Fernão de Ornelas et rue Câmara Pestana.",
+            ],
+            list: [
+              "Chaque soir : 18 h – 1 h, jusqu’au 10 janvier 2027",
+              "25 et 30 décembre : jusqu’à 4 h",
+              "23, 24 et 31 décembre : jusqu’à 6 h",
+              "Porto Santo (Vila Baleira) : 18 h – 1 h, jusqu’à 4 h les 24 et 31 décembre",
+            ],
+          },
+          {
+            heading: "Combien l’île dépense",
+            paragraphs: [
+              "Les illuminations de Noël sont l’un des grands atouts touristiques de Madère, et les budgets sont conséquents.",
+            ],
+            list: [
+              "Programme régional de Noël et Nouvel An : environ 4,7 millions € (illuminations du Carnaval comprises), 2 900 personnes mobilisées",
+              "Illuminations décoratives 2026/27 et 2027/28 : environ 2,69 millions € ; le quai seul plus de 451 000 €, le centre de Funchal plus de 401 000 €",
+              "Santa Cruz : environ 500 000 lampes et près de 40 km de guirlandes dans cinq paroisses",
+              "Ville de Funchal en 2025 : 310 000 € pour son propre programme de Noël, en plus du budget régional",
+            ],
+          },
+          {
+            heading: "Funchal : à voir",
+            paragraphs: [],
+            list: [
+              "Marché de Noël (Mercadinho de Natal) sur le terre-plein de l’avenue Arriaga : 25 chalets au toit de chaume avec artisanat, produits régionaux, plantes et miel de canne",
+              "Crèche grandeur nature à côté de la cathédrale (Sé)",
+              "Village ethnographique et crèche géante sur la fontaine du Largo da Restauração",
+              "Aldeia Natal pour les enfants, Praça do Município : 4 décembre – 6 janvier, 10 h – 20 h, avec petit train et jeux",
+              "Natal na Praça au Mercado dos Lavradores : 6, 13 et 20 décembre, 9 h – 20 h",
+              "Nuit du Marché le 23 décembre : le marché et les rues voisines restent ouverts tard, avec musique, nourriture et foule",
+            ],
+          },
+          {
+            heading: "Villages et marchés de Noël dans l’île",
+            paragraphs: [
+              "Chaque commune a son programme, et les petites villes paraissent souvent plus traditionnelles que Funchal.",
+            ],
+            list: [
+              "Santa Cruz : première ville illuminée (21 novembre), avec vidéo-mapping sur la mairie et des lumières dans les cinq paroisses",
+              "Camacha : Jour du Marché le 13 décembre avec cuisine en direct, folklore et arrivée du Père Noël à 16 h",
+              "Câmara de Lobos : illuminée depuis le 28 novembre, ouverture avec feu d’artifice depuis trois points ; Noël au Marché avec douceurs, liqueurs et artisanat ; programme jusqu’au 17 janvier",
+              "Estreito de Câmara de Lobos : sa propre Nuit du Marché le 22 décembre dès 20 h",
+              "Ponta do Sol : Vila Natal dès le 4 décembre, marché de plus de 40 artisans, concerts les vendredis et samedis, ateliers pour enfants",
+              "Ribeira Brava : ouverture de Noël avec vidéo-mapping sur la mairie ; marché sur le front de mer jusqu’au 9 janvier",
+              "Calheta : crèche municipale et illuminations dès le 4 décembre",
+            ],
+          },
+          {
+            heading: "Crèches (lapinhas) et concours de crèches",
+            paragraphs: [
+              "Monter la crèche est l’une des traditions de Noël les plus aimées à Madère. Les formes insulaires typiques sont la lapinha de escadinha (en gradins) et la rochinha, un petit paysage rocheux inspiré des montagnes, décoré de verdure et de fruits.",
+            ],
+            list: [
+              "Presépio Ecológico dans le hall de la mairie de Funchal : concours de crèches en matériaux réutilisés ; en 2025, la 19e édition a réuni 61 crèches et 1 022 participants",
+              "La crèche grandeur nature près de la cathédrale et la crèche géante du Largo da Restauração",
+              "Crèches municipales à Calheta et ailleurs, et crèches dans les églises paroissiales de toute l’île",
+            ],
+          },
+          {
+            heading: "Père Noël, enfants et animations",
+            paragraphs: [],
+            list: [
+              "L’Aldeia Natal de Funchal a ouvert avec l’arrivée du Père Noël le 4 décembre et dure jusqu’au 6 janvier",
+              "Camacha : le Père Noël arrive le 13 décembre à 16 h",
+              "Ponta do Sol : lettres au Père Noël, ateliers de décorations et son arrivée pendant la Vila Natal",
+              "Câmara de Lobos : arrivée du Père Noël et Noël sur la place avec marché et musique",
+            ],
+          },
+          {
+            heading: "Liqueurs, poncha et vin de Madère",
+            paragraphs: [
+              "Les marchés de Noël de Madère misent moins sur le vin chaud que sur les boissons locales : liqueurs de fruits maison, poncha et vin de Madère, avec le gâteau au miel (bolo de mel) et d’autres douceurs de saison. Les stands de Funchal, Câmara de Lobos et Ponta do Sol proposent souvent de petites dégustations. Pour une vraie dégustation, associez la soirée au centre à une visite de la Blandy’s Wine Lodge à Funchal.",
+            ],
+          },
+          {
+            heading: "Comment en voir le plus",
+            paragraphs: [],
+            list: [
+              "Commencez au crépuscule, vers 18 h, quand les lumières s’allument : avenue Arriaga, cathédrale et Largo da Restauração",
+              "Montez à un belvédère au-dessus de la ville, comme Pico dos Barcelos, pour voir tout l’amphithéâtre illuminé et la baie",
+              "Les soirs de semaine sont bien plus calmes que le week-end et les jours autour des 23 et 31 décembre",
+              "Associez Funchal à Câmara de Lobos ou Santa Cruz : chacune est à 20–30 minutes en voiture",
+              "Autour de la Nuit du Marché et du Nouvel An, beaucoup de rues sont fermées et se garer au centre est très difficile",
+            ],
+          },
+          {
+            heading: "Excursion des illuminations avec Pavel",
+            paragraphs: [
+              "Pavel propose une excursion de 5 heures sur les illuminations de Noël le long de la côte sud : Machico, Santa Cruz, Funchal, Câmara de Lobos et Ribeira Brava en une soirée. Arrêts photo et marchés de Noël, et à Câmara de Lobos la visite de l’église avec une belle crèche : figurines, moulin à eau et mille détails. Pavel choisit l’heure de départ pour que les lumières soient déjà allumées, gère les rues fermées et le stationnement et vous ramène à l’hôtel ; l’excursion se déroule en anglais.",
+            ],
+          },
+        ],
+        cta: "Envie de voir les illuminations de plusieurs villes en une soirée ? Envoyez votre date : Pavel proposera un itinéraire et la meilleure heure de départ.",
+      },
+      be: {
+        title: "Каляды на Мадэйры 2026: агні, калядныя вёскі, кірмашы і батлейкі па ўсёй выспе",
+        seoTitle: "Каляды на Мадэйры 2026: агні, кірмашы, калядныя вёскі",
+        description:
+          "Калі ў Фуншале гараць агні, у якіх гарадах калядныя вёскі і кірмашы, дзе глядзець лепшыя батлейкі, сустрэць Дзеда Мароза і пакаштаваць мясцовыя лікёры — і як убачыць усё за адзін вечар.",
+        lead: "Мадэйра святкуе Каляды з канца лістапада да сярэдзіны студзеня: амфітэатр Фуншала свеціцца, кожны горад адкрывае сваю калядную вёску ці кірмаш, а цэрквы і плошчы напаўняюцца батлейкамі. Вось сезон 2026/27 горад за горадам — з датамі, часам і парадамі, як убачыць найбольш за адзін вечар.",
+        sections: [
+          {
+            heading: "Галоўнае",
+            paragraphs: [],
+            list: [
+              "Рэгіянальная праграма: 1 снежня 2026 — 10 студзеня 2027",
+              "Агні Фуншала: кожны вечар з 18:00 да 01:00, вакол Калядаў і Новага года — даўжэй",
+              "Калядны кірмаш Фуншала: праспект Арыяга, 25 домікаў пад саламяным дахам, 1 снежня — 10 студзеня",
+              "Ноч рынку (Noite do Mercado): 23 снежня на рынку Mercado dos Lavradores",
+              "Санта-Крус і Камара-дэ-Лобуш запальваюць агні першымі, у канцы лістапада",
+            ],
+          },
+          {
+            heading: "Калі гараць агні",
+            paragraphs: [
+              "У Фуншале агні ахопліваюць цэнтр і ўвесь амфітэатр пагоркаў: вуліцы, плошчы, цэрквы, крэпасці, набярэжную і сады. Самыя прыгожыя месцы — Praça do Povo, набярэжная, Praça de Colombo, Largo do Chafariz, Largo do Phelps, вуліцы Fernão de Ornelas і Câmara Pestana.",
+            ],
+            list: [
+              "Кожны вечар: 18:00 — 01:00, да 10 студзеня 2027",
+              "25 і 30 снежня: да 04:00",
+              "23, 24 і 31 снежня: да 06:00",
+              "Порту-Санту (Віла-Бальейра): 18:00 — 01:00, 24 і 31 снежня да 04:00",
+            ],
+          },
+          {
+            heading: "Колькі выдаткоўвае выспа",
+            paragraphs: [
+              "Калядная ілюмінацыя — адна з галоўных турыстычных прывабнасцей Мадэйры, і бюджэты сур’ёзныя.",
+            ],
+            list: [
+              "Рэгіянальная праграма Калядаў і Новага года: каля 4,7 млн € (разам з ілюмінацыяй карнавала), задзейнічана 2900 чалавек",
+              "Дэкаратыўная ілюмінацыя на 2026/27 і 2027/28: каля 2,69 млн €; адна набярэжная — больш за 451 000 €, цэнтр Фуншала — больш за 401 000 €",
+              "Санта-Крус: каля 500 000 лямпаў і амаль 40 км гірлянд у пяці парафіях",
+              "Гарадская рада Фуншала ў 2025 годзе: 310 000 € на ўласную калядную праграму, акрамя рэгіянальнага бюджэту",
+            ],
+          },
+          {
+            heading: "Фуншал: што паглядзець",
+            paragraphs: [],
+            list: [
+              "Калядны кірмаш (Mercadinho de Natal) на цэнтральнай алеі праспекта Арыяга: 25 домікаў пад саламяным дахам з рамёствамі, мясцовымі прысмакамі, раслінамі і трысняговым мёдам",
+              "Батлейка ў натуральную велічыню каля кафедральнага сабора (Sé)",
+              "Этнаграфічная вёска і гіганцкая батлейка над фантанам на Largo da Restauração",
+              "Aldeia Natal для дзяцей на Praça do Município: 4 снежня — 6 студзеня, 10:00 — 20:00, з цягніком і гульнямі",
+              "Natal na Praça на рынку Mercado dos Lavradores: 6, 13 і 20 снежня, 09:00 — 20:00",
+              "Ноч рынку 23 снежня: рынак і вуліцы вакол працуюць дапазна, з музыкай, ежай і натоўпам",
+            ],
+          },
+          {
+            heading: "Калядныя вёскі і кірмашы па выспе",
+            paragraphs: [
+              "У кожнага муніцыпалітэта свая праграма, і невялікія гарады часта выглядаюць больш традыцыйна, чым Фуншал.",
+            ],
+            list: [
+              "Санта-Крус: першы горад з агнямі (21 лістапада), відэамапінг на будынку ратушы і агні ва ўсіх пяці парафіях",
+              "Камача: Дзень кірмашу 13 снежня — кулінарыя ўжывую, фальклор і прыезд Дзеда Мароза ў 16:00",
+              "Камара-дэ-Лобуш: агні з 28 лістапада, адкрыццё з феерверкам з трох кропак; «Каляды на рынку» з прысмакамі, лікёрамі і рамёствамі; праграма да 17 студзеня",
+              "Эштрэйту-дэ-Камара-дэ-Лобуш: свая Ноч рынку 22 снежня з 20:00",
+              "Понта-ду-Сол: Vila Natal з 4 снежня, кірмаш больш чым з 40 рамеснікамі, канцэрты па пятніцах і суботах, майстэрні для дзяцей",
+              "Рыбейра-Брава: адкрыццё Калядаў з відэамапінгам на ратушы; кірмаш на набярэжнай да 9 студзеня",
+              "Калейта: муніцыпальная батлейка і агні з 4 снежня",
+            ],
+          },
+          {
+            heading: "Батлейкі (лапіньяш) і конкурс батлеек",
+            paragraphs: [
+              "Збіраць батлейку — адна з самых любімых калядных традыцый Мадэйры. Тыповыя мясцовыя формы — lapinha de escadinha (на прыступках) і rochinha, маленькі скалісты пейзаж паводле гор выспы, упрыгожаны зелянінай і садавінай.",
+            ],
+            list: [
+              "Presépio Ecológico у вестыбюлі ратушы Фуншала: конкурс батлеек з другасных матэрыялаў; у 2025 годзе 19-ы конкурс сабраў 61 батлейку і 1022 удзельнікі",
+              "Батлейка ў натуральную велічыню каля сабора і гіганцкая на Largo da Restauração",
+              "Муніцыпальныя батлейкі ў Калейце і іншых гарадах і батлейкі ў парафіяльных цэрквах па ўсёй выспе",
+            ],
+          },
+          {
+            heading: "Дзед Мароз, дзеці і забавы",
+            paragraphs: [],
+            list: [
+              "Aldeia Natal у Фуншале адкрылася прыездам Дзеда Мароза 4 снежня і працуе да 6 студзеня",
+              "Камача: Дзед Мароз прыязджае 13 снежня ў 16:00",
+              "Понта-ду-Сол: лісты Дзеду Марозу, майстэрні ўпрыгожванняў і яго прыезд падчас Vila Natal",
+              "Камара-дэ-Лобуш: прыезд Дзеда Мароза і «Каляды на плошчы» з кірмашом і музыкай",
+            ],
+          },
+          {
+            heading: "Лікёры, понча і мадэра",
+            paragraphs: [
+              "На калядных кірмашах Мадэйры менш глінтвейну і больш мясцовых напояў: хатнія садавінныя лікёры, понча і віно мадэра, а да іх мядовы пірог (bolo de mel) і іншыя сезонныя прысмакі. На кірмашах Фуншала, Камара-дэ-Лобуша і Понта-ду-Сола звычайна можна пакаштаваць патрошку. Для сапраўднай дэгустацыі спалучыце вечар у цэнтры з візітам у Blandy’s Wine Lodge у Фуншале.",
+            ],
+          },
+          {
+            heading: "Як убачыць найбольш",
+            paragraphs: [],
+            list: [
+              "Пачынайце ў прыцемках, каля 18:00, калі запальваюцца агні: праспект Арыяга, сабор і Largo da Restauração",
+              "Падніміцеся на аглядную пляцоўку над горадам, напрыклад Піку-дуж-Барселуш, каб убачыць увесь асветлены амфітэатр і заліў",
+              "Будні вечар значна спакайнейшы за выхадныя і дні каля 23 і 31 снежня",
+              "Спалучыце Фуншал з Камара-дэ-Лобушам ці Санта-Крусам: абодва за 20–30 хвілін на машыне",
+              "Каля Ночы рынку і Новага года многія вуліцы перакрыты, а прыпаркавацца ў цэнтры вельмі цяжка",
+            ],
+          },
+          {
+            heading: "Экскурсія «Калядныя агні» з Паўлам",
+            paragraphs: [
+              "Павел праводзіць 5-гадзінную экскурсію па калядных агнях уздоўж паўднёвага ўзбярэжжа: Машыку, Санта-Крус, Фуншал, Камара-дэ-Лобуш і Рыбейра-Брава за адзін вечар. Прыпынкі для фота і калядных кірмашоў, а ў Камара-дэ-Лобушы — храм з прыгожай калядной інсталяцыяй: фігуркі, вадзяны млын і мноства дэталяў. Павел падбярэ час старту, каб агні ўжо гарэлі, возьме на сябе перакрытыя вуліцы і паркоўку і прывязе вас назад да гатэля.",
+            ],
+          },
+        ],
+        cta: "Хочаце ўбачыць калядныя агні некалькіх гарадоў за адзін вечар? Напішыце дату — Павел прапануе маршрут і лепшы час старту.",
+      },
+      uk: {
+        title:
+          "Різдво на Мадейрі 2026: вогні, різдвяні містечка, ярмарки й вертепи по всьому острову",
+        seoTitle: "Різдво на Мадейрі 2026: вогні, ярмарки, різдвяні містечка",
+        description:
+          "Коли у Фуншалі горять вогні, у яких містах різдвяні містечка й ярмарки, де дивитися найкращі вертепи, зустріти Санта-Клауса й скуштувати місцеві лікери — і як побачити все за один вечір.",
+        lead: "Мадейра святкує Різдво з кінця листопада до середини січня: амфітеатр Фуншала світиться, кожне місто відкриває своє різдвяне містечко чи ярмарок, а церкви й площі наповнюються вертепами. Ось сезон 2026/27 місто за містом — з датами, часом і порадами, як побачити найбільше за один вечір.",
+        sections: [
+          {
+            heading: "Головне",
+            paragraphs: [],
+            list: [
+              "Регіональна програма: 1 грудня 2026 — 10 січня 2027",
+              "Вогні Фуншала: щовечора з 18:00 до 01:00, довкола Різдва й Нового року — довше",
+              "Різдвяний ярмарок Фуншала: проспект Арріага, 25 будиночків під солом’яним дахом, 1 грудня — 10 січня",
+              "Ніч ринку (Noite do Mercado): 23 грудня на ринку Mercado dos Lavradores",
+              "Санта-Круш і Камара-де-Лобуш запалюють вогні першими, наприкінці листопада",
+            ],
+          },
+          {
+            heading: "Коли горять вогні",
+            paragraphs: [
+              "У Фуншалі вогні охоплюють центр і весь амфітеатр пагорбів: вулиці, площі, церкви, фортеці, набережну й сади. Найгарніші місця — Praça do Povo, набережна, Praça de Colombo, Largo do Chafariz, Largo do Phelps, вулиці Fernão de Ornelas і Câmara Pestana.",
+            ],
+            list: [
+              "Щовечора: 18:00 — 01:00, до 10 січня 2027",
+              "25 і 30 грудня: до 04:00",
+              "23, 24 і 31 грудня: до 06:00",
+              "Порту-Санту (Віла-Балейра): 18:00 — 01:00, 24 і 31 грудня до 04:00",
+            ],
+          },
+          {
+            heading: "Скільки витрачає острів",
+            paragraphs: [
+              "Різдвяна ілюмінація — одна з головних туристичних принад Мадейри, і бюджети серйозні.",
+            ],
+            list: [
+              "Регіональна програма Різдва й Нового року: близько 4,7 млн € (разом з ілюмінацією карнавалу), задіяно 2900 людей",
+              "Декоративна ілюмінація на 2026/27 і 2027/28: близько 2,69 млн €; сама набережна — понад 451 000 €, центр Фуншала — понад 401 000 €",
+              "Санта-Круш: близько 500 000 ламп і майже 40 км гірлянд у п’яти парафіях",
+              "Міська рада Фуншала у 2025 році: 310 000 € на власну різдвяну програму, окрім регіонального бюджету",
+            ],
+          },
+          {
+            heading: "Фуншал: що подивитися",
+            paragraphs: [],
+            list: [
+              "Різдвяний ярмарок (Mercadinho de Natal) на центральній алеї проспекту Арріага: 25 будиночків під солом’яним дахом із ремеслами, місцевими смаколиками, рослинами й тростинним медом",
+              "Вертеп у натуральну величину біля кафедрального собору (Sé)",
+              "Етнографічне містечко й гігантський вертеп над фонтаном на Largo da Restauração",
+              "Aldeia Natal для дітей на Praça do Município: 4 грудня — 6 січня, 10:00 — 20:00, з потягом та іграми",
+              "Natal na Praça на ринку Mercado dos Lavradores: 6, 13 і 20 грудня, 09:00 — 20:00",
+              "Ніч ринку 23 грудня: ринок і вулиці довкола працюють допізна, з музикою, їжею й натовпом",
+            ],
+          },
+          {
+            heading: "Різдвяні містечка й ярмарки острова",
+            paragraphs: [
+              "Кожен муніципалітет має свою програму, і невеликі міста часто виглядають традиційніше за Фуншал.",
+            ],
+            list: [
+              "Санта-Круш: перше місто з вогнями (21 листопада), відеомапінг на будівлі ратуші й вогні в усіх п’яти парафіях",
+              "Камача: День ярмарку 13 грудня — кулінарія наживо, фольклор і приїзд Санта-Клауса о 16:00",
+              "Камара-де-Лобуш: вогні з 28 листопада, відкриття з феєрверком із трьох точок; «Різдво на ринку» з солодощами, лікерами й ремеслами; програма до 17 січня",
+              "Ештрейту-де-Камара-де-Лобуш: своя Ніч ринку 22 грудня з 20:00",
+              "Понта-ду-Сол: Vila Natal з 4 грудня, ярмарок із понад 40 ремісниками, концерти по п’ятницях і суботах, майстерні для дітей",
+              "Рібейра-Брава: відкриття Різдва з відеомапінгом на ратуші; ярмарок на набережній до 9 січня",
+              "Калейта: муніципальний вертеп і вогні з 4 грудня",
+            ],
+          },
+          {
+            heading: "Вертепи (лапіньяш) і конкурс вертепів",
+            paragraphs: [
+              "Складати вертеп — одна з найулюбленіших різдвяних традицій Мадейри. Типові місцеві форми — lapinha de escadinha (на сходинках) і rochinha, маленький скелястий пейзаж за мотивами гір острова, прикрашений зеленню й фруктами.",
+            ],
+            list: [
+              "Presépio Ecológico у вестибюлі ратуші Фуншала: конкурс вертепів із вторинних матеріалів; у 2025 році 19-й конкурс зібрав 61 вертеп і 1022 учасники",
+              "Вертеп у натуральну величину біля собору й гігантський на Largo da Restauração",
+              "Муніципальні вертепи в Калейті та інших містах і вертепи в парафіяльних церквах по всьому острову",
+            ],
+          },
+          {
+            heading: "Санта-Клаус, діти й розваги",
+            paragraphs: [],
+            list: [
+              "Aldeia Natal у Фуншалі відкрилася приїздом Санта-Клауса 4 грудня й працює до 6 січня",
+              "Камача: Санта-Клаус приїжджає 13 грудня о 16:00",
+              "Понта-ду-Сол: листи Санта-Клаусу, майстерні прикрас і його приїзд під час Vila Natal",
+              "Камара-де-Лобуш: приїзд Санта-Клауса й «Різдво на площі» з ярмарком і музикою",
+            ],
+          },
+          {
+            heading: "Лікери, понча й мадера",
+            paragraphs: [
+              "На різдвяних ярмарках Мадейри менше глінтвейну й більше місцевих напоїв: домашні фруктові лікери, понча й вино мадера, а до них медовий пиріг (bolo de mel) та інші сезонні солодощі. На ярмарках Фуншала, Камара-де-Лобуша й Понта-ду-Сола зазвичай можна скуштувати потроху. Для справжньої дегустації поєднайте вечір у центрі з візитом до Blandy’s Wine Lodge у Фуншалі.",
+            ],
+          },
+          {
+            heading: "Як побачити найбільше",
+            paragraphs: [],
+            list: [
+              "Починайте в сутінках, близько 18:00, коли запалюються вогні: проспект Арріага, собор і Largo da Restauração",
+              "Підніміться на оглядовий майданчик над містом, наприклад Піку-душ-Барселуш, щоб побачити весь освітлений амфітеатр і затоку",
+              "Вечори буднів значно спокійніші за вихідні й дні довкола 23 і 31 грудня",
+              "Поєднайте Фуншал із Камара-де-Лобушем чи Санта-Крушем: обидва за 20–30 хвилин автомобілем",
+              "Довкола Ночі ринку й Нового року багато вулиць перекрито, а припаркуватися в центрі дуже важко",
+            ],
+          },
+          {
+            heading: "Екскурсія «Різдвяні вогні» з Павлом",
+            paragraphs: [
+              "Павло проводить 5-годинну екскурсію різдвяними вогнями вздовж південного узбережжя: Машику, Санта-Круш, Фуншал, Камара-де-Лобуш і Рібейра-Брава за один вечір. Зупинки для фото й різдвяних ярмарків, а в Камара-де-Лобуші — храм із гарною різдвяною інсталяцією: фігурки, водяний млин і безліч деталей. Павло підбере час старту, щоб вогні вже горіли, візьме на себе перекриті вулиці й паркування та привезе вас назад до готелю.",
+            ],
+          },
+        ],
+        cta: "Хочете побачити різдвяні вогні кількох міст за один вечір? Напишіть дату — Павло запропонує маршрут і найкращий час старту.",
+      },
+      ru: {
+        title:
+          "Рождество на Мадейре 2026: огни, рождественские деревни, ярмарки и вертепы по всему острову",
+        seoTitle: "Рождество на Мадейре 2026: огни, ярмарки, рождественские деревни",
+        description:
+          "Когда в Фуншале горят огни, в каких городах рождественские деревни и ярмарки, где смотреть лучшие вертепы, встретить Санта-Клауса и попробовать местные ликёры — и как увидеть всё за один вечер.",
+        lead: "Мадейра празднует Рождество с конца ноября до середины января: амфитеатр Фуншала светится, каждый город открывает свою рождественскую деревню или ярмарку, а церкви и площади наполняются вертепами. Вот сезон 2026/27 город за городом — с датами, временем и советами, как увидеть больше всего за один вечер.",
+        sections: [
+          {
+            heading: "Главное",
+            paragraphs: [],
+            list: [
+              "Региональная программа: 1 декабря 2026 — 10 января 2027",
+              "Огни Фуншала: каждый вечер с 18:00 до 01:00, вокруг Рождества и Нового года — дольше",
+              "Рождественская ярмарка Фуншала: проспект Арриага, 25 домиков под соломенной крышей, 1 декабря — 10 января",
+              "Ночь рынка (Noite do Mercado): 23 декабря на рынке Mercado dos Lavradores",
+              "Санта-Круш и Камара-де-Лобуш зажигают огни первыми, в конце ноября",
+            ],
+          },
+          {
+            heading: "Когда горят огни",
+            paragraphs: [
+              "В Фуншале огни охватывают центр и весь амфитеатр холмов: улицы, площади, церкви, крепости, набережную и сады. Самые красивые места — Praça do Povo, набережная, Praça de Colombo, Largo do Chafariz, Largo do Phelps, улицы Fernão de Ornelas и Câmara Pestana.",
+            ],
+            list: [
+              "Каждый вечер: 18:00 — 01:00, до 10 января 2027",
+              "25 и 30 декабря: до 04:00",
+              "23, 24 и 31 декабря: до 06:00",
+              "Порту-Санту (Вила-Балейра): 18:00 — 01:00, 24 и 31 декабря до 04:00",
+            ],
+          },
+          {
+            heading: "Сколько тратит остров",
+            paragraphs: [
+              "Рождественская иллюминация — одна из главных туристических приманок Мадейры, и бюджеты серьёзные.",
+            ],
+            list: [
+              "Региональная программа Рождества и Нового года: около 4,7 млн € (вместе с иллюминацией карнавала), задействовано 2900 человек",
+              "Декоративная иллюминация на 2026/27 и 2027/28: около 2,69 млн €; одна набережная — больше 451 000 €, центр Фуншала — больше 401 000 €",
+              "Санта-Круш: около 500 000 ламп и почти 40 км гирлянд в пяти приходах",
+              "Мэрия Фуншала в 2025 году: 310 000 € на собственную рождественскую программу, сверх регионального бюджета",
+            ],
+          },
+          {
+            heading: "Фуншал: что посмотреть",
+            paragraphs: [],
+            list: [
+              "Рождественская ярмарка (Mercadinho de Natal) на центральной аллее проспекта Арриага: 25 домиков под соломенной крышей с ремёслами, местными угощениями, растениями и тростниковым мёдом",
+              "Вертеп в натуральную величину у кафедрального собора (Sé)",
+              "Этнографическая деревня и гигантский вертеп над фонтаном на Largo da Restauração",
+              "Aldeia Natal для детей на Praça do Município: 4 декабря — 6 января, 10:00 — 20:00, с паровозиком и играми",
+              "Natal na Praça на рынке Mercado dos Lavradores: 6, 13 и 20 декабря, 09:00 — 20:00",
+              "Ночь рынка 23 декабря: рынок и улицы вокруг работают допоздна, с музыкой, едой и толпой",
+            ],
+          },
+          {
+            heading: "Рождественские деревни и ярмарки острова",
+            paragraphs: [
+              "У каждого муниципалитета своя программа, и небольшие города часто выглядят традиционнее Фуншала.",
+            ],
+            list: [
+              "Санта-Круш: первый город с огнями (21 ноября), видеомаппинг на здании мэрии и огни во всех пяти приходах",
+              "Камаша: День ярмарки 13 декабря — живая кулинария, фольклор и приезд Санта-Клауса в 16:00",
+              "Камара-де-Лобуш: огни с 28 ноября, открытие с фейерверком из трёх точек; «Рождество на рынке» со сладостями, ликёрами и ремёслами; программа до 17 января",
+              "Эштрейту-де-Камара-де-Лобуш: своя Ночь рынка 22 декабря с 20:00",
+              "Понта-ду-Сол: Vila Natal с 4 декабря, ярмарка с более чем 40 мастерами, концерты по пятницам и субботам, мастер-классы для детей",
+              "Рибейра-Брава: открытие Рождества с видеомаппингом на мэрии; ярмарка на набережной до 9 января",
+              "Калета: муниципальный вертеп и огни с 4 декабря",
+            ],
+          },
+          {
+            heading: "Вертепы (лапиньяш) и конкурс вертепов",
+            paragraphs: [
+              "Собирать вертеп — одна из самых любимых рождественских традиций Мадейры. Типичные местные формы — lapinha de escadinha (на ступенях) и rochinha, маленький скалистый пейзаж по мотивам гор острова, украшенный зеленью и фруктами.",
+            ],
+            list: [
+              "Presépio Ecológico в вестибюле мэрии Фуншала: конкурс вертепов из вторичных материалов; в 2025 году 19-й конкурс собрал 61 вертеп и 1022 участника",
+              "Вертеп в натуральную величину у собора и гигантский на Largo da Restauração",
+              "Муниципальные вертепы в Калете и других городах и вертепы в приходских церквях по всему острову",
+            ],
+          },
+          {
+            heading: "Санта-Клаус, дети и развлечения",
+            paragraphs: [],
+            list: [
+              "Aldeia Natal в Фуншале открылась приездом Санта-Клауса 4 декабря и работает до 6 января",
+              "Камаша: Санта-Клаус приезжает 13 декабря в 16:00",
+              "Понта-ду-Сол: письма Санта-Клаусу, мастер-классы украшений и его приезд во время Vila Natal",
+              "Камара-де-Лобуш: приезд Санта-Клауса и «Рождество на площади» с ярмаркой и музыкой",
+            ],
+          },
+          {
+            heading: "Ликёры, понча и мадера",
+            paragraphs: [
+              "На рождественских ярмарках Мадейры меньше глинтвейна и больше местных напитков: домашние фруктовые ликёры, понча и вино мадера, а к ним медовый пирог (bolo de mel) и другие сезонные сладости. На ярмарках Фуншала, Камара-де-Лобуша и Понта-ду-Сола обычно можно попробовать понемногу. Для настоящей дегустации совместите вечер в центре с визитом в Blandy’s Wine Lodge в Фуншале.",
+            ],
+          },
+          {
+            heading: "Как увидеть больше всего",
+            paragraphs: [],
+            list: [
+              "Начинайте в сумерках, около 18:00, когда зажигаются огни: проспект Арриага, собор и Largo da Restauração",
+              "Поднимитесь на смотровую площадку над городом, например Пику-душ-Барселуш, чтобы увидеть весь освещённый амфитеатр и залив",
+              "Вечера будней намного спокойнее выходных и дней около 23 и 31 декабря",
+              "Совместите Фуншал с Камара-де-Лобушем или Санта-Крушем: оба в 20–30 минутах на машине",
+              "Вокруг Ночи рынка и Нового года многие улицы перекрыты, а припарковаться в центре очень трудно",
+            ],
+          },
+          {
+            heading: "Экскурсия «Рождественские огни» с Павлом",
+            paragraphs: [
+              "Павел проводит 5-часовую экскурсию по рождественским огням вдоль южного побережья: Машику, Санта-Круш, Фуншал, Камара-де-Лобуш и Рибейра-Брава за один вечер. Остановки для фото и рождественских ярмарок, а в Камара-де-Лобуше — храм с очень красивой рождественской инсталляцией: фигурки, водяная мельница и множество деталей. Павел подберёт время старта, чтобы огни уже горели, возьмёт на себя перекрытые улицы и парковку и привезёт вас обратно к отелю.",
+            ],
+          },
+        ],
+        cta: "Хотите увидеть рождественские огни нескольких городов за один вечер? Напишите дату — Павел предложит маршрут и лучшее время старта.",
       },
     },
   },
