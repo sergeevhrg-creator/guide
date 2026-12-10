@@ -4087,6 +4087,472 @@ export const articles: Article[] = [
       },
     },
   },
+  {
+    slug: "madeira-without-a-car-bus-taxi-uber-bolt",
+    updated: "2026-12-10",
+    imageId: "home-coast",
+    relatedTours: ["whole-island", "fanal", "sunrise"],
+    sources: [
+      {
+        label: "SIGA — new route numbers from 9 March 2026",
+        url: "https://siga.madeira.gov.pt/noticias/download/2181",
+      },
+      {
+        label: "SIGA — FAQ about the regional bus network",
+        url: "https://siga.madeira.gov.pt/public/faq",
+      },
+      {
+        label: "Visit Madeira — Getting around Madeira",
+        url: "https://visitmadeira.com/en/blog/visit-madeira/everything-you-need-to-know-about-getting-around-madeira/",
+      },
+      {
+        label: "Times of Madeira — public transport fares",
+        url: "https://timesofmadeira.com/public-transportation-in-madeira",
+      },
+      {
+        label: "Yellow Bus Madeira — hop-on hop-off routes",
+        url: "https://www.headout.com/hop-on-hop-off-tours-funchal-sc-1011~23529",
+      },
+      {
+        label: "Welcome Pickups — Madeira taxi prices",
+        url: "https://www.welcomepickups.com/madeira/taxi/",
+      },
+    ],
+    copy: {
+      en: {
+        title: "Madeira without a car: buses, hop-on hop-off, taxi, Uber and Bolt",
+        seoTitle: "Madeira Without a Car: Buses, Taxi, Uber & Bolt — 2026 Guide",
+        description:
+          "How Madeira’s buses work after the 2026 renumbering, what the open-top sightseeing buses offer, how taxis, Uber and Bolt work, and where each option stops working.",
+        lead: "You can see a lot of Madeira without a car: the island has a regional bus network, open-top sightseeing buses in Funchal, metered taxis and the Uber and Bolt apps. Here is how each works, what it costs, and where it stops being practical — from someone who drives the island every day.",
+        sections: [
+          {
+            heading: "Short answer",
+            paragraphs: [],
+            list: [
+              "Funchal, Câmara de Lobos, Cabo Girão and the south coast: buses and the sightseeing bus are enough",
+              "Short rides in and around Funchal and the airport: taxi, Uber or Bolt",
+              "Pico do Areeiro at sunrise, Fanal, the north coast and several places in one day: buses do not get there in time, and taxis become expensive — this is where a private day with a driver makes sense",
+            ],
+          },
+          {
+            heading: "Public buses: how the network works",
+            paragraphs: [
+              "Today the island’s buses run under one brand, SIGA, with three operators: Horários do Funchal for the city and the central mountains, SIGA Rodoeste for the west and the north-west coast, and CAM for the east and the airport. A single ride costs about €1.95 within one municipality and €2.60 between municipalities; the airport bus has its own fare.",
+              "Buses are the cheapest way to travel, and the coastal routes are beautiful: the road from Funchal to Ribeira Brava and on to the west runs above the ocean.",
+            ],
+            list: [
+              "Funchal → Câmara de Lobos: frequent buses, about 20 minutes",
+              "Funchal → Machico and the east: regular service, about 45 minutes",
+              "Funchal → Santana: about 1.5 hours",
+              "Funchal → Porto Moniz: 2.5–3 hours, only a few departures a day",
+            ],
+          },
+          {
+            heading: "Open-top sightseeing buses",
+            paragraphs: [
+              "In Funchal two companies run hop-on hop-off double-deckers, Yellow Bus and City Sightseeing. The open upper deck gives wide views of the bay, the old town and the hills; an audio guide runs in many languages, including Russian. Routes cover Funchal, Câmara de Lobos and Cabo Girão, and tickets start at about €19–26 for one or two days. For a first day in Funchal this is a pleasant, relaxed option.",
+            ],
+          },
+          {
+            heading: "Taxi, Uber and Bolt",
+            paragraphs: [
+              "Metered taxis wait at ranks in Funchal and at the airport; a ride from the airport to Funchal costs about €30. Uber and Bolt work in Funchal and the surrounding area: the price is shown before the ride and you pay by card. For a ride across town or back to the hotel after dinner, this is the fastest option.",
+            ],
+          },
+          {
+            heading: "What to watch out for on buses",
+            paragraphs: [
+              "On 9 March 2026 all island routes were given new numbers: for example, route 80 to Porto Moniz via Calheta became 380. Google Maps, older guides and some stops still show the old numbers and timetables, so a bus you are waiting for may no longer exist under that number.",
+            ],
+            list: [
+              "Check the timetable on the SIGA website on the day of travel, not only in Google Maps",
+              "Outside the south coast there are few departures; the last bus back from the north leaves early, and missing it can mean a long, expensive taxi",
+              "On Sundays and public holidays services run less often",
+              "Buses do not go to the summit of Pico do Areeiro, Fanal or the Paul da Serra plateau",
+            ],
+          },
+          {
+            heading: "What to watch out for with taxis and apps",
+            paragraphs: [],
+            list: [
+              "In high season and at peak times you may wait a long time for a car",
+              "Outside Funchal there are few cars: in villages in the north you may be the only one calling, and a car has to come from far away",
+              "In our experience app drivers often decline or cancel long trips into the mountains, where the return journey is empty",
+              "Waiting time is charged — about €15 per hour — so keeping a taxi while you walk or swim quickly adds up",
+            ],
+          },
+          {
+            heading: "When a day with a driver is the better deal",
+            paragraphs: [
+              "If you want to see two to four places in one day — for example Cabo Girão, Fanal, Porto Moniz and Seixal — buses cannot connect them in time, and with taxis you pay for every leg, for waiting and for the empty return from remote places. Pavel’s day to Porto Moniz and Seixal costs €240 per car for up to 4 guests, with hotel pick-up, waiting at every stop and a route adjusted to the weather. For three or four people this is usually comparable to or cheaper than a string of taxi rides, and calmer.",
+            ],
+          },
+        ],
+        cta: "Planning Madeira without a car? Send your dates and the places you want to see — Pavel will tell you which days you can do by bus and where a day with a driver is worth it.",
+      },
+      de: {
+        title: "Madeira ohne Auto: Busse, Hop-on-Hop-off, Taxi, Uber und Bolt",
+        seoTitle: "Madeira ohne Auto: Bus, Taxi, Uber & Bolt — Ratgeber 2026",
+        description:
+          "Wie Madeiras Busse nach der Neunummerierung 2026 funktionieren, was die offenen Sightseeing-Busse bieten, wie Taxi, Uber und Bolt funktionieren und wo jede Option an Grenzen stößt.",
+        lead: "Vieles auf Madeira lässt sich ohne Auto sehen: Es gibt ein regionales Busnetz, offene Sightseeing-Busse in Funchal, Taxis mit Taxameter sowie die Apps Uber und Bolt. Hier steht, wie jede Option funktioniert, was sie kostet und wo sie unpraktisch wird – von jemandem, der täglich auf der Insel fährt.",
+        sections: [
+          {
+            heading: "Kurze Antwort",
+            paragraphs: [],
+            list: [
+              "Funchal, Câmara de Lobos, Cabo Girão und die Südküste: Busse und Sightseeing-Bus reichen aus",
+              "Kurze Fahrten in und um Funchal und zum Flughafen: Taxi, Uber oder Bolt",
+              "Sonnenaufgang am Pico do Areeiro, Fanal, Nordküste und mehrere Orte an einem Tag: Busse schaffen das nicht rechtzeitig und Taxis werden teuer – hier lohnt ein privater Tag mit Fahrer",
+            ],
+          },
+          {
+            heading: "Linienbusse: So funktioniert das Netz",
+            paragraphs: [
+              "Heute fahren die Busse der Insel unter einer Marke, SIGA, mit drei Betreibern: Horários do Funchal für die Stadt und die zentralen Berge, SIGA Rodoeste für den Westen und die Nordwestküste und CAM für den Osten und den Flughafen. Eine Einzelfahrt kostet etwa 1,95 € innerhalb einer Gemeinde und 2,60 € zwischen Gemeinden; der Flughafenbus hat einen eigenen Tarif.",
+              "Busse sind die günstigste Art zu reisen, und die Küstenstrecken sind schön: Die Straße von Funchal nach Ribeira Brava und weiter in den Westen verläuft hoch über dem Ozean.",
+            ],
+            list: [
+              "Funchal → Câmara de Lobos: häufige Busse, etwa 20 Minuten",
+              "Funchal → Machico und der Osten: regelmäßiger Verkehr, etwa 45 Minuten",
+              "Funchal → Santana: etwa 1,5 Stunden",
+              "Funchal → Porto Moniz: 2,5–3 Stunden, nur wenige Abfahrten am Tag",
+            ],
+          },
+          {
+            heading: "Offene Sightseeing-Busse",
+            paragraphs: [
+              "In Funchal fahren zwei Firmen Hop-on-Hop-off-Doppeldecker, Yellow Bus und City Sightseeing. Das offene Oberdeck bietet weite Blicke auf die Bucht, die Altstadt und die Hügel; ein Audioguide läuft in vielen Sprachen. Die Routen umfassen Funchal, Câmara de Lobos und Cabo Girão, Tickets beginnen bei etwa 19–26 € für einen oder zwei Tage. Für den ersten Tag in Funchal ist das eine angenehme, entspannte Option.",
+            ],
+          },
+          {
+            heading: "Taxi, Uber und Bolt",
+            paragraphs: [
+              "Taxis mit Taxameter warten an Ständen in Funchal und am Flughafen; eine Fahrt vom Flughafen nach Funchal kostet etwa 30 €. Uber und Bolt funktionieren in Funchal und Umgebung: Der Preis wird vor der Fahrt angezeigt, bezahlt wird per Karte. Für eine Fahrt durch die Stadt oder zurück ins Hotel nach dem Abendessen ist das die schnellste Option.",
+            ],
+          },
+          {
+            heading: "Worauf man bei Bussen achten muss",
+            paragraphs: [
+              "Am 9. März 2026 bekamen alle Linien der Insel neue Nummern: Zum Beispiel wurde die Linie 80 nach Porto Moniz über Calheta zur 380. Google Maps, ältere Reiseführer und manche Haltestellen zeigen noch die alten Nummern und Fahrpläne – der Bus, auf den Sie warten, existiert unter dieser Nummer vielleicht nicht mehr.",
+            ],
+            list: [
+              "Prüfen Sie den Fahrplan am Reisetag auf der SIGA-Website, nicht nur in Google Maps",
+              "Abseits der Südküste gibt es wenige Abfahrten; der letzte Bus aus dem Norden fährt früh, und wer ihn verpasst, braucht ein langes, teures Taxi",
+              "An Sonn- und Feiertagen fahren die Busse seltener",
+              "Busse fahren nicht auf den Gipfel des Pico do Areeiro, nach Fanal oder auf die Hochebene Paul da Serra",
+            ],
+          },
+          {
+            heading: "Worauf man bei Taxi und Apps achten muss",
+            paragraphs: [],
+            list: [
+              "In der Hochsaison und zu Stoßzeiten kann man lange auf ein Auto warten",
+              "Außerhalb von Funchal gibt es wenige Autos: In Dörfern im Norden sind Sie vielleicht der einzige Fahrgast, und ein Wagen muss von weit her kommen",
+              "Nach unserer Erfahrung lehnen App-Fahrer lange Fahrten in die Berge mit leerer Rückfahrt oft ab oder stornieren sie",
+              "Wartezeit wird berechnet – etwa 15 € pro Stunde –, ein wartendes Taxi während Wanderung oder Baden summiert sich schnell",
+            ],
+          },
+          {
+            heading: "Wann ein Tag mit Fahrer günstiger ist",
+            paragraphs: [
+              "Wenn Sie an einem Tag zwei bis vier Orte sehen möchten – etwa Cabo Girão, Fanal, Porto Moniz und Seixal –, können Busse sie nicht rechtzeitig verbinden, und beim Taxi zahlen Sie jede Etappe, die Wartezeit und die leere Rückfahrt aus abgelegenen Orten. Pavels Tag nach Porto Moniz und Seixal kostet 240 € pro Auto für bis zu 4 Gäste, mit Abholung am Hotel, Warten an jedem Halt und einer Route passend zum Wetter; die Tour findet auf Englisch statt. Für drei oder vier Personen ist das meist vergleichbar mit oder günstiger als eine Kette von Taxifahrten – und entspannter.",
+            ],
+          },
+        ],
+        cta: "Planen Sie Madeira ohne Auto? Schicken Sie Ihre Daten und die gewünschten Orte – Pavel sagt Ihnen, welche Tage mit dem Bus gehen und wo sich ein Tag mit Fahrer lohnt.",
+      },
+      fr: {
+        title: "Madère sans voiture : bus, hop-on hop-off, taxi, Uber et Bolt",
+        seoTitle: "Madère sans voiture : bus, taxi, Uber et Bolt — guide 2026",
+        description:
+          "Comment fonctionnent les bus de Madère après la renumérotation de 2026, ce qu’offrent les bus touristiques à impériale, comment marchent taxi, Uber et Bolt, et où chaque option atteint ses limites.",
+        lead: "On peut voir beaucoup de Madère sans voiture : l’île a un réseau régional de bus, des bus touristiques à impériale à Funchal, des taxis au compteur et les applications Uber et Bolt. Voici comment chaque option fonctionne, ce qu’elle coûte et où elle devient peu pratique — par quelqu’un qui roule sur l’île tous les jours.",
+        sections: [
+          {
+            heading: "Réponse courte",
+            paragraphs: [],
+            list: [
+              "Funchal, Câmara de Lobos, Cabo Girão et la côte sud : bus et bus touristique suffisent",
+              "Petits trajets dans et autour de Funchal et vers l’aéroport : taxi, Uber ou Bolt",
+              "Lever du soleil au Pico do Areeiro, Fanal, côte nord et plusieurs lieux en une journée : les bus n’y arrivent pas à temps et le taxi devient cher — c’est là qu’une journée privée avec chauffeur a du sens",
+            ],
+          },
+          {
+            heading: "Bus publics : comment fonctionne le réseau",
+            paragraphs: [
+              "Aujourd’hui, les bus de l’île circulent sous une seule marque, SIGA, avec trois opérateurs : Horários do Funchal pour la ville et les montagnes du centre, SIGA Rodoeste pour l’ouest et la côte nord-ouest, et CAM pour l’est et l’aéroport. Un trajet simple coûte environ 1,95 € dans une commune et 2,60 € entre communes ; le bus de l’aéroport a son propre tarif.",
+              "Le bus est le moyen le moins cher, et les lignes côtières sont belles : la route de Funchal à Ribeira Brava puis vers l’ouest surplombe l’océan.",
+            ],
+            list: [
+              "Funchal → Câmara de Lobos : bus fréquents, environ 20 minutes",
+              "Funchal → Machico et l’est : service régulier, environ 45 minutes",
+              "Funchal → Santana : environ 1 h 30",
+              "Funchal → Porto Moniz : 2 h 30 à 3 h, seulement quelques départs par jour",
+            ],
+          },
+          {
+            heading: "Bus touristiques à impériale",
+            paragraphs: [
+              "À Funchal, deux compagnies font rouler des bus hop-on hop-off à impériale : Yellow Bus et City Sightseeing. Le pont supérieur ouvert offre de larges vues sur la baie, la vieille ville et les collines ; un audioguide est disponible en de nombreuses langues. Les circuits couvrent Funchal, Câmara de Lobos et Cabo Girão, et les billets commencent vers 19–26 € pour un ou deux jours. Pour une première journée à Funchal, c’est une option agréable et détendue.",
+            ],
+          },
+          {
+            heading: "Taxi, Uber et Bolt",
+            paragraphs: [
+              "Les taxis au compteur attendent aux stations de Funchal et à l’aéroport ; un trajet de l’aéroport à Funchal coûte environ 30 €. Uber et Bolt fonctionnent à Funchal et aux alentours : le prix s’affiche avant la course et on paie par carte. Pour traverser la ville ou rentrer à l’hôtel après le dîner, c’est l’option la plus rapide.",
+            ],
+          },
+          {
+            heading: "Points de vigilance avec le bus",
+            paragraphs: [
+              "Le 9 mars 2026, toutes les lignes de l’île ont reçu de nouveaux numéros : par exemple, la ligne 80 vers Porto Moniz par Calheta est devenue la 380. Google Maps, les anciens guides et certains arrêts affichent encore les anciens numéros et horaires : le bus que vous attendez n’existe peut-être plus sous ce numéro.",
+            ],
+            list: [
+              "Vérifiez l’horaire le jour même sur le site de SIGA, pas seulement dans Google Maps",
+              "Hors de la côte sud, les départs sont rares ; le dernier bus du nord part tôt, et le manquer peut coûter un long taxi cher",
+              "Les dimanches et jours fériés, les bus passent moins souvent",
+              "Aucun bus ne monte au sommet du Pico do Areeiro, à Fanal ou sur le plateau de Paul da Serra",
+            ],
+          },
+          {
+            heading: "Points de vigilance avec le taxi et les applis",
+            paragraphs: [],
+            list: [
+              "En haute saison et aux heures de pointe, l’attente peut être longue",
+              "Hors de Funchal, il y a peu de voitures : dans les villages du nord, vous êtes peut-être le seul client et la voiture doit venir de loin",
+              "D’après notre expérience, les chauffeurs d’applis refusent ou annulent souvent les longues courses en montagne avec un retour à vide",
+              "L’attente est facturée — environ 15 € de l’heure —, garder un taxi pendant une marche ou une baignade revient vite cher",
+            ],
+          },
+          {
+            heading: "Quand une journée avec chauffeur est plus avantageuse",
+            paragraphs: [
+              "Si vous voulez voir deux à quatre lieux en une journée — par exemple Cabo Girão, Fanal, Porto Moniz et Seixal —, les bus ne peuvent pas les relier à temps, et en taxi vous payez chaque trajet, l’attente et le retour à vide depuis les endroits isolés. La journée de Pavel à Porto Moniz et Seixal coûte 240 € par voiture jusqu’à 4 personnes, avec prise en charge à l’hôtel, attente à chaque arrêt et itinéraire adapté à la météo ; l’excursion se déroule en anglais. Pour trois ou quatre personnes, c’est en général comparable ou moins cher qu’une série de taxis — et plus serein.",
+            ],
+          },
+        ],
+        cta: "Vous préparez Madère sans voiture ? Envoyez vos dates et les lieux souhaités : Pavel vous dira quels jours se font en bus et où une journée avec chauffeur vaut le coup.",
+      },
+      be: {
+        title: "Мадэйра без машыны: аўтобусы, hop-on hop-off, таксі, Uber і Bolt",
+        seoTitle: "Мадэйра без машыны: аўтобусы, таксі, Uber і Bolt — гід 2026",
+        description:
+          "Як працуюць аўтобусы Мадэйры пасля перанумарацыі 2026 года, што даюць двухпавярховыя экскурсійныя аўтобусы, як працуюць таксі, Uber і Bolt і дзе кожны варыянт перастае быць зручным.",
+        lead: "Шмат што на Мадэйры можна ўбачыць без машыны: ёсць рэгіянальная сетка аўтобусаў, адкрытыя экскурсійныя аўтобусы ў Фуншале, таксі з лічыльнікам і праграмы Uber і Bolt. Вось як працуе кожны варыянт, колькі каштуе і дзе становіцца нязручным — ад чалавека, які кожны дзень ездзіць па выспе.",
+        sections: [
+          {
+            heading: "Кароткі адказ",
+            paragraphs: [],
+            list: [
+              "Фуншал, Камара-дэ-Лобуш, Кабу-Жыран і паўднёвае ўзбярэжжа: хопіць аўтобусаў і экскурсійнага аўтобуса",
+              "Кароткія паездкі па Фуншале, наваколлі і ў аэрапорт: таксі, Uber або Bolt",
+              "Світанак на Піку-ду-Арейру, Фанал, паўночнае ўзбярэжжа і некалькі месцаў за дзень: аўтобусы не паспяваюць, а таксі становіцца дарагім — тут мае сэнс асабісты дзень з вадзіцелем",
+            ],
+          },
+          {
+            heading: "Рэйсавыя аўтобусы: як працуе сетка",
+            paragraphs: [
+              "Цяпер аўтобусы выспы ходзяць пад адной маркай SIGA, у якой тры перавозчыкі: Horários do Funchal — горад і цэнтральныя горы, SIGA Rodoeste — захад і паўночна-заходняе ўзбярэжжа, CAM — усход і аэрапорт. Адна паездка каштуе каля 1,95 € у межах аднаго муніцыпалітэта і 2,60 € паміж муніцыпалітэтамі; у аўтобуса ў аэрапорт свой тарыф.",
+              "Аўтобус — самы танны транспарт, а прыбярэжныя маршруты прыгожыя: дарога з Фуншала ў Рыбейру-Браву і далей на захад ідзе высока над акіянам.",
+            ],
+            list: [
+              "Фуншал → Камара-дэ-Лобуш: частыя аўтобусы, каля 20 хвілін",
+              "Фуншал → Машыку і ўсход: рэгулярны рух, каля 45 хвілін",
+              "Фуншал → Сантана: каля 1,5 гадзіны",
+              "Фуншал → Порту-Моніш: 2,5–3 гадзіны, толькі некалькі рэйсаў у дзень",
+            ],
+          },
+          {
+            heading: "Двухпавярховыя экскурсійныя аўтобусы",
+            paragraphs: [
+              "У Фуншале дзве кампаніі вазяць на двухпавярховых аўтобусах hop-on hop-off — Yellow Bus і City Sightseeing. З адкрытага другога паверха шырокі від на заліў, стары горад і пагоркі; аўдыягід працуе на многіх мовах, у тым ліку на рускай. Маршруты ахопліваюць Фуншал, Камара-дэ-Лобуш і Кабу-Жыран, квіткі — прыкладна ад 19–26 € на адзін-два дні. Для першага дня ў Фуншале гэта прыемны і спакойны варыянт.",
+            ],
+          },
+          {
+            heading: "Таксі, Uber і Bolt",
+            paragraphs: [
+              "Таксі з лічыльнікам чакаюць на стаянках у Фуншале і ў аэрапорце; паездка з аэрапорта ў Фуншал каштуе каля 30 €. Uber і Bolt працуюць у Фуншале і наваколлі: цана відаць да паездкі, аплата картай. Каб праехаць праз горад або вярнуцца ў гатэль пасля вячэры — гэта самы хуткі варыянт.",
+            ],
+          },
+          {
+            heading: "На што зважаць з аўтобусамі",
+            paragraphs: [
+              "9 сакавіка 2026 года ўсім маршрутам выспы далі новыя нумары: напрыклад, 80-ы ў Порту-Моніш праз Калейту стаў 380-м. Google Карты, старыя даведнікі і некаторыя прыпынкі яшчэ паказваюць старыя нумары і расклад — аўтобуса, якога вы чакаеце, пад гэтым нумарам можа ўжо не быць.",
+            ],
+            list: [
+              "Правярайце расклад у дзень паездкі на сайце SIGA, а не толькі ў Google Картах",
+              "Па-за паўднёвым узбярэжжам рэйсаў мала; апошні аўтобус з поўначы адыходзіць рана, і калі на яго спазніцца, давядзецца браць доўгае і дарагое таксі",
+              "У нядзелі і святы аўтобусы ходзяць радзей",
+              "Аўтобусы не ходзяць на вяршыню Піку-ду-Арейру, у Фанал і на плато Пол-да-Сера",
+            ],
+          },
+          {
+            heading: "На што зважаць з таксі і праграмамі",
+            paragraphs: [],
+            list: [
+              "У высокі сезон і ў гадзіну пік машыну можна чакаць доўга",
+              "Па-за Фуншалам машын мала: у вёсках на поўначы вы можаце быць адзіным кліентам, і машына едзе здалёк",
+              "Па нашым досведзе вадзіцелі праграм часта адмаўляюцца ці адмяняюць доўгія паездкі ў горы з пустой дарогай назад",
+              "Чаканне платнае — каля 15 € у гадзіну, — таму трымаць таксі, пакуль вы гуляеце ці купаецеся, хутка выходзіць дорага",
+            ],
+          },
+          {
+            heading: "Калі дзень з вадзіцелем выгадней",
+            paragraphs: [
+              "Калі за дзень хочаце ўбачыць два-чатыры месцы — напрыклад, Кабу-Жыран, Фанал, Порту-Моніш і Сейшал, — аўтобусы не звяжуць іх своечасова, а ў таксі вы плаціце за кожны адрэзак, чаканне і пусты зваротны шлях з аддаленых месцаў. Дзень з Паўлам у Порту-Моніш і Сейшал каштуе 240 € за машыну да 4 гасцей, з заборам з гатэля, чаканнем на кожнай кропцы і маршрутам пад надвор’е. Для траіх-чатырох чалавек гэта звычайна параўнальна з ланцужком таксі або танней — і спакайней.",
+            ],
+          },
+        ],
+        cta: "Плануеце Мадэйру без машыны? Напішыце даты і месцы, якія хочаце ўбачыць, — Павел падкажа, якія дні можна зрабіць на аўтобусе, а дзе варта ўзяць дзень з вадзіцелем.",
+      },
+      uk: {
+        title: "Мадейра без авто: автобуси, hop-on hop-off, таксі, Uber і Bolt",
+        seoTitle: "Мадейра без авто: автобуси, таксі, Uber і Bolt — гід 2026",
+        description:
+          "Як працюють автобуси Мадейри після перенумерації 2026 року, що дають двоповерхові екскурсійні автобуси, як працюють таксі, Uber і Bolt і де кожен варіант перестає бути зручним.",
+        lead: "Багато що на Мадейрі можна побачити без авто: є регіональна мережа автобусів, відкриті екскурсійні автобуси у Фуншалі, таксі з лічильником і застосунки Uber та Bolt. Ось як працює кожен варіант, скільки коштує й де стає незручним — від людини, яка щодня їздить островом.",
+        sections: [
+          {
+            heading: "Коротка відповідь",
+            paragraphs: [],
+            list: [
+              "Фуншал, Камара-де-Лобуш, Кабу-Жиран і південне узбережжя: вистачить автобусів та екскурсійного автобуса",
+              "Короткі поїздки Фуншалом, околицями й до аеропорту: таксі, Uber або Bolt",
+              "Світанок на Піку-ду-Арейру, Фанал, північне узбережжя й кілька місць за день: автобуси не встигають, а таксі стає дорогим — тут має сенс персональний день з водієм",
+            ],
+          },
+          {
+            heading: "Рейсові автобуси: як працює мережа",
+            paragraphs: [
+              "Зараз автобуси острова ходять під однією маркою SIGA, у якій три перевізники: Horários do Funchal — місто й центральні гори, SIGA Rodoeste — захід і північно-західне узбережжя, CAM — схід і аеропорт. Одна поїздка коштує близько 1,95 € у межах одного муніципалітету й 2,60 € між муніципалітетами; в автобуса до аеропорту свій тариф.",
+              "Автобус — найдешевший транспорт, а прибережні маршрути гарні: дорога з Фуншала до Рібейри-Брави й далі на захід іде високо над океаном.",
+            ],
+            list: [
+              "Фуншал → Камара-де-Лобуш: часті автобуси, близько 20 хвилин",
+              "Фуншал → Машику й схід: регулярний рух, близько 45 хвилин",
+              "Фуншал → Сантана: близько 1,5 години",
+              "Фуншал → Порту-Моніш: 2,5–3 години, лише кілька рейсів на день",
+            ],
+          },
+          {
+            heading: "Двоповерхові екскурсійні автобуси",
+            paragraphs: [
+              "У Фуншалі дві компанії возять на двоповерхових автобусах hop-on hop-off — Yellow Bus і City Sightseeing. З відкритого другого поверху широкий вид на затоку, старе місто й пагорби; аудіогід працює багатьма мовами. Маршрути охоплюють Фуншал, Камара-де-Лобуш і Кабу-Жиран, квитки — приблизно від 19–26 € на один-два дні. Для першого дня у Фуншалі це приємний і спокійний варіант.",
+            ],
+          },
+          {
+            heading: "Таксі, Uber і Bolt",
+            paragraphs: [
+              "Таксі з лічильником чекають на стоянках у Фуншалі й в аеропорту; поїздка з аеропорту до Фуншала коштує близько 30 €. Uber і Bolt працюють у Фуншалі та околицях: ціну видно до поїздки, оплата карткою. Щоб проїхати містом або повернутися в готель після вечері — це найшвидший варіант.",
+            ],
+          },
+          {
+            heading: "На що зважати з автобусами",
+            paragraphs: [
+              "9 березня 2026 року всім маршрутам острова дали нові номери: наприклад, 80-й до Порту-Моніша через Калейту став 380-м. Google Карти, старі довідники й деякі зупинки ще показують старі номери й розклад — автобуса, на який ви чекаєте, під цим номером може вже не бути.",
+            ],
+            list: [
+              "Перевіряйте розклад у день поїздки на сайті SIGA, а не лише в Google Картах",
+              "Поза південним узбережжям рейсів мало; останній автобус з півночі відходить рано, і якщо на нього запізнитися, доведеться брати довге й дороге таксі",
+              "У неділі та свята автобуси ходять рідше",
+              "Автобуси не їздять на вершину Піку-ду-Арейру, у Фанал і на плато Пол-да-Сера",
+            ],
+          },
+          {
+            heading: "На що зважати з таксі й застосунками",
+            paragraphs: [],
+            list: [
+              "У високий сезон і в години пік машину можна чекати довго",
+              "Поза Фуншалом машин мало: у селах на півночі ви можете бути єдиним клієнтом, і машина їде здалеку",
+              "За нашим досвідом водії застосунків часто відмовляються чи скасовують довгі поїздки в гори з порожньою дорогою назад",
+              "Очікування платне — близько 15 € на годину, — тож тримати таксі, поки ви гуляєте чи купаєтеся, швидко виходить дорого",
+            ],
+          },
+          {
+            heading: "Коли день з водієм вигідніший",
+            paragraphs: [
+              "Якщо за день хочете побачити два-чотири місця — наприклад, Кабу-Жиран, Фанал, Порту-Моніш і Сейшал, — автобуси не з’єднають їх вчасно, а в таксі ви платите за кожен відрізок, очікування й порожню дорогу назад із віддалених місць. День з Павлом у Порту-Моніш і Сейшал коштує 240 € за машину до 4 гостей, із забором з готелю, очікуванням на кожній точці й маршрутом під погоду. Для трьох-чотирьох людей це зазвичай порівнянно з ланцюжком таксі або дешевше — і спокійніше.",
+            ],
+          },
+        ],
+        cta: "Плануєте Мадейру без авто? Напишіть дати й місця, які хочете побачити, — Павло підкаже, які дні можна зробити автобусом, а де варто взяти день з водієм.",
+      },
+      ru: {
+        title: "Мадейра без машины: автобусы, hop-on hop-off, такси, Uber и Bolt",
+        seoTitle: "Мадейра без машины: автобусы, такси, Uber и Bolt — гид 2026",
+        description:
+          "Как работают автобусы Мадейры после перенумерации 2026 года, что дают двухэтажные экскурсионные автобусы, как работают такси, Uber и Bolt и где каждый вариант перестаёт быть удобным.",
+        lead: "Многое на Мадейре можно увидеть без машины: есть региональная сеть автобусов, открытые экскурсионные автобусы в Фуншале, такси со счётчиком и приложения Uber и Bolt. Вот как работает каждый вариант, сколько стоит и где становится неудобным — от человека, который каждый день ездит по острову.",
+        sections: [
+          {
+            heading: "Короткий ответ",
+            paragraphs: [],
+            list: [
+              "Фуншал, Камара-де-Лобуш, Кабу-Жиран и южное побережье: хватит автобусов и экскурсионного автобуса",
+              "Короткие поездки по Фуншалу, окрестностям и в аэропорт: такси, Uber или Bolt",
+              "Рассвет на Пику-ду-Арейру, Фанал, северное побережье и несколько мест за день: автобусы не успевают, а такси становится дорогим — здесь имеет смысл личный день с водителем",
+            ],
+          },
+          {
+            heading: "Рейсовые автобусы: как работает сеть",
+            paragraphs: [
+              "Сейчас автобусы острова ходят под одной маркой SIGA, в которой три перевозчика: Horários do Funchal — город и центральные горы, SIGA Rodoeste — запад и северо-западное побережье, CAM — восток и аэропорт. Одна поездка стоит около 1,95 € в пределах одного муниципалитета и 2,60 € между муниципалитетами; у автобуса в аэропорт свой тариф.",
+              "Автобус — самый дешёвый транспорт, а прибрежные маршруты красивы: дорога из Фуншала в Рибейру-Браву и дальше на запад идёт высоко над океаном.",
+            ],
+            list: [
+              "Фуншал → Камара-де-Лобуш: частые автобусы, около 20 минут",
+              "Фуншал → Машику и восток: регулярное движение, около 45 минут",
+              "Фуншал → Сантана: около 1,5 часа",
+              "Фуншал → Порту-Мониш: 2,5–3 часа, всего несколько рейсов в день",
+            ],
+          },
+          {
+            heading: "Двухэтажные экскурсионные автобусы",
+            paragraphs: [
+              "В Фуншале две компании возят на двухэтажных автобусах hop-on hop-off — Yellow Bus и City Sightseeing. С открытого второго этажа широкий вид на залив, старый город и холмы; аудиогид работает на многих языках, в том числе на русском. Маршруты охватывают Фуншал, Камара-де-Лобуш и Кабу-Жиран, билеты — примерно от 19–26 € на один-два дня. Для первого дня в Фуншале это приятный и спокойный вариант.",
+            ],
+          },
+          {
+            heading: "Такси, Uber и Bolt",
+            paragraphs: [
+              "Такси со счётчиком ждут на стоянках в Фуншале и в аэропорту; поездка из аэропорта в Фуншал стоит около 30 €. Uber и Bolt работают в Фуншале и окрестностях: цена видна до поездки, оплата картой. Чтобы проехать через город или вернуться в отель после ужина — это самый быстрый вариант.",
+            ],
+          },
+          {
+            heading: "На что обратить внимание с автобусами",
+            paragraphs: [
+              "9 марта 2026 года всем маршрутам острова дали новые номера: например, 80-й в Порту-Мониш через Калету стал 380-м. Google Карты, старые путеводители и некоторые остановки ещё показывают старые номера и расписание — автобуса, которого вы ждёте, под этим номером может уже не быть.",
+            ],
+            list: [
+              "Проверяйте расписание в день поездки на сайте SIGA, а не только в Google Картах",
+              "За пределами южного побережья рейсов мало; последний автобус с севера уходит рано, и если на него опоздать, придётся брать долгое и дорогое такси",
+              "В воскресенье и праздники автобусы ходят реже",
+              "Автобусы не ходят на вершину Пику-ду-Арейру, в Фанал и на плато Пол-да-Серра",
+            ],
+          },
+          {
+            heading: "На что обратить внимание с такси и приложениями",
+            paragraphs: [],
+            list: [
+              "В высокий сезон и в час пик машину можно ждать долго",
+              "За пределами Фуншала машин мало: в деревнях на севере вы можете быть единственным клиентом, и машина едет издалека",
+              "По нашему опыту водители приложений часто отказываются или отменяют долгие поездки в горы с пустой дорогой назад",
+              "Ожидание платное — около 15 € в час, — поэтому держать такси, пока вы гуляете или купаетесь, быстро выходит дорого",
+            ],
+          },
+          {
+            heading: "Когда день с водителем выгоднее",
+            paragraphs: [
+              "Если за день хотите увидеть два-четыре места — например, Кабу-Жиран, Фанал, Порту-Мониш и Сейшал, — автобусы не свяжут их вовремя, а в такси вы платите за каждый отрезок, ожидание и пустой обратный путь из удалённых мест. День с Павлом в Порту-Мониш и Сейшал стоит 240 € за машину до 4 гостей, с забором из отеля, ожиданием на каждой точке и маршрутом под погоду. Для троих-четверых это обычно сравнимо с цепочкой такси или дешевле — и спокойнее.",
+            ],
+          },
+        ],
+        cta: "Планируете Мадейру без машины? Напишите даты и места, которые хотите увидеть, — Павел подскажет, какие дни можно сделать на автобусе, а где стоит взять день с водителем.",
+      },
+    },
+  },
 ];
 
 export function getArticle(slug: string) {
