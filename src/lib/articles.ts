@@ -30,7 +30,7 @@ export type Article = {
 export const articles: Article[] = [
   {
     slug: "new-year-madeira",
-    updated: "2026-11-30",
+    updated: "2026-12-10",
     imageId: "fireworks",
     relatedTours: ["funchal", "sunrise", "whole-island", "east-north"],
     sources: [
@@ -46,7 +46,7 @@ export const articles: Article[] = [
     copy: {
       en: {
         title: "New Year on Madeira 2026/2027: fireworks, lights and the festive programme",
-        seoTitle: "New Year on Madeira 2026/2027: Funchal Fireworks Guide",
+        seoTitle: "Christmas & New Year in Funchal 2026/27: Market, Lights, Fireworks",
         description:
           "When the lights go on, where to watch the New Year fireworks in Funchal, what Market Night is and how to plan the festive days on Madeira.",
         lead: "From 1 December 2026 to 10 January 2027 Funchal is in festive mode: the lights, the Christmas market, Market Night and the New Year fireworks over the bay. Here is what happens when, and how to plan those days.",
@@ -99,7 +99,7 @@ export const articles: Article[] = [
       },
       de: {
         title: "Silvester auf Madeira 2026/2027: Feuerwerk, Lichter und das Festprogramm",
-        seoTitle: "Silvester auf Madeira 2026/2027: Feuerwerk in Funchal",
+        seoTitle: "Weihnachten & Silvester in Funchal 2026/27: Markt, Lichter, Feuerwerk",
         description:
           "Wann die Lichter angehen, wo man das Silvesterfeuerwerk in Funchal sieht, was die Marktnacht ist und wie man die Festtage auf Madeira plant.",
         lead: "Vom 1. Dezember 2026 bis zum 10. Januar 2027 ist Funchal im Festmodus: Lichter, Weihnachtsmarkt, Marktnacht und das Silvesterfeuerwerk über der Bucht. Hier steht, was wann passiert und wie Sie diese Tage planen.",
@@ -153,7 +153,7 @@ export const articles: Article[] = [
       fr: {
         title:
           "Nouvel An à Madère 2026/2027 : feu d’artifice, illuminations et programme des fêtes",
-        seoTitle: "Nouvel An à Madère 2026/2027 : feu d’artifice de Funchal",
+        seoTitle: "Noël et Nouvel An à Funchal 2026/27 : marché, lumières, feu d’artifice",
         description:
           "Quand s’allument les illuminations, où voir le feu d’artifice du Nouvel An à Funchal, ce qu’est la Nuit du marché et comment organiser les fêtes à Madère.",
         lead: "Du 1er décembre 2026 au 10 janvier 2027, Funchal est en fête : illuminations, marché de Noël, Nuit du marché et feu d’artifice du Nouvel An sur la baie. Voici ce qui se passe et quand, et comment organiser ces journées.",
@@ -206,7 +206,7 @@ export const articles: Article[] = [
       },
       be: {
         title: "Новы год на Мадэйры 2026/2027: феерверк, агні і святочная праграма",
-        seoTitle: "Новы год на Мадэйры 2026/2027: феерверк у Фуншале",
+        seoTitle: "Каляды і Новы год у Фуншале 2026/27: кірмаш, агні, феерверк",
         description:
           "Калі ўключаюць ілюмінацыю, адкуль глядзець навагодні феерверк у Фуншале, што такое Ноч рынку і як спланаваць святы на Мадэйры.",
         lead: "З 1 снежня 2026 па 10 студзеня 2027 года Фуншал жыве святам: ілюмінацыя, калядны кірмаш, Ноч рынку і навагодні феерверк над бухтай. Расказваем, што і калі глядзець і як спланаваць гэтыя дні.",
@@ -259,7 +259,7 @@ export const articles: Article[] = [
       },
       uk: {
         title: "Новий рік на Мадейрі 2026/2027: феєрверк, вогні та святкова програма",
-        seoTitle: "Новий рік на Мадейрі 2026/2027: феєрверк у Фуншалі",
+        seoTitle: "Різдво і Новий рік у Фуншалі 2026/27: ярмарок, вогні, феєрверк",
         description:
           "Коли вмикають ілюмінацію, звідки дивитися новорічний феєрверк у Фуншалі, що таке Ніч ринку і як спланувати свята на Мадейрі.",
         lead: "З 1 грудня 2026 по 10 січня 2027 року Фуншал живе святом: ілюмінація, різдвяний ярмарок, Ніч ринку і новорічний феєрверк над затокою. Розповідаємо, що й коли дивитися і як спланувати ці дні.",
@@ -312,7 +312,7 @@ export const articles: Article[] = [
       },
       ru: {
         title: "Новый год на Мадейре 2026/2027: фейерверк, огни и праздничная программа",
-        seoTitle: "Новый год на Мадейре 2026/2027: фейерверк в Фуншале",
+        seoTitle: "Рождество и Новый год в Фуншале 2026/27: ярмарка, огни, фейерверк",
         description:
           "Когда включают иллюминацию, где смотреть новогодний фейерверк в Фуншале, что такое Ночь рынка и как спланировать праздники на Мадейре.",
         lead: "С 1 декабря 2026 по 10 января 2027 года Фуншал живёт праздником: иллюминация, рождественский рынок, Ночь рынка и новогодний фейерверк над бухтой. Рассказываем, что и когда смотреть и как спланировать эти дни.",
@@ -3143,6 +3143,405 @@ export const articles: Article[] = [
           },
         ],
         cta: "Хочете скупатися в лавових басейнах Порту-Моніша або знайти спокійний пляж для дітей? Напишіть дати — Павло складе маршрут під вашу компанію.",
+      },
+    },
+  },
+  {
+    slug: "pr1-pico-do-areeiro-pico-ruivo",
+    updated: "2026-12-10",
+    imageId: "pico-arieiro",
+    relatedTours: ["pico-ruivo", "sunrise"],
+    sources: [
+      {
+        label: "IFCN — Recommended walking trails, fees and booking",
+        url: "https://ifcn.madeira.gov.pt/en/atividades-de-natureza/percursos-pedestres-recomendados.html",
+      },
+      {
+        label: "Visit Madeira — Everything you need to know about hiking in Madeira in 2026",
+        url: "https://visitmadeira.com/en/blog/visit-madeira/everything-you-need-to-know-about-hiking-in-madeira-in-2026/",
+      },
+      {
+        label: "SÁBADO / Lusa — PR1 reopens without restrictions on 26 June 2026",
+        url: "https://www.sabado.pt/portugal/amp/trilho-entre-pico-do-areeiro-e-pico-ruivo-na-madeira-reabre-sem-restricoes-em-26-de-junho",
+      },
+      {
+        label: "Beyond Madeira — trail status",
+        url: "https://www.beyondmadeira.com/hiking-trails-status",
+      },
+    ],
+    copy: {
+      en: {
+        title: "PR1 Pico do Areeiro to Pico Ruivo: tickets, booking and how to do the hike",
+        seoTitle: "PR1 Pico do Areeiro – Pico Ruivo: Tickets, Booking, One-Way Rule",
+        description:
+          "Is PR1 open, how much the ticket costs, how to book a time slot on SIMplifica, how long the hike takes and how to get back from Achada do Teixeira.",
+        lead: "PR1 Vereda do Areeiro is open again, but it now works differently: a paid ticket with a 30-minute entry slot, and one way only, from Pico do Areeiro to Pico Ruivo. The hardest part is no longer the ridge but getting back to your car.",
+        sections: [
+          {
+            heading: "Is PR1 open?",
+            paragraphs: [
+              "Yes. The trail was closed after the 2024 fire, reopened in spring 2026 for weekends only and has been open daily since 26 June 2026. The authorities still close it for a few days when work or weather requires, so check the status on the IFCN or Visit Madeira site the day before.",
+            ],
+          },
+          {
+            heading: "The one-way rule",
+            paragraphs: [
+              "You may walk only from Pico do Areeiro (1,818 m) towards Pico Ruivo (1,862 m), Madeira’s highest peak. Walking back the same way is not allowed. From Pico Ruivo you descend on PR1.2 to the car park at Achada do Teixeira above Santana, so the hike ends on the other side of the mountains from where it started.",
+            ],
+            list: [
+              "Pico do Areeiro → Pico Ruivo: about 7 km",
+              "With the descent to Achada do Teixeira: about 9.4 km, 3–5 hours of walking",
+              "Stone stairs, rock tunnels and exposed ridge sections; good shoes and a head for heights are needed",
+            ],
+          },
+          {
+            heading: "Ticket price",
+            paragraphs: [
+              "In 2026 PR1 costs €10.50 per person for independent hikers. Children under 12 do not pay but must still be registered. From 1 April 2027 the price for the full PR1 rises to €18. Fees for other trails are in our article on Madeira trail fees.",
+            ],
+          },
+          {
+            heading: "How to book on SIMplifica",
+            paragraphs: [
+              "Tickets are sold only online on the SIMplifica portal of the regional government. You choose the trail, the date and a 30-minute entry slot, add every person in the group and pay by card. You must start within your slot. Walking a classified trail without a booking is an offence and can lead to a fine.",
+            ],
+            list: [
+              "Book a few days ahead: sunrise slots and weekends fill first",
+              "Save the ticket on your phone: mobile internet at the top is unreliable",
+              "If the authorities close the trail, the booking is moved or refunded; a change of plans for personal reasons is not",
+            ],
+          },
+          {
+            heading: "How to get to the start and back",
+            paragraphs: [
+              "Because the hike ends at Achada do Teixeira, a rented car stays at Pico do Areeiro, about an hour’s drive away by mountain roads. Hikers solve this with a pre-booked taxi from the finish, with two cars, or with a driver who drops them at the start and meets them at the end.",
+            ],
+          },
+          {
+            heading: "What to take",
+            paragraphs: [
+              "At dawn the summit can be close to zero, with strong wind, and an hour later the sun on the ridge is fierce. Take warm layers, a windproof jacket, water and food for the whole day, sun cream and a torch for the tunnels. In fog or rain the ridge is unpleasant and slippery: it is better to move the date than to walk blind.",
+            ],
+          },
+          {
+            heading: "PR1 with Pavel",
+            paragraphs: [
+              "On the Pico do Areeiro to Pico Ruivo tour Pavel picks you up from your hotel, drops you at the start for your time slot and waits for you at Achada do Teixeira, so the one-way rule stops being a problem. About 8 hours, €240 per car for up to 4 guests; the trail ticket is bought by each guest on SIMplifica, and Pavel tells you which slot to book. If you only want the sunrise at the viewpoint without the long hike, choose the Pico do Areeiro sunrise tour.",
+            ],
+          },
+        ],
+        cta: "Want to walk PR1 without worrying about the return trip? Send your dates — Pavel will check the trail status and suggest a time slot.",
+      },
+      de: {
+        title: "PR1 Pico do Areeiro – Pico Ruivo: Tickets, Buchung und Ablauf der Wanderung",
+        seoTitle: "PR1 Pico do Areeiro – Pico Ruivo: Tickets, Buchung, Einbahnregel",
+        description:
+          "Ist der PR1 geöffnet, was kostet das Ticket, wie bucht man ein Zeitfenster bei SIMplifica, wie lange dauert die Wanderung und wie kommt man von Achada do Teixeira zurück.",
+        lead: "Der PR1 Vereda do Areeiro ist wieder offen, funktioniert aber anders als früher: kostenpflichtiges Ticket mit 30-Minuten-Zeitfenster und nur in eine Richtung, vom Pico do Areeiro zum Pico Ruivo. Schwierig ist heute nicht mehr der Grat, sondern der Rückweg zum Auto.",
+        sections: [
+          {
+            heading: "Ist der PR1 geöffnet?",
+            paragraphs: [
+              "Ja. Der Weg war nach dem Brand 2024 gesperrt, wurde im Frühjahr 2026 zunächst nur am Wochenende geöffnet und ist seit dem 26. Juni 2026 täglich offen. Bei Arbeiten oder schlechtem Wetter wird er weiterhin für einige Tage gesperrt; prüfen Sie den Status am Vortag auf der Website von IFCN oder Visit Madeira.",
+            ],
+          },
+          {
+            heading: "Die Einbahnregel",
+            paragraphs: [
+              "Gehen darf man nur vom Pico do Areeiro (1.818 m) Richtung Pico Ruivo (1.862 m), dem höchsten Gipfel Madeiras. Auf demselben Weg zurückzugehen ist nicht erlaubt. Vom Pico Ruivo steigt man über den PR1.2 zum Parkplatz Achada do Teixeira oberhalb von Santana ab – die Wanderung endet also auf der anderen Seite der Berge.",
+            ],
+            list: [
+              "Pico do Areeiro → Pico Ruivo: etwa 7 km",
+              "Mit Abstieg nach Achada do Teixeira: etwa 9,4 km, 3–5 Stunden Gehzeit",
+              "Steinstufen, Felstunnel und ausgesetzte Gratabschnitte; feste Schuhe und Schwindelfreiheit sind nötig",
+            ],
+          },
+          {
+            heading: "Ticketpreis",
+            paragraphs: [
+              "2026 kostet der PR1 für individuelle Wanderer 10,50 € pro Person. Kinder unter 12 zahlen nichts, müssen aber registriert werden. Ab dem 1. April 2027 steigt der Preis für den gesamten PR1 auf 18 €. Die Gebühren anderer Wege stehen in unserem Artikel über Wandergebühren auf Madeira.",
+            ],
+          },
+          {
+            heading: "Buchung bei SIMplifica",
+            paragraphs: [
+              "Tickets gibt es nur online im Portal SIMplifica der Regionalregierung. Sie wählen Weg, Datum und ein 30-minütiges Einlass-Zeitfenster, tragen alle Personen der Gruppe ein und zahlen per Karte. Sie müssen innerhalb Ihres Zeitfensters starten. Einen klassifizierten Weg ohne Buchung zu begehen ist eine Ordnungswidrigkeit und kann ein Bußgeld nach sich ziehen.",
+            ],
+            list: [
+              "Einige Tage im Voraus buchen: Zeitfenster zum Sonnenaufgang und am Wochenende sind zuerst weg",
+              "Ticket auf dem Handy speichern: mobiles Internet am Gipfel ist unzuverlässig",
+              "Sperren die Behörden den Weg, wird die Buchung verschoben oder erstattet; persönliche Planänderungen nicht",
+            ],
+          },
+          {
+            heading: "Anfahrt zum Start und zurück",
+            paragraphs: [
+              "Da die Wanderung in Achada do Teixeira endet, steht ein Mietwagen am Pico do Areeiro – etwa eine Stunde Fahrt über Bergstraßen entfernt. Wanderer lösen das mit einem vorbestellten Taxi ab dem Ziel, mit zwei Autos oder mit einem Fahrer, der sie am Start absetzt und am Ende abholt.",
+            ],
+          },
+          {
+            heading: "Was mitnehmen",
+            paragraphs: [
+              "Bei Sonnenaufgang kann es am Gipfel nahe null Grad und sehr windig sein, eine Stunde später brennt die Sonne auf dem Grat. Nehmen Sie warme Schichten, eine winddichte Jacke, Wasser und Essen für den ganzen Tag, Sonnencreme und eine Lampe für die Tunnel mit. Bei Nebel oder Regen ist der Grat unangenehm und rutschig – dann lieber das Datum verschieben.",
+            ],
+          },
+          {
+            heading: "Der PR1 mit Pavel",
+            paragraphs: [
+              "Bei der Tour Pico do Areeiro – Pico Ruivo holt Pavel Sie am Hotel ab, bringt Sie zu Ihrem Zeitfenster an den Start und wartet in Achada do Teixeira auf Sie – die Einbahnregel ist dann kein Problem mehr. Die Tour findet auf Englisch statt. Etwa 8 Stunden, 240 € pro Auto für bis zu 4 Gäste; das Wegeticket kauft jeder Gast selbst bei SIMplifica, Pavel sagt Ihnen, welches Zeitfenster Sie buchen sollen. Wenn Sie nur den Sonnenaufgang am Aussichtspunkt ohne lange Wanderung möchten, wählen Sie die Sonnenaufgangstour am Pico do Areeiro.",
+            ],
+          },
+        ],
+        cta: "Möchten Sie den PR1 gehen, ohne sich um den Rückweg zu kümmern? Schicken Sie Ihre Daten – Pavel prüft den Wegstatus und schlägt ein Zeitfenster vor.",
+      },
+      fr: {
+        title:
+          "PR1 Pico do Areeiro – Pico Ruivo : billets, réservation et déroulement de la randonnée",
+        seoTitle: "PR1 Pico do Areeiro – Pico Ruivo : billets, réservation, sens unique",
+        description:
+          "Le PR1 est-il ouvert, combien coûte le billet, comment réserver un créneau sur SIMplifica, combien de temps dure la randonnée et comment revenir d’Achada do Teixeira.",
+        lead: "Le PR1 Vereda do Areeiro a rouvert, mais il fonctionne autrement : billet payant avec un créneau d’entrée de 30 minutes, et dans un seul sens, du Pico do Areeiro au Pico Ruivo. Le plus difficile n’est plus la crête, mais le retour à la voiture.",
+        sections: [
+          {
+            heading: "Le PR1 est-il ouvert ?",
+            paragraphs: [
+              "Oui. Fermé après l’incendie de 2024, le sentier a rouvert au printemps 2026 le week-end seulement, puis tous les jours depuis le 26 juin 2026. Les autorités le ferment encore quelques jours en cas de travaux ou de mauvais temps : vérifiez son état la veille sur le site de l’IFCN ou de Visit Madeira.",
+            ],
+          },
+          {
+            heading: "La règle du sens unique",
+            paragraphs: [
+              "On ne peut marcher que du Pico do Areeiro (1 818 m) vers le Pico Ruivo (1 862 m), le plus haut sommet de Madère. Revenir par le même chemin est interdit. Depuis le Pico Ruivo, on descend par le PR1.2 jusqu’au parking d’Achada do Teixeira au-dessus de Santana : la randonnée se termine de l’autre côté des montagnes.",
+            ],
+            list: [
+              "Pico do Areeiro → Pico Ruivo : environ 7 km",
+              "Avec la descente vers Achada do Teixeira : environ 9,4 km, 3 à 5 heures de marche",
+              "Marches de pierre, tunnels dans la roche et passages exposés sur la crête ; bonnes chaussures et absence de vertige indispensables",
+            ],
+          },
+          {
+            heading: "Prix du billet",
+            paragraphs: [
+              "En 2026, le PR1 coûte 10,50 € par personne pour les randonneurs indépendants. Les enfants de moins de 12 ans ne paient pas mais doivent être enregistrés. À partir du 1er avril 2027, le prix du PR1 complet passe à 18 €. Les tarifs des autres sentiers sont dans notre article sur les taxes de randonnée à Madère.",
+            ],
+          },
+          {
+            heading: "Réserver sur SIMplifica",
+            paragraphs: [
+              "Les billets se vendent uniquement en ligne sur le portail SIMplifica du gouvernement régional. Vous choisissez le sentier, la date et un créneau d’entrée de 30 minutes, ajoutez chaque membre du groupe et payez par carte. Vous devez partir pendant votre créneau. Emprunter un sentier classé sans réservation est une infraction passible d’amende.",
+            ],
+            list: [
+              "Réservez quelques jours à l’avance : les créneaux du lever du soleil et du week-end partent en premier",
+              "Gardez le billet sur votre téléphone : l’internet mobile au sommet est peu fiable",
+              "Si les autorités ferment le sentier, la réservation est reportée ou remboursée ; un changement de programme personnel, non",
+            ],
+          },
+          {
+            heading: "Aller au départ et revenir",
+            paragraphs: [
+              "Comme la randonnée se termine à Achada do Teixeira, une voiture de location reste au Pico do Areeiro, à environ une heure de route de montagne. Les randonneurs s’en sortent avec un taxi réservé à l’arrivée, avec deux voitures ou avec un chauffeur qui les dépose au départ et les attend à l’arrivée.",
+            ],
+          },
+          {
+            heading: "Que prendre",
+            paragraphs: [
+              "Au lever du soleil, il peut faire près de zéro au sommet avec un vent fort, et une heure plus tard le soleil tape sur la crête. Prenez des couches chaudes, une veste coupe-vent, de l’eau et à manger pour la journée, de la crème solaire et une lampe pour les tunnels. Par brouillard ou pluie, la crête est désagréable et glissante : mieux vaut changer de date.",
+            ],
+          },
+          {
+            heading: "Le PR1 avec Pavel",
+            paragraphs: [
+              "Pour l’excursion Pico do Areeiro – Pico Ruivo, Pavel vient vous chercher à l’hôtel, vous dépose au départ pour votre créneau et vous attend à Achada do Teixeira : la règle du sens unique n’est plus un problème. L’excursion se déroule en anglais. Environ 8 heures, 240 € par voiture jusqu’à 4 personnes ; chaque participant achète son billet sur SIMplifica et Pavel vous indique quel créneau réserver. Si vous voulez seulement le lever du soleil au belvédère sans longue marche, choisissez l’excursion au lever du soleil au Pico do Areeiro.",
+            ],
+          },
+        ],
+        cta: "Envie de faire le PR1 sans vous soucier du retour ? Envoyez vos dates : Pavel vérifiera l’état du sentier et proposera un créneau.",
+      },
+      be: {
+        title: "PR1 Піку-ду-Арейру — Піку-Руйву: квіткі, браніраванне і як прайсці сцежку",
+        seoTitle: "PR1 Піку-ду-Арейру — Піку-Руйву: квіткі, бронь, рух у адзін бок",
+        description:
+          "Ці адкрыты PR1, колькі каштуе квіток, як забраніраваць час на SIMplifica, колькі ісці і як вярнуцца з Ашада-ду-Тэйшэйра.",
+        lead: "Сцежка PR1 Vereda do Areeiro зноў адкрыта, але працуе па-новаму: платны квіток з 30-хвілінным слотам уваходу і рух толькі ў адзін бок — ад Піку-ду-Арейру да Піку-Руйву. Самае складанае цяпер не грэбень, а вярнуцца да машыны.",
+        sections: [
+          {
+            heading: "Ці адкрыты PR1?",
+            paragraphs: [
+              "Так. Сцежку закрылі пасля пажару 2024 года, вясной 2026 года адкрылі толькі на выхадныя, а з 26 чэрвеня 2026 года яна адкрыта штодня. Пры рамонце ці дрэнным надвор’і яе па-ранейшаму закрываюць на некалькі дзён — правярайце статус напярэдадні на сайце IFCN або Visit Madeira.",
+            ],
+          },
+          {
+            heading: "Рух у адзін бок",
+            paragraphs: [
+              "Ісці можна толькі ад Піку-ду-Арейру (1818 м) да Піку-Руйву (1862 м), найвышэйшай вяршыні Мадэйры. Вяртацца тым жа шляхам забаронена. Ад Піку-Руйву спускаюцца па PR1.2 да стаянкі Ашада-ду-Тэйшэйра над Сантанай — паход заканчваецца з іншага боку гор.",
+            ],
+            list: [
+              "Піку-ду-Арейру → Піку-Руйву: каля 7 км",
+              "Са спускам да Ашада-ду-Тэйшэйра: каля 9,4 км, 3–5 гадзін хады",
+              "Каменныя лесвіцы, тунэлі ў скале і адкрытыя ўчасткі грэбеня: патрэбны добры абутак і адсутнасць страху вышыні",
+            ],
+          },
+          {
+            heading: "Колькі каштуе квіток",
+            paragraphs: [
+              "У 2026 годзе PR1 каштуе 10,50 € з чалавека для самастойных турыстаў. Дзеці да 12 гадоў не плацяць, але іх трэба зарэгістраваць. З 1 красавіка 2027 года поўны PR1 падаражэе да 18 €. Цэны на іншыя сцежкі — у нашым артыкуле пра зборы за сцежкі Мадэйры.",
+            ],
+          },
+          {
+            heading: "Як забраніраваць на SIMplifica",
+            paragraphs: [
+              "Квіткі прадаюцца толькі анлайн на партале SIMplifica рэгіянальнага ўрада. Выбіраеце сцежку, дату і 30-хвілінны слот уваходу, дадаеце ўсіх удзельнікаў і плаціце картай. Пачаць трэба ў межах свайго слота. Праход па класіфікаванай сцежцы без браніравання — парушэнне, за яго можна атрымаць штраф.",
+            ],
+            list: [
+              "Браніруйце за некалькі дзён: слоты на світанку і ў выхадныя заканчваюцца першымі",
+              "Захавайце квіток у тэлефоне: мабільны інтэрнэт наверсе ненадзейны",
+              "Калі ўлады закрываюць сцежку, бронь пераносяць або вяртаюць грошы; пры асабістай змене планаў — не",
+            ],
+          },
+          {
+            heading: "Як дабрацца да старту і назад",
+            paragraphs: [
+              "Паход заканчваецца ў Ашада-ду-Тэйшэйра, а арандаваная машына застаецца на Піку-ду-Арейру — прыкладна гадзіна язды па горных дарогах. Праблему вырашаюць таксі, загадзя замоўленым да фінішу, дзвюма машынамі або вадзіцелем, які высаджвае на старце і сустракае на фінішы.",
+            ],
+          },
+          {
+            heading: "Што ўзяць з сабой",
+            paragraphs: [
+              "На світанку на вяршыні можа быць каля нуля і моцны вецер, а праз гадзіну на грэбені паліць сонца. Вазьміце цёплыя пласты адзення, вятроўку, ваду і ежу на ўвесь дзень, крэм ад сонца і ліхтарык для тунэляў. У туман ці дождж на грэбені непрыемна і слізка — лепш перанесці дату.",
+            ],
+          },
+          {
+            heading: "PR1 з Паўлам",
+            paragraphs: [
+              "На туры «Піку-ду-Арейру — Піку-Руйву» Павел забірае вас з гатэля, прывозіць на старт да вашага слота і чакае ў Ашада-ду-Тэйшэйра — правіла руху ў адзін бок перастае быць праблемай. Каля 8 гадзін, 240 € за машыну да 4 гасцей; квіток на сцежку кожны госць купляе сам на SIMplifica, Павел падкажа, які слот браць. Калі хочаце толькі світанак на аглядной пляцоўцы без доўгага паходу, выбірайце тур «Світанак на Піку-ду-Арейру».",
+            ],
+          },
+        ],
+        cta: "Хочаце прайсці PR1 і не думаць пра дарогу назад? Напішыце даты — Павел праверыць статус сцежкі і прапануе слот.",
+      },
+      uk: {
+        title: "PR1 Піку-ду-Арейру — Піку-Руйву: квитки, бронювання і як пройти стежку",
+        seoTitle: "PR1 Піку-ду-Арейру — Піку-Руйву: квитки, бронь, рух в один бік",
+        description:
+          "Чи відкрита PR1, скільки коштує квиток, як забронювати час на SIMplifica, скільки йти і як повернутися з Ашада-ду-Тейшейра.",
+        lead: "Стежка PR1 Vereda do Areeiro знову відкрита, але працює по-новому: платний квиток із 30-хвилинним слотом входу й рух лише в один бік — від Піку-ду-Арейру до Піку-Руйву. Найскладніше тепер не хребет, а повернутися до машини.",
+        sections: [
+          {
+            heading: "Чи відкрита PR1?",
+            paragraphs: [
+              "Так. Стежку закрили після пожежі 2024 року, навесні 2026 року відкрили лише на вихідні, а з 26 червня 2026 року вона відкрита щодня. Під час робіт чи негоди її досі закривають на кілька днів — перевіряйте статус напередодні на сайті IFCN або Visit Madeira.",
+            ],
+          },
+          {
+            heading: "Рух в один бік",
+            paragraphs: [
+              "Йти можна лише від Піку-ду-Арейру (1818 м) до Піку-Руйву (1862 м), найвищої вершини Мадейри. Повертатися тим самим шляхом заборонено. Від Піку-Руйву спускаються стежкою PR1.2 до стоянки Ашада-ду-Тейшейра над Сантаною — похід закінчується з іншого боку гір.",
+            ],
+            list: [
+              "Піку-ду-Арейру → Піку-Руйву: близько 7 км",
+              "Зі спуском до Ашада-ду-Тейшейра: близько 9,4 км, 3–5 годин ходу",
+              "Кам’яні сходи, тунелі в скелі та відкриті ділянки хребта: потрібні добре взуття й відсутність страху висоти",
+            ],
+          },
+          {
+            heading: "Скільки коштує квиток",
+            paragraphs: [
+              "У 2026 році PR1 коштує 10,50 € з людини для самостійних туристів. Діти до 12 років не платять, але їх треба зареєструвати. З 1 квітня 2027 року повна PR1 подорожчає до 18 €. Ціни на інші стежки — у нашій статті про збори за стежки Мадейри.",
+            ],
+          },
+          {
+            heading: "Як забронювати на SIMplifica",
+            paragraphs: [
+              "Квитки продають лише онлайн на порталі SIMplifica регіонального уряду. Обираєте стежку, дату й 30-хвилинний слот входу, додаєте всіх учасників і платите карткою. Почати треба в межах свого слота. Прохід класифікованою стежкою без бронювання — порушення, за нього можна отримати штраф.",
+            ],
+            list: [
+              "Бронюйте за кілька днів: слоти на світанку та у вихідні закінчуються першими",
+              "Збережіть квиток у телефоні: мобільний інтернет нагорі ненадійний",
+              "Якщо влада закриває стежку, бронь переносять або повертають гроші; при особистій зміні планів — ні",
+            ],
+          },
+          {
+            heading: "Як дістатися до старту й назад",
+            paragraphs: [
+              "Похід закінчується в Ашада-ду-Тейшейра, а орендована машина лишається на Піку-ду-Арейру — приблизно година їзди гірськими дорогами. Проблему вирішують таксі, заздалегідь замовленим до фінішу, двома машинами або водієм, який висаджує на старті й зустрічає на фініші.",
+            ],
+          },
+          {
+            heading: "Що взяти з собою",
+            paragraphs: [
+              "На світанку на вершині може бути близько нуля й сильний вітер, а за годину на хребті пече сонце. Візьміть теплі шари одягу, вітрівку, воду та їжу на весь день, крем від сонця й ліхтарик для тунелів. У туман чи дощ на хребті неприємно й слизько — краще перенести дату.",
+            ],
+          },
+          {
+            heading: "PR1 з Павлом",
+            paragraphs: [
+              "На турі «Піку-ду-Арейру — Піку-Руйву» Павло забирає вас із готелю, привозить на старт до вашого слота й чекає в Ашада-ду-Тейшейра — правило руху в один бік перестає бути проблемою. Близько 8 годин, 240 € за машину до 4 гостей; квиток на стежку кожен гість купує сам на SIMplifica, Павло підкаже, який слот брати. Якщо хочете лише світанок на оглядовому майданчику без довгого походу, обирайте тур «Світанок на Піку-ду-Арейру».",
+            ],
+          },
+        ],
+        cta: "Хочете пройти PR1 і не думати про дорогу назад? Напишіть дати — Павло перевірить статус стежки й запропонує слот.",
+      },
+      ru: {
+        title: "PR1 Пику-ду-Арейру — Пику-Руйву: билеты, бронирование и как пройти тропу",
+        seoTitle: "PR1 Пику-ду-Арейру — Пику-Руйву: билеты, бронь, движение в одну сторону",
+        description:
+          "Открыта ли PR1, сколько стоит билет, как забронировать время на SIMplifica, сколько идти и как вернуться из Ашада-ду-Тейшейра.",
+        lead: "Тропа PR1 Vereda do Areeiro снова открыта, но работает по-новому: платный билет с 30-минутным слотом входа и движение только в одну сторону — от Пику-ду-Арейру к Пику-Руйву. Самое сложное теперь не хребет, а вернуться к машине.",
+        sections: [
+          {
+            heading: "Открыта ли PR1?",
+            paragraphs: [
+              "Да. Тропу закрыли после пожара 2024 года, весной 2026 года открыли только по выходным, а с 26 июня 2026 года она открыта ежедневно. При работах или непогоде её по-прежнему закрывают на несколько дней — проверяйте статус накануне на сайте IFCN или Visit Madeira.",
+            ],
+          },
+          {
+            heading: "Движение в одну сторону",
+            paragraphs: [
+              "Идти можно только от Пику-ду-Арейру (1818 м) к Пику-Руйву (1862 м), высшей точке Мадейры. Возвращаться тем же путём запрещено. От Пику-Руйву спускаются по тропе PR1.2 к стоянке Ашада-ду-Тейшейра над Сантаной — поход заканчивается с другой стороны гор.",
+            ],
+            list: [
+              "Пику-ду-Арейру → Пику-Руйву: около 7 км",
+              "Со спуском к Ашада-ду-Тейшейра: около 9,4 км, 3–5 часов ходьбы",
+              "Каменные лестницы, тоннели в скале и открытые участки хребта: нужны хорошая обувь и отсутствие страха высоты",
+            ],
+          },
+          {
+            heading: "Сколько стоит билет",
+            paragraphs: [
+              "В 2026 году PR1 стоит 10,50 € с человека для самостоятельных туристов. Дети до 12 лет не платят, но их нужно зарегистрировать. С 1 апреля 2027 года полная PR1 подорожает до 18 €. Цены на другие тропы — в нашей статье о сборах за тропы Мадейры.",
+            ],
+          },
+          {
+            heading: "Как забронировать на SIMplifica",
+            paragraphs: [
+              "Билеты продаются только онлайн на портале SIMplifica регионального правительства. Выбираете тропу, дату и 30-минутный слот входа, добавляете всех участников и платите картой. Начать нужно в пределах своего слота. Проход по классифицированной тропе без бронирования — нарушение, за него можно получить штраф.",
+            ],
+            list: [
+              "Бронируйте за несколько дней: слоты на рассвете и в выходные заканчиваются первыми",
+              "Сохраните билет в телефоне: мобильный интернет наверху ненадёжен",
+              "Если власти закрывают тропу, бронь переносят или возвращают деньги; при личной смене планов — нет",
+            ],
+          },
+          {
+            heading: "Как добраться до старта и обратно",
+            paragraphs: [
+              "Поход заканчивается в Ашада-ду-Тейшейра, а арендованная машина остаётся на Пику-ду-Арейру — примерно час езды по горным дорогам. Проблему решают такси, заранее заказанным к финишу, двумя машинами или водителем, который высаживает на старте и встречает на финише.",
+            ],
+          },
+          {
+            heading: "Что взять с собой",
+            paragraphs: [
+              "На рассвете на вершине может быть около нуля и сильный ветер, а через час на хребте палит солнце. Возьмите тёплые слои одежды, ветровку, воду и еду на весь день, крем от солнца и фонарик для тоннелей. В туман или дождь на хребте неприятно и скользко — лучше перенести дату.",
+            ],
+          },
+          {
+            heading: "PR1 с Павлом",
+            paragraphs: [
+              "На туре «Пику-ду-Арейру — Пику-Руйву» Павел забирает вас из отеля, привозит на старт к вашему слоту и ждёт в Ашада-ду-Тейшейра — правило движения в одну сторону перестаёт быть проблемой. Около 8 часов, 240 € за машину до 4 гостей; билет на тропу каждый гость покупает сам на SIMplifica, Павел подскажет, какой слот брать. Если хотите только рассвет на смотровой площадке без долгого похода, выбирайте тур «Рассвет на Пику-ду-Арейру».",
+            ],
+          },
+        ],
+        cta: "Хотите пройти PR1 и не думать о дороге назад? Напишите даты — Павел проверит статус тропы и предложит слот.",
       },
     },
   },
