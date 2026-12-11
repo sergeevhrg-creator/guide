@@ -84,9 +84,10 @@ export function GuideDownload({ location }: { location: string }) {
 
   return (
     <section
+      id="guide-download"
       aria-label={t.title}
       data-track-location={`guide_${location}`}
-      className="overflow-hidden rounded-2xl border border-mosaic-ocean/30 bg-mosaic-deep text-primary-foreground"
+      className="scroll-mt-24 overflow-hidden rounded-2xl border border-mosaic-ocean/30 bg-mosaic-deep text-primary-foreground"
     >
       <div className="grid gap-6 p-6 sm:p-8 lg:grid-cols-[1fr_1.1fr] lg:items-center">
         <div>
