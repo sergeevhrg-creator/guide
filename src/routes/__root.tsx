@@ -101,6 +101,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { name: "author", content: "Pavel Sergeev" },
       { name: "google", content: "notranslate" },
+      { name: "yandex-verification", content: "530efb4b260bb0b4" },
       { property: "og:title", content: "Madeira Mosaic" },
       { property: "og:site_name", content: "Madeira Mosaic" },
       {
