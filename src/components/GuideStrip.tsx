@@ -26,7 +26,7 @@ export function GuideStrip() {
   if (!pdf || !guideCopy(lang) || !label) return null;
 
   function open(event: React.MouseEvent<HTMLAnchorElement>) {
-    track("cta_click", { cta: "guide_strip", lang });
+    track("cta_click", { cta_location: "guide_strip", lang });
     const target = document.getElementById("guide-download");
     if (target) {
       event.preventDefault();
