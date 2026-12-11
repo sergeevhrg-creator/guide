@@ -1,3 +1,4 @@
+import { GuideStrip } from "@/components/GuideStrip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
   Outlet,
@@ -213,6 +214,7 @@ function RootComponent() {
     <QueryClientProvider client={queryClient}>
       <LanguageProvider>
         {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
+        <GuideStrip />
         <Outlet />
         <LegalFooter />
         <CookieConsent />
