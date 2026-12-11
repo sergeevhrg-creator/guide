@@ -1,3 +1,4 @@
+import { GuideDownload } from "@/components/GuideDownload";
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import { ArrowLeft, ExternalLink } from "lucide-react";
 
@@ -297,6 +298,10 @@ function ArticlePage() {
                 </ul>
               </nav>
             )}
+
+            <div className="mt-12">
+              <GuideDownload location={`article_${article.slug}`} />
+            </div>
 
             <section
               id="request"

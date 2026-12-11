@@ -1,3 +1,4 @@
+import { GuideDownload } from "@/components/GuideDownload";
 import { localizedSeoLinks } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useRef, useState } from "react";
@@ -634,6 +635,11 @@ function HomePage() {
             </div>
           </div>
         </section>
+        <div className="bg-background px-4 pt-16 sm:px-6 sm:pt-24">
+          <div className="mx-auto max-w-5xl">
+            <GuideDownload location="home" />
+          </div>
+        </div>
         <section id="guide" className="scroll-mt-24 bg-background py-16 sm:py-24">
           <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
             <div className="lg:col-span-5">

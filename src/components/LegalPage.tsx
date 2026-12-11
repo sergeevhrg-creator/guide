@@ -7,7 +7,8 @@ const privacy = {
     title: "Конфиденциальность",
     intro: "Здесь описано фактическое обращение с данными на сайте Madeira Mosaic.",
     sections: [
-      "Контактная форма не отправляет и не сохраняет данные на сервере сайта. Она составляет сообщение и открывает выбранный мессенджер; отправку выполняете вы.",
+      "Сайт не хранит данные форм на собственном сервере. Копия заполненной заявки (имя, контакт, текст) отправляется Павлу на email через сервис Web3Forms, а затем открывается выбранный мессенджер; отправку в мессенджер выполняете вы.",
+      "Если вы скачиваете путеводитель по Мадейре, вы указываете имя, email и WhatsApp и отдельно соглашаетесь получать полезные советы о Мадейре по email и в WhatsApp (статья 6(1)(a) GDPR). Эти данные отправляются Павлу через Web3Forms и используются только для этих сообщений и ответов на ваши вопросы. Отписаться и отозвать согласие можно в любой момент — напишите в WhatsApp или ответьте на письмо.",
       "Если вы отправляете сообщение, оно может содержать ваше имя, контакт и сведения, которые вы указали самостоятельно. Они используются только для ответа, обсуждения маршрута и возможного бронирования.",
       "Когда вы обращаетесь по поводу маршрута или возможного бронирования, обработка нужна, чтобы по вашему запросу обсудить условия до заключения договора (статья 6(1)(b) GDPR). Рекламные сообщения без отдельного добровольного согласия не отправляются.",
       "WhatsApp и Telegram являются внешними сервисами и обрабатывают данные по собственным правилам конфиденциальности. Перед отправкой сообщения вы покидаете сайт Madeira Mosaic.",
@@ -21,7 +22,8 @@ const privacy = {
     title: "Privacy",
     intro: "This notice describes how the Madeira Mosaic website actually handles information.",
     sections: [
-      "The contact form does not send or store your data on the website’s own server. It prepares a message and opens your chosen messenger; you decide whether to send it.",
+      "The website does not store form data on its own server. A copy of a completed enquiry (name, contact, text) is emailed to Pavel through the Web3Forms service, and then your chosen messenger opens; you decide whether to send the messenger message.",
+      "If you download the Madeira guide, you give your name, email and WhatsApp number and separately agree to receive useful Madeira tips by email and WhatsApp (Article 6(1)(a) GDPR). This data is sent to Pavel through Web3Forms and used only for these messages and replies to your questions. You can unsubscribe and withdraw consent at any time by writing on WhatsApp or replying to an email.",
       "If you send the message, it may contain your name, contact details and information you provide voluntarily. It is used only to reply, discuss a route and consider a possible booking.",
       "When you contact us about a route or possible booking, processing is necessary to discuss the arrangements at your request before entering into a contract (Article 6(1)(b) GDPR). No marketing messages are sent without separate, freely given consent.",
       "WhatsApp and Telegram are external services and process data under their own privacy policies. You leave the Madeira Mosaic website before sending a message.",
@@ -36,7 +38,7 @@ const privacy = {
     intro:
       "Dieser Hinweis beschreibt, wie die Website Madeira Mosaic tatsächlich mit Informationen umgeht.",
     sections: [
-      "Das Kontaktformular sendet oder speichert Ihre Daten nicht auf dem eigenen Server der Website. Es bereitet eine Nachricht vor und öffnet den von Ihnen gewählten Messenger; Sie entscheiden, ob Sie sie senden.",
+      "Die Website speichert Formulardaten nicht auf einem eigenen Server. Eine Kopie einer ausgefüllten Anfrage (Name, Kontakt, Text) wird über den Dienst Web3Forms per E-Mail an Pavel gesendet; danach öffnet sich der gewählte Messenger, und Sie entscheiden, ob Sie die Nachricht senden.",
       "Wenn Sie die Nachricht senden, kann sie Ihren Namen, Ihre Kontaktdaten und freiwillig gemachte Angaben enthalten. Sie wird nur verwendet, um zu antworten, eine Route zu besprechen und eine mögliche Buchung zu prüfen.",
       "Wenn Sie uns wegen einer Route oder einer möglichen Buchung kontaktieren, ist die Verarbeitung erforderlich, um auf Ihre Anfrage hin die Einzelheiten vor einem Vertragsabschluss zu besprechen (Art. 6 Abs. 1 lit. b DSGVO). Werbenachrichten werden nicht ohne gesonderte, freiwillige Einwilligung versendet.",
       "WhatsApp und Telegram sind externe Dienste und verarbeiten Daten nach ihren eigenen Datenschutzrichtlinien. Vor dem Senden einer Nachricht verlassen Sie die Website Madeira Mosaic.",
@@ -50,7 +52,7 @@ const privacy = {
     title: "Confidentialité",
     intro: "Cet avis décrit comment le site Madeira Mosaic traite réellement les informations.",
     sections: [
-      "Le formulaire de contact n’envoie ni ne stocke vos données sur le serveur du site. Il prépare un message et ouvre la messagerie de votre choix ; c’est vous qui décidez de l’envoyer.",
+      "Le site ne stocke pas les données des formulaires sur son propre serveur. Une copie de la demande remplie (nom, contact, texte) est envoyée par e-mail à Pavel via le service Web3Forms, puis la messagerie choisie s’ouvre ; c’est vous qui décidez d’y envoyer le message.",
       "Si vous envoyez le message, il peut contenir votre nom, vos coordonnées et les informations que vous fournissez volontairement. Il sert uniquement à vous répondre, à discuter d’un itinéraire et à étudier une éventuelle réservation.",
       "Lorsque vous nous contactez au sujet d’un itinéraire ou d’une réservation, le traitement est nécessaire pour discuter des modalités à votre demande avant la conclusion d’un contrat (article 6, paragraphe 1, point b du RGPD). Aucun message commercial n’est envoyé sans consentement distinct et libre.",
       "WhatsApp et Telegram sont des services externes qui traitent les données selon leurs propres politiques de confidentialité. Vous quittez le site Madeira Mosaic avant d’envoyer un message.",
@@ -64,7 +66,8 @@ const privacy = {
     title: "Канфідэнцыяльнасць",
     intro: "Тут апісана фактычная апрацоўка даных на сайце Madeira Mosaic.",
     sections: [
-      "Кантактная форма не адпраўляе і не захоўвае даныя на серверы сайта. Яна складае паведамленне і адкрывае выбраны мэсенджар; адпраўку выконваеце вы.",
+      "Сайт не захоўвае даныя формаў на ўласным серверы. Копія запоўненай заяўкі (імя, кантакт, тэкст) адпраўляецца Паўлу на email праз сэрвіс Web3Forms, а затым адкрываецца выбраны мэсенджар; адпраўку ў мэсенджар выконваеце вы.",
+      "Калі вы спампоўваеце даведнік па Мадэйры, вы ўказваеце імя, email і WhatsApp і асобна згаджаецеся атрымліваць карысныя парады пра Мадэйру па email і ў WhatsApp (артыкул 6(1)(a) GDPR). Гэтыя даныя адпраўляюцца Паўлу праз Web3Forms і выкарыстоўваюцца толькі для гэтых паведамленняў і адказаў на вашы пытанні. Адпісацца і адклікаць згоду можна ў любы момант — напішыце ў WhatsApp або адкажыце на ліст.",
       "Калі вы адпраўляеце паведамленне, яно можа ўтрымліваць ваша імя, кантакт і звесткі, якія вы паведамілі добраахвотна. Яны выкарыстоўваюцца толькі для адказу, абмеркавання маршруту і магчымага браніравання.",
       "Калі вы звяртаецеся наконт маршруту або магчымага браніравання, апрацоўка патрэбна, каб па вашым запыце абмеркаваць умовы да заключэння дамовы (артыкул 6(1)(b) GDPR). Рэкламныя паведамленні без асобнай добраахвотнай згоды не адпраўляюцца.",
       "WhatsApp і Telegram — знешнія сэрвісы, якія апрацоўваюць даныя паводле ўласных палітык прыватнасці. Перад адпраўкай паведамлення вы пакідаеце сайт Madeira Mosaic.",
@@ -78,7 +81,8 @@ const privacy = {
     title: "Конфіденційність",
     intro: "Тут описано фактичне поводження з даними на сайті Madeira Mosaic.",
     sections: [
-      "Контактна форма не надсилає й не зберігає дані на сервері сайту. Вона складає повідомлення та відкриває вибраний месенджер; надсилання виконуєте ви.",
+      "Сайт не зберігає дані форм на власному сервері. Копія заповненої заявки (ім’я, контакт, текст) надсилається Павлу на email через сервіс Web3Forms, а потім відкривається вибраний месенджер; надсилання в месенджер виконуєте ви.",
+      "Якщо ви завантажуєте путівник по Мадейрі, ви вказуєте ім’я, email і WhatsApp та окремо погоджуєтеся отримувати корисні поради про Мадейру на email і у WhatsApp (стаття 6(1)(a) GDPR). Ці дані надсилаються Павлу через Web3Forms і використовуються лише для цих повідомлень і відповідей на ваші запитання. Відписатися й відкликати згоду можна будь-коли — напишіть у WhatsApp або дайте відповідь на лист.",
       "Якщо ви надсилаєте повідомлення, воно може містити ваше ім’я, контакт і відомості, які ви надали добровільно. Вони використовуються лише для відповіді, обговорення маршруту та можливого бронювання.",
       "Коли ви звертаєтеся щодо маршруту або можливого бронювання, обробка потрібна, щоб на ваш запит обговорити умови до укладення договору (стаття 6(1)(b) GDPR). Рекламні повідомлення без окремої добровільної згоди не надсилаються.",
       "WhatsApp і Telegram є зовнішніми сервісами та обробляють дані за власними політиками конфіденційності. Перед надсиланням повідомлення ви залишаєте сайт Madeira Mosaic.",
