@@ -15,7 +15,6 @@ import { publicTourParagraphs, tourExtrasNote } from "@/lib/tour-pricing";
 import { TourPrice } from "@/components/TourPrice";
 import { trailFeeNote } from "@/lib/trail-fees";
 import { generatedTourCovers } from "@/lib/generated-tour-covers";
-import photoTourCover from "@/assets/sales/31-photo-tour-madeira-textless-v1.webp";
 
 export const featuredTourIds = ["sunrise", "family-west", "funchal", "fanal"] as const;
 export const discussRoute: Record<Lang, string> = {
@@ -203,68 +202,27 @@ export function TourDetailsDialog({
 }
 
 const neutralPhotos: Record<string, ImageId> = {
-  sunrise: "pico-arieiro",
+  sunrise: "own-pico-arieiro",
   balcoes: "balcoes",
   "family-west": "porto-moniz",
-  "east-north": "sao-lourenco",
+  "east-north": "own-sao-lourenco-cliffs",
   funchal: "santa-catarina-exterior",
-  "rum-surf": "engenhos",
-  "screen-free": "levada",
+  "rum-surf": "own-rum",
+  "screen-free": "own-tornos",
   wine: "vineyard",
   food: "food",
-  curral: "pico-arieiro",
-  fanal: "fanal",
+  curral: "own-curral",
+  fanal: "own-fanal",
   camara: "camara-de-lobos",
   blandys: "blandys-wine-lodge",
   "cruise-one": "cabo-girao",
-  "cruise-two": "porto-moniz",
-  "photo-tour": "sao-lourenco",
-  "levada-25-fontes": "levada",
-  "pico-ruivo": "pico-arieiro",
-  "caldeirao-verde": "balcoes",
-  "whole-island": "home-coast",
-  "christmas-lights": "fireworks",
-};
-const photoTourArtCopy: Record<
-  Lang,
-  { badge: string; title: string; places: string; alt: string }
-> = {
-  ru: {
-    badge: "ФОТОМАРШРУТ",
-    title: "Фотосессия на Мадейре",
-    places: "Океан · горы · лес",
-    alt: "Иллюстрация фотосессии на океанской смотровой Мадейры",
-  },
-  en: {
-    badge: "PHOTO TOUR",
-    title: "Madeira photo tour",
-    places: "Ocean · mountains · forest",
-    alt: "Illustration of a photo session at a Madeira Atlantic viewpoint",
-  },
-  de: {
-    badge: "FOTOTOUR",
-    title: "Fototour auf Madeira",
-    places: "Ozean · Berge · Wald",
-    alt: "Illustration eines Fotoshootings an einem Atlantik-Aussichtspunkt auf Madeira",
-  },
-  fr: {
-    badge: "SORTIE PHOTO",
-    title: "Sortie photo à Madère",
-    places: "Océan · montagnes · forêt",
-    alt: "Illustration d’une séance photo sur un belvédère de l’Atlantique à Madère",
-  },
-  be: {
-    badge: "ФОТАМАРШРУТ",
-    title: "Фотасесія на Мадэйры",
-    places: "Акіян · горы · лес",
-    alt: "Ілюстрацыя фотасесіі на акіянскай агляднай пляцоўцы Мадэйры",
-  },
-  uk: {
-    badge: "ФОТОМАРШРУТ",
-    title: "Фотосесія на Мадейрі",
-    places: "Океан · гори · ліс",
-    alt: "Ілюстрація фотосесії на океанському оглядовому майданчику Мадейри",
-  },
+  "cruise-two": "own-sao-lourenco-peninsula",
+  "photo-tour": "own-valley-light",
+  "levada-25-fontes": "own-risco",
+  "pico-ruivo": "own-pico-ruivo",
+  "caldeirao-verde": "own-queimadas",
+  "whole-island": "own-central-mountains",
+  "christmas-lights": "own-christmas",
 };
 export const introductionTitle = {
   ru: "Давайте знакомиться — меня зовут Павел",
@@ -387,41 +345,9 @@ function firstPersonDetail(tour: SalesTour, lang: Lang) {
     .filter(Boolean)
     .join("\n\n");
 }
-function PhotoTourArt({ lang }: { lang: Lang }) {
-  const copy = photoTourArtCopy[lang];
-  return (
-    <div className="relative isolate aspect-[4/5] w-full overflow-hidden bg-mosaic-deep">
-      <img
-        src={photoTourCover}
-        alt={copy.alt}
-        width={960}
-        height={1200}
-        loading="lazy"
-        className="absolute inset-0 h-full w-full object-cover"
-      />
-      <div
-        aria-hidden
-        className="absolute inset-0 bg-gradient-to-t from-mosaic-deep/95 via-mosaic-deep/15 to-transparent"
-      />
-      <span
-        aria-hidden="true"
-        className="absolute left-4 top-4 rounded-full border border-white/30 bg-mosaic-deep/75 px-3 py-1 text-xs font-extrabold tracking-[0.12em] text-white backdrop-blur-sm sm:left-5 sm:top-5"
-      >
-        {copy.badge}
-      </span>
-      <div aria-hidden="true" className="absolute inset-x-0 bottom-0 p-5 text-white sm:p-6">
-        <p className="font-display text-2xl font-extrabold leading-tight sm:text-3xl">
-          {copy.title}
-        </p>
-        <p className="mt-2 text-sm font-bold text-white/85">{copy.places}</p>
-      </div>
-    </div>
-  );
-}
 function TourArt({ tour }: { tour: SalesTour }) {
   const { lang } = useLang();
   const photo = imageCredits[neutralPhotos[tour.id] ?? "home-coast"];
-  if (tour.id === "photo-tour") return <PhotoTourArt lang={lang} />;
   const generatedCover = generatedTourCovers[tour.id];
   if (generatedCover)
     return (

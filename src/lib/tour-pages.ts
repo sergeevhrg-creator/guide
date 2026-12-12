@@ -42,7 +42,7 @@ export const tourPages = [
   {
     tourId: "sunrise",
     slug: "pico-do-areeiro-sunrise",
-    imageId: "pico-arieiro",
+    imageId: "own-pico-arieiro",
     h1: {
       en: "Pico do Areeiro Sunrise Private Tour",
       de: "Private Sonnenaufgangstour am Pico do Areeiro",
@@ -111,7 +111,7 @@ export const tourPages = [
   {
     tourId: "east-north",
     slug: "east-madeira-sao-lourenco-faial",
-    imageId: "sao-lourenco",
+    imageId: "own-sao-lourenco-cliffs",
     h1: {
       en: "East Madeira: São Lourenço, Machico and Faial",
       de: "Ost-Madeira: São Lourenço, Machico und Faial",
@@ -157,7 +157,7 @@ export const tourPages = [
   {
     tourId: "rum-surf",
     slug: "porto-da-cruz-engenhos-do-norte",
-    imageId: "engenhos",
+    imageId: "own-rum",
     h1: {
       en: "Porto da Cruz and Engenhos do Norte Private Tour",
       de: "Private Tour nach Porto da Cruz und zu Engenhos do Norte",
@@ -180,7 +180,7 @@ export const tourPages = [
   {
     tourId: "screen-free",
     slug: "levada-dos-tornos-north-coast",
-    imageId: "levada",
+    imageId: "own-tornos",
     h1: {
       en: "Levada dos Tornos and North Coast Private Tour",
       de: "Private Tour Levada dos Tornos und Nordküste",
@@ -249,7 +249,7 @@ export const tourPages = [
   {
     tourId: "curral",
     slug: "eira-do-serrado-curral-das-freiras",
-    imageId: "pico-arieiro",
+    imageId: "own-curral",
     h1: {
       en: "Eira do Serrado and Curral das Freiras Private Tour",
       de: "Private Tour nach Eira do Serrado und Curral das Freiras",
@@ -272,7 +272,7 @@ export const tourPages = [
   {
     tourId: "fanal",
     slug: "fanal-northwest",
-    imageId: "fanal",
+    imageId: "own-fanal",
     h1: {
       en: "Fanal Forest and Northwest Madeira Private Tour",
       de: "Private Tour in den Wald von Fanal und in den Nordwesten Madeiras",
@@ -373,7 +373,7 @@ export const tourPages = [
   {
     tourId: "cruise-two",
     slug: "madeira-two-day-cruise-tour",
-    imageId: "porto-moniz",
+    imageId: "own-sao-lourenco-peninsula",
     kind: "cruise",
     h1: {
       en: "Two-Day Private Madeira Shore Excursion",
@@ -405,7 +405,7 @@ export const tourPages = [
   {
     tourId: "photo-tour",
     slug: "madeira-photo-session-tour",
-    imageId: "sao-lourenco",
+    imageId: "own-valley-light",
     kind: "photo",
     h1: {
       en: "Madeira Photo Tour through Scenic Island Locations",
@@ -429,7 +429,7 @@ export const tourPages = [
   {
     tourId: "levada-25-fontes",
     slug: "levada-25-fontes-risco",
-    imageId: "levada",
+    imageId: "own-risco",
     h1: {
       en: "Levada das 25 Fontes Private Guided Walk",
       de: "Private geführte Wanderung an der Levada der 25 Fontes",
@@ -452,7 +452,7 @@ export const tourPages = [
   {
     tourId: "pico-ruivo",
     slug: "pico-areeiro-pico-ruivo-hike",
-    imageId: "pico-arieiro",
+    imageId: "own-pico-ruivo",
     h1: {
       en: "Pico do Areeiro to Pico Ruivo Guided Hike",
       de: "Geführte Wanderung vom Pico do Areeiro zum Pico Ruivo",
@@ -475,7 +475,7 @@ export const tourPages = [
   {
     tourId: "caldeirao-verde",
     slug: "levada-caldeirao-verde",
-    imageId: "balcoes",
+    imageId: "own-queimadas",
     h1: {
       en: "Levada do Caldeirão Verde Private Guided Walk",
       de: "Private geführte Wanderung an der Levada do Caldeirão Verde",
@@ -498,7 +498,7 @@ export const tourPages = [
   {
     tourId: "whole-island",
     slug: "whole-madeira-in-one-day",
-    imageId: "home-coast",
+    imageId: "own-central-mountains",
     h1: {
       en: "The Whole of Madeira in One Day — Private Island Tour",
       de: "Ganz Madeira an einem Tag — private Inseltour",
@@ -521,7 +521,7 @@ export const tourPages = [
   {
     tourId: "christmas-lights",
     slug: "christmas-lights-tour-madeira",
-    imageId: "fireworks",
+    imageId: "own-christmas",
     h1: {
       en: "Madeira Christmas Lights Tour — Machico to Ribeira Brava",
       de: "Weihnachtslichter-Tour auf Madeira — von Machico bis Ribeira Brava",

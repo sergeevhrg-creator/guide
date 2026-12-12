@@ -2,7 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, ExternalLink } from "lucide-react";
 
 import { LanguageSwitcher, useLang } from "@/lib/i18n/lang";
-import { imageCredits } from "@/lib/image-credits";
+import { imageCredits, isOwnPhoto } from "@/lib/image-credits";
 import { MosaicLogo } from "@/components/MosaicLogo";
 
 export const Route = createFileRoute("/photo-credits")({
@@ -106,47 +106,49 @@ function PhotoCreditsPage() {
         </h1>
         <p className="mt-4 max-w-2xl leading-7 text-muted-foreground">{t.intro}</p>
         <div className="mt-10 grid gap-5 md:grid-cols-2">
-          {Object.values(imageCredits).map((credit) => (
-            <article
-              key={credit.id}
-              className="overflow-hidden rounded-md bg-card shadow-[0_12px_34px_-24px_var(--shadow-color)]"
-            >
-              <img
-                src={credit.src}
-                alt={credit.alt[lang]}
-                className="aspect-[16/9] w-full object-cover"
-                loading="lazy"
-              />
-              <div className="p-5">
-                <h2 className="font-display text-lg font-extrabold text-mosaic-deep">
-                  {credit.slot[lang]}
-                </h2>
-                <p className="mt-2 text-sm text-muted-foreground">© {credit.author}</p>
-                <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm font-bold text-mosaic-ocean">
-                  <a
-                    href={credit.sourceUrl}
-                    target="_blank"
-                    rel="noreferrer noopener"
-                    className="inline-flex items-center gap-1 underline underline-offset-4"
-                  >
-                    {t.source}
-                    <ExternalLink className="h-3.5 w-3.5" />
-                  </a>
-                  <a
-                    href={credit.licenseUrl || credit.sourceUrl}
-                    target="_blank"
-                    rel="noreferrer noopener"
-                    className="underline underline-offset-4"
-                  >
-                    {t.license}: {credit.license}
-                  </a>
+          {Object.values(imageCredits)
+            .filter((credit) => !isOwnPhoto(credit))
+            .map((credit) => (
+              <article
+                key={credit.id}
+                className="overflow-hidden rounded-md bg-card shadow-[0_12px_34px_-24px_var(--shadow-color)]"
+              >
+                <img
+                  src={credit.src}
+                  alt={credit.alt[lang]}
+                  className="aspect-[16/9] w-full object-cover"
+                  loading="lazy"
+                />
+                <div className="p-5">
+                  <h2 className="font-display text-lg font-extrabold text-mosaic-deep">
+                    {credit.slot[lang]}
+                  </h2>
+                  <p className="mt-2 text-sm text-muted-foreground">© {credit.author}</p>
+                  <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2 text-sm font-bold text-mosaic-ocean">
+                    <a
+                      href={credit.sourceUrl}
+                      target="_blank"
+                      rel="noreferrer noopener"
+                      className="inline-flex items-center gap-1 underline underline-offset-4"
+                    >
+                      {t.source}
+                      <ExternalLink className="h-3.5 w-3.5" />
+                    </a>
+                    <a
+                      href={credit.licenseUrl || credit.sourceUrl}
+                      target="_blank"
+                      rel="noreferrer noopener"
+                      className="underline underline-offset-4"
+                    >
+                      {t.license}: {credit.license}
+                    </a>
+                  </div>
+                  <p className="mt-3 break-all text-xs text-muted-foreground">
+                    {t.file}: {credit.localPath}
+                  </p>
                 </div>
-                <p className="mt-3 break-all text-xs text-muted-foreground">
-                  {t.file}: {credit.localPath}
-                </p>
-              </div>
-            </article>
-          ))}
+              </article>
+            ))}
         </div>
       </main>
     </div>
