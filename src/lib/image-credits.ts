@@ -60,6 +60,13 @@ export type ImageId =
   | "cabo-girao"
   | "guindaste"
   | "vw-t-cross"
+  | "church-santo-da-serra"
+  | "church-bom-jesus"
+  | "beach-seixal"
+  | "beach-ponta-do-sol"
+  | "beach-prainha"
+  | "beach-reis-magos"
+  | "beach-doca-do-cavacas"
   | "own-curral"
   | "own-pico-arieiro"
   | "own-pico-ruivo"
@@ -865,6 +872,187 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       be: "Блакітны Volkswagen T-Cross",
       uk: "Блакитний Volkswagen T-Cross",
       ru: "Голубой Volkswagen T-Cross",
+    },
+  },
+  "church-santo-da-serra": {
+    id: "church-santo-da-serra",
+    slot: {
+      en: "Church of Santo António da Serra, Madeira",
+      de: "Kirche von Santo António da Serra, Madeira",
+      fr: "Église de Santo António da Serra, Madère",
+      be: "Царква Санту-Антоніу-да-Сера, Мадэйра",
+      uk: "Церква Санту-Антоніу-да-Сера, Мадейра",
+      ru: "Церковь Санту-Антониу-да-Серра, Мадейра",
+    },
+    localPath: "public/assets/church-santo-da-serra.webp",
+    src: "/assets/church-santo-da-serra.webp",
+    author: "H. Zell",
+    license: "CC BY-SA 3.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/3.0",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Igreja_de_Santo_Ant%C3%B3nio_da_Serra_-_Madeira_01.jpg",
+    alt: {
+      en: "Church of Santo António da Serra, Madeira",
+      de: "Kirche von Santo António da Serra, Madeira",
+      fr: "Église de Santo António da Serra, Madère",
+      be: "Царква Санту-Антоніу-да-Сера, Мадэйра",
+      uk: "Церква Санту-Антоніу-да-Сера, Мадейра",
+      ru: "Церковь Санту-Антониу-да-Серра, Мадейра",
+    },
+  },
+  "church-bom-jesus": {
+    id: "church-bom-jesus",
+    slot: {
+      en: "Senhor Bom Jesus church in Ponta Delgada, Madeira",
+      de: "Kirche Senhor Bom Jesus in Ponta Delgada, Madeira",
+      fr: "Église Senhor Bom Jesus à Ponta Delgada, Madère",
+      be: "Царква Senhor Bom Jesus у Понта-Дэлгада, Мадэйра",
+      uk: "Церква Senhor Bom Jesus у Понта-Делгада, Мадейра",
+      ru: "Церковь Senhor Bom Jesus в Понта-Делгада, Мадейра",
+    },
+    localPath: "public/assets/church-bom-jesus.webp",
+    src: "/assets/church-bom-jesus.webp",
+    author: "Ximonic (Simo Räsänen)",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Igreja_do_Bom_Jesus_in_Ponta_Delgada,_S%C3%A3o_Vicente,_Madeira,_2023_May.jpg",
+    alt: {
+      en: "Senhor Bom Jesus church in Ponta Delgada, Madeira",
+      de: "Kirche Senhor Bom Jesus in Ponta Delgada, Madeira",
+      fr: "Église Senhor Bom Jesus à Ponta Delgada, Madère",
+      be: "Царква Senhor Bom Jesus у Понта-Дэлгада, Мадэйра",
+      uk: "Церква Senhor Bom Jesus у Понта-Делгада, Мадейра",
+      ru: "Церковь Senhor Bom Jesus в Понта-Делгада, Мадейра",
+    },
+  },
+  "beach-seixal": {
+    id: "beach-seixal",
+    slot: {
+      en: "Black sand beach at Porto do Seixal",
+      de: "Schwarzer Sandstrand am Porto do Seixal",
+      fr: "Plage de sable noir de Porto do Seixal",
+      be: "Пляж з чорным пяском у Порту-ду-Сейшал",
+      uk: "Пляж із чорним піском у Порту-ду-Сейшал",
+      ru: "Пляж с чёрным песком в Порту-ду-Сейшал",
+    },
+    localPath: "public/assets/beach-seixal.webp",
+    src: "/assets/beach-seixal.webp",
+    author: "alljengi",
+    license: "CC BY-SA 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Praia_do_Porto_do_Seixal_vista_do_acesso_em_2016_(31219820411).jpg",
+    alt: {
+      en: "Black sand beach at Porto do Seixal",
+      de: "Schwarzer Sandstrand am Porto do Seixal",
+      fr: "Plage de sable noir de Porto do Seixal",
+      be: "Пляж з чорным пяском у Порту-ду-Сейшал",
+      uk: "Пляж із чорним піском у Порту-ду-Сейшал",
+      ru: "Пляж с чёрным песком в Порту-ду-Сейшал",
+    },
+  },
+  "beach-ponta-do-sol": {
+    id: "beach-ponta-do-sol",
+    slot: {
+      en: "Pebble beach and waterfront of Ponta do Sol",
+      de: "Kieselstrand und Uferpromenade von Ponta do Sol",
+      fr: "Plage de galets et front de mer de Ponta do Sol",
+      be: "Галечны пляж і набярэжная Понта-ду-Сол",
+      uk: "Гальковий пляж і набережна Понта-ду-Сол",
+      ru: "Галечный пляж и набережная Понта-ду-Сол",
+    },
+    localPath: "public/assets/beach-ponta-do-sol.webp",
+    src: "/assets/beach-ponta-do-sol.webp",
+    author: "Allie_Caulfield",
+    license: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Praia_de_calhau_e_casario_da_Ponta_do_Sol_em_2011_(5544791571).jpg",
+    alt: {
+      en: "Pebble beach and waterfront of Ponta do Sol",
+      de: "Kieselstrand und Uferpromenade von Ponta do Sol",
+      fr: "Plage de galets et front de mer de Ponta do Sol",
+      be: "Галечны пляж і набярэжная Понта-ду-Сол",
+      uk: "Гальковий пляж і набережна Понта-ду-Сол",
+      ru: "Галечный пляж и набережная Понта-ду-Сол",
+    },
+  },
+  "beach-prainha": {
+    id: "beach-prainha",
+    slot: {
+      en: "Prainha beach near Caniçal",
+      de: "Strand Prainha bei Caniçal",
+      fr: "Plage de Prainha près de Caniçal",
+      be: "Пляж Прайнья каля Канісала",
+      uk: "Пляж Прайнья біля Канісала",
+      ru: "Пляж Прайнья у Канисала",
+    },
+    localPath: "public/assets/beach-prainha.webp",
+    src: "/assets/beach-prainha.webp",
+    author: "Michael Gaylard from Horsham, UK",
+    license: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Prainha_Beach_(42402305755).jpg",
+    alt: {
+      en: "Prainha beach near Caniçal",
+      de: "Strand Prainha bei Caniçal",
+      fr: "Plage de Prainha près de Caniçal",
+      be: "Пляж Прайнья каля Канісала",
+      uk: "Пляж Прайнья біля Канісала",
+      ru: "Пляж Прайнья у Канисала",
+    },
+  },
+  "beach-reis-magos": {
+    id: "beach-reis-magos",
+    slot: {
+      en: "Reis Magos beach in Caniço",
+      de: "Strand Reis Magos in Caniço",
+      fr: "Plage de Reis Magos à Caniço",
+      be: "Пляж Рэйш-Магуш у Канісу",
+      uk: "Пляж Рейш-Магуш у Канісу",
+      ru: "Пляж Рейш-Магуш в Канису",
+    },
+    localPath: "public/assets/beach-reis-magos.webp",
+    src: "/assets/beach-reis-magos.webp",
+    author: "Vitor Oliveira from Torres Vedras, PORTUGAL",
+    license: "CC BY-SA 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/2.0",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Praia_dos_Reis_Magos_-_Cani%C3%A7o_-_Portugal_(10816389983).jpg",
+    alt: {
+      en: "Reis Magos beach in Caniço",
+      de: "Strand Reis Magos in Caniço",
+      fr: "Plage de Reis Magos à Caniço",
+      be: "Пляж Рэйш-Магуш у Канісу",
+      uk: "Пляж Рейш-Магуш у Канісу",
+      ru: "Пляж Рейш-Магуш в Канису",
+    },
+  },
+  "beach-doca-do-cavacas": {
+    id: "beach-doca-do-cavacas",
+    slot: {
+      en: "Natural pools of Doca do Cavacas, Funchal",
+      de: "Naturbecken von Doca do Cavacas, Funchal",
+      fr: "Piscines naturelles de Doca do Cavacas, Funchal",
+      be: "Прыродныя басейны Дока-ду-Каваш, Фуншал",
+      uk: "Природні басейни Дока-ду-Каваш, Фуншал",
+      ru: "Природные бассейны Дока-ду-Каваш, Фуншал",
+    },
+    localPath: "public/assets/beach-doca-do-cavacas.webp",
+    src: "/assets/beach-doca-do-cavacas.webp",
+    author: "Dr. Thomas Liptak",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Funchal,_Complexo_Balnear_Doca_do_Cavacas.jpg",
+    alt: {
+      en: "Natural pools of Doca do Cavacas, Funchal",
+      de: "Naturbecken von Doca do Cavacas, Funchal",
+      fr: "Piscines naturelles de Doca do Cavacas, Funchal",
+      be: "Прыродныя басейны Дока-ду-Каваш, Фуншал",
+      uk: "Природні басейни Дока-ду-Каваш, Фуншал",
+      ru: "Природные бассейны Дока-ду-Каваш, Фуншал",
     },
   },
   "own-curral": {

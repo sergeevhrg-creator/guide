@@ -214,6 +214,7 @@ export const guideTabs: GuideTab[] = [
       },
       {
         id: "beaches-3",
+        imageId: "beach-seixal",
         name: "Seixal Black Sand Beach",
         area: l(
           "Praia do Porto do Seixal",
@@ -367,6 +368,7 @@ export const guideTabs: GuideTab[] = [
       },
       {
         id: "beaches-6",
+        imageId: "beach-ponta-do-sol",
         name: "Ponta do Sol Beach",
         area: l(
           "Praia da Ponta do Sol",
@@ -415,6 +417,7 @@ export const guideTabs: GuideTab[] = [
       },
       {
         id: "beaches-7",
+        imageId: "beach-prainha",
         name: "Prainha do Caniçal",
         area: l(
           "Caniçal, Machico",
@@ -463,6 +466,7 @@ export const guideTabs: GuideTab[] = [
       },
       {
         id: "beaches-8",
+        imageId: "beach-reis-magos",
         name: "Praia dos Reis Magos",
         area: l(
           "Caniço de Baixo, Santa Cruz",
@@ -511,6 +515,7 @@ export const guideTabs: GuideTab[] = [
       },
       {
         id: "beaches-9",
+        imageId: "beach-doca-do-cavacas",
         name: "Doca do Cavacas Natural Pools",
         area: l(
           "São Martinho, Funchal",
