@@ -1,4 +1,5 @@
 import { SiteHeader } from "@/components/SiteHeader";
+import { RetreatBanner } from "@/components/RetreatBanner";
 import { Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { ArrowLeft, Check, ExternalLink, Send } from "lucide-react";
@@ -85,6 +86,8 @@ export function MosaicPage({
             </Button>
           </div>
         </section>
+
+        {pageKey === "silence" ? <RetreatBanner lang={lang} /> : null}
 
         <section className="bg-background py-16 sm:py-24">
           <div
