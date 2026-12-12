@@ -260,4 +260,12 @@ export const salesDescriptions: Record<string, Record<Lang, string>> = {
     "Ein Abend entlang der Südküste, solange die Weihnachtslichter brennen: Machico, Santa Cruz, Funchal, Câmara de Lobos und Ribeira Brava. Fotostopps, Weihnachtsmärkte und eine Kirche mit großer Krippeninstallation.",
     "Une soirée le long de la côte sud pendant les illuminations de Noël : Machico, Santa Cruz, Funchal, Câmara de Lobos et Ribeira Brava. Arrêts photo, marchés de Noël et une église avec une grande crèche.",
   ),
+  "porto-santo": l(
+    "A full day on the neighbouring island: the morning ferry from Funchal with Pavel's car on board, the 9 km golden beach, viewpoints over volcanic peaks and the old town of Vila Baleira with Columbus House. Back in Funchal in the evening.",
+    "Цэлы дзень на суседнім востраве: ранішні паром з Фуншала разам з машынай Паўла, 9 км залатога пляжу, аглядныя пляцоўкі над вулканічнымі пікамі і старое мястэчка Віла-Баляйра з домам Калумба. Увечары вяртаемся ў Фуншал.",
+    "Цілий день на сусідньому острові: ранковий пором із Фуншала разом з машиною Павла, 9 км золотого пляжу, оглядові майданчики над вулканічними піками й старе містечко Віла-Балейра з будинком Колумба. Увечері повертаємося до Фуншала.",
+    "Целый день на соседнем острове: утренний паром из Фуншала вместе с машиной Павла, 9 км золотого пляжа, смотровые над вулканическими пиками и старый городок Вила-Балейра с домом Колумба. Вечером возвращаемся в Фуншал.",
+    "Ein ganzer Tag auf der Nachbarinsel: die Morgenfähre ab Funchal mit Pavels Auto an Bord, 9 km goldener Strand, Aussichtspunkte über Vulkangipfeln und das alte Städtchen Vila Baleira mit dem Kolumbushaus. Am Abend zurück in Funchal.",
+    "Une journée complète sur l’île voisine : le ferry du matin depuis Funchal avec la voiture de Pavel à bord, 9 km de plage dorée, des belvédères sur les pics volcaniques et la vieille ville de Vila Baleira avec la maison de Colomb. Retour à Funchal le soir.",
+  ),
 };

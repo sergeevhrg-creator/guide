@@ -24,13 +24,14 @@ export type TourPageId =
   | "pico-ruivo"
   | "caldeirao-verde"
   | "whole-island"
-  | "christmas-lights";
+  | "christmas-lights"
+  | "porto-santo";
 
 export type TourPageConfig = {
   tourId: TourPageId;
   slug: string;
   imageId: ImageId;
-  kind?: "standard" | "cruise" | "photo";
+  kind?: "standard" | "cruise" | "photo" | "island";
   h1: Record<PrimaryTourPageLang, string>;
   /** Search title without the brand suffix; the route adds " | Madeira Mosaic" when it fits. */
   seoTitle: Record<PrimaryTourPageLang, string>;
@@ -539,6 +540,30 @@ export const tourPages = [
       de: "Weihnachtslichter Madeira Tour, Weihnachtsbeleuchtung Funchal, Weihnachten auf Madeira Ausflug",
       fr: "illuminations de Noël Madère excursion, lumières de Noël Funchal, Noël à Madère visite privée",
       ru: "рождество на Мадейре экскурсия, рождественская подсветка Фуншал, новогодние огни Мадейры",
+    },
+  },
+  {
+    tourId: "porto-santo",
+    kind: "island",
+    slug: "porto-santo-day-trip",
+    imageId: "porto-santo-beach",
+    h1: {
+      en: "Porto Santo Day Trip from Madeira — Private Tour with Your Own Car",
+      de: "Tagesausflug nach Porto Santo ab Madeira — private Tour mit eigenem Auto",
+      fr: "Excursion d’une journée à Porto Santo depuis Madère — visite privée en voiture",
+      ru: "Порту-Санту за один день — индивидуальная экскурсия с Мадейры",
+    },
+    seoTitle: {
+      en: "Porto Santo Day Trip from Funchal: Private Tour",
+      de: "Porto Santo Tagesausflug ab Funchal: private Tour",
+      fr: "Porto Santo en une journée depuis Funchal : visite privée",
+      ru: "Экскурсия на Порту-Санту с Мадейры на один день",
+    },
+    keywords: {
+      en: "Porto Santo day trip, Porto Santo tour from Madeira, Porto Santo ferry trip, Porto Santo private tour",
+      de: "Porto Santo Tagesausflug, Porto Santo Ausflug ab Madeira, Fähre Porto Santo Tour",
+      fr: "Porto Santo excursion journée, Porto Santo depuis Madère, ferry Porto Santo visite",
+      ru: "экскурсия на Порту-Санту, Порту-Санту за один день, паром на Порту-Санту, остров Порту-Санту экскурсия",
     },
   },
 ] as const satisfies readonly TourPageConfig[];

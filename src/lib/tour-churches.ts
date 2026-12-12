@@ -257,6 +257,25 @@ export const churches = {
       fr: "L’église principale de Câmara de Lobos, fondée en 1426 sur ordre d’Henri le Navigateur ; baroque ; fête le 20 janvier.",
     },
   },
+  "porto-santo-piedade": {
+    original: "Igreja de Nossa Senhora da Piedade",
+    name: {
+      ru: "Церковь Носса-Сеньора-да-Пьедаде, Порту-Санту",
+      uk: "Церква Носса-Сеньйора-да-Пʼєдаде, Порту-Санту",
+      be: "Царква Носа-Сеньёра-да-Пʼедадэ, Порту-Санту",
+      en: "Church of Nossa Senhora da Piedade, Porto Santo",
+      de: "Kirche Nossa Senhora da Piedade, Porto Santo",
+      fr: "Église Nossa Senhora da Piedade, Porto Santo",
+    },
+    note: {
+      ru: "Главная церковь острова в центре Вила-Балейры: построена в 1430–1446 годах, почти полностью перестроена после набегов корсаров с 1667 года.",
+      uk: "Головна церква острова в центрі Віла-Балейри: збудована в 1430–1446 роках, майже повністю перебудована після набігів корсарів з 1667 року.",
+      be: "Галоўная царква выспы ў цэнтры Віла-Баляйры: пабудавана ў 1430–1446 гадах, амаль цалкам перабудавана пасля набегаў карсараў з 1667 года.",
+      en: "The island’s main church in the centre of Vila Baleira, built in 1430–1446 and almost entirely rebuilt from 1667 after corsair raids.",
+      de: "Die Hauptkirche der Insel im Zentrum von Vila Baleira, erbaut 1430–1446 und nach Korsarenüberfällen ab 1667 fast vollständig neu errichtet.",
+      fr: "L’église principale de l’île, au centre de Vila Baleira, construite en 1430–1446 et presque entièrement rebâtie à partir de 1667 après les raids de corsaires.",
+    },
+  },
 } satisfies Record<string, Church>;
 
 export type ChurchId = keyof typeof churches;
@@ -284,6 +303,7 @@ export const tourChurches: Record<string, [ChurchId, ...ChurchId[]]> = {
   "caldeirao-verde": ["porto-da-cruz"],
   "whole-island": ["porto-moniz", "machico-matriz"],
   "christmas-lights": ["camara-sebastiao", "machico-matriz"],
+  "porto-santo": ["porto-santo-piedade"],
 };
 
 /** Localized name with the original Portuguese name in parentheses, e.g. for Google Maps. */

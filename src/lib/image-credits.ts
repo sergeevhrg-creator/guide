@@ -67,6 +67,7 @@ export type ImageId =
   | "beach-prainha"
   | "beach-reis-magos"
   | "beach-doca-do-cavacas"
+  | "porto-santo-beach"
   | "own-curral"
   | "own-pico-arieiro"
   | "own-pico-ruivo"
@@ -1053,6 +1054,31 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       be: "Прыродныя басейны Дока-ду-Каваш, Фуншал",
       uk: "Природні басейни Дока-ду-Каваш, Фуншал",
       ru: "Природные бассейны Дока-ду-Каваш, Фуншал",
+    },
+  },
+  "porto-santo-beach": {
+    id: "porto-santo-beach",
+    slot: {
+      en: "Golden sand at Ponta da Calheta beach, Porto Santo",
+      de: "Goldener Sand am Strand Ponta da Calheta, Porto Santo",
+      fr: "Sable doré de la plage de Ponta da Calheta, Porto Santo",
+      be: "Залаты пясок пляжу Понта-да-Калета, Порту-Санту",
+      uk: "Золотий пісок пляжу Понта-да-Калета, Порту-Санту",
+      ru: "Золотой песок пляжа Понта-да-Калета, Порту-Санту",
+    },
+    localPath: "public/assets/porto-santo-beach.webp",
+    src: "/assets/porto-santo-beach.webp",
+    author: "GualdimG",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    sourceUrl: "https://commons.wikimedia.org/wiki/File:Praia_da_Ponta_da_Calheta.jpg",
+    alt: {
+      en: "Golden sand at Ponta da Calheta beach, Porto Santo",
+      de: "Goldener Sand am Strand Ponta da Calheta, Porto Santo",
+      fr: "Sable doré de la plage de Ponta da Calheta, Porto Santo",
+      be: "Залаты пясок пляжу Понта-да-Калета, Порту-Санту",
+      uk: "Золотий пісок пляжу Понта-да-Калета, Порту-Санту",
+      ru: "Золотой песок пляжа Понта-да-Калета, Порту-Санту",
     },
   },
   "own-curral": {

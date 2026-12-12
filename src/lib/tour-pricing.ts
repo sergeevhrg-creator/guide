@@ -44,10 +44,12 @@ export const TOUR_HOURS: Record<string, number> = {
   "caldeirao-verde": 7,
   "whole-island": 10,
   "christmas-lights": 5,
+  "porto-santo": 13,
 };
 
-// Extra fee on top of the hourly rate (photographer's work for the photo tour).
-export const TOUR_EXTRA_EUR: Record<string, number> = { "photo-tour": 150 };
+// Extra fee on top of the hourly rate: photographer's work for the photo tour;
+// Pavel's car and his own ticket on the Porto Santo ferry (confirmed 12 Dec 2026: 590 € per car).
+export const TOUR_EXTRA_EUR: Record<string, number> = { "photo-tour": 150, "porto-santo": 200 };
 // Discounted package prices. The crossed-out price is the regular hourly-rate price.
 export const TOUR_SALE_EUR: Record<string, number> = { "cruise-two": 380 };
 
