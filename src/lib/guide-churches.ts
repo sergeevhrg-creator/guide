@@ -462,6 +462,7 @@ export const churchesTab: GuideTab = {
     },
     {
       id: "churches-santo-da-serra",
+      imageId: "church-santo-da-serra",
       name: l(
         "Santo António da Serra",
         "Санту-Антоніу-да-Сера",
@@ -570,6 +571,7 @@ export const churchesTab: GuideTab = {
     },
     {
       id: "churches-bom-jesus",
+      imageId: "church-bom-jesus",
       name: l(
         "Senhor Bom Jesus Church",
         "Царква Senhor Bom Jesus",
