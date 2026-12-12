@@ -1,3 +1,4 @@
+import { SiteHeader } from "@/components/SiteHeader";
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import { ArrowLeft, ExternalLink, Image, MapPin } from "lucide-react";
 
@@ -6,7 +7,7 @@ import { MosaicLogo } from "@/components/MosaicLogo";
 import { PhotoCreditsLink } from "@/components/PhotoCreditsLink";
 import { Button } from "@/components/ui/button";
 import { getIndexableGuideCategory, indexableGuideCategoryIds } from "@/lib/guide-categories";
-import { LanguageSwitcher, useLang, type Lang } from "@/lib/i18n/lang";
+import { useLang, type Lang } from "@/lib/i18n/lang";
 import { relatedToursFor, relatedToursHeading } from "@/lib/guide-related-tours";
 import {
   conciseMetaDescription,
@@ -235,14 +236,7 @@ function GuideCategoryPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
-      <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur-md">
-        <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 py-3 sm:px-6 lg:px-8">
-          <a href={`/?lang=${lang}`} className="min-w-0" aria-label="Madeira Mosaic home">
-            <MosaicLogo />
-          </a>
-          <LanguageSwitcher className="ml-auto" />
-        </div>
-      </header>
+      <SiteHeader from="guide_category_header" />
 
       <main>
         <section className="bg-mosaic-deep px-4 py-14 text-primary-foreground sm:px-6 sm:py-20 lg:px-8">

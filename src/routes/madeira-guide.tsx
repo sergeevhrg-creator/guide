@@ -1,3 +1,4 @@
+import { SiteHeader } from "@/components/SiteHeader";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { articles, articlesHeading } from "@/lib/articles";
 import { imageCredits } from "@/lib/image-credits";
@@ -19,7 +20,7 @@ import { MosaicLogo } from "@/components/MosaicLogo";
 import { MosaicCta } from "@/components/MosaicCta";
 import { LocationPhotoSlot } from "@/components/LocationPhotoSlot";
 import { PhotoCreditsLink } from "@/components/PhotoCreditsLink";
-import { LanguageSwitcher, useLang } from "@/lib/i18n/lang";
+import { useLang } from "@/lib/i18n/lang";
 import { mosaicContent } from "@/lib/mosaic-content";
 import { guideTabs, type GuideCard } from "@/lib/guide-content";
 
@@ -270,41 +271,7 @@ function MadeiraGuidePage() {
 
   return (
     <div className="min-h-screen overflow-x-hidden bg-background">
-      <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur-md">
-        <div className="mx-auto grid max-w-7xl grid-cols-[minmax(0,1fr)_auto] items-center gap-3 px-4 py-3 sm:px-6 lg:flex lg:px-8">
-          <Link to="/" search={{ lang }} className="min-w-0 text-mosaic-deep">
-            <MosaicLogo />
-          </Link>
-          <nav className="ml-auto hidden items-center gap-6 lg:flex" aria-label="Main navigation">
-            <a
-              href={`/?lang=${lang}#tours`}
-              className="text-sm font-bold text-foreground/70 transition hover:text-mosaic-ocean"
-            >
-              {t.nav[0]}
-            </a>
-            <a
-              href={`/?lang=${lang}#products`}
-              className="text-sm font-bold text-foreground/70 transition hover:text-mosaic-ocean"
-            >
-              {t.nav[1]}
-            </a>
-            <Link
-              to="/madeira-guide"
-              search={{ lang }}
-              className="text-sm font-bold text-foreground/70 transition hover:text-mosaic-ocean"
-            >
-              {t.nav[2]}
-            </Link>
-            <a
-              href={`/?lang=${lang}#pavel`}
-              className="text-sm font-bold text-foreground/70 transition hover:text-mosaic-ocean"
-            >
-              {t.nav[3]}
-            </a>
-          </nav>
-          <LanguageSwitcher className="lg:ml-4" />
-        </div>
-      </header>
+      <SiteHeader from="guide_header" />
 
       <main>
         <section className="relative overflow-hidden text-primary-foreground">

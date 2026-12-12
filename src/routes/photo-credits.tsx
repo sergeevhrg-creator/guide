@@ -1,9 +1,9 @@
+import { SiteHeader } from "@/components/SiteHeader";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowLeft, ExternalLink } from "lucide-react";
 
-import { LanguageSwitcher, useLang } from "@/lib/i18n/lang";
+import { useLang } from "@/lib/i18n/lang";
 import { imageCredits, isOwnPhoto } from "@/lib/image-credits";
-import { MosaicLogo } from "@/components/MosaicLogo";
 
 export const Route = createFileRoute("/photo-credits")({
   head: () => ({
@@ -88,14 +88,7 @@ function PhotoCreditsPage() {
   const t = copy[lang];
   return (
     <div className="min-h-screen bg-mosaic-mist">
-      <header className="border-b border-border bg-background">
-        <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
-          <Link to="/" className="text-mosaic-deep">
-            <MosaicLogo />
-          </Link>
-          <LanguageSwitcher />
-        </div>
-      </header>
+      <SiteHeader from="credits_header" />
       <main className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-20 lg:px-8">
         <Link to="/" className="inline-flex items-center gap-2 text-sm font-bold text-mosaic-ocean">
           <ArrowLeft className="h-4 w-4" />

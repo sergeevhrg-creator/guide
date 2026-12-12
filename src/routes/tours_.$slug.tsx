@@ -1,3 +1,4 @@
+import { SiteHeader } from "@/components/SiteHeader";
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import type { ReactNode } from "react";
 import { useEffect, useMemo, useState } from "react";
@@ -508,15 +509,10 @@ function TourPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
-      <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur-md">
-        <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 py-3 sm:px-6 lg:px-8">
-          <a href={`/?lang=${lang}`} className="min-w-0" aria-label="Madeira Mosaic home">
-            <MosaicLogo />
-          </a>
-          <nav
-            className="ml-auto flex flex-wrap items-center justify-end gap-1"
-            aria-label="Language"
-          >
+      <SiteHeader
+        from="tour_page_header"
+        languages={
+          <nav className="flex flex-wrap items-center justify-end gap-1" aria-label="Language">
             {tourPageLanguages.map((code) => (
               <a
                 key={code}
@@ -533,17 +529,8 @@ function TourPage() {
               </a>
             ))}
           </nav>
-          <Button
-            asChild
-            size="icon"
-            className="h-11 w-11 shrink-0 touch-manipulation select-none bg-mosaic-leaf transition-transform duration-150 ease-out hover:bg-mosaic-deep active:scale-[0.97] sm:hidden"
-          >
-            <a href="#contact" aria-label={t.contact} title={t.contact}>
-              <MessageCircle aria-hidden />
-            </a>
-          </Button>
-        </div>
-      </header>
+        }
+      />
 
       <main>
         <section data-hero className="bg-mosaic-mist py-8 sm:py-12 lg:py-16">

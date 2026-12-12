@@ -1,4 +1,5 @@
 import { Link } from "@tanstack/react-router";
+import { SiteHeader } from "@/components/SiteHeader";
 import { CONTACTS } from "@/lib/contacts";
 import { useLang } from "@/lib/i18n/lang";
 
@@ -215,57 +216,60 @@ export function LegalPage({ kind }: { kind: "privacy" | "cookies" }) {
   const t = (kind === "privacy" ? privacy : cookies)[lang];
   const links = privacyLinks[lang];
   return (
-    <main className="min-h-[70vh] bg-background px-4 py-12 sm:px-6 sm:py-20">
-      <article className="mx-auto max-w-3xl">
-        <Link to="/" search={{ lang }} className="text-sm font-bold text-mosaic-ocean">
-          ← Madeira Mosaic
-        </Link>
-        <h1 className="mt-6 break-words font-display text-3xl font-extrabold text-mosaic-deep sm:text-4xl">
-          {t.title}
-        </h1>
-        <p className="mt-5 text-lg leading-8 text-muted-foreground">{t.intro}</p>
-        <div className="mt-8 space-y-5">
-          {t.sections.map((section) => (
-            <p key={section} className="leading-7 text-foreground/80">
-              {section}
-            </p>
-          ))}
-        </div>
-        {kind === "privacy" ? (
-          <ul className="mt-8 grid gap-3 text-sm font-bold text-mosaic-ocean">
-            <li>
-              <a
-                href="https://www.whatsapp.com/legal/privacy-policy"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="underline underline-offset-4"
-              >
-                {links.whatsapp}
-              </a>
-            </li>
-            <li>
-              <a
-                href="https://telegram.org/privacy"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="underline underline-offset-4"
-              >
-                {links.telegram}
-              </a>
-            </li>
-            <li>
-              <a
-                href="https://www.cnpd.pt/cidadaos/participacoes/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="underline underline-offset-4"
-              >
-                {links.cnpd}
-              </a>
-            </li>
-          </ul>
-        ) : null}
-      </article>
-    </main>
+    <>
+      <SiteHeader from={`${kind}_header`} />
+      <main className="min-h-[70vh] bg-background px-4 py-12 sm:px-6 sm:py-20">
+        <article className="mx-auto max-w-3xl">
+          <Link to="/" search={{ lang }} className="text-sm font-bold text-mosaic-ocean">
+            ← Madeira Mosaic
+          </Link>
+          <h1 className="mt-6 break-words font-display text-3xl font-extrabold text-mosaic-deep sm:text-4xl">
+            {t.title}
+          </h1>
+          <p className="mt-5 text-lg leading-8 text-muted-foreground">{t.intro}</p>
+          <div className="mt-8 space-y-5">
+            {t.sections.map((section) => (
+              <p key={section} className="leading-7 text-foreground/80">
+                {section}
+              </p>
+            ))}
+          </div>
+          {kind === "privacy" ? (
+            <ul className="mt-8 grid gap-3 text-sm font-bold text-mosaic-ocean">
+              <li>
+                <a
+                  href="https://www.whatsapp.com/legal/privacy-policy"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline underline-offset-4"
+                >
+                  {links.whatsapp}
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://telegram.org/privacy"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline underline-offset-4"
+                >
+                  {links.telegram}
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://www.cnpd.pt/cidadaos/participacoes/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline underline-offset-4"
+                >
+                  {links.cnpd}
+                </a>
+              </li>
+            </ul>
+          ) : null}
+        </article>
+      </main>
+    </>
   );
 }

@@ -1,3 +1,4 @@
+import { SiteHeader } from "@/components/SiteHeader";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useMemo, useState } from "react";
 import { ArrowLeft, Check } from "lucide-react";
@@ -5,7 +6,7 @@ import { MosaicLogo } from "@/components/MosaicLogo";
 import { PhotoCreditsLink } from "@/components/PhotoCreditsLink";
 import { SalesInquiryForm } from "@/components/SalesInquiryForm";
 import { helpChooseRoute, tourTitle } from "@/components/SalesCatalog";
-import { LanguageSwitcher, langOrder, useLang } from "@/lib/i18n/lang";
+import { langOrder, useLang } from "@/lib/i18n/lang";
 import { mosaicContent } from "@/lib/mosaic-content";
 import { salesTours } from "@/lib/sales";
 import { customRouteTitle } from "@/lib/custom-route";
@@ -89,16 +90,7 @@ function RequestPage() {
 
   return (
     <div className="min-h-screen bg-background">
-      <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur-md">
-        <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 py-3 sm:px-6 lg:px-8">
-          <Link to="/" search={{ lang }} className="min-w-0">
-            <MosaicLogo />
-          </Link>
-          <div className="ml-auto flex items-center gap-2 sm:gap-3">
-            <LanguageSwitcher />
-          </div>
-        </div>
-      </header>
+      <SiteHeader from="request_header" hideRequest />
       <main>
         <section
           id="request"

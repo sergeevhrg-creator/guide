@@ -1,7 +1,8 @@
+import { SiteHeader } from "@/components/SiteHeader";
 import { localizedSeoLinks } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import { ArrowLeft, Check, Mail, MessageCircle, Send } from "lucide-react";
+import { ArrowLeft, Check, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { MosaicLogo } from "@/components/MosaicLogo";
 import { PhotoCreditsLink } from "@/components/PhotoCreditsLink";
@@ -10,8 +11,8 @@ import { CustomRouteOffer } from "@/components/CustomRouteOffer";
 import { RequestCta } from "@/components/RequestCta";
 import { useOpenRequest } from "@/lib/use-open-request";
 import { SalesTourCard, TourDetailsDialog } from "@/components/SalesCatalog";
-import { LanguageSwitcher, useLang, type Lang } from "@/lib/i18n/lang";
-import { CONTACTS, contactUrl, QUICK_INQUIRY } from "@/lib/contacts";
+import { useLang, type Lang } from "@/lib/i18n/lang";
+import { contactUrl, QUICK_INQUIRY } from "@/lib/contacts";
 import { mosaicContent } from "@/lib/mosaic-content";
 import { heroPriceLine, replyPromise } from "@/lib/trust-content";
 import { salesTours, type SalesTour } from "@/lib/sales";
@@ -185,77 +186,7 @@ function ToursPage() {
   }
   return (
     <div className="min-h-screen bg-background">
-      <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur-md">
-        <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 py-3 sm:px-6 lg:px-8">
-          <Link to="/" search={{ lang }} className="min-w-0">
-            <MosaicLogo />
-          </Link>
-          <div className="ml-auto flex items-center gap-2 sm:gap-3">
-            <LanguageSwitcher />
-            <Button
-              asChild
-              size="icon"
-              className="h-11 w-11 shrink-0 touch-manipulation select-none bg-mosaic-leaf transition-transform duration-150 ease-out hover:bg-mosaic-deep active:scale-[0.97] sm:hidden"
-            >
-              <a
-                href={`/request?lang=${lang}`}
-                onClick={(event) => {
-                  event.preventDefault();
-                  openOrder(undefined, "tours_header");
-                }}
-                aria-label={contactPavelLabel[lang]}
-                title={contactPavelLabel[lang]}
-              >
-                <MessageCircle aria-hidden />
-              </a>
-            </Button>
-            <Button
-              size="sm"
-              className="hidden bg-mosaic-leaf font-bold hover:bg-mosaic-deep sm:inline-flex"
-              onClick={() => openOrder(undefined, "tours_header")}
-            >
-              <Mail />
-              {
-                {
-                  ru: "Оставить заявку",
-                  en: "Request a tour",
-                  de: "Tour anfragen",
-                  fr: "Demander une excursion",
-                  be: "Пакінуць заяўку",
-                  uk: "Залишити заявку",
-                }[lang]
-              }
-            </Button>
-            <Button
-              asChild
-              size="sm"
-              variant="outline"
-              className="hidden shrink-0 border-mosaic-leaf font-bold text-mosaic-deep hover:bg-mosaic-mist sm:inline-flex"
-            >
-              <a href={CONTACTS.whatsappUrl} target="_blank" rel="noopener noreferrer">
-                <MessageCircle />
-                WhatsApp
-              </a>
-            </Button>
-            <Button
-              asChild
-              size="icon"
-              variant="outline"
-              className="hidden h-9 w-9 shrink-0 border-mosaic-deep/20 text-mosaic-deep hover:bg-mosaic-mist sm:inline-flex"
-            >
-              <a
-                href={contactUrl("telegram", QUICK_INQUIRY[lang])}
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Telegram"
-                title="Telegram"
-              >
-                <Send aria-hidden />
-              </a>
-            </Button>
-          </div>
-        </div>
-      </header>
+      <SiteHeader from="tours_header" />
       <main>
         <section className="bg-mosaic-mist py-12 sm:py-20">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">

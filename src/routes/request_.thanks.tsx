@@ -1,9 +1,9 @@
+import { SiteHeader } from "@/components/SiteHeader";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { ArrowLeft, CheckCircle2, MessageCircle, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { MosaicLogo } from "@/components/MosaicLogo";
-import { LanguageSwitcher, useLang, type Lang } from "@/lib/i18n/lang";
+import { useLang, type Lang } from "@/lib/i18n/lang";
 import { requestCopy } from "@/lib/request-content";
 import { readLastLead, type LastLead } from "@/lib/tracking";
 
@@ -45,16 +45,7 @@ function ThanksPage() {
 
   return (
     <div className="min-h-screen bg-background">
-      <header className="border-b border-border bg-background">
-        <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 py-3 sm:px-6 lg:px-8">
-          <Link to="/" search={{ lang }} className="min-w-0">
-            <MosaicLogo />
-          </Link>
-          <div className="ml-auto">
-            <LanguageSwitcher />
-          </div>
-        </div>
-      </header>
+      <SiteHeader from="thanks_header" />
       <main
         id="thanks"
         data-track-location="thanks_page"
