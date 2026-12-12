@@ -135,7 +135,7 @@ export async function handleGuideRequest(
   const secret = env?.GUIDE_SECRET;
   if (!secret) {
     console.error("GUIDE_SECRET is not set");
-    return json({ error: "unavailable" }, 503);
+    return json({ error: "unavailable", reason: env ? "no-secret" : "no-env" }, 503);
   }
 
   if (url.pathname === "/api/guide-link") {
