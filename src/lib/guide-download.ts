@@ -4,10 +4,13 @@ import type { Lang } from "@/lib/i18n/lang";
 export const GUIDE_SUBSCRIBED_KEY = "mm_guide_subscribed";
 
 /** PDFs that exist in /public/guides. Languages without one show no offer. */
-const PDFS: Partial<Record<Lang, string>> = {
+const PDFS: Record<Lang, string> = {
+  en: "/guides/madeira-guide-madeira-mosaic-en.pdf",
+  de: "/guides/madeira-guide-madeira-mosaic-de.pdf",
+  fr: "/guides/madeira-guide-madeira-mosaic-fr.pdf",
   ru: "/guides/madeira-guide-madeira-mosaic-ru.pdf",
-  uk: "/guides/madeira-guide-madeira-mosaic-ru.pdf",
-  be: "/guides/madeira-guide-madeira-mosaic-ru.pdf",
+  uk: "/guides/madeira-guide-madeira-mosaic-uk.pdf",
+  be: "/guides/madeira-guide-madeira-mosaic-be.pdf",
 };
 
 export function guidePdfFor(lang: Lang): string | null {
@@ -69,7 +72,7 @@ const ru: Copy = {
 
 const uk: Copy = {
   ...ru,
-  kicker: "Безкоштовний PDF російською · 22 сторінки",
+  kicker: "Безкоштовний PDF українською · 22 сторінки",
   title: "Повний путівник по Мадейрі",
   text: "Усе, що Павло розповідає гостям у машині, — в одному файлі. Залиште контакти, і посилання на завантаження з’явиться одразу.",
   points: [
@@ -94,7 +97,7 @@ const uk: Copy = {
 
 const be: Copy = {
   ...ru,
-  kicker: "Бясплатны PDF па-руску · 22 старонкі",
+  kicker: "Бясплатны PDF па-беларуску · 22 старонкі",
   title: "Поўны даведнік па Мадэйры",
   text: "Усё, што Павел расказвае гасцям у машыне, — у адным файле. Пакіньце кантакты, і спасылка на спампоўванне з’явіцца адразу.",
   points: [
@@ -117,7 +120,84 @@ const be: Copy = {
   download: "Спампаваць PDF",
 };
 
-const COPY: Partial<Record<Lang, Copy>> = { ru, uk, be };
+const en: Copy = {
+  kicker: "Free PDF · 22 pages",
+  title: "The complete Madeira guide",
+  text: "Everything Pavel tells guests in the car, in one file. Leave your details and the download link appears straight away.",
+  points: [
+    "3, 5 and 7-day itineraries",
+    "Weather by altitude and season, what to wear",
+    "What to eat: dishes, fish, fruit, poncha, Michelin",
+    "Beaches on a map, levadas and 2026–2027 trail fees",
+    "What to do if your plane can't land because of wind",
+  ],
+  name: "Name",
+  email: "Email",
+  whatsapp: "WhatsApp with country code",
+  consent:
+    "I agree to receive the guide and useful Madeira tips by email and WhatsApp. I can unsubscribe at any time.",
+  privacy: "Privacy policy",
+  button: "Get the guide",
+  sending: "Sending…",
+  invalid: "Please fill in your name, email, WhatsApp with country code and tick the consent box.",
+  failed: "Couldn't send. Please try again or message Pavel on WhatsApp.",
+  done: "Thank you! The guide is yours.",
+  download: "Download PDF",
+};
+
+const de: Copy = {
+  kicker: "Kostenloses PDF · 23 Seiten",
+  title: "Der komplette Madeira-Reiseführer",
+  text: "Alles, was Pavel seinen Gästen im Auto erzählt, in einer Datei. Hinterlassen Sie Ihre Kontaktdaten, dann erscheint der Download-Link sofort.",
+  points: [
+    "Routen für 3, 5 und 7 Tage",
+    "Wetter nach Höhe und Jahreszeit, was man anzieht",
+    "Was man probieren sollte: Gerichte, Fisch, Obst, Poncha, Michelin",
+    "Strände auf der Karte, Levadas und Wandergebühren 2026–2027",
+    "Was tun, wenn das Flugzeug wegen Wind nicht landen kann",
+  ],
+  name: "Name",
+  email: "E-Mail",
+  whatsapp: "WhatsApp mit Ländervorwahl",
+  consent:
+    "Ich möchte den Reiseführer und nützliche Madeira-Tipps per E-Mail und WhatsApp erhalten. Abmelden ist jederzeit möglich.",
+  privacy: "Datenschutz",
+  button: "Reiseführer erhalten",
+  sending: "Wird gesendet…",
+  invalid:
+    "Bitte Name, E-Mail, WhatsApp mit Ländervorwahl ausfüllen und die Einwilligung ankreuzen.",
+  failed: "Senden fehlgeschlagen. Bitte erneut versuchen oder Pavel auf WhatsApp schreiben.",
+  done: "Danke! Der Reiseführer gehört Ihnen.",
+  download: "PDF herunterladen",
+};
+
+const fr: Copy = {
+  kicker: "PDF gratuit · 23 pages",
+  title: "Le guide complet de Madère",
+  text: "Tout ce que Pavel raconte à ses hôtes en voiture, dans un seul fichier. Laissez vos coordonnées et le lien de téléchargement s'affiche aussitôt.",
+  points: [
+    "Itinéraires de 3, 5 et 7 jours",
+    "La météo selon l'altitude et la saison, que porter",
+    "Que goûter : plats, poissons, fruits, poncha, Michelin",
+    "Les plages sur une carte, les levadas et les redevances 2026–2027",
+    "Que faire si votre avion ne peut pas atterrir à cause du vent",
+  ],
+  name: "Prénom",
+  email: "E-mail",
+  whatsapp: "WhatsApp avec l'indicatif du pays",
+  consent:
+    "J'accepte de recevoir le guide et des conseils utiles sur Madère par e-mail et WhatsApp. Je peux me désabonner à tout moment.",
+  privacy: "Politique de confidentialité",
+  button: "Recevoir le guide",
+  sending: "Envoi…",
+  invalid:
+    "Indiquez votre prénom, votre e-mail, votre WhatsApp avec l'indicatif et cochez le consentement.",
+  failed: "L'envoi a échoué. Réessayez ou écrivez à Pavel sur WhatsApp.",
+  done: "Merci ! Le guide est à vous.",
+  download: "Télécharger le PDF",
+};
+
+const COPY: Record<Lang, Copy> = { en, de, fr, ru, uk, be };
 
 export function guideCopy(lang: Lang): Copy | null {
   return COPY[lang] ?? null;

@@ -6,8 +6,11 @@ import { track } from "@/lib/tracking";
 
 const LABEL: Record<string, { text: string; cta: string }> = {
   ru: { text: "Бесплатный путеводитель по Мадейре, 22 страницы", cta: "Скачать" },
-  uk: { text: "Безкоштовний путівник по Мадейрі (PDF російською)", cta: "Завантажити" },
-  be: { text: "Бясплатны даведнік па Мадэйры (PDF па-руску)", cta: "Спампаваць" },
+  uk: { text: "Безкоштовний путівник по Мадейрі, 22 сторінки", cta: "Завантажити" },
+  be: { text: "Бясплатны даведнік па Мадэйры, 22 старонкі", cta: "Спампаваць" },
+  en: { text: "Free Madeira guide, 22 pages", cta: "Download" },
+  de: { text: "Kostenloser Madeira-Reiseführer, 23 Seiten", cta: "Herunterladen" },
+  fr: { text: "Guide gratuit de Madère, 23 pages", cta: "Télécharger" },
 };
 
 /** Thin bar above every page that leads to the guide download form. */

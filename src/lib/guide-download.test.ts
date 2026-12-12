@@ -2,11 +2,11 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { guideCopy, guidePdfFor, validEmail, validWhatsApp } from "./guide-download.ts";
 
-test("guide offer only for languages with a PDF", () => {
-  assert.equal(guidePdfFor("ru"), "/guides/madeira-guide-madeira-mosaic-ru.pdf");
-  assert.equal(guidePdfFor("en"), null);
-  assert.ok(guideCopy("uk"));
-  assert.equal(guideCopy("de"), null);
+test("every site language has its own guide PDF and form copy", () => {
+  for (const lang of ["en", "de", "fr", "ru", "uk", "be"] as const) {
+    assert.equal(guidePdfFor(lang), `/guides/madeira-guide-madeira-mosaic-${lang}.pdf`);
+    assert.ok(guideCopy(lang)?.button);
+  }
 });
 
 test("email and WhatsApp validation", () => {
