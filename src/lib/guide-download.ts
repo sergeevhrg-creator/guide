@@ -3,18 +3,50 @@ import type { Lang } from "@/lib/i18n/lang";
 /** Set after a successful signup, so a returning visitor sees the download link straight away. */
 export const GUIDE_SUBSCRIBED_KEY = "mm_guide_subscribed";
 
-/** PDFs that exist in /public/guides. Languages without one show no offer. */
-const PDFS: Record<Lang, string> = {
-  en: "/guides/madeira-guide-madeira-mosaic-en.pdf",
-  de: "/guides/madeira-guide-madeira-mosaic-de.pdf",
-  fr: "/guides/madeira-guide-madeira-mosaic-fr.pdf",
-  ru: "/guides/madeira-guide-madeira-mosaic-ru.pdf",
-  uk: "/guides/madeira-guide-madeira-mosaic-uk.pdf",
-  be: "/guides/madeira-guide-madeira-mosaic-be.pdf",
-};
+const GUIDE_LANGS: Lang[] = ["en", "de", "fr", "ru", "uk", "be"];
 
-export function guidePdfFor(lang: Lang): string | null {
-  return PDFS[lang] ?? null;
+/** Every site language has its own guide. */
+export function hasGuide(lang: Lang): boolean {
+  return GUIDE_LANGS.includes(lang);
+}
+
+export type GuideContact = { name: string; email: string; whatsapp: string };
+
+/** Saved after a successful signup so a returning visitor can get a fresh link without the form. */
+export function readSavedContact(): GuideContact | null {
+  try {
+    const raw = window.localStorage.getItem(GUIDE_SUBSCRIBED_KEY);
+    if (!raw) return null;
+    const value = JSON.parse(raw) as Partial<GuideContact>;
+    if (value.name && value.email && value.whatsapp) return value as GuideContact;
+  } catch {
+    /* storage unavailable or an old timestamp value */
+  }
+  return null;
+}
+
+export function saveContact(contact: GuideContact): void {
+  try {
+    window.localStorage.setItem(GUIDE_SUBSCRIBED_KEY, JSON.stringify(contact));
+  } catch {
+    /* storage unavailable */
+  }
+}
+
+/** Asks the server for a signed download link that works for 24 hours. */
+export async function requestGuideLink(lang: Lang, contact: GuideContact): Promise<string | null> {
+  try {
+    const res = await fetch("/api/guide-link", {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify({ lang, ...contact }),
+    });
+    if (!res.ok) return null;
+    const data = (await res.json()) as { url?: unknown };
+    return typeof data.url === "string" ? data.url : null;
+  } catch {
+    return null;
+  }
 }
 
 export function validEmail(value: string): boolean {

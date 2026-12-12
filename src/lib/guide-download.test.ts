@@ -1,10 +1,10 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { guideCopy, guidePdfFor, validEmail, validWhatsApp } from "./guide-download.ts";
+import { guideCopy, hasGuide, validEmail, validWhatsApp } from "./guide-download.ts";
 
-test("every site language has its own guide PDF and form copy", () => {
+test("every site language has a guide and form copy", () => {
   for (const lang of ["en", "de", "fr", "ru", "uk", "be"] as const) {
-    assert.equal(guidePdfFor(lang), `/guides/madeira-guide-madeira-mosaic-${lang}.pdf`);
+    assert.ok(hasGuide(lang));
     assert.ok(guideCopy(lang)?.button);
   }
 });
