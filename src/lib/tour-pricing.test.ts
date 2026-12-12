@@ -51,7 +51,7 @@ test("catalogue tour prices follow the 30 EUR hourly rate", async (t) => {
     for (const id of tourIds) {
       const hours = TOUR_HOURS[id];
       assert.ok(hours, id);
-      if (id === "photo-tour" || id === "cruise-two") continue;
+      if (id === "photo-tour" || id === "cruise-two" || id === "porto-santo") continue;
       assert.equal(tourPriceEur(id), hours * 30);
     }
     assert.equal(tourPriceEur("funchal"), 150);
@@ -60,6 +60,7 @@ test("catalogue tour prices follow the 30 EUR hourly rate", async (t) => {
 
   await t.test("photo tour adds 150 EUR, two-day cruise is discounted", () => {
     assert.equal(tourPriceEur("photo-tour"), 6 * 30 + 150);
+    assert.equal(tourPriceEur("porto-santo"), 590);
     assert.equal(tourRegularPriceEur("cruise-two"), 420);
     assert.equal(tourPriceEur("cruise-two"), 380);
     assert.equal(tourDiscountPercent("cruise-two"), 9);
@@ -88,7 +89,7 @@ test("catalogue tour prices follow the 30 EUR hourly rate", async (t) => {
   });
 
   await t.test("Russian editorial data contains no hard-coded numeric prices", () => {
-    assert.equal(Object.keys(salesEditorialRu).length, 21);
+    assert.equal(Object.keys(salesEditorialRu).length, 22);
     for (const tour of Object.values(salesEditorialRu)) {
       assert.doesNotMatch(`${tour.title}\n${tour.short}\n${tour.full}`, /€|€35\/час/);
     }

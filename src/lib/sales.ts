@@ -547,4 +547,27 @@ export const salesTours: SalesTour[] = [
     position: "",
     category: "festivals",
   },
+  {
+    id: "porto-santo",
+    title: {
+      en: "Porto Santo in one day: golden beach, volcanic peaks and Columbus House",
+      de: "Porto Santo an einem Tag: goldener Strand, Vulkangipfel und Kolumbushaus",
+      fr: "Porto Santo en une journée : plage dorée, pics volcaniques et maison de Colomb",
+      be: "Порту-Санту за адзін дзень: залаты пляж, вулканічныя пікі і дом Калумба",
+      uk: "Порту-Санту за один день: золотий пляж, вулканічні піки й дім Колумба",
+      ru: "Порту-Санту за один день: золотой пляж, вулканы и дом Колумба",
+    },
+    route: {
+      en: "Ferry from Funchal · Vila Baleira · Portela · Pico de Ana Ferreira · Ponta da Calheta · 9 km beach",
+      de: "Fähre ab Funchal · Vila Baleira · Portela · Pico de Ana Ferreira · Ponta da Calheta · 9-km-Strand",
+      fr: "Ferry depuis Funchal · Vila Baleira · Portela · Pico de Ana Ferreira · Ponta da Calheta · plage de 9 km",
+      be: "Паром з Фуншала · Віла-Баляйра · Партэла · Піку-дзі-Ана-Фярэйра · Понта-да-Калета · пляж 9 км",
+      uk: "Пором із Фуншала · Віла-Балейра · Портела · Піку-ді-Ана-Феррейра · Понта-да-Калета · пляж 9 км",
+      ru: "Паром из Фуншала · Вила-Балейра · Портела · Пику-ди-Ана-Феррейра · Понта-да-Калета · пляж 9 км",
+    },
+    hours: 13,
+    price: 590,
+    position: "",
+    category: "ocean",
+  },
 ];

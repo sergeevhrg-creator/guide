@@ -223,6 +223,7 @@ const neutralPhotos: Record<string, ImageId> = {
   "caldeirao-verde": "own-queimadas",
   "whole-island": "own-central-mountains",
   "christmas-lights": "own-christmas",
+  "porto-santo": "porto-santo-beach",
 };
 export const introductionTitle = {
   ru: "Давайте знакомиться — меня зовут Павел",
