@@ -29,6 +29,530 @@ export type Article = {
 
 export const articles: Article[] = [
   {
+    slug: "madeira-islands-porto-santo-desertas",
+    updated: "2026-12-12",
+    imageId: "own-sao-lourenco-peninsula",
+    relatedTours: ["porto-santo", "whole-island", "east-north", "sunrise"],
+    sources: [
+      {
+        label: "Governo da Madeira — Geodiversidade: enquadramento geológico",
+        url: "https://geodiversidade.madeira.gov.pt/index.php/en/geodiversity-3/enquadramento-geologico",
+      },
+      {
+        label: "Macaronesian.org — Geology of Madeira",
+        url: "https://www.macaronesian.org/en/show/geologia-de-madeira",
+      },
+      {
+        label: "Geldmacher et al. — 40Ar/39Ar age dating of the Madeira Archipelago",
+        url: "https://typeset.io/pdf/the-40ar-39ar-age-dating-of-the-madeira-archipelago-and-kaxd2scyja.pdf",
+      },
+      {
+        label: "IFCN — Plano de Ordenamento e Gestão das Ilhas Desertas",
+        url: "https://ifcn.madeira.gov.pt/images/Doc_Artigos/IlhasDesertas/POGID.pdf",
+      },
+      {
+        label: "IFCN — LIFE Madeira Monk Seal, Layman's report",
+        url: "https://ifcn.madeira.gov.pt/images/Doc_Artigos/Biodiversidade/Projetos/lobomarinho/LaymanLoboPort.pdf",
+      },
+      {
+        label: "DNOTICIAS — Governo da Madeira pede distância e respeito pelo lobo-marinho (2026)",
+        url: "https://www.dnoticias.pt/2026/5/20/492688-governo-da-madeira-pede-distancia-e-respeito-pela-especie-do-lobo-marinho/",
+      },
+      {
+        label: "Visit Madeira — Igreja de Nossa Senhora da Piedade, Porto Santo",
+        url: "https://visitmadeira.com/en/where-to-go/porto-santo/discovering-porto-santo/mother-church-nossa-senhora-da-piedade/",
+      },
+      { label: "Porto Santo Line — Lobo Marinho", url: "https://www.portosantoline.pt/en" },
+    ],
+    copy: {
+      ru: {
+        title: "Острова Мадейры: Мадейра, Порту-Санту и Дезерташ — чем отличаются и куда поехать",
+        seoTitle: "Острова Мадейры: Порту-Санту, Дезерташ и Мадейра — что посмотреть",
+        description:
+          "Из чего состоит архипелаг Мадейра, как появились острова, чем отличаются Мадейра, Порту-Санту и Дезерташ, что посмотреть на каждом, какие есть туры и кому какой остров подходит.",
+        lead: "Мадейра — это не один остров, а целый архипелаг. С южного берега в ясный день видны пустынные Дезерташ, а в двух с половиной часах на пароме лежит Порту-Санту с золотым пляжем. Острова очень разные по возрасту, природе и характеру. Разберёмся, чем они отличаются и как увидеть каждый.",
+        sections: [
+          {
+            heading: "Из чего состоит архипелаг",
+            paragraphs: [
+              "В архипелаг входят Мадейра, Порту-Санту, три острова Дезерташ — Ильеу-Шан, Дезерта-Гранде и Бужиу — и далеко на юге острова Селваженш. Живут люди только на Мадейре и Порту-Санту. На Дезерта-Гранде и Селважен-Гранде постоянно дежурят только инспекторы заповедников.",
+              "Мадейра — самый большой остров, около 736 км². Порту-Санту в семнадцать раз меньше, около 42 км², а все Дезерташ вместе — около 14,5 км².",
+            ],
+          },
+          {
+            heading: "Как появились острова",
+            paragraphs: [
+              "Все острова вулканические: они выросли со дна океана с глубины около 4000 метров. Первым над водой поднялся Порту-Санту — его вулканы работали примерно 11–14 миллионов лет назад. С тех пор ветер и море сильно его сточили, поэтому остров пологий, а из разрушенных пород и ракушек образовался песчаный пляж.",
+              "Мадейра намного моложе: её надводная часть начала расти около 7 миллионов лет назад, и вулканы здесь затихли совсем недавно по геологическим меркам. Поэтому на Мадейре высокие острые горы, глубокие ущелья и почти нет песка.",
+              "Дезерташ — продолжение того же вулканического хребта, что и Мадейра: между ними под водой сплошная гряда, а Порту-Санту отделён глубиной больше 2000 метров. Дезерташ поднялись из моря около 3,6–3,2 миллиона лет назад.",
+            ],
+          },
+          {
+            heading: "Чем отличаются три острова",
+            paragraphs: [],
+            list: [
+              "Мадейра — горы до 1862 метров (Пику-Руйву), реликтовый лавровый лес, левады, зелёный влажный север и солнечный юг. Здесь живёт почти всё население архипелага.",
+              "Порту-Санту — сухой и пологий остров с пляжем золотого песка длиной 9 километров. Около пяти тысяч жителей, тишина и спокойное море.",
+              "Дезерташ — необитаемые обрывистые острова, природный заповедник. Здесь живёт тюлень-монах — самый редкий тюлень Европы, а на Дезерта-Гранде — гигантский паук-волк, которого нет больше нигде в мире.",
+            ],
+          },
+          {
+            heading: "Мадейра: что посмотреть",
+            paragraphs: [
+              "Мадейра — остров для тех, кто любит горы и дорогу. Рассвет над облаками на Пику-ду-Арейру, тропа по хребту до Пику-Руйву, левады через лавровый лес, водопады 25 источников и Калдейран-Верде.",
+              "На побережье — стеклянная площадка Кабу-Жиран, лавовые бассейны Порту-Мониша, чёрный пляж Сейшала и красные скалы мыса Сан-Лоуренсу на востоке. С этого мыса как раз хорошо видны Дезерташ.",
+            ],
+          },
+          {
+            heading: "Порту-Санту: что посмотреть",
+            paragraphs: [
+              "Главное на Порту-Санту — пляж: 9 километров мягкого песка вдоль всего южного берега и спокойное море. Но остров интересен не только пляжем.",
+              "В городке Вила-Балейра стоят церковь Носса-Сеньора-да-Пьедаде, построенная в 1430–1446 годах, и дом-музей Колумба: по преданию, мореплаватель жил здесь с женой. У Пику-ди-Ана-Феррейра видны базальтовые столбы, похожие на трубы органа, со смотровой Портела — ветряные мельницы и весь пляж, а на мысе Понта-да-Калета песок заканчивается скалами напротив островка.",
+              "Добраться можно паромом Lobo Marinho из Фуншала — около двух с половиной часов в одну сторону — или самолётом. Паром ходит не каждый день и раз в год встаёт на ремонт, обычно в начале года.",
+            ],
+          },
+          {
+            heading: "Дезерташ: природа и как туда попасть",
+            paragraphs: [
+              "Дезерташ — природный заповедник с 1990-х годов. Он охраняет и сушу, и море вокруг островов до глубины 100 метров, всего около 11 500 гектаров. Главная причина — тюлень-монах: в 1988 году у Дезерташ оставалось всего около шести животных, сейчас в архипелаге их около тридцати.",
+              "На берег можно сойти только на Дезерта-Гранде, в бухте Дока, где стоит станция инспекторов. Попасть туда можно только на лодке лицензированного оператора из марины Фуншала: это целый день в море, а на суше — несколько часов. При сильной волне выходы отменяют. Тюленя увидеть не гарантируют: если он рядом, к нему не приближаются.",
+            ],
+          },
+          {
+            heading: "Какие туры есть на каждом острове",
+            paragraphs: [],
+            list: [
+              "Мадейра — индивидуальные экскурсии на машине: горы и рассвет, левады и водопады, запад с лавовыми бассейнами, восток и север, вся Мадейра за один день.",
+              "Порту-Санту — день на соседнем острове: утренний паром из Фуншала, пляж, смотровые, Вила-Балейра с домом Колумба и вечерний паром обратно.",
+              "Дезерташ — морская прогулка на целый день с лицензированным оператором из марины Фуншала. Я могу отвезти вас к марине и забрать вечером.",
+            ],
+          },
+          {
+            heading: "Какой остров кому подходит",
+            paragraphs: [],
+            list: [
+              "Мадейра — тем, кто хочет гор, троп, видов и разной погоды за один день. На неделю на архипелаге это главный остров.",
+              "Порту-Санту — семьям с детьми и тем, кто хочет просто пляж и тишину. Хватит одного дня, а для отдыха у моря — нескольких.",
+              "Дезерташ — любителям моря и дикой природы, которые нормально переносят качку и готовы к тому, что выход может отмениться из-за погоды.",
+            ],
+          },
+          {
+            heading: "Как я вожу гостей",
+            paragraphs: [
+              "Я живу на Мадейре и вожу гостей по острову на своей машине, до четырёх человек. На Порту-Санту мы едем вместе: я везу машину на пароме, и на острове мы ни от кого не зависим. Напишите, сколько у вас дней и что хочется увидеть, — подскажу, как совместить острова и подстроить маршрут под погоду.",
+            ],
+          },
+        ],
+        cta: "Обсудить поездку на Порту-Санту или по Мадейре",
+      },
+      uk: {
+        title:
+          "Острови Мадейри: Мадейра, Порту-Санту і Дезерташ — чим відрізняються і куди поїхати",
+        seoTitle: "Острови Мадейри: Порту-Санту, Дезерташ і Мадейра — що подивитися",
+        description:
+          "З чого складається архіпелаг Мадейра, як з'явилися острови, чим відрізняються Мадейра, Порту-Санту і Дезерташ, що подивитися на кожному, які є тури і кому який острів підходить.",
+        lead: "Мадейра — це не один острів, а цілий архіпелаг. З південного берега в ясний день видно безлюдні Дезерташ, а за дві з половиною години поромом лежить Порту-Санту із золотим пляжем. Острови дуже різні за віком, природою і характером. Розберімося, чим вони відрізняються і як побачити кожен.",
+        sections: [
+          {
+            heading: "З чого складається архіпелаг",
+            paragraphs: [
+              "До архіпелагу входять Мадейра, Порту-Санту, три острови Дезерташ — Ільєу-Шан, Дезерта-Гранде і Бужіу — і далеко на півдні острови Селважеш. Люди живуть лише на Мадейрі та Порту-Санту. На Дезерта-Гранде і Селважен-Гранде постійно чергують тільки інспектори заповідників.",
+              "Мадейра — найбільший острів, близько 736 км². Порту-Санту в сімнадцять разів менший, близько 42 км², а всі Дезерташ разом — близько 14,5 км².",
+            ],
+          },
+          {
+            heading: "Як з'явилися острови",
+            paragraphs: [
+              "Усі острови вулканічні: вони виросли з дна океану з глибини близько 4000 метрів. Першим над водою піднявся Порту-Санту — його вулкани діяли приблизно 11–14 мільйонів років тому. Відтоді вітер і море сильно його сточили, тому острів пологий, а з подрібнених порід і черепашок утворився піщаний пляж.",
+              "Мадейра значно молодша: її надводна частина почала рости близько 7 мільйонів років тому, а вулкани тут затихли зовсім нещодавно за геологічними мірками. Тому на Мадейрі високі гострі гори, глибокі ущелини й майже немає піску.",
+              "Дезерташ — продовження того самого вулканічного хребта, що й Мадейра: між ними під водою суцільна гряда, а Порту-Санту відокремлений глибиною понад 2000 метрів. Дезерташ піднялися з моря близько 3,6–3,2 мільйона років тому.",
+            ],
+          },
+          {
+            heading: "Чим відрізняються три острови",
+            paragraphs: [],
+            list: [
+              "Мадейра — гори до 1862 метрів (Піку-Руйву), реліктовий лавровий ліс, левади, зелена волога північ і сонячний південь. Тут живе майже все населення архіпелагу.",
+              "Порту-Санту — сухий і пологий острів із пляжем золотого піску завдовжки 9 кілометрів. Близько п'яти тисяч жителів, тиша і спокійне море.",
+              "Дезерташ — безлюдні урвисті острови, природний заповідник. Тут живе тюлень-монах — найрідкісніший тюлень Європи, а на Дезерта-Гранде — гігантський павук-вовк, якого більше немає ніде у світі.",
+            ],
+          },
+          {
+            heading: "Мадейра: що подивитися",
+            paragraphs: [
+              "Мадейра — острів для тих, хто любить гори й дорогу. Світанок над хмарами на Піку-ду-Арейру, стежка хребтом до Піку-Руйву, левади крізь лавровий ліс, водоспади 25 джерел і Калдейран-Верде.",
+              "На узбережжі — скляний майданчик Кабу-Жиран, лавові басейни Порту-Моніша, чорний пляж Сейшала і червоні скелі мису Сан-Лоуренсу на сході. З цього мису якраз добре видно Дезерташ.",
+            ],
+          },
+          {
+            heading: "Порту-Санту: що подивитися",
+            paragraphs: [
+              "Головне на Порту-Санту — пляж: 9 кілометрів м'якого піску вздовж усього південного берега і спокійне море. Але острів цікавий не лише пляжем.",
+              "У містечку Віла-Балейра стоять церква Носса-Сеньйора-да-Пʼєдаде, збудована в 1430–1446 роках, і будинок-музей Колумба: за переказом, мореплавець жив тут із дружиною. Біля Піку-ді-Ана-Феррейра видно базальтові стовпи, схожі на труби органа, з оглядового майданчика Портела — вітряки і весь пляж, а на мисі Понта-да-Калета пісок закінчується скелями навпроти острівця.",
+              "Дістатися можна поромом Lobo Marinho з Фуншала — близько двох з половиною годин в один бік — або літаком. Пором ходить не щодня і раз на рік стає на ремонт, зазвичай на початку року.",
+            ],
+          },
+          {
+            heading: "Дезерташ: природа і як туди потрапити",
+            paragraphs: [
+              "Дезерташ — природний заповідник з 1990-х років. Він охороняє і суходіл, і море навколо островів до глибини 100 метрів, усього близько 11 500 гектарів. Головна причина — тюлень-монах: у 1988 році біля Дезерташ залишалося лише близько шести тварин, зараз в архіпелазі їх близько тридцяти.",
+              "Зійти на берег можна тільки на Дезерта-Гранде, у бухті Дока, де стоїть станція інспекторів. Потрапити туди можна лише на човні ліцензованого оператора з марини Фуншала: це цілий день у морі, а на суші — кілька годин. За сильної хвилі виходи скасовують. Побачити тюленя не гарантують: якщо він поруч, до нього не наближаються.",
+            ],
+          },
+          {
+            heading: "Які тури є на кожному острові",
+            paragraphs: [],
+            list: [
+              "Мадейра — індивідуальні екскурсії на машині: гори і світанок, левади і водоспади, захід із лавовими басейнами, схід і північ, уся Мадейра за один день.",
+              "Порту-Санту — день на сусідньому острові: ранковий пором із Фуншала, пляж, оглядові майданчики, Віла-Балейра з будинком Колумба і вечірній пором назад.",
+              "Дезерташ — морська прогулянка на цілий день із ліцензованим оператором з марини Фуншала. Я можу відвезти вас до марини й забрати ввечері.",
+            ],
+          },
+          {
+            heading: "Який острів кому підходить",
+            paragraphs: [],
+            list: [
+              "Мадейра — тим, хто хоче гір, стежок, краєвидів і різної погоди за один день. На тиждень на архіпелазі це головний острів.",
+              "Порту-Санту — сім'ям із дітьми і тим, хто хоче просто пляж і тишу. Для знайомства вистачить одного дня, а для відпочинку біля моря — кількох.",
+              "Дезерташ — любителям моря і дикої природи, які нормально переносять хитавицю і готові до того, що вихід можуть скасувати через погоду.",
+            ],
+          },
+          {
+            heading: "Як я вожу гостей",
+            paragraphs: [
+              "Я живу на Мадейрі й вожу гостей островом на своїй машині, до чотирьох осіб. На Порту-Санту ми їдемо разом: я везу машину на поромі, і на острові ми ні від кого не залежимо. Напишіть, скільки у вас днів і що хочеться побачити, — підкажу, як поєднати острови й підлаштувати маршрут під погоду.",
+            ],
+          },
+        ],
+        cta: "Обговорити поїздку на Порту-Санту або Мадейрою",
+      },
+      be: {
+        title:
+          "Астравы Мадэйры: Мадэйра, Порту-Санту і Дэзерташ — чым адрозніваюцца і куды паехаць",
+        seoTitle: "Астравы Мадэйры: Порту-Санту, Дэзерташ і Мадэйра — што паглядзець",
+        description:
+          "З чаго складаецца архіпелаг Мадэйра, як з'явіліся астравы, чым адрозніваюцца Мадэйра, Порту-Санту і Дэзерташ, што паглядзець на кожным, якія ёсць туры і каму які востраў падыходзіць.",
+        lead: "Мадэйра — гэта не адзін востраў, а цэлы архіпелаг. З паўднёвага берага ў ясны дзень бачныя бязлюдныя Дэзерташ, а за дзве з паловай гадзіны паромам ляжыць Порту-Санту з залатым пляжам. Астравы вельмі розныя па ўзросце, прыродзе і характары. Разбярэмся, чым яны адрозніваюцца і як убачыць кожны.",
+        sections: [
+          {
+            heading: "З чаго складаецца архіпелаг",
+            paragraphs: [
+              "У архіпелаг уваходзяць Мадэйра, Порту-Санту, тры астравы Дэзерташ — Ільеу-Шан, Дэзерта-Грандэ і Бужыу — і далёка на поўдні астравы Сэлважэнш. Людзі жывуць толькі на Мадэйры і Порту-Санту. На Дэзерта-Грандэ і Сэлважэн-Грандэ пастаянна дзяжураць толькі інспектары запаведнікаў.",
+              "Мадэйра — самы вялікі востраў, каля 736 км². Порту-Санту ў семнаццаць разоў меншы, каля 42 км², а ўсе Дэзерташ разам — каля 14,5 км².",
+            ],
+          },
+          {
+            heading: "Як з'явіліся астравы",
+            paragraphs: [
+              "Усе астравы вулканічныя: яны выраслі з дна акіяна з глыбіні каля 4000 метраў. Першым над вадой падняўся Порту-Санту — яго вулканы дзейнічалі прыкладна 11–14 мільёнаў гадоў таму. З таго часу вецер і мора моцна яго сцерлі, таму востраў пакаты, а з раздробленых парод і ракавін утварыўся пясчаны пляж.",
+              "Мадэйра значна маладзейшая: яе надводная частка пачала расці каля 7 мільёнаў гадоў таму, а вулканы тут сціхлі зусім нядаўна па геалагічных мерках. Таму на Мадэйры высокія вострыя горы, глыбокія цясніны і амаль няма пяску.",
+              "Дэзерташ — працяг таго ж вулканічнага хрыбта, што і Мадэйра: паміж імі пад вадой суцэльная града, а Порту-Санту аддзелены глыбінёй больш за 2000 метраў. Дэзерташ падняліся з мора каля 3,6–3,2 мільёна гадоў таму.",
+            ],
+          },
+          {
+            heading: "Чым адрозніваюцца тры астравы",
+            paragraphs: [],
+            list: [
+              "Мадэйра — горы да 1862 метраў (Піку-Руйву), рэліктавы лаўровы лес, левады, зялёная вільготная поўнач і сонечны поўдзень. Тут жыве амаль усё насельніцтва архіпелага.",
+              "Порту-Санту — сухі і пакаты востраў з пляжам залатога пяску даўжынёй 9 кіламетраў. Каля пяці тысяч жыхароў, цішыня і спакойнае мора.",
+              "Дэзерташ — бязлюдныя абрывістыя астравы, прыродны запаведнік. Тут жыве цюлень-манах — самы рэдкі цюлень Еўропы, а на Дэзерта-Грандэ — гіганцкі павук-воўк, якога больш няма нідзе ў свеце.",
+            ],
+          },
+          {
+            heading: "Мадэйра: што паглядзець",
+            paragraphs: [
+              "Мадэйра — востраў для тых, хто любіць горы і дарогу. Узыход сонца над аблокамі на Піку-ду-Арэйру, сцежка па хрыбце да Піку-Руйву, левады праз лаўровы лес, вадаспады 25 крыніц і Калдэйран-Вердэ.",
+              "На ўзбярэжжы — шкляная пляцоўка Кабу-Жыран, лававыя басейны Порту-Моніша, чорны пляж Сейшала і чырвоныя скалы мыса Сан-Лаурэнсу на ўсходзе. З гэтага мыса якраз добра бачныя Дэзерташ.",
+            ],
+          },
+          {
+            heading: "Порту-Санту: што паглядзець",
+            paragraphs: [
+              "Галоўнае на Порту-Санту — пляж: 9 кіламетраў мяккага пяску ўздоўж усяго паўднёвага берага і спакойнае мора. Але востраў цікавы не толькі пляжам.",
+              "У мястэчку Віла-Баляйра стаяць царква Носа-Сеньёра-да-Пʼедадэ, пабудаваная ў 1430–1446 гадах, і дом-музей Калумба: паводле падання, марэплавец жыў тут з жонкай. Каля Піку-дзі-Ана-Фярэйра бачныя базальтавыя слупы, падобныя на трубы аргана, з агляднай пляцоўкі Партэла — ветракі і ўвесь пляж, а на мысе Понта-да-Калета пясок заканчваецца скаламі насупраць астраўка.",
+              "Дабрацца можна паромам Lobo Marinho з Фуншала — каля дзвюх з паловай гадзін у адзін бок — або самалётам. Паром ходзіць не кожны дзень і раз на год становіцца на рамонт, звычайна на пачатку года.",
+            ],
+          },
+          {
+            heading: "Дэзерташ: прырода і як туды трапіць",
+            paragraphs: [
+              "Дэзерташ — прыродны запаведнік з 1990-х гадоў. Ён ахоўвае і сушу, і мора вакол астравоў да глыбіні 100 метраў, усяго каля 11 500 гектараў. Галоўная прычына — цюлень-манах: у 1988 годзе каля Дэзерташ заставалася толькі каля шасці жывёл, цяпер у архіпелагу іх каля трыццаці.",
+              "Сысці на бераг можна толькі на Дэзерта-Грандэ, у бухце Дока, дзе стаіць станцыя інспектараў. Трапіць туды можна толькі на лодцы ліцэнзаванага аператара з марыны Фуншала: гэта цэлы дзень у моры, а на сушы — некалькі гадзін. Пры моцнай хвалі выхады адмяняюць. Убачыць цюленя не гарантуюць: калі ён побач, да яго не набліжаюцца.",
+            ],
+          },
+          {
+            heading: "Якія туры ёсць на кожным востраве",
+            paragraphs: [],
+            list: [
+              "Мадэйра — індывідуальныя экскурсіі на машыне: горы і ўзыход сонца, левады і вадаспады, захад з лававымі басейнамі, усход і поўнач, уся Мадэйра за адзін дзень.",
+              "Порту-Санту — дзень на суседнім востраве: ранішні паром з Фуншала, пляж, аглядныя пляцоўкі, Віла-Баляйра з домам Калумба і вячэрні паром назад.",
+              "Дэзерташ — марская прагулка на цэлы дзень з ліцэнзаваным аператарам з марыны Фуншала. Я магу адвезці вас да марыны і забраць увечары.",
+            ],
+          },
+          {
+            heading: "Які востраў каму падыходзіць",
+            paragraphs: [],
+            list: [
+              "Мадэйра — тым, хто хоча гор, сцежак, краявідаў і рознага надвор'я за адзін дзень. На тыдзень на архіпелагу гэта галоўны востраў.",
+              "Порту-Санту — сем'ям з дзецьмі і тым, хто хоча проста пляж і цішыню. Каб пазнаёміцца, хопіць аднаго дня, а для адпачынку ля мора — некалькіх.",
+              "Дэзерташ — аматарам мора і дзікай прыроды, якія нармальна пераносяць качку і гатовыя да таго, што выхад могуць адмяніць з-за надвор'я.",
+            ],
+          },
+          {
+            heading: "Як я вожу гасцей",
+            paragraphs: [
+              "Я жыву на Мадэйры і вожу гасцей па востраве на сваёй машыне, да чатырох чалавек. На Порту-Санту мы едзем разам: я вязу машыну на пароме, і на востраве мы ні ад кога не залежым. Напішыце, колькі ў вас дзён і што хочацца ўбачыць, — падкажу, як спалучыць астравы і падладзіць маршрут пад надвор'е.",
+            ],
+          },
+        ],
+        cta: "Абмеркаваць паездку на Порту-Санту або па Мадэйры",
+      },
+      en: {
+        title:
+          "The Madeira Islands: Madeira, Porto Santo and the Desertas — how they differ and where to go",
+        seoTitle: "Madeira Islands: Porto Santo, Desertas and Madeira — what to see",
+        description:
+          "What the Madeira archipelago is made of, how the islands formed, how Madeira, Porto Santo and the Desertas differ, what to see on each, which tours exist and who each island suits.",
+        lead: "Madeira is not one island but an archipelago. On a clear day the empty Desertas are visible from the south coast, and two and a half hours away by ferry lies Porto Santo with its golden beach. The islands differ a lot in age, nature and character. Here is how they differ and how to see each one.",
+        sections: [
+          {
+            heading: "What the archipelago is made of",
+            paragraphs: [
+              "The archipelago includes Madeira, Porto Santo, the three Desertas islands — Ilhéu Chão, Deserta Grande and Bugio — and, far to the south, the Selvagens. People live only on Madeira and Porto Santo. On Deserta Grande and Selvagem Grande only nature wardens are permanently stationed.",
+              "Madeira is the largest island, about 736 km². Porto Santo is seventeen times smaller, about 42 km², and all the Desertas together cover about 14.5 km².",
+            ],
+          },
+          {
+            heading: "How the islands formed",
+            paragraphs: [
+              "All the islands are volcanic: they rose from the ocean floor at a depth of about 4,000 metres. Porto Santo came up first — its volcanoes were active roughly 11–14 million years ago. Since then wind and sea have worn it down, so the island is gently rolling, and broken rock and shells have turned into a sandy beach.",
+              "Madeira is much younger: the part above sea level began to grow about 7 million years ago, and its volcanoes went quiet only recently in geological terms. That is why Madeira has high, sharp mountains, deep ravines and almost no sand.",
+              "The Desertas continue the same volcanic ridge as Madeira: a continuous ridge runs under the sea between them, while Porto Santo is separated by depths of more than 2,000 metres. The Desertas rose from the sea about 3.6–3.2 million years ago.",
+            ],
+          },
+          {
+            heading: "How the three islands differ",
+            paragraphs: [],
+            list: [
+              "Madeira — mountains up to 1,862 metres (Pico Ruivo), ancient laurel forest, levadas, a green, damp north and a sunny south. Almost the whole population of the archipelago lives here.",
+              "Porto Santo — a dry, gently rolling island with a golden sand beach 9 kilometres long. About five thousand inhabitants, quiet and a calm sea.",
+              "The Desertas — uninhabited islands with sheer cliffs, a nature reserve. The Mediterranean monk seal, Europe's rarest seal, lives here, and on Deserta Grande a giant wolf spider found nowhere else in the world.",
+            ],
+          },
+          {
+            heading: "Madeira: what to see",
+            paragraphs: [
+              "Madeira is the island for people who love mountains and the road. Sunrise above the clouds at Pico do Areeiro, the ridge trail to Pico Ruivo, levadas through the laurel forest, the 25 Fontes and Caldeirão Verde waterfalls.",
+              "On the coast: the Cabo Girão glass skywalk, the lava pools of Porto Moniz, Seixal's black beach and the red cliffs of Ponta de São Lourenço in the east. From that headland you also get a good view of the Desertas.",
+            ],
+          },
+          {
+            heading: "Porto Santo: what to see",
+            paragraphs: [
+              "The main thing on Porto Santo is the beach: 9 kilometres of soft sand along the whole south coast and a calm sea. But the island is more than its beach.",
+              "In the town of Vila Baleira stand the church of Nossa Senhora da Piedade, built in 1430–1446, and Columbus House: according to tradition, the navigator lived here with his wife. At Pico de Ana Ferreira you can see basalt columns that look like organ pipes, from the Portela viewpoint the windmills and the whole beach, and at Ponta da Calheta the sand ends in rocks facing a small islet.",
+              "You get there on the Lobo Marinho ferry from Funchal — about two and a half hours each way — or by plane. The ferry does not sail every day and stops once a year for maintenance, usually early in the year.",
+            ],
+          },
+          {
+            heading: "The Desertas: nature and how to get there",
+            paragraphs: [
+              "The Desertas have been a nature reserve since the 1990s. It protects both the land and the sea around the islands down to 100 metres, about 11,500 hectares in all. The main reason is the monk seal: in 1988 only about six animals were left around the Desertas; today there are about thirty in the archipelago.",
+              "You can only go ashore on Deserta Grande, in the bay of Doca, where the wardens' station stands. The only way there is a boat with a licensed operator from Funchal marina: a whole day at sea and a few hours on land. Trips are cancelled when the sea is rough. Seeing a seal is not guaranteed, and if one is nearby, boats keep their distance.",
+            ],
+          },
+          {
+            heading: "Which tours each island offers",
+            paragraphs: [],
+            list: [
+              "Madeira — private tours by car: mountains and sunrise, levadas and waterfalls, the west with its lava pools, the east and north, the whole of Madeira in one day.",
+              "Porto Santo — a day on the neighbouring island: the morning ferry from Funchal, the beach, viewpoints, Vila Baleira with Columbus House and the evening ferry back.",
+              "The Desertas — a full-day boat trip with a licensed operator from Funchal marina. I can drive you to the marina and pick you up in the evening.",
+            ],
+          },
+          {
+            heading: "Which island suits whom",
+            paragraphs: [],
+            list: [
+              "Madeira — for anyone who wants mountains, trails, views and several kinds of weather in one day. For a week in the archipelago, this is the main island.",
+              "Porto Santo — for families with children and anyone who simply wants a beach and quiet. One day is enough to see it; for a beach holiday, stay a few days.",
+              "The Desertas — for lovers of the sea and wildlife who cope well with a rolling boat and accept that the trip may be cancelled because of the weather.",
+            ],
+          },
+          {
+            heading: "How I show guests the islands",
+            paragraphs: [
+              "I live on Madeira and drive guests around the island in my own car, up to four people. We go to Porto Santo together: I take the car on the ferry, so on the island we don't depend on anyone. Tell me how many days you have and what you'd like to see, and I'll suggest how to combine the islands and fit the route to the weather.",
+            ],
+          },
+        ],
+        cta: "Plan a day on Porto Santo or around Madeira",
+      },
+      de: {
+        title:
+          "Die Inseln Madeiras: Madeira, Porto Santo und die Desertas — Unterschiede und Ausflüge",
+        seoTitle: "Inseln Madeiras: Porto Santo, Desertas und Madeira — Sehenswertes",
+        description:
+          "Woraus der Madeira-Archipel besteht, wie die Inseln entstanden sind, worin sich Madeira, Porto Santo und die Desertas unterscheiden, was es jeweils zu sehen gibt, welche Touren es gibt und für wen sich welche Insel eignet.",
+        lead: "Madeira ist nicht eine Insel, sondern ein Archipel. An klaren Tagen sieht man von der Südküste die leeren Desertas, und zweieinhalb Stunden mit der Fähre entfernt liegt Porto Santo mit seinem goldenen Strand. Die Inseln unterscheiden sich stark in Alter, Natur und Charakter. Hier erfahren Sie, worin, und wie Sie jede davon sehen.",
+        sections: [
+          {
+            heading: "Woraus der Archipel besteht",
+            paragraphs: [
+              "Zum Archipel gehören Madeira, Porto Santo, die drei Desertas-Inseln — Ilhéu Chão, Deserta Grande und Bugio — und weit im Süden die Selvagens. Bewohnt sind nur Madeira und Porto Santo. Auf Deserta Grande und Selvagem Grande sind lediglich Naturschutzwärter ständig stationiert.",
+              "Madeira ist mit etwa 736 km² die größte Insel. Porto Santo ist siebzehnmal kleiner, etwa 42 km², und alle Desertas zusammen haben rund 14,5 km².",
+            ],
+          },
+          {
+            heading: "Wie die Inseln entstanden sind",
+            paragraphs: [
+              "Alle Inseln sind vulkanisch: Sie wuchsen aus etwa 4.000 Metern Tiefe vom Meeresboden empor. Als erste tauchte Porto Santo auf — seine Vulkane waren vor etwa 11–14 Millionen Jahren aktiv. Seitdem haben Wind und Meer die Insel stark abgetragen; sie ist flach gewellt, und aus zerkleinertem Gestein und Muscheln entstand ein Sandstrand.",
+              "Madeira ist viel jünger: Der Teil über dem Meer begann vor etwa 7 Millionen Jahren zu wachsen, und die Vulkane sind erdgeschichtlich erst vor kurzem verstummt. Deshalb hat Madeira hohe, scharfe Berge, tiefe Schluchten und kaum Sand.",
+              "Die Desertas setzen denselben vulkanischen Rücken fort wie Madeira: Unter Wasser verbindet sie ein durchgehender Kamm, während Porto Santo durch Tiefen von über 2.000 Metern getrennt ist. Die Desertas stiegen vor etwa 3,6–3,2 Millionen Jahren aus dem Meer.",
+            ],
+          },
+          {
+            heading: "Worin sich die drei Inseln unterscheiden",
+            paragraphs: [],
+            list: [
+              "Madeira — Berge bis 1.862 Meter (Pico Ruivo), uralter Lorbeerwald, Levadas, ein grüner, feuchter Norden und ein sonniger Süden. Hier lebt fast die gesamte Bevölkerung des Archipels.",
+              "Porto Santo — eine trockene, flach gewellte Insel mit einem 9 Kilometer langen goldenen Sandstrand. Rund fünftausend Einwohner, Ruhe und ein ruhiges Meer.",
+              "Die Desertas — unbewohnte Inseln mit steilen Klippen, ein Naturreservat. Hier lebt die Mittelmeer-Mönchsrobbe, Europas seltenste Robbe, und auf Deserta Grande eine riesige Wolfspinne, die es sonst nirgends auf der Welt gibt.",
+            ],
+          },
+          {
+            heading: "Madeira: Sehenswertes",
+            paragraphs: [
+              "Madeira ist die Insel für alle, die Berge und Straßen lieben. Sonnenaufgang über den Wolken am Pico do Areeiro, der Gratweg zum Pico Ruivo, Levadas durch den Lorbeerwald, die Wasserfälle der 25 Fontes und des Caldeirão Verde.",
+              "An der Küste: die Glasplattform am Cabo Girão, die Lavapools von Porto Moniz, der schwarze Strand von Seixal und die roten Klippen der Ponta de São Lourenço im Osten. Von dieser Landspitze aus sieht man auch die Desertas gut.",
+            ],
+          },
+          {
+            heading: "Porto Santo: Sehenswertes",
+            paragraphs: [
+              "Das Wichtigste auf Porto Santo ist der Strand: 9 Kilometer weicher Sand entlang der ganzen Südküste und ein ruhiges Meer. Doch die Insel bietet mehr als nur Strand.",
+              "Im Städtchen Vila Baleira stehen die 1430–1446 erbaute Kirche Nossa Senhora da Piedade und das Kolumbushaus: Der Überlieferung nach lebte der Seefahrer hier mit seiner Frau. Am Pico de Ana Ferreira sieht man Basaltsäulen, die wie Orgelpfeifen aussehen, vom Aussichtspunkt Portela die Windmühlen und den ganzen Strand, und an der Ponta da Calheta endet der Sand in Felsen gegenüber einer kleinen Insel.",
+              "Man erreicht die Insel mit der Fähre Lobo Marinho ab Funchal — etwa zweieinhalb Stunden pro Strecke — oder mit dem Flugzeug. Die Fähre fährt nicht täglich und geht einmal im Jahr in die Wartung, meist zu Jahresbeginn.",
+            ],
+          },
+          {
+            heading: "Die Desertas: Natur und Anreise",
+            paragraphs: [
+              "Die Desertas sind seit den 1990er-Jahren ein Naturreservat. Geschützt sind das Land und das Meer rund um die Inseln bis in 100 Meter Tiefe, insgesamt etwa 11.500 Hektar. Hauptgrund ist die Mönchsrobbe: 1988 gab es an den Desertas nur noch etwa sechs Tiere, heute sind es im Archipel rund dreißig.",
+              "An Land gehen darf man nur auf Deserta Grande, in der Bucht Doca, wo die Station der Wärter steht. Dorthin kommt man nur mit dem Boot eines lizenzierten Anbieters ab der Marina von Funchal: ein ganzer Tag auf See und einige Stunden an Land. Bei starkem Seegang fallen Fahrten aus. Eine Robbe zu sehen ist nicht garantiert, und wenn eine in der Nähe ist, halten Boote Abstand.",
+            ],
+          },
+          {
+            heading: "Welche Touren es auf jeder Insel gibt",
+            paragraphs: [],
+            list: [
+              "Madeira — private Touren mit dem Auto: Berge und Sonnenaufgang, Levadas und Wasserfälle, der Westen mit den Lavapools, Osten und Norden, ganz Madeira an einem Tag.",
+              "Porto Santo — ein Tag auf der Nachbarinsel: Morgenfähre ab Funchal, Strand, Aussichtspunkte, Vila Baleira mit dem Kolumbushaus und Abendfähre zurück.",
+              "Die Desertas — ein ganztägiger Bootsausflug mit einem lizenzierten Anbieter ab der Marina von Funchal. Ich kann Sie zur Marina bringen und am Abend abholen.",
+            ],
+          },
+          {
+            heading: "Welche Insel zu wem passt",
+            paragraphs: [],
+            list: [
+              "Madeira — für alle, die Berge, Wege, Ausblicke und mehrere Wetterlagen an einem Tag wollen. Bei einer Woche im Archipel ist das die Hauptinsel.",
+              "Porto Santo — für Familien mit Kindern und alle, die einfach Strand und Ruhe suchen. Ein Tag reicht zum Kennenlernen, für Badeurlaub ein paar Tage.",
+              "Die Desertas — für Meeres- und Naturfreunde, die Seegang gut vertragen und damit rechnen, dass die Fahrt wetterbedingt ausfallen kann.",
+            ],
+          },
+          {
+            heading: "Wie ich Gäste über die Inseln führe",
+            paragraphs: [
+              "Ich lebe auf Madeira und fahre Gäste im eigenen Auto über die Insel, bis zu vier Personen; die Touren finden auf Englisch statt. Nach Porto Santo fahren wir gemeinsam: Ich nehme das Auto mit auf die Fähre, sodass wir auf der Insel von niemandem abhängig sind. Schreiben Sie mir, wie viele Tage Sie haben und was Sie sehen möchten — ich schlage vor, wie sich die Inseln verbinden lassen und die Route zum Wetter passt.",
+            ],
+          },
+        ],
+        cta: "Einen Tag auf Porto Santo oder Madeira planen",
+      },
+      fr: {
+        title:
+          "Les îles de Madère : Madère, Porto Santo et les Desertas — différences et excursions",
+        seoTitle: "Îles de Madère : Porto Santo, Desertas et Madère — que voir",
+        description:
+          "De quoi se compose l’archipel de Madère, comment les îles se sont formées, ce qui distingue Madère, Porto Santo et les Desertas, que voir sur chacune, quelles excursions existent et à qui chaque île convient.",
+        lead: "Madère n’est pas une île mais un archipel. Par temps clair, on voit depuis la côte sud les Desertas désertes, et à deux heures et demie de ferry se trouve Porto Santo et sa plage dorée. Les îles diffèrent beaucoup par leur âge, leur nature et leur caractère. Voici en quoi, et comment découvrir chacune.",
+        sections: [
+          {
+            heading: "De quoi se compose l’archipel",
+            paragraphs: [
+              "L’archipel comprend Madère, Porto Santo, les trois îles Desertas — Ilhéu Chão, Deserta Grande et Bugio — et, loin au sud, les Selvagens. Seules Madère et Porto Santo sont habitées. Sur Deserta Grande et Selvagem Grande, seuls des gardes de la nature sont présents en permanence.",
+              "Madère est la plus grande île, environ 736 km². Porto Santo est dix-sept fois plus petite, environ 42 km², et l’ensemble des Desertas couvre environ 14,5 km².",
+            ],
+          },
+          {
+            heading: "Comment les îles se sont formées",
+            paragraphs: [
+              "Toutes les îles sont volcaniques : elles se sont élevées depuis le fond de l’océan, à environ 4 000 mètres de profondeur. Porto Santo est apparue la première — ses volcans étaient actifs il y a environ 11 à 14 millions d’années. Depuis, le vent et la mer l’ont fortement érodée : l’île est douce et vallonnée, et la roche broyée et les coquillages ont formé une plage de sable.",
+              "Madère est bien plus jeune : sa partie émergée a commencé à se former il y a environ 7 millions d’années, et ses volcans ne se sont tus que récemment à l’échelle géologique. C’est pourquoi Madère a de hautes montagnes acérées, des ravins profonds et presque pas de sable.",
+              "Les Desertas prolongent la même dorsale volcanique que Madère : une crête continue les relie sous la mer, tandis que Porto Santo en est séparée par plus de 2 000 mètres de fond. Les Desertas sont sorties de la mer il y a environ 3,6 à 3,2 millions d’années.",
+            ],
+          },
+          {
+            heading: "Ce qui distingue les trois îles",
+            paragraphs: [],
+            list: [
+              "Madère — des montagnes jusqu’à 1 862 mètres (Pico Ruivo), une forêt de lauriers millénaire, des levadas, un nord vert et humide et un sud ensoleillé. Presque toute la population de l’archipel vit ici.",
+              "Porto Santo — une île sèche et douce, avec une plage de sable doré de 9 kilomètres. Environ cinq mille habitants, le calme et une mer tranquille.",
+              "Les Desertas — des îles inhabitées aux falaises abruptes, une réserve naturelle. On y trouve le phoque moine, le phoque le plus rare d’Europe, et sur Deserta Grande une araignée-loup géante qui n’existe nulle part ailleurs au monde.",
+            ],
+          },
+          {
+            heading: "Madère : que voir",
+            paragraphs: [
+              "Madère est l’île de ceux qui aiment la montagne et la route. Le lever du soleil au-dessus des nuages au Pico do Areeiro, le sentier de crête jusqu’au Pico Ruivo, les levadas à travers la forêt de lauriers, les cascades des 25 Fontes et du Caldeirão Verde.",
+              "Sur la côte : la plateforme de verre de Cabo Girão, les piscines de lave de Porto Moniz, la plage noire de Seixal et les falaises rouges de la pointe de São Lourenço à l’est. Depuis ce cap, on voit aussi très bien les Desertas.",
+            ],
+          },
+          {
+            heading: "Porto Santo : que voir",
+            paragraphs: [
+              "L’essentiel à Porto Santo, c’est la plage : 9 kilomètres de sable fin le long de toute la côte sud et une mer calme. Mais l’île ne se résume pas à sa plage.",
+              "Dans la petite ville de Vila Baleira se trouvent l’église Nossa Senhora da Piedade, construite en 1430–1446, et la maison de Colomb : selon la tradition, le navigateur y vécut avec son épouse. Au Pico de Ana Ferreira, on voit des colonnes de basalte semblables à des tuyaux d’orgue, depuis le belvédère de Portela les moulins à vent et toute la plage, et à Ponta da Calheta le sable s’achève sur des rochers face à un îlot.",
+              "On s’y rend avec le ferry Lobo Marinho depuis Funchal — environ deux heures et demie par trajet — ou en avion. Le ferry ne navigue pas tous les jours et s’arrête une fois par an pour maintenance, généralement en début d’année.",
+            ],
+          },
+          {
+            heading: "Les Desertas : nature et accès",
+            paragraphs: [
+              "Les Desertas sont une réserve naturelle depuis les années 1990. Elle protège la terre et la mer autour des îles jusqu’à 100 mètres de profondeur, soit environ 11 500 hectares. La raison principale est le phoque moine : en 1988, il ne restait qu’environ six animaux autour des Desertas ; on en compte aujourd’hui une trentaine dans l’archipel.",
+              "On ne peut débarquer que sur Deserta Grande, dans la baie de Doca, où se trouve la station des gardes. On n’y accède qu’en bateau avec un opérateur agréé depuis la marina de Funchal : une journée entière en mer et quelques heures à terre. Les sorties sont annulées par mer forte. Voir un phoque n’est pas garanti, et si l’un d’eux est proche, les bateaux gardent leurs distances.",
+            ],
+          },
+          {
+            heading: "Quelles excursions sur chaque île",
+            paragraphs: [],
+            list: [
+              "Madère — des visites privées en voiture : montagnes et lever du soleil, levadas et cascades, l’ouest et ses piscines de lave, l’est et le nord, tout Madère en une journée.",
+              "Porto Santo — une journée sur l’île voisine : ferry du matin depuis Funchal, plage, belvédères, Vila Baleira et la maison de Colomb, ferry du soir pour le retour.",
+              "Les Desertas — une sortie en mer d’une journée avec un opérateur agréé depuis la marina de Funchal. Je peux vous conduire à la marina et revenir vous chercher le soir.",
+            ],
+          },
+          {
+            heading: "Quelle île pour qui",
+            paragraphs: [],
+            list: [
+              "Madère — pour qui veut des montagnes, des sentiers, des panoramas et plusieurs météos en une journée. Pour une semaine dans l’archipel, c’est l’île principale.",
+              "Porto Santo — pour les familles avec enfants et ceux qui cherchent simplement une plage et du calme. Une journée suffit pour la découvrir, quelques jours pour des vacances balnéaires.",
+              "Les Desertas — pour les amoureux de la mer et de la nature sauvage qui supportent bien la houle et acceptent qu’une sortie puisse être annulée à cause de la météo.",
+            ],
+          },
+          {
+            heading: "Comment je fais découvrir les îles",
+            paragraphs: [
+              "Je vis à Madère et je fais découvrir l’île à mes hôtes dans ma propre voiture, jusqu’à quatre personnes ; les visites se font en anglais. Nous allons ensemble à Porto Santo : j’embarque la voiture sur le ferry, si bien que sur l’île nous ne dépendons de personne. Dites-moi combien de jours vous avez et ce que vous aimeriez voir — je vous proposerai comment combiner les îles et adapter l’itinéraire à la météo.",
+            ],
+          },
+        ],
+        cta: "Organiser une journée à Porto Santo ou à Madère",
+      },
+    },
+  },
+  {
     slug: "new-year-madeira",
     updated: "2026-12-10",
     imageId: "fireworks",
