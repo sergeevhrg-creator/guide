@@ -3,6 +3,7 @@ import "./lib/error-capture";
 import { consumeLastCapturedError } from "./lib/error-capture";
 import { renderErrorPage } from "./lib/error-page";
 import { canonicalRedirect } from "./lib/canonical-host";
+import { handleGuideRequest } from "./lib/guide-delivery";
 
 type ServerEntry = {
   fetch: (request: Request, env: unknown, ctx: unknown) => Promise<Response> | Response;
@@ -50,6 +51,11 @@ export default {
     const redirect = canonicalRedirect(new URL(request.url));
     if (redirect) return redirect;
     try {
+      // Nitro's Cloudflare handler stores the Worker env (secrets, ASSETS) on globalThis.
+      const workerEnv = (globalThis as { __env__?: Parameters<typeof handleGuideRequest>[1] })
+        .__env__;
+      const guide = await handleGuideRequest(request, workerEnv);
+      if (guide) return guide;
       const handler = await getServerEntry();
       const response = await handler.fetch(request, env, ctx);
       return await normalizeCatastrophicSsrResponse(response);

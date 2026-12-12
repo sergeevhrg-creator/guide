@@ -4,9 +4,11 @@ import { Button } from "@/components/ui/button";
 import { useLang } from "@/lib/i18n/lang";
 import { sendLeadEmail } from "@/lib/lead-email";
 import {
-  GUIDE_SUBSCRIBED_KEY,
   guideCopy,
-  guidePdfFor,
+  hasGuide,
+  readSavedContact,
+  requestGuideLink,
+  saveContact,
   validEmail,
   validWhatsApp,
 } from "@/lib/guide-download";
@@ -21,23 +23,30 @@ type State = "idle" | "invalid" | "sending" | "failed" | "done";
  */
 export function GuideDownload({ location }: { location: string }) {
   const { lang } = useLang();
-  const pdf = guidePdfFor(lang);
   const t = guideCopy(lang);
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [whatsapp, setWhatsapp] = useState("");
   const [agree, setAgree] = useState(false);
   const [state, setState] = useState<State>("idle");
+  const [link, setLink] = useState<string | null>(null);
 
   useEffect(() => {
-    try {
-      if (window.localStorage.getItem(GUIDE_SUBSCRIBED_KEY)) setState("done");
-    } catch {
-      /* storage unavailable */
-    }
-  }, []);
+    // A returning subscriber gets a fresh 24-hour link without filling the form again.
+    const saved = readSavedContact();
+    if (!saved) return;
+    let cancelled = false;
+    void requestGuideLink(lang, saved).then((url) => {
+      if (cancelled || !url) return;
+      setLink(url);
+      setState("done");
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [lang]);
 
-  if (!pdf || !t) return null;
+  if (!hasGuide(lang) || !t) return null;
 
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -70,11 +79,14 @@ export function GuideDownload({ location }: { location: string }) {
       setState("failed");
       return;
     }
-    try {
-      window.localStorage.setItem(GUIDE_SUBSCRIBED_KEY, String(Date.now()));
-    } catch {
-      /* storage unavailable */
+    const contact = { name: name.trim(), email: email.trim(), whatsapp: whatsapp.trim() };
+    const url = await requestGuideLink(lang, contact);
+    if (!url) {
+      setState("failed");
+      return;
     }
+    saveContact(contact);
+    setLink(url);
     track("guide_signup", { form_location: location, lang });
     setState("done");
   }
@@ -106,14 +118,13 @@ export function GuideDownload({ location }: { location: string }) {
           </ul>
         </div>
 
-        {state === "done" ? (
+        {state === "done" && link ? (
           <div className="rounded-xl bg-white p-5 text-foreground">
             <p role="status" className="font-bold text-mosaic-deep">
               {t.done}
             </p>
             <a
-              href={pdf}
-              download
+              href={link}
               onClick={() => track("guide_download", { form_location: location, lang })}
               className="mt-4 inline-flex min-h-12 items-center gap-2 rounded-md bg-mosaic-leaf px-5 font-extrabold text-white hover:bg-mosaic-ocean"
             >
