@@ -472,3 +472,93 @@ export const carBlock: { title: Text; lead: Text; points: Text[] } = {
     },
   ],
 };
+
+/** Porto Santo day trip (confirmed 12 Dec 2026): meet at Funchal port, Pavel's car goes on the ferry. */
+export const islandMeetStep: { title: Text; body: Text } = {
+  title: {
+    en: "Meet at Funchal port",
+    de: "Treffpunkt am Hafen von Funchal",
+    fr: "Rendez-vous au port de Funchal",
+    be: "Сустрэча ў порце Фуншала",
+    uk: "Зустріч у порту Фуншала",
+    ru: "Встреча в порту Фуншала",
+  },
+  body: {
+    en: "We meet at Funchal port by 7:00, an hour before the ferry; in Funchal Pavel can also pick you up from your hotel. Pavel takes his car across on the ferry.",
+    de: "Wir treffen uns bis 7:00 Uhr am Hafen von Funchal, eine Stunde vor der Fähre; in Funchal holt Pavel Sie auch am Hotel ab. Sein Auto nimmt Pavel auf der Fähre mit.",
+    fr: "Rendez-vous au port de Funchal avant 7 h, une heure avant le ferry ; à Funchal, Pavel peut aussi venir vous chercher à l’hôtel. Pavel embarque sa voiture sur le ferry.",
+    be: "Сустракаемся ў порце Фуншала да 7:00, за гадзіну да парома; у Фуншале Павел можа забраць вас ад гатэля. Сваю машыну Павел вязе на пароме.",
+    uk: "Зустрічаємося в порту Фуншала до 7:00, за годину до порому; у Фуншалі Павло може забрати вас від готелю. Свою машину Павло везе на поромі.",
+    ru: "Встречаемся в порту Фуншала к 7:00, за час до парома; в Фуншале Павел может забрать вас из отеля. Свою машину Павел везёт на пароме.",
+  },
+};
+
+export const islandPriceIncluded: Text[] = [
+  {
+    en: "Car for up to 4 guests for the whole day, with Pavel as driver and guide",
+    de: "Auto für bis zu 4 Gäste für den ganzen Tag, mit Pavel als Fahrer und Guide",
+    fr: "Voiture jusqu’à 4 personnes pour toute la journée, avec Pavel comme chauffeur et guide",
+    be: "Машына да 4 чалавек на ўвесь дзень, Павел — кіроўца і гід",
+    uk: "Авто до 4 осіб на весь день, Павло — водій і гід",
+    ru: "Машина до 4 человек на весь день, Павел — водитель и гид",
+  },
+  {
+    en: "Pavel’s car on the ferry and his own ticket, both ways",
+    de: "Pavels Auto auf der Fähre und sein eigenes Ticket, hin und zurück",
+    fr: "La voiture de Pavel sur le ferry et son propre billet, aller-retour",
+    be: "Перавоз машыны Паўла на пароме і яго білет туды і назад",
+    uk: "Перевезення машини Павла на поромі та його квиток туди й назад",
+    ru: "Провоз машины Павла на пароме и его билет туда и обратно",
+  },
+  {
+    en: "Fuel and insurance",
+    de: "Kraftstoff und Versicherung",
+    fr: "Carburant et assurance",
+    be: "Паліва і страхоўка",
+    uk: "Пальне та страховка",
+    ru: "Топливо и страховка",
+  },
+  {
+    en: "Bottled water in the car",
+    de: "Wasserflaschen im Auto",
+    fr: "Bouteilles d’eau dans la voiture",
+    be: "Вада ў машыне",
+    uk: "Вода в машині",
+    ru: "Вода в машине",
+  },
+  {
+    en: "Child seat, free of charge",
+    de: "Kindersitz, kostenlos",
+    fr: "Siège enfant, gratuit",
+    be: "Дзіцячае крэсла — бясплатна",
+    uk: "Дитяче крісло — безкоштовно",
+    ru: "Детское кресло — бесплатно",
+  },
+];
+
+export const islandPriceExcluded: Text[] = [
+  {
+    en: "Guests’ ferry tickets — bought on the Porto Santo Line website; Pavel will tell you which sailing",
+    de: "Fährtickets der Gäste — auf der Website von Porto Santo Line; Pavel sagt Ihnen, welche Abfahrt",
+    fr: "Billets de ferry des voyageurs — sur le site de Porto Santo Line ; Pavel vous indique la traversée",
+    be: "Білеты на паром для гасцей — на сайце Porto Santo Line; Павел падкажа рэйс",
+    uk: "Квитки на пором для гостей — на сайті Porto Santo Line; Павло підкаже рейс",
+    ru: "Билеты на паром для гостей — на сайте Porto Santo Line; Павел подскажет рейс",
+  },
+  {
+    en: "Entrance tickets and museums",
+    de: "Eintritte und Museen",
+    fr: "Entrées et musées",
+    be: "Уваходныя білеты і музеі",
+    uk: "Вхідні квитки та музеї",
+    ru: "Входные билеты и музеи",
+  },
+  {
+    en: "Lunch and drinks",
+    de: "Mittagessen und Getränke",
+    fr: "Déjeuner et boissons",
+    be: "Абед і напоі",
+    uk: "Обід і напої",
+    ru: "Обед и напитки",
+  },
+];

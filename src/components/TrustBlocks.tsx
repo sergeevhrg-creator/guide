@@ -9,16 +9,23 @@ import {
   faqTitle,
   priceIncludes,
   carBlock,
+  islandMeetStep,
+  islandPriceExcluded,
+  islandPriceIncluded,
 } from "@/lib/trust-content";
 
-export function BookingSteps({ lang }: { lang: Lang }) {
+export function BookingSteps({ lang, island = false }: { lang: Lang; island?: boolean }) {
+  // On the Porto Santo trip the third step is the meeting at Funchal port, not the hotel pick-up.
+  const steps = island
+    ? bookingSteps.map((step, i) => (i === 2 ? islandMeetStep : step))
+    : bookingSteps;
   return (
     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8" data-booking-steps>
       <h2 className="font-display text-3xl font-extrabold text-mosaic-deep">
         {bookingTitle[lang]}
       </h2>
       <ol className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-        {bookingSteps.map((step, i) => (
+        {steps.map((step, i) => (
           <li key={i} className="rounded-xl border border-border bg-card p-5">
             <span className="grid h-9 w-9 place-items-center rounded-full bg-mosaic-flower font-extrabold text-mosaic-deep">
               {i + 1}
@@ -83,8 +90,10 @@ export function Faq({ lang }: { lang: Lang }) {
   );
 }
 
-export function PriceIncludes({ lang }: { lang: Lang }) {
+export function PriceIncludes({ lang, island = false }: { lang: Lang; island?: boolean }) {
   const t = priceIncludes;
+  const included = island ? islandPriceIncluded : t.included;
+  const excluded = island ? islandPriceExcluded : t.excluded;
   const list = (title: string, items: typeof t.included, mark: string, tone: string) => (
     <div className="rounded-xl border border-border bg-card p-5">
       <h3 className="font-display text-lg font-extrabold text-mosaic-deep">{title}</h3>
@@ -106,8 +115,8 @@ export function PriceIncludes({ lang }: { lang: Lang }) {
         {t.title[lang]}
       </h2>
       <div className="mt-6 grid gap-5 md:grid-cols-2">
-        {list(t.includedTitle[lang], t.included, "✓", "text-mosaic-leaf")}
-        {list(t.excludedTitle[lang], t.excluded, "–", "text-muted-foreground")}
+        {list(t.includedTitle[lang], included, "✓", "text-mosaic-leaf")}
+        {list(t.excludedTitle[lang], excluded, "–", "text-muted-foreground")}
       </div>
     </div>
   );

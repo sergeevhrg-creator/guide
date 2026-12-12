@@ -60,6 +60,7 @@ const pageCopy = {
   en: {
     back: "All tours",
     privateDay: "Your private Madeira day",
+    islandDay: "Your day on the neighbouring island of Porto Santo",
     cruiseDay: "A private day ashore, planned around your ship",
     photoDay: "A scenic Madeira route for your photographs",
     route: "Route",
@@ -85,6 +86,7 @@ const pageCopy = {
   de: {
     back: "Alle Touren",
     privateDay: "Ihr privater Tag auf Madeira",
+    islandDay: "Ihr Tag auf der Nachbarinsel Porto Santo",
     cruiseDay: "Ein privater Tag an Land, abgestimmt auf Ihr Schiff",
     photoDay: "Eine malerische Route über Madeira für Ihre Fotos",
     route: "Route",
@@ -110,6 +112,7 @@ const pageCopy = {
   fr: {
     back: "Toutes les excursions",
     privateDay: "Votre journée privée à Madère",
+    islandDay: "Votre journée sur l’île voisine de Porto Santo",
     cruiseDay: "Une journée privée à terre, organisée autour de votre navire",
     photoDay: "Un itinéraire panoramique à Madère pour vos photos",
     route: "Itinéraire",
@@ -135,6 +138,7 @@ const pageCopy = {
   ru: {
     back: "Все экскурсии",
     privateDay: "Ваш индивидуальный день на Мадейре",
+    islandDay: "Ваш день на соседнем острове Порту-Санту",
     cruiseDay: "Индивидуальный день на берегу по расписанию вашего лайнера",
     photoDay: "Живописный маршрут по Мадейре для ваших фотографий",
     route: "Маршрут",
@@ -160,6 +164,7 @@ const pageCopy = {
   be: {
     back: "Усе экскурсіі",
     privateDay: "Ваш індывідуальны дзень на Мадэйры",
+    islandDay: "Ваш дзень на суседнім востраве Порту-Санту",
     cruiseDay: "Індывідуальны дзень на беразе паводле раскладу вашага лайнера",
     photoDay: "Маляўнічы маршрут па Мадэйры для вашых фатаграфій",
     route: "Маршрут",
@@ -185,6 +190,7 @@ const pageCopy = {
   uk: {
     back: "Усі екскурсії",
     privateDay: "Ваш індивідуальний день на Мадейрі",
+    islandDay: "Ваш день на сусідньому острові Порту-Санту",
     cruiseDay: "Індивідуальний день на березі за розкладом вашого лайнера",
     photoDay: "Мальовничий маршрут Мадейрою для ваших фотографій",
     route: "Маршрут",
@@ -398,8 +404,16 @@ function TourPage() {
   const paragraphs = publicTourParagraphs(editorial.full, lang);
   const canonical = `https://privateguidemadeira.com/tours/${page.slug}?lang=${lang}`;
   const absoluteImage = `https://privateguidemadeira.com${image.src}`;
+  const pageKind = (page as TourPageConfig).kind;
+  const isIsland = pageKind === "island";
   const eyebrow =
-    page.kind === "cruise" ? t.cruiseDay : page.kind === "photo" ? t.photoDay : t.privateDay;
+    pageKind === "cruise"
+      ? t.cruiseDay
+      : pageKind === "photo"
+        ? t.photoDay
+        : isIsland
+          ? t.islandDay
+          : t.privateDay;
   const structuredData = {
     "@context": "https://schema.org",
     "@graph": [
@@ -745,9 +759,9 @@ function TourPage() {
 
         <Reviews lang={lang} />
         <section className="bg-mosaic-mist py-14 sm:py-20">
-          <BookingSteps lang={lang} />
+          <BookingSteps lang={lang} island={isIsland} />
           <div className="mt-12">
-            <PriceIncludes lang={lang} />
+            <PriceIncludes lang={lang} island={isIsland} />
           </div>
           <div className="mt-12">
             <CarBlock lang={lang} />

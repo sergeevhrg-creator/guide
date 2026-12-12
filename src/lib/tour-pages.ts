@@ -31,7 +31,7 @@ export type TourPageConfig = {
   tourId: TourPageId;
   slug: string;
   imageId: ImageId;
-  kind?: "standard" | "cruise" | "photo";
+  kind?: "standard" | "cruise" | "photo" | "island";
   h1: Record<PrimaryTourPageLang, string>;
   /** Search title without the brand suffix; the route adds " | Madeira Mosaic" when it fits. */
   seoTitle: Record<PrimaryTourPageLang, string>;
@@ -544,6 +544,7 @@ export const tourPages = [
   },
   {
     tourId: "porto-santo",
+    kind: "island",
     slug: "porto-santo-day-trip",
     imageId: "porto-santo-beach",
     h1: {
