@@ -1,13 +1,13 @@
+import { SiteHeader } from "@/components/SiteHeader";
 import { GuideDownload } from "@/components/GuideDownload";
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import { ArrowLeft, ExternalLink } from "lucide-react";
 
-import { MosaicLogo } from "@/components/MosaicLogo";
 import { PhotoCreditsLink } from "@/components/PhotoCreditsLink";
 import { SalesInquiryForm } from "@/components/SalesInquiryForm";
 import { articles, getArticle } from "@/lib/articles";
 import { imageCredits } from "@/lib/image-credits";
-import { LanguageSwitcher, useLang, type Lang } from "@/lib/i18n/lang";
+import { useLang, type Lang } from "@/lib/i18n/lang";
 import { salesTours } from "@/lib/sales";
 import { getTourPageSlug } from "@/lib/tour-pages";
 import {
@@ -187,14 +187,7 @@ function ArticlePage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
-      <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur-md">
-        <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 py-3 sm:px-6 lg:px-8">
-          <a href={`/?lang=${lang}`} className="min-w-0" aria-label="Madeira Mosaic home">
-            <MosaicLogo />
-          </a>
-          <LanguageSwitcher className="ml-auto" />
-        </div>
-      </header>
+      <SiteHeader from="article_header" />
 
       <main>
         <article data-article={article.slug}>
