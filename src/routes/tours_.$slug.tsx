@@ -17,7 +17,6 @@ import { PhotoCreditsLink } from "@/components/PhotoCreditsLink";
 import { QuickContact } from "@/components/QuickContact";
 import { SalesInquiryForm } from "@/components/SalesInquiryForm";
 import { Button } from "@/components/ui/button";
-import photoTourCover from "@/assets/sales/31-photo-tour-madeira-textless-v1.webp";
 import { contactUrl } from "@/lib/contacts";
 import { generatedTourCovers } from "@/lib/generated-tour-covers";
 import { imageCredits } from "@/lib/image-credits";
@@ -48,19 +47,7 @@ import { getTourPageBySlug, tourPages, type TourPageLang } from "@/lib/tour-page
 import { churchCopy, churchesForTour, churchLabel } from "@/lib/tour-churches";
 import type { TourPageConfig } from "@/lib/tour-pages";
 
-const photoTourPageAlt: Record<TourPageLang, string> = {
-  en: "Illustration of a photographer creating a portrait at a Madeira Atlantic viewpoint",
-  de: "Illustration eines Fotografen, der an einem Atlantik-Aussichtspunkt auf Madeira ein Porträt aufnimmt",
-  fr: "Illustration d’un photographe réalisant un portrait sur un belvédère de l’Atlantique à Madère",
-  be: "Ілюстрацыя фатографа, які стварае партрэт на акіянскай агляднай пляцоўцы Мадэйры",
-  uk: "Ілюстрація фотографа, який створює портрет на океанському оглядовому майданчику Мадейри",
-  ru: "Иллюстрация фотосессии на океанской смотровой Мадейры",
-};
-
 function getTourPageImage(page: TourPageConfig) {
-  if (page.tourId === "photo-tour") {
-    return { src: photoTourCover, alt: photoTourPageAlt, portrait: true };
-  }
   const generatedCover = generatedTourCovers[page.tourId];
   if (generatedCover) {
     return { src: generatedCover.src, alt: generatedCover.alt, portrait: true };

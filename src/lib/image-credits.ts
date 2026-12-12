@@ -59,7 +59,22 @@ export type ImageId =
   | "blandys-wine-lodge"
   | "cabo-girao"
   | "guindaste"
-  | "vw-t-cross";
+  | "vw-t-cross"
+  | "own-curral"
+  | "own-pico-arieiro"
+  | "own-pico-ruivo"
+  | "own-queimadas"
+  | "own-risco"
+  | "own-25-fontes"
+  | "own-sao-lourenco-cliffs"
+  | "own-sao-lourenco-peninsula"
+  | "own-fanal"
+  | "own-rum"
+  | "own-tornos"
+  | "own-christmas"
+  | "own-central-mountains"
+  | "own-valley-light"
+  | "own-calheta";
 
 export type ImageCredit = {
   id: ImageId;
@@ -72,6 +87,13 @@ export type ImageCredit = {
   sourceUrl: string;
   alt: Record<Lang, string>;
 };
+
+/** Photos taken by Pavel Sergeev / Madeira Mosaic. Not listed on the photo-credits page. */
+export const OWN_AUTHOR = "Pavel Sergeev, Madeira Mosaic";
+
+export function isOwnPhoto(credit: ImageCredit): boolean {
+  return credit.author === OWN_AUTHOR;
+}
 
 export const imageCredits: Record<ImageId, ImageCredit> = {
   "home-coast": {
@@ -845,20 +867,395 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       ru: "Голубой Volkswagen T-Cross",
     },
   },
+  "own-curral": {
+    id: "own-curral",
+    slot: {
+      en: "Curral das Freiras village in the valley below Eira do Serrado",
+      de: "Das Dorf Curral das Freiras im Tal unterhalb von Eira do Serrado",
+      fr: "Le village de Curral das Freiras dans la vallée sous Eira do Serrado",
+      be: "Вёска Куррал-даш-Фрэйраш у даліне пад Эйра-ду-Серраду",
+      uk: "Селище Куррал-даш-Фрейраш у долині під Ейра-ду-Серраду",
+      ru: "Деревня Куррал-даш-Фрейраш в долине под Эйра-ду-Серраду",
+    },
+    localPath: "public/assets/own/curral-eira-do-serrado.webp",
+    src: "/assets/own/curral-eira-do-serrado.webp",
+    author: OWN_AUTHOR,
+    license: "",
+    licenseUrl: "",
+    sourceUrl: "",
+    alt: {
+      en: "Curral das Freiras village in the valley below Eira do Serrado",
+      de: "Das Dorf Curral das Freiras im Tal unterhalb von Eira do Serrado",
+      fr: "Le village de Curral das Freiras dans la vallée sous Eira do Serrado",
+      be: "Вёска Куррал-даш-Фрэйраш у даліне пад Эйра-ду-Серраду",
+      uk: "Селище Куррал-даш-Фрейраш у долині під Ейра-ду-Серраду",
+      ru: "Деревня Куррал-даш-Фрейраш в долине под Эйра-ду-Серраду",
+    },
+  },
+  "own-pico-arieiro": {
+    id: "own-pico-arieiro",
+    slot: {
+      en: "Sea of clouds below the rocks of Pico do Arieiro",
+      de: "Wolkenmeer unter den Felsen des Pico do Arieiro",
+      fr: "Mer de nuages sous les rochers du Pico do Arieiro",
+      be: "Мора аблокаў пад скаламі Піку-ду-Арэйру",
+      uk: "Море хмар під скелями Піку-ду-Арейру",
+      ru: "Море облаков под скалами Пику-ду-Арейру",
+    },
+    localPath: "public/assets/own/pico-arieiro-clouds.webp",
+    src: "/assets/own/pico-arieiro-clouds.webp",
+    author: OWN_AUTHOR,
+    license: "",
+    licenseUrl: "",
+    sourceUrl: "",
+    alt: {
+      en: "Sea of clouds below the rocks of Pico do Arieiro",
+      de: "Wolkenmeer unter den Felsen des Pico do Arieiro",
+      fr: "Mer de nuages sous les rochers du Pico do Arieiro",
+      be: "Мора аблокаў пад скаламі Піку-ду-Арэйру",
+      uk: "Море хмар під скелями Піку-ду-Арейру",
+      ru: "Море облаков под скалами Пику-ду-Арейру",
+    },
+  },
+  "own-pico-ruivo": {
+    id: "own-pico-ruivo",
+    slot: {
+      en: "Mountain ridges of central Madeira on the way to Pico Ruivo",
+      de: "Bergkämme im Zentrum Madeiras auf dem Weg zum Pico Ruivo",
+      fr: "Crêtes du centre de Madère sur le chemin du Pico Ruivo",
+      be: "Горныя хрыбты цэнтра Мадэйры на шляху да Піку-Руйву",
+      uk: "Гірські хребти центру Мадейри на шляху до Піку-Руйву",
+      ru: "Горные хребты центра Мадейры на пути к Пику-Руйву",
+    },
+    localPath: "public/assets/own/pico-ruivo-trail.webp",
+    src: "/assets/own/pico-ruivo-trail.webp",
+    author: OWN_AUTHOR,
+    license: "",
+    licenseUrl: "",
+    sourceUrl: "",
+    alt: {
+      en: "Mountain ridges of central Madeira on the way to Pico Ruivo",
+      de: "Bergkämme im Zentrum Madeiras auf dem Weg zum Pico Ruivo",
+      fr: "Crêtes du centre de Madère sur le chemin du Pico Ruivo",
+      be: "Горныя хрыбты цэнтра Мадэйры на шляху да Піку-Руйву",
+      uk: "Гірські хребти центру Мадейри на шляху до Піку-Руйву",
+      ru: "Горные хребты центра Мадейры на пути к Пику-Руйву",
+    },
+  },
+  "own-queimadas": {
+    id: "own-queimadas",
+    slot: {
+      en: "Thatched house at Queimadas forest park, start of the Caldeirão Verde levada",
+      de: "Strohgedecktes Haus im Waldpark Queimadas, Start der Levada Caldeirão Verde",
+      fr: "Maison au toit de chaume du parc forestier de Queimadas, départ de la levada Caldeirão Verde",
+      be: "Дом пад саламяным дахам у лясным парку Кеймадаш, пачатак левады Калдэйран-Вердэ",
+      uk: "Будинок під солом’яним дахом у лісовому парку Кеймадаш, початок левади Калдейран-Верде",
+      ru: "Дом под соломенной крышей в лесном парке Кеймадаш, начало левады Калдейран-Верде",
+    },
+    localPath: "public/assets/own/queimadas-house.webp",
+    src: "/assets/own/queimadas-house.webp",
+    author: OWN_AUTHOR,
+    license: "",
+    licenseUrl: "",
+    sourceUrl: "",
+    alt: {
+      en: "Thatched house at Queimadas forest park, start of the Caldeirão Verde levada",
+      de: "Strohgedecktes Haus im Waldpark Queimadas, Start der Levada Caldeirão Verde",
+      fr: "Maison au toit de chaume du parc forestier de Queimadas, départ de la levada Caldeirão Verde",
+      be: "Дом пад саламяным дахам у лясным парку Кеймадаш, пачатак левады Калдэйран-Вердэ",
+      uk: "Будинок під солом’яним дахом у лісовому парку Кеймадаш, початок левади Калдейран-Верде",
+      ru: "Дом под соломенной крышей в лесном парке Кеймадаш, начало левады Калдейран-Верде",
+    },
+  },
+  "own-risco": {
+    id: "own-risco",
+    slot: {
+      en: "Risco waterfall on the Rabaçal trail",
+      de: "Risco-Wasserfall am Wanderweg von Rabaçal",
+      fr: "La cascade du Risco sur le sentier de Rabaçal",
+      be: "Вадаспад Рыску на сцежцы Рабасала",
+      uk: "Водоспад Ріску на стежці Рабасала",
+      ru: "Водопад Риску на тропе Рабасала",
+    },
+    localPath: "public/assets/own/risco-waterfall.webp",
+    src: "/assets/own/risco-waterfall.webp",
+    author: OWN_AUTHOR,
+    license: "",
+    licenseUrl: "",
+    sourceUrl: "",
+    alt: {
+      en: "Risco waterfall on the Rabaçal trail",
+      de: "Risco-Wasserfall am Wanderweg von Rabaçal",
+      fr: "La cascade du Risco sur le sentier de Rabaçal",
+      be: "Вадаспад Рыску на сцежцы Рабасала",
+      uk: "Водоспад Ріску на стежці Рабасала",
+      ru: "Водопад Риску на тропе Рабасала",
+    },
+  },
+  "own-25-fontes": {
+    id: "own-25-fontes",
+    slot: {
+      en: "Water falling onto the levada on the 25 Fontes trail",
+      de: "Wasser fällt auf die Levada am Weg der 25 Fontes",
+      fr: "L’eau tombe sur la levada sur le sentier des 25 Fontes",
+      be: "Вада падае на леваду на сцежцы 25 крыніц",
+      uk: "Вода падає на леваду на стежці 25 джерел",
+      ru: "Вода падает на леваду на тропе 25 источников",
+    },
+    localPath: "public/assets/own/levada-25-fontes.webp",
+    src: "/assets/own/levada-25-fontes.webp",
+    author: OWN_AUTHOR,
+    license: "",
+    licenseUrl: "",
+    sourceUrl: "",
+    alt: {
+      en: "Water falling onto the levada on the 25 Fontes trail",
+      de: "Wasser fällt auf die Levada am Weg der 25 Fontes",
+      fr: "L’eau tombe sur la levada sur le sentier des 25 Fontes",
+      be: "Вада падае на леваду на сцежцы 25 крыніц",
+      uk: "Вода падає на леваду на стежці 25 джерел",
+      ru: "Вода падает на леваду на тропе 25 источников",
+    },
+  },
+  "own-sao-lourenco-cliffs": {
+    id: "own-sao-lourenco-cliffs",
+    slot: {
+      en: "Red cliffs and sea stacks of Ponta de São Lourenço",
+      de: "Rote Klippen und Felsnadeln der Ponta de São Lourenço",
+      fr: "Falaises rouges et rochers de la pointe de São Lourenço",
+      be: "Чырвоныя скалы і камяні мыса Сан-Лаурэнсу",
+      uk: "Червоні скелі та кам’яні стовпи мису Сан-Лоуренсу",
+      ru: "Красные скалы и каменные столбы мыса Сан-Лоуренсу",
+    },
+    localPath: "public/assets/own/sao-lourenco-cliffs.webp",
+    src: "/assets/own/sao-lourenco-cliffs.webp",
+    author: OWN_AUTHOR,
+    license: "",
+    licenseUrl: "",
+    sourceUrl: "",
+    alt: {
+      en: "Red cliffs and sea stacks of Ponta de São Lourenço",
+      de: "Rote Klippen und Felsnadeln der Ponta de São Lourenço",
+      fr: "Falaises rouges et rochers de la pointe de São Lourenço",
+      be: "Чырвоныя скалы і камяні мыса Сан-Лаурэнсу",
+      uk: "Червоні скелі та кам’яні стовпи мису Сан-Лоуренсу",
+      ru: "Красные скалы и каменные столбы мыса Сан-Лоуренсу",
+    },
+  },
+  "own-sao-lourenco-peninsula": {
+    id: "own-sao-lourenco-peninsula",
+    slot: {
+      en: "The São Lourenço peninsula from a viewpoint above the ocean",
+      de: "Die Halbinsel São Lourenço von einem Aussichtspunkt über dem Ozean",
+      fr: "La péninsule de São Lourenço depuis un belvédère au-dessus de l’océan",
+      be: "Паўвостраў Сан-Лаурэнсу з агляднай пляцоўкі над акіянам",
+      uk: "Півострів Сан-Лоуренсу з оглядового майданчика над океаном",
+      ru: "Полуостров Сан-Лоуренсу со смотровой над океаном",
+    },
+    localPath: "public/assets/own/sao-lourenco-peninsula.webp",
+    src: "/assets/own/sao-lourenco-peninsula.webp",
+    author: OWN_AUTHOR,
+    license: "",
+    licenseUrl: "",
+    sourceUrl: "",
+    alt: {
+      en: "The São Lourenço peninsula from a viewpoint above the ocean",
+      de: "Die Halbinsel São Lourenço von einem Aussichtspunkt über dem Ozean",
+      fr: "La péninsule de São Lourenço depuis un belvédère au-dessus de l’océan",
+      be: "Паўвостраў Сан-Лаурэнсу з агляднай пляцоўкі над акіянам",
+      uk: "Півострів Сан-Лоуренсу з оглядового майданчика над океаном",
+      ru: "Полуостров Сан-Лоуренсу со смотровой над океаном",
+    },
+  },
+  "own-fanal": {
+    id: "own-fanal",
+    slot: {
+      en: "Ancient laurel trees in the Fanal forest",
+      de: "Uralte Lorbeerbäume im Wald von Fanal",
+      fr: "Lauriers centenaires de la forêt de Fanal",
+      be: "Старыя лаўры ў лесе Фанал",
+      uk: "Старі лаври в лісі Фанал",
+      ru: "Древние лавры в лесу Фанал",
+    },
+    localPath: "public/assets/own/fanal-laurels.webp",
+    src: "/assets/own/fanal-laurels.webp",
+    author: OWN_AUTHOR,
+    license: "",
+    licenseUrl: "",
+    sourceUrl: "",
+    alt: {
+      en: "Ancient laurel trees in the Fanal forest",
+      de: "Uralte Lorbeerbäume im Wald von Fanal",
+      fr: "Lauriers centenaires de la forêt de Fanal",
+      be: "Старыя лаўры ў лесе Фанал",
+      uk: "Старі лаври в лісі Фанал",
+      ru: "Древние лавры в лесу Фанал",
+    },
+  },
+  "own-rum": {
+    id: "own-rum",
+    slot: {
+      en: "Rum barrels at the Engenhos do Norte distillery in Porto da Cruz",
+      de: "Rumfässer in der Brennerei Engenhos do Norte in Porto da Cruz",
+      fr: "Fûts de rhum à la distillerie Engenhos do Norte de Porto da Cruz",
+      be: "Бочкі рому на вінакурні Engenhos do Norte у Порту-да-Круш",
+      uk: "Бочки рому на винокурні Engenhos do Norte у Порту-да-Круш",
+      ru: "Бочки рома на заводе Engenhos do Norte в Порту-да-Круш",
+    },
+    localPath: "public/assets/own/rum-barrels.webp",
+    src: "/assets/own/rum-barrels.webp",
+    author: OWN_AUTHOR,
+    license: "",
+    licenseUrl: "",
+    sourceUrl: "",
+    alt: {
+      en: "Rum barrels at the Engenhos do Norte distillery in Porto da Cruz",
+      de: "Rumfässer in der Brennerei Engenhos do Norte in Porto da Cruz",
+      fr: "Fûts de rhum à la distillerie Engenhos do Norte de Porto da Cruz",
+      be: "Бочкі рому на вінакурні Engenhos do Norte у Порту-да-Круш",
+      uk: "Бочки рому на винокурні Engenhos do Norte у Порту-да-Круш",
+      ru: "Бочки рома на заводе Engenhos do Norte в Порту-да-Круш",
+    },
+  },
+  "own-tornos": {
+    id: "own-tornos",
+    slot: {
+      en: "Stone wall and path along the Levada dos Tornos",
+      de: "Steinmauer und Pfad entlang der Levada dos Tornos",
+      fr: "Mur de pierre et sentier le long de la Levada dos Tornos",
+      be: "Каменная сцяна і сцежка ўздоўж левады Торнуш",
+      uk: "Кам’яна стіна і стежка вздовж левади Торнуш",
+      ru: "Каменная стенка и тропа вдоль левады Торнуш",
+    },
+    localPath: "public/assets/own/levada-dos-tornos.webp",
+    src: "/assets/own/levada-dos-tornos.webp",
+    author: OWN_AUTHOR,
+    license: "",
+    licenseUrl: "",
+    sourceUrl: "",
+    alt: {
+      en: "Stone wall and path along the Levada dos Tornos",
+      de: "Steinmauer und Pfad entlang der Levada dos Tornos",
+      fr: "Mur de pierre et sentier le long de la Levada dos Tornos",
+      be: "Каменная сцяна і сцежка ўздоўж левады Торнуш",
+      uk: "Кам’яна стіна і стежка вздовж левади Торнуш",
+      ru: "Каменная стенка и тропа вдоль левады Торнуш",
+    },
+  },
+  "own-christmas": {
+    id: "own-christmas",
+    slot: {
+      en: "Christmas nativity scene with lights and poinsettias in Madeira",
+      de: "Weihnachtskrippe mit Lichtern und Weihnachtssternen auf Madeira",
+      fr: "Crèche de Noël illuminée avec des poinsettias à Madère",
+      be: "Калядны вяртэп з агнямі і пуансетыямі на Мадэйры",
+      uk: "Різдвяний вертеп із вогнями та пуансетіями на Мадейрі",
+      ru: "Рождественский вертеп с огнями и пуансеттиями на Мадейре",
+    },
+    localPath: "public/assets/own/christmas-nativity.webp",
+    src: "/assets/own/christmas-nativity.webp",
+    author: OWN_AUTHOR,
+    license: "",
+    licenseUrl: "",
+    sourceUrl: "",
+    alt: {
+      en: "Christmas nativity scene with lights and poinsettias in Madeira",
+      de: "Weihnachtskrippe mit Lichtern und Weihnachtssternen auf Madeira",
+      fr: "Crèche de Noël illuminée avec des poinsettias à Madère",
+      be: "Калядны вяртэп з агнямі і пуансетыямі на Мадэйры",
+      uk: "Різдвяний вертеп із вогнями та пуансетіями на Мадейрі",
+      ru: "Рождественский вертеп с огнями и пуансеттиями на Мадейре",
+    },
+  },
+  "own-central-mountains": {
+    id: "own-central-mountains",
+    slot: {
+      en: "Valleys and peaks of central Madeira",
+      de: "Täler und Gipfel im Zentrum Madeiras",
+      fr: "Vallées et sommets du centre de Madère",
+      be: "Даліны і вяршыні цэнтра Мадэйры",
+      uk: "Долини й вершини центру Мадейри",
+      ru: "Долины и вершины центра Мадейры",
+    },
+    localPath: "public/assets/own/central-mountains.webp",
+    src: "/assets/own/central-mountains.webp",
+    author: OWN_AUTHOR,
+    license: "",
+    licenseUrl: "",
+    sourceUrl: "",
+    alt: {
+      en: "Valleys and peaks of central Madeira",
+      de: "Täler und Gipfel im Zentrum Madeiras",
+      fr: "Vallées et sommets du centre de Madère",
+      be: "Даліны і вяршыні цэнтра Мадэйры",
+      uk: "Долини й вершини центру Мадейри",
+      ru: "Долины и вершины центра Мадейры",
+    },
+  },
+  "own-valley-light": {
+    id: "own-valley-light",
+    slot: {
+      en: "Morning light over a mountain valley in Madeira",
+      de: "Morgenlicht über einem Bergtal auf Madeira",
+      fr: "Lumière du matin sur une vallée de montagne à Madère",
+      be: "Ранішняе святло над горнай далінай Мадэйры",
+      uk: "Ранкове світло над гірською долиною Мадейри",
+      ru: "Утренний свет над горной долиной Мадейры",
+    },
+    localPath: "public/assets/own/mountain-valley-light.webp",
+    src: "/assets/own/mountain-valley-light.webp",
+    author: OWN_AUTHOR,
+    license: "",
+    licenseUrl: "",
+    sourceUrl: "",
+    alt: {
+      en: "Morning light over a mountain valley in Madeira",
+      de: "Morgenlicht über einem Bergtal auf Madeira",
+      fr: "Lumière du matin sur une vallée de montagne à Madère",
+      be: "Ранішняе святло над горнай далінай Мадэйры",
+      uk: "Ранкове світло над гірською долиною Мадейри",
+      ru: "Утренний свет над горной долиной Мадейры",
+    },
+  },
+  "own-calheta": {
+    id: "own-calheta",
+    slot: {
+      en: "Calheta beach with golden sand and calm water",
+      de: "Strand von Calheta mit goldenem Sand und ruhigem Wasser",
+      fr: "La plage de Calheta, sable doré et eau calme",
+      be: "Пляж Кальета з залатым пяском і спакойнай вадой",
+      uk: "Пляж Кальєта із золотим піском і спокійною водою",
+      ru: "Пляж Кальета с золотым песком и спокойной водой",
+    },
+    localPath: "public/assets/own/calheta-beach.webp",
+    src: "/assets/own/calheta-beach.webp",
+    author: OWN_AUTHOR,
+    license: "",
+    licenseUrl: "",
+    sourceUrl: "",
+    alt: {
+      en: "Calheta beach with golden sand and calm water",
+      de: "Strand von Calheta mit goldenem Sand und ruhigem Wasser",
+      fr: "La plage de Calheta, sable doré et eau calme",
+      be: "Пляж Кальета з залатым пяском і спакойнай вадой",
+      uk: "Пляж Кальєта із золотим піском і спокійною водою",
+      ru: "Пляж Кальета с золотым песком и спокойной водой",
+    },
+  },
 };
 
 export const tourImageIds: Record<string, ImageId> = {
-  sunrise: "pico-arieiro",
+  sunrise: "own-pico-arieiro",
   whales: "cetaceans",
   balcoes: "balcoes",
-  "rum-surf": "engenhos",
+  "rum-surf": "own-rum",
   wine: "vineyard",
   food: "food",
   "yacht-sunset": "yacht",
-  lights: "fireworks",
+  lights: "own-christmas",
   "family-west": "seixal",
-  "east-north": "sao-lourenco",
-  "screen-free": "levada",
+  "east-north": "own-sao-lourenco-cliffs",
+  "screen-free": "own-tornos",
 };
 
 export const productImageIds: ImageId[] = ["pico-arieiro", "seixal", "fanal", "home-coast"];

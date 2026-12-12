@@ -318,6 +318,7 @@ export const guideTabs: GuideTab[] = [
       },
       {
         id: "beaches-5",
+        imageId: "own-calheta",
         name: "Calheta Beach",
         area: l(
           "Praia da Calheta",
@@ -587,6 +588,7 @@ export const guideTabs: GuideTab[] = [
     cards: [
       {
         id: "levadas-1",
+        imageId: "own-25-fontes",
         name: "PR 6 Levada das 25 Fontes",
         area: l(
           "Rabaçal (E.R. 105), Calheta",
@@ -635,6 +637,7 @@ export const guideTabs: GuideTab[] = [
       },
       {
         id: "levadas-2",
+        imageId: "own-risco",
         name: "PR 6.1 Levada do Risco",
         area: l(
           "Rabaçal (E.R. 105), Calheta",
@@ -732,6 +735,7 @@ export const guideTabs: GuideTab[] = [
       },
       {
         id: "levadas-4",
+        imageId: "own-pico-ruivo",
         name: "PR 1.2 Vereda do Pico Ruivo",
         area: l(
           "Achada do Teixeira, Santana",
@@ -829,6 +833,7 @@ export const guideTabs: GuideTab[] = [
       },
       {
         id: "levadas-6",
+        imageId: "own-queimadas",
         name: "PR 9 Levada do Caldeirão Verde",
         area: l(
           "Queimadas Forest Park, Santana",
@@ -1092,6 +1097,7 @@ export const guideTabs: GuideTab[] = [
       },
       {
         id: "mountains-2",
+        imageId: "own-pico-ruivo",
         name: "Pico Ruivo",
         area: l(
           "Santana / Central Massif",
@@ -1140,6 +1146,7 @@ export const guideTabs: GuideTab[] = [
       },
       {
         id: "mountains-3",
+        imageId: "own-curral",
         name: "Eira do Serrado",
         area: l(
           "Curral das Freiras",
@@ -1325,6 +1332,7 @@ export const guideTabs: GuideTab[] = [
       },
       {
         id: "mountains-7",
+        imageId: "own-sao-lourenco-peninsula",
         name: "Ponta do Rosto",
         area: l(
           "Machico / Caniçal",
