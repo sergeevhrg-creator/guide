@@ -7,7 +7,7 @@
  * GET /api/guide/<lang>?e=<expiry>&s=<signature> checks the signature, decrypts
  * the file and returns the PDF.
  *
- * Both keys are derived from one Cloudflare secret, GUIDE_SECRET.
+ * Both keys are derived from one Cloudflare secret, GUIDE_SECRET (set for Production and Previews).
  * To re-encrypt a new PDF: GUIDE_SECRET=... node scripts/encrypt-guide.mjs <pdf> <lang>
  */
 
