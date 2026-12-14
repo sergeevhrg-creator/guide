@@ -9,6 +9,7 @@ import { MosaicLogo } from "@/components/MosaicLogo";
 import { MosaicCta } from "@/components/MosaicCta";
 import { LocationPhotoSlot } from "@/components/LocationPhotoSlot";
 import { PhotoCreditsLink } from "@/components/PhotoCreditsLink";
+import { InstagramLink } from "@/components/InstagramLink";
 import { useLang } from "@/lib/i18n/lang";
 import { pageImageIds } from "@/lib/image-credits";
 import { mosaicContent } from "@/lib/mosaic-content";
@@ -214,7 +215,7 @@ export function MosaicPage({
             <br />
             {t.footerNote}
             <br />
-            <PhotoCreditsLink />
+            <InstagramLink /> · <PhotoCreditsLink />
           </p>
         </div>
       </footer>

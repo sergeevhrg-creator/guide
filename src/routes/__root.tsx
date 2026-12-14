@@ -166,6 +166,7 @@ function RootShell({ children }: { children: ReactNode }) {
                   url: "https://privateguidemadeira.com/",
                   logo: "https://privateguidemadeira.com/assets/madeira-mosaic-logo-transparent-v2.png",
                   areaServed: "Madeira, Portugal",
+                  sameAs: ["https://www.instagram.com/madeira.mosaic.tours/"],
                   contactPoint: {
                     "@type": "ContactPoint",
                     telephone: "+351963450111",

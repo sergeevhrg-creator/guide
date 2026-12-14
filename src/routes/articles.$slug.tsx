@@ -4,6 +4,7 @@ import { createFileRoute, notFound } from "@tanstack/react-router";
 import { ArrowLeft, ExternalLink } from "lucide-react";
 
 import { PhotoCreditsLink } from "@/components/PhotoCreditsLink";
+import { InstagramLink } from "@/components/InstagramLink";
 import { SalesInquiryForm } from "@/components/SalesInquiryForm";
 import { articles, getArticle } from "@/lib/articles";
 import { imageCredits } from "@/lib/image-credits";
@@ -358,7 +359,7 @@ function ArticlePage() {
 
       <footer className="border-t border-border px-4 py-8 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-sm text-muted-foreground">
-          <PhotoCreditsLink />
+          <InstagramLink /> · <PhotoCreditsLink />
         </div>
       </footer>
     </div>
