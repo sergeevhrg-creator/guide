@@ -3,8 +3,9 @@ import type { Lang } from "@/lib/i18n/lang";
 // Confirmed 27 Nov 2026: every catalogue tour is priced at the hourly car-with-driver rate.
 export const SHOW_DRAFT_PRICES = false;
 
+// Raised from 30 to 40 EUR/hour on 14 Dec 2026 (in line with other local guides).
 // Confirmed public rate for the "Your route" offer: car with driver, fuel, wear and insurance included.
-export const CUSTOM_ROUTE_HOURLY_RATE_EUR = 30;
+export const CUSTOM_ROUTE_HOURLY_RATE_EUR = 40;
 export const CUSTOM_ROUTE_MAX_GUESTS = 4;
 
 const perHour: Record<Lang, string> = {
@@ -48,10 +49,10 @@ export const TOUR_HOURS: Record<string, number> = {
 };
 
 // Extra fee on top of the hourly rate: photographer's work for the photo tour;
-// Pavel's car and his own ticket on the Porto Santo ferry (confirmed 12 Dec 2026: 590 € per car).
-export const TOUR_EXTRA_EUR: Record<string, number> = { "photo-tour": 150, "porto-santo": 200 };
+// Porto Santo keeps its fixed price of 590 € per car (confirmed 12 Dec 2026, kept 14 Dec 2026): 13 h x 40 + 70.
+export const TOUR_EXTRA_EUR: Record<string, number> = { "photo-tour": 150, "porto-santo": 70 };
 // Discounted package prices. The crossed-out price is the regular hourly-rate price.
-export const TOUR_SALE_EUR: Record<string, number> = { "cruise-two": 380 };
+export const TOUR_SALE_EUR: Record<string, number> = { "cruise-two": 500 };
 
 /** Regular price: hours x hourly rate + any extra fee. */
 export function tourRegularPriceEur(id: string): number | undefined {

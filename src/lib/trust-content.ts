@@ -10,12 +10,12 @@ import type { Lang } from "@/lib/i18n/lang";
 type Text = Record<Lang, string>;
 
 export const heroPriceLine: Text = {
-  en: "From €150 per car for up to 4 guests · €30/hour · no prepayment",
-  de: "Ab 150 € pro Auto für bis zu 4 Gäste · 30 €/Stunde · keine Vorauszahlung",
-  fr: "À partir de 150 € par voiture jusqu’à 4 personnes · 30 €/heure · sans acompte",
-  be: "Ад 150 € за машыну да 4 чалавек · 30 €/гадзіна · без перадаплаты",
-  uk: "Від 150 € за авто до 4 осіб · 30 €/година · без передоплати",
-  ru: "От 150 € за машину до 4 человек · 30 €/час · без предоплаты",
+  en: "From €200 per car for up to 4 guests · €40/hour · no prepayment",
+  de: "Ab 200 € pro Auto für bis zu 4 Gäste · 40 €/Stunde · keine Vorauszahlung",
+  fr: "À partir de 200 € par voiture jusqu’à 4 personnes · 40 €/heure · sans acompte",
+  be: "Ад 200 € за машыну да 4 чалавек · 40 €/гадзіна · без перадаплаты",
+  uk: "Від 200 € за авто до 4 осіб · 40 €/година · без передоплати",
+  ru: "От 200 € за машину до 4 человек · 40 €/час · без предоплаты",
 };
 
 export const bookingTitle: Text = {
@@ -159,12 +159,12 @@ export const faqItems: Array<{ q: Text; a: Text }> = [
       ru: "Сколько стоит экскурсия?",
     },
     a: {
-      en: "€30 per hour per car for up to 4 guests: 5 hours — €150, 8 hours — €240. Entrance tickets, tastings, museums and meals are paid separately.",
-      de: "30 € pro Stunde und Auto für bis zu 4 Gäste: 5 Stunden — 150 €, 8 Stunden — 240 €. Eintritte, Verkostungen, Museen und Mahlzeiten werden separat bezahlt.",
-      fr: "30 € de l’heure par voiture jusqu’à 4 personnes : 5 heures — 150 €, 8 heures — 240 €. Entrées, dégustations, musées et repas sont à régler à part.",
-      be: "30 € у гадзіну за машыну да 4 чалавек: 5 гадзін — 150 €, 8 гадзін — 240 €. Уваходныя квіткі, дэгустацыі, музеі і харчаванне аплачваюцца асобна.",
-      uk: "30 € на годину за авто до 4 осіб: 5 годин — 150 €, 8 годин — 240 €. Вхідні квитки, дегустації, музеї та харчування оплачуються окремо.",
-      ru: "30 € в час за машину до 4 человек: 5 часов — 150 €, 8 часов — 240 €. Входные билеты, дегустации, музеи и питание оплачиваются отдельно.",
+      en: "€40 per hour per car for up to 4 guests: 5 hours — €200, 8 hours — €320. Entrance tickets, tastings, museums and meals are paid separately.",
+      de: "40 € pro Stunde und Auto für bis zu 4 Gäste: 5 Stunden — 200 €, 8 Stunden — 320 €. Eintritte, Verkostungen, Museen und Mahlzeiten werden separat bezahlt.",
+      fr: "40 € de l’heure par voiture jusqu’à 4 personnes : 5 heures — 200 €, 8 heures — 320 €. Entrées, dégustations, musées et repas sont à régler à part.",
+      be: "40 € у гадзіну за машыну да 4 чалавек: 5 гадзін — 200 €, 8 гадзін — 320 €. Уваходныя квіткі, дэгустацыі, музеі і харчаванне аплачваюцца асобна.",
+      uk: "40 € на годину за авто до 4 осіб: 5 годин — 200 €, 8 годин — 320 €. Вхідні квитки, дегустації, музеї та харчування оплачуються окремо.",
+      ru: "40 € в час за машину до 4 человек: 5 часов — 200 €, 8 часов — 320 €. Входные билеты, дегустации, музеи и питание оплачиваются отдельно.",
     },
   },
   {

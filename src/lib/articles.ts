@@ -1576,7 +1576,7 @@ export const articles: Article[] = [
           {
             heading: "Сколько стоит",
             paragraphs: [
-              "Цена за машину, а не за человека: до 4 гостей, от 150 € за 5 часов, каждый следующий час +30 €. Входные билеты, дегустации и обед оплачиваются отдельно. Предоплата не нужна, детское кресло бесплатно.",
+              "Цена за машину, а не за человека: до 4 гостей, от 200 € за 5 часов, каждый следующий час +40 €. Входные билеты, дегустации и обед оплачиваются отдельно. Предоплата не нужна, детское кресло бесплатно.",
             ],
           },
         ],
@@ -1619,7 +1619,7 @@ export const articles: Article[] = [
           {
             heading: "Скільки коштує",
             paragraphs: [
-              "Ціна за машину, а не за людину: до 4 гостей, від 150 € за 5 годин, кожна наступна година +30 €. Вхідні квитки, дегустації та обід оплачуються окремо. Передоплата не потрібна, дитяче крісло безкоштовно.",
+              "Ціна за машину, а не за людину: до 4 гостей, від 200 € за 5 годин, кожна наступна година +40 €. Вхідні квитки, дегустації та обід оплачуються окремо. Передоплата не потрібна, дитяче крісло безкоштовно.",
             ],
           },
         ],
@@ -1662,7 +1662,7 @@ export const articles: Article[] = [
           {
             heading: "Колькі каштуе",
             paragraphs: [
-              "Цана за машыну, а не за чалавека: да 4 гасцей, ад 150 € за 5 гадзін, кожная наступная гадзіна +30 €. Уваходныя білеты, дэгустацыі і абед аплачваюцца асобна. Перадаплата не патрэбна, дзіцячае крэсла бясплатна.",
+              "Цана за машыну, а не за чалавека: да 4 гасцей, ад 200 € за 5 гадзін, кожная наступная гадзіна +40 €. Уваходныя білеты, дэгустацыі і абед аплачваюцца асобна. Перадаплата не патрэбна, дзіцячае крэсла бясплатна.",
             ],
           },
         ],
@@ -1705,7 +1705,7 @@ export const articles: Article[] = [
           {
             heading: "What it costs",
             paragraphs: [
-              "The price is per car, not per person: up to 4 guests, from €150 for 5 hours and €30 for each extra hour. Entrance tickets, tastings and lunch are paid separately. No prepayment; a child seat is free.",
+              "The price is per car, not per person: up to 4 guests, from €200 for 5 hours and €40 for each extra hour. Entrance tickets, tastings and lunch are paid separately. No prepayment; a child seat is free.",
             ],
           },
         ],
@@ -1748,7 +1748,7 @@ export const articles: Article[] = [
           {
             heading: "Was es kostet",
             paragraphs: [
-              "Der Preis gilt pro Auto, nicht pro Person: bis zu 4 Gäste, ab 150 € für 5 Stunden und 30 € für jede weitere Stunde. Eintritte, Verkostungen und Mittagessen werden separat bezahlt. Keine Vorauszahlung; ein Kindersitz ist kostenlos.",
+              "Der Preis gilt pro Auto, nicht pro Person: bis zu 4 Gäste, ab 200 € für 5 Stunden und 40 € für jede weitere Stunde. Eintritte, Verkostungen und Mittagessen werden separat bezahlt. Keine Vorauszahlung; ein Kindersitz ist kostenlos.",
             ],
           },
         ],
@@ -1792,7 +1792,7 @@ export const articles: Article[] = [
           {
             heading: "Combien cela coûte",
             paragraphs: [
-              "Le prix s’entend par voiture, et non par personne : jusqu’à 4 personnes, à partir de 150 € pour 5 heures et 30 € par heure supplémentaire. Entrées, dégustations et déjeuner sont à régler à part. Aucun acompte ; le siège enfant est gratuit.",
+              "Le prix s’entend par voiture, et non par personne : jusqu’à 4 personnes, à partir de 200 € pour 5 heures et 40 € par heure supplémentaire. Entrées, dégustations et déjeuner sont à régler à part. Aucun acompte ; le siège enfant est gratuit.",
             ],
           },
         ],
@@ -1863,7 +1863,7 @@ export const articles: Article[] = [
             heading: "Как я провожу экскурсии в Кеймадаш",
             paragraphs: [],
             list: [
-              "Полный день на леваде Калдейран-Верде — около 7 часов, 210 € за машину до 4 человек. Забираю из отеля, заранее оформляем билеты на тропу, а накануне я проверяю погоду и официальный статус тропы.",
+              "Полный день на леваде Калдейран-Верде — около 7 часов, 280 € за машину до 4 человек. Забираю из отеля, заранее оформляем билеты на тропу, а накануне я проверяю погоду и официальный статус тропы.",
               "Лёгкая прогулка по PR9.1 — её можно добавить в день по востоку и северу острова, вместе с домиками Сантаны. Хороший вариант для семей с детьми и для тех, кто не готов к длинному походу.",
               "Приезжаем пораньше — до основного потока машин. Утром в лесу тише, а туман между стволами выглядит особенно красиво.",
               "Дорогу и парковку беру на себя: вам не нужно ехать по горному серпантину самим.",
@@ -1921,7 +1921,7 @@ export const articles: Article[] = [
             heading: "Як я проводжу екскурсії в Кеймадаш",
             paragraphs: [],
             list: [
-              "Повний день на леваді Калдейран-Верде — близько 7 годин, 210 € за машину до 4 осіб. Забираю з готелю, заздалегідь оформлюємо квитки на стежку, а напередодні я перевіряю погоду й офіційний статус стежки.",
+              "Повний день на леваді Калдейран-Верде — близько 7 годин, 280 € за машину до 4 осіб. Забираю з готелю, заздалегідь оформлюємо квитки на стежку, а напередодні я перевіряю погоду й офіційний статус стежки.",
               "Легка прогулянка PR9.1 — її можна додати до дня сходом і північчю острова, разом із будиночками Сантани. Добрий варіант для сімей із дітьми й для тих, хто не готовий до довгого походу.",
               "Приїжджаємо раніше — до основного потоку машин. Зранку в лісі тихіше, а туман між стовбурами виглядає особливо гарно.",
               "Дорогу й паркування беру на себе: вам не потрібно їхати гірським серпантином самим.",
@@ -1979,7 +1979,7 @@ export const articles: Article[] = [
             heading: "Як я праводжу экскурсіі ў Кеймадаш",
             paragraphs: [],
             list: [
-              "Поўны дзень на леваде Калдэйран-Вердэ — каля 7 гадзін, 210 € за машыну да 4 чалавек. Забіраю з гатэля, загадзя афармляем білеты на сцежку, а напярэдадні я правяраю надвор’е і афіцыйны статус сцежкі.",
+              "Поўны дзень на леваде Калдэйран-Вердэ — каля 7 гадзін, 280 € за машыну да 4 чалавек. Забіраю з гатэля, загадзя афармляем білеты на сцежку, а напярэдадні я правяраю надвор’е і афіцыйны статус сцежкі.",
               "Лёгкая прагулка па PR9.1 — яе можна дадаць у дзень па ўсходзе і поўначы выспы, разам з домікамі Сантаны. Добры варыянт для сем’яў з дзецьмі і для тых, хто не гатовы да доўгага паходу.",
               "Прыязджаем раней — да асноўнага патоку машын. Раніцай у лесе цішэй, а туман паміж стваламі выглядае асабліва прыгожа.",
               "Дарогу і паркоўку бяру на сябе: вам не трэба ехаць па горным серпантыне самім.",
@@ -2037,7 +2037,7 @@ export const articles: Article[] = [
             heading: "How I run tours at Queimadas",
             paragraphs: [],
             list: [
-              "A full day on the Caldeirão Verde levada — about 7 hours, €210 per car for up to 4 guests. I pick you up at your hotel, we book the trail tickets in advance, and the day before I check the weather and the official trail status.",
+              "A full day on the Caldeirão Verde levada — about 7 hours, €280 per car for up to 4 guests. I pick you up at your hotel, we book the trail tickets in advance, and the day before I check the weather and the official trail status.",
               "An easy walk on PR9.1 — it can be added to a day in the east and north of the island, together with the Santana houses. A good option for families with children and anyone not ready for a long hike.",
               "We arrive early, before the main stream of cars. The forest is quieter in the morning, and mist between the trunks looks especially beautiful.",
               "I handle the drive and the parking, so you don’t have to tackle the mountain road yourself.",
@@ -2095,7 +2095,7 @@ export const articles: Article[] = [
             heading: "Wie ich Touren in Queimadas gestalte",
             paragraphs: [],
             list: [
-              "Ein ganzer Tag an der Levada Caldeirão Verde — etwa 7 Stunden, 210 € pro Auto für bis zu 4 Gäste. Ich hole Sie im Hotel ab, wir buchen die Wegtickets vorab, und am Vortag prüfe ich Wetter und offiziellen Wegstatus.",
+              "Ein ganzer Tag an der Levada Caldeirão Verde — etwa 7 Stunden, 280 € pro Auto für bis zu 4 Gäste. Ich hole Sie im Hotel ab, wir buchen die Wegtickets vorab, und am Vortag prüfe ich Wetter und offiziellen Wegstatus.",
               "Ein leichter Spaziergang auf PR9.1 — lässt sich mit einem Tag im Osten und Norden der Insel und den Häusern von Santana verbinden. Eine gute Wahl für Familien mit Kindern und alle, die keine lange Wanderung möchten.",
               "Wir kommen früh, vor dem Hauptstrom der Autos. Morgens ist der Wald ruhiger, und Nebel zwischen den Stämmen sieht besonders schön aus.",
               "Fahren und Parken übernehme ich, Sie müssen sich also nicht selbst auf die Bergstraße wagen.",
@@ -2153,7 +2153,7 @@ export const articles: Article[] = [
             heading: "Comment j’organise les sorties à Queimadas",
             paragraphs: [],
             list: [
-              "Une journée complète sur la levada du Caldeirão Verde — environ 7 heures, 210 € par voiture jusqu’à 4 personnes. Je vous prends à votre hôtel, nous réservons les billets du sentier à l’avance, et la veille je vérifie la météo et le statut officiel du sentier.",
+              "Une journée complète sur la levada du Caldeirão Verde — environ 7 heures, 280 € par voiture jusqu’à 4 personnes. Je vous prends à votre hôtel, nous réservons les billets du sentier à l’avance, et la veille je vérifie la météo et le statut officiel du sentier.",
               "Une promenade facile sur le PR9.1 — à combiner avec une journée dans l’est et le nord de l’île et les maisons de Santana. Une bonne option pour les familles avec enfants et ceux qui ne sont pas prêts pour une longue randonnée.",
               "Nous arrivons tôt, avant le gros des voitures. Le matin, la forêt est plus calme, et la brume entre les troncs est particulièrement belle.",
               "Je m’occupe de la conduite et du stationnement : vous n’avez pas à affronter vous-même la route de montagne.",
@@ -2247,7 +2247,7 @@ export const articles: Article[] = [
               "Я живу в Машику, на востоке острова, — до Файяла недалеко, поэтому на рассвет могу привезти вас раньше большинства туристов.",
               "Гиндаште входит в мой день по востоку и северу: Пику-ду-Фашу над Машику, Порту-да-Круш, Гиндаште, треугольные домики Сантаны и лес Кеймадаш.",
               "Рассветный вариант: встречаем солнце над океаном и едем дальше по северному побережью.",
-              "Цена — за машину, а не за человека: до 4 гостей, от 150 € за 5 часов. Забираю из отеля или с лайнера.",
+              "Цена — за машину, а не за человека: до 4 гостей, от 200 € за 5 часов. Забираю из отеля или с лайнера.",
             ],
           },
           {
@@ -2312,7 +2312,7 @@ export const articles: Article[] = [
               "Я живу в Машику, на сході острова, — до Файяла недалеко, тож на світанок можу привезти вас раніше за більшість туристів.",
               "Гіндаште входить у мій день сходом і північчю: Піку-ду-Фашу над Машику, Порту-да-Круш, Гіндаште, трикутні будиночки Сантани й ліс Кеймадаш.",
               "Світанковий варіант: зустрічаємо сонце над океаном і їдемо далі північним узбережжям.",
-              "Ціна — за машину, а не за людину: до 4 гостей, від 150 € за 5 годин. Забираю з готелю або з лайнера.",
+              "Ціна — за машину, а не за людину: до 4 гостей, від 200 € за 5 годин. Забираю з готелю або з лайнера.",
             ],
           },
           {
@@ -2377,7 +2377,7 @@ export const articles: Article[] = [
               "Я жыву ў Машыку, на ўсходзе выспы, — да Фаяла недалёка, таму на світанне магу прывезці вас раней за большасць турыстаў.",
               "Гіндаштэ ўваходзіць у мой дзень па ўсходзе і поўначы: Піку-ду-Фашу над Машыку, Порту-да-Круш, Гіндаштэ, трохвугольныя домікі Сантаны і лес Кеймадаш.",
               "Світальны варыянт: сустракаем сонца над акіянам і едзем далей па паўночным узбярэжжы.",
-              "Цана — за машыну, а не за чалавека: да 4 гасцей, ад 150 € за 5 гадзін. Забіраю з гатэля або з лайнера.",
+              "Цана — за машыну, а не за чалавека: да 4 гасцей, ад 200 € за 5 гадзін. Забіраю з гатэля або з лайнера.",
             ],
           },
           {
@@ -2441,7 +2441,7 @@ export const articles: Article[] = [
               "I live in Machico, in the east of the island, not far from Faial — so for sunrise I can get you there before most visitors.",
               "Guindaste is part of my east-and-north day: Pico do Facho above Machico, Porto da Cruz, Guindaste, the triangular houses of Santana and the Queimadas forest.",
               "The sunrise option: we watch the sun come up over the ocean, then carry on along the north coast.",
-              "The price is per car, not per person: up to 4 guests, from €150 for 5 hours. Pick-up from your hotel or cruise ship.",
+              "The price is per car, not per person: up to 4 guests, from €200 for 5 hours. Pick-up from your hotel or cruise ship.",
             ],
           },
           {
@@ -2505,7 +2505,7 @@ export const articles: Article[] = [
               "Ich wohne in Machico im Osten der Insel, nicht weit von Faial — zum Sonnenaufgang bin ich mit Ihnen also vor den meisten Besuchern dort.",
               "Guindaste gehört zu meinem Tag im Osten und Norden: Pico do Facho über Machico, Porto da Cruz, Guindaste, die dreieckigen Häuser von Santana und der Wald von Queimadas.",
               "Die Variante mit Sonnenaufgang: Wir sehen die Sonne über dem Ozean aufgehen und fahren dann die Nordküste entlang weiter.",
-              "Der Preis gilt pro Auto, nicht pro Person: bis zu 4 Gäste, ab 150 € für 5 Stunden. Abholung am Hotel oder Kreuzfahrtschiff.",
+              "Der Preis gilt pro Auto, nicht pro Person: bis zu 4 Gäste, ab 200 € für 5 Stunden. Abholung am Hotel oder Kreuzfahrtschiff.",
             ],
           },
           {
@@ -2570,7 +2570,7 @@ export const articles: Article[] = [
               "J’habite à Machico, à l’est de l’île, non loin de Faial — pour le lever du soleil, je peux donc vous y conduire avant la plupart des visiteurs.",
               "Guindaste fait partie de ma journée est et nord : le Pico do Facho au-dessus de Machico, Porto da Cruz, Guindaste, les maisons triangulaires de Santana et la forêt de Queimadas.",
               "L’option lever du soleil : nous regardons le soleil se lever sur l’océan, puis nous continuons le long de la côte nord.",
-              "Le prix s’entend par voiture, et non par personne : jusqu’à 4 personnes, à partir de 150 € pour 5 heures. Prise en charge à votre hôtel ou à votre navire de croisière.",
+              "Le prix s’entend par voiture, et non par personne : jusqu’à 4 personnes, à partir de 200 € pour 5 heures. Prise en charge à votre hôtel ou à votre navire de croisière.",
             ],
           },
           {
@@ -2655,7 +2655,7 @@ export const articles: Article[] = [
               "Сантана входит в мой день по востоку и северу: Пику-ду-Фашу над Машику, Порту-да-Круш, Гиндаште, домики Сантаны и лес Кеймадаш.",
               "Если вы с детьми, вместо долгой прогулки по лесу можно провести пару часов в Тематическом парке — я подстрою маршрут.",
               "На домики обычно хватает 20–30 минут: фото, сувениры, вид на поля. Остальное время — на природу.",
-              "Цена — за машину, а не за человека: до 4 гостей, от 150 € за 5 часов. Забираю из отеля или с лайнера.",
+              "Цена — за машину, а не за человека: до 4 гостей, от 200 € за 5 часов. Забираю из отеля или с лайнера.",
             ],
           },
           {
@@ -2713,7 +2713,7 @@ export const articles: Article[] = [
               "Сантана входить у мій день сходом і північчю: Піку-ду-Фашу над Машику, Порту-да-Круш, Гіндаште, будиночки Сантани й ліс Кеймадаш.",
               "Якщо ви з дітьми, замість довгої прогулянки лісом можна провести кілька годин у Тематичному парку — я підлаштую маршрут.",
               "На будиночки зазвичай вистачає 20–30 хвилин: фото, сувеніри, вид на поля. Решта часу — на природу.",
-              "Ціна — за машину, а не за людину: до 4 гостей, від 150 € за 5 годин. Забираю з готелю або з лайнера.",
+              "Ціна — за машину, а не за людину: до 4 гостей, від 200 € за 5 годин. Забираю з готелю або з лайнера.",
             ],
           },
           {
@@ -2771,7 +2771,7 @@ export const articles: Article[] = [
               "Сантана ўваходзіць у мой дзень па ўсходзе і поўначы: Піку-ду-Фашу над Машыку, Порту-да-Круш, Гіндаштэ, домікі Сантаны і лес Кеймадаш.",
               "Калі вы з дзецьмі, замест доўгай прагулкі па лесе можна правесці пару гадзін у Тэматычным парку — я падладжу маршрут.",
               "На домікі звычайна хапае 20–30 хвілін: фота, сувеніры, від на палі. Астатні час — на прыроду.",
-              "Цана — за машыну, а не за чалавека: да 4 гасцей, ад 150 € за 5 гадзін. Забіраю з гатэля або з лайнера.",
+              "Цана — за машыну, а не за чалавека: да 4 гасцей, ад 200 € за 5 гадзін. Забіраю з гатэля або з лайнера.",
             ],
           },
           {
@@ -2829,7 +2829,7 @@ export const articles: Article[] = [
               "Santana is part of my east-and-north day: Pico do Facho above Machico, Porto da Cruz, Guindaste, the Santana houses and the Queimadas forest.",
               "If you are travelling with children, we can swap the long forest walk for a couple of hours in the Theme Park — I’ll adjust the route.",
               "The houses usually take 20–30 minutes: photos, souvenirs, the view over the fields. The rest of the day goes to nature.",
-              "The price is per car, not per person: up to 4 guests, from €150 for 5 hours. Pick-up from your hotel or cruise ship.",
+              "The price is per car, not per person: up to 4 guests, from €200 for 5 hours. Pick-up from your hotel or cruise ship.",
             ],
           },
           {
@@ -2887,7 +2887,7 @@ export const articles: Article[] = [
               "Santana gehört zu meinem Tag im Osten und Norden: Pico do Facho über Machico, Porto da Cruz, Guindaste, die Häuser von Santana und der Wald von Queimadas.",
               "Wenn Sie mit Kindern reisen, tauschen wir den langen Waldspaziergang gegen ein paar Stunden im Themenpark — ich passe die Route an.",
               "Für die Häuser braucht man meist 20–30 Minuten: Fotos, Souvenirs, der Blick über die Felder. Der Rest des Tages gehört der Natur.",
-              "Der Preis gilt pro Auto, nicht pro Person: bis zu 4 Gäste, ab 150 € für 5 Stunden. Abholung am Hotel oder Kreuzfahrtschiff.",
+              "Der Preis gilt pro Auto, nicht pro Person: bis zu 4 Gäste, ab 200 € für 5 Stunden. Abholung am Hotel oder Kreuzfahrtschiff.",
             ],
           },
           {
@@ -2945,7 +2945,7 @@ export const articles: Article[] = [
               "Santana fait partie de ma journée est et nord : le Pico do Facho au-dessus de Machico, Porto da Cruz, Guindaste, les maisons de Santana et la forêt de Queimadas.",
               "Si vous voyagez avec des enfants, nous pouvons remplacer la longue promenade en forêt par quelques heures au Parc thématique — j’adapte l’itinéraire.",
               "Les maisons prennent généralement 20 à 30 minutes : photos, souvenirs, vue sur les champs. Le reste de la journée est consacré à la nature.",
-              "Le prix s’entend par voiture, et non par personne : jusqu’à 4 personnes, à partir de 150 € pour 5 heures. Prise en charge à votre hôtel ou à votre navire de croisière.",
+              "Le prix s’entend par voiture, et non par personne : jusqu’à 4 personnes, à partir de 200 € pour 5 heures. Prise en charge à votre hôtel ou à votre navire de croisière.",
             ],
           },
           {
@@ -3107,7 +3107,7 @@ export const articles: Article[] = [
             list: [
               "Купание легко добавить в любой маршрут. На востоке — остановка в Прайне или в Машику, на северо-западе — лавовые бассейны Порту-Мониша и Сейшала.",
               "С детьми выбираю места со спасателями и детскими бассейнами и подстраиваю время под прилив и погоду.",
-              "Цена за машину, а не за человека: до 4 гостей, от 150 € за 5 часов. Забираю из отеля или с круизного лайнера. Возьмите купальник и полотенце.",
+              "Цена за машину, а не за человека: до 4 гостей, от 200 € за 5 часов. Забираю из отеля или с круизного лайнера. Возьмите купальник и полотенце.",
             ],
           },
           {
@@ -3216,7 +3216,7 @@ export const articles: Article[] = [
             list: [
               "A swim fits into any route. In the east we stop at Prainha or in Machico; in the north-west, at the Porto Moniz and Seixal lava pools.",
               "With children I pick places with lifeguards and children’s pools, and time the stop around the tide and the weather.",
-              "The price is per car, not per person: up to 4 guests, from €150 for 5 hours. Pick-up from your hotel or cruise ship. Bring a swimsuit and a towel.",
+              "The price is per car, not per person: up to 4 guests, from €200 for 5 hours. Pick-up from your hotel or cruise ship. Bring a swimsuit and a towel.",
             ],
           },
           {
@@ -3325,7 +3325,7 @@ export const articles: Article[] = [
             list: [
               "Ein Bad passt in jede Route. Im Osten halten wir an der Prainha oder in Machico, im Nordwesten an den Lavapools von Porto Moniz und Seixal.",
               "Mit Kindern wähle ich Orte mit Rettungsschwimmern und Kinderbecken und lege den Halt passend zu Gezeiten und Wetter.",
-              "Der Preis gilt pro Auto, nicht pro Person: bis zu 4 Gäste, ab 150 € für 5 Stunden. Abholung am Hotel oder Kreuzfahrtschiff. Nehmen Sie Badesachen und ein Handtuch mit.",
+              "Der Preis gilt pro Auto, nicht pro Person: bis zu 4 Gäste, ab 200 € für 5 Stunden. Abholung am Hotel oder Kreuzfahrtschiff. Nehmen Sie Badesachen und ein Handtuch mit.",
             ],
           },
           {
@@ -3434,7 +3434,7 @@ export const articles: Article[] = [
             list: [
               "Une baignade s’intègre à n’importe quel itinéraire. À l’est, nous nous arrêtons à la Prainha ou à Machico ; au nord-ouest, aux piscines de lave de Porto Moniz et de Seixal.",
               "Avec des enfants, je choisis des lieux surveillés avec bassins pour enfants, et je cale l’arrêt selon la marée et la météo.",
-              "Le prix s’entend par voiture, et non par personne : jusqu’à 4 personnes, à partir de 150 € pour 5 heures. Prise en charge à votre hôtel ou à votre navire. Prenez un maillot et une serviette.",
+              "Le prix s’entend par voiture, et non par personne : jusqu’à 4 personnes, à partir de 200 € pour 5 heures. Prise en charge à votre hôtel ou à votre navire. Prenez un maillot et une serviette.",
             ],
           },
           {
@@ -3543,7 +3543,7 @@ export const articles: Article[] = [
             list: [
               "Купанне лёгка дадаць у любы маршрут. На ўсходзе — прыпынак у Прайне або ў Машыку, на паўночным захадзе — лававыя басейны Порту-Моніша і Сейшала.",
               "З дзецьмі выбіраю месцы з ратавальнікамі і дзіцячымі басейнамі і падладжваю час пад прыліў і надвор’е.",
-              "Цана за машыну, а не за чалавека: да 4 гасцей, ад 150 € за 5 гадзін. Забіраю з гатэля або з круізнага лайнера. Вазьміце купальнік і ручнік.",
+              "Цана за машыну, а не за чалавека: да 4 гасцей, ад 200 € за 5 гадзін. Забіраю з гатэля або з круізнага лайнера. Вазьміце купальнік і ручнік.",
             ],
           },
           {
@@ -3652,7 +3652,7 @@ export const articles: Article[] = [
             list: [
               "Купання легко додати до будь-якого маршруту. На сході — зупинка в Прайні або в Машику, на північному заході — лавові басейни Порту-Моніша й Сейшала.",
               "З дітьми обираю місця з рятувальниками та дитячими басейнами й підлаштовую час під приплив і погоду.",
-              "Ціна за машину, а не за людину: до 4 гостей, від 150 € за 5 годин. Забираю з готелю або з круїзного лайнера. Візьміть купальник і рушник.",
+              "Ціна за машину, а не за людину: до 4 гостей, від 200 € за 5 годин. Забираю з готелю або з круїзного лайнера. Візьміть купальник і рушник.",
             ],
           },
           {
@@ -3750,7 +3750,7 @@ export const articles: Article[] = [
           {
             heading: "PR1 with Pavel",
             paragraphs: [
-              "On the Pico do Areeiro to Pico Ruivo tour Pavel picks you up from your hotel, drops you at the start for your time slot and waits for you at Achada do Teixeira, so the one-way rule stops being a problem. About 8 hours, €240 per car for up to 4 guests; the trail ticket is bought by each guest on SIMplifica, and Pavel tells you which slot to book. If you only want the sunrise at the viewpoint without the long hike, choose the Pico do Areeiro sunrise tour.",
+              "On the Pico do Areeiro to Pico Ruivo tour Pavel picks you up from your hotel, drops you at the start for your time slot and waits for you at Achada do Teixeira, so the one-way rule stops being a problem. About 8 hours, €320 per car for up to 4 guests; the trail ticket is bought by each guest on SIMplifica, and Pavel tells you which slot to book. If you only want the sunrise at the viewpoint without the long hike, choose the Pico do Areeiro sunrise tour.",
             ],
           },
         ],
@@ -3812,7 +3812,7 @@ export const articles: Article[] = [
           {
             heading: "Der PR1 mit Pavel",
             paragraphs: [
-              "Bei der Tour Pico do Areeiro – Pico Ruivo holt Pavel Sie am Hotel ab, bringt Sie zu Ihrem Zeitfenster an den Start und wartet in Achada do Teixeira auf Sie – die Einbahnregel ist dann kein Problem mehr. Die Tour findet auf Englisch statt. Etwa 8 Stunden, 240 € pro Auto für bis zu 4 Gäste; das Wegeticket kauft jeder Gast selbst bei SIMplifica, Pavel sagt Ihnen, welches Zeitfenster Sie buchen sollen. Wenn Sie nur den Sonnenaufgang am Aussichtspunkt ohne lange Wanderung möchten, wählen Sie die Sonnenaufgangstour am Pico do Areeiro.",
+              "Bei der Tour Pico do Areeiro – Pico Ruivo holt Pavel Sie am Hotel ab, bringt Sie zu Ihrem Zeitfenster an den Start und wartet in Achada do Teixeira auf Sie – die Einbahnregel ist dann kein Problem mehr. Die Tour findet auf Englisch statt. Etwa 8 Stunden, 320 € pro Auto für bis zu 4 Gäste; das Wegeticket kauft jeder Gast selbst bei SIMplifica, Pavel sagt Ihnen, welches Zeitfenster Sie buchen sollen. Wenn Sie nur den Sonnenaufgang am Aussichtspunkt ohne lange Wanderung möchten, wählen Sie die Sonnenaufgangstour am Pico do Areeiro.",
             ],
           },
         ],
@@ -3875,7 +3875,7 @@ export const articles: Article[] = [
           {
             heading: "Le PR1 avec Pavel",
             paragraphs: [
-              "Pour l’excursion Pico do Areeiro – Pico Ruivo, Pavel vient vous chercher à l’hôtel, vous dépose au départ pour votre créneau et vous attend à Achada do Teixeira : la règle du sens unique n’est plus un problème. L’excursion se déroule en anglais. Environ 8 heures, 240 € par voiture jusqu’à 4 personnes ; chaque participant achète son billet sur SIMplifica et Pavel vous indique quel créneau réserver. Si vous voulez seulement le lever du soleil au belvédère sans longue marche, choisissez l’excursion au lever du soleil au Pico do Areeiro.",
+              "Pour l’excursion Pico do Areeiro – Pico Ruivo, Pavel vient vous chercher à l’hôtel, vous dépose au départ pour votre créneau et vous attend à Achada do Teixeira : la règle du sens unique n’est plus un problème. L’excursion se déroule en anglais. Environ 8 heures, 320 € par voiture jusqu’à 4 personnes ; chaque participant achète son billet sur SIMplifica et Pavel vous indique quel créneau réserver. Si vous voulez seulement le lever du soleil au belvédère sans longue marche, choisissez l’excursion au lever du soleil au Pico do Areeiro.",
             ],
           },
         ],
@@ -3937,7 +3937,7 @@ export const articles: Article[] = [
           {
             heading: "PR1 з Паўлам",
             paragraphs: [
-              "На туры «Піку-ду-Арейру — Піку-Руйву» Павел забірае вас з гатэля, прывозіць на старт да вашага слота і чакае ў Ашада-ду-Тэйшэйра — правіла руху ў адзін бок перастае быць праблемай. Каля 8 гадзін, 240 € за машыну да 4 гасцей; квіток на сцежку кожны госць купляе сам на SIMplifica, Павел падкажа, які слот браць. Калі хочаце толькі світанак на аглядной пляцоўцы без доўгага паходу, выбірайце тур «Світанак на Піку-ду-Арейру».",
+              "На туры «Піку-ду-Арейру — Піку-Руйву» Павел забірае вас з гатэля, прывозіць на старт да вашага слота і чакае ў Ашада-ду-Тэйшэйра — правіла руху ў адзін бок перастае быць праблемай. Каля 8 гадзін, 320 € за машыну да 4 гасцей; квіток на сцежку кожны госць купляе сам на SIMplifica, Павел падкажа, які слот браць. Калі хочаце толькі світанак на аглядной пляцоўцы без доўгага паходу, выбірайце тур «Світанак на Піку-ду-Арейру».",
             ],
           },
         ],
@@ -3999,7 +3999,7 @@ export const articles: Article[] = [
           {
             heading: "PR1 з Павлом",
             paragraphs: [
-              "На турі «Піку-ду-Арейру — Піку-Руйву» Павло забирає вас із готелю, привозить на старт до вашого слота й чекає в Ашада-ду-Тейшейра — правило руху в один бік перестає бути проблемою. Близько 8 годин, 240 € за машину до 4 гостей; квиток на стежку кожен гість купує сам на SIMplifica, Павло підкаже, який слот брати. Якщо хочете лише світанок на оглядовому майданчику без довгого походу, обирайте тур «Світанок на Піку-ду-Арейру».",
+              "На турі «Піку-ду-Арейру — Піку-Руйву» Павло забирає вас із готелю, привозить на старт до вашого слота й чекає в Ашада-ду-Тейшейра — правило руху в один бік перестає бути проблемою. Близько 8 годин, 320 € за машину до 4 гостей; квиток на стежку кожен гість купує сам на SIMplifica, Павло підкаже, який слот брати. Якщо хочете лише світанок на оглядовому майданчику без довгого походу, обирайте тур «Світанок на Піку-ду-Арейру».",
             ],
           },
         ],
@@ -4061,7 +4061,7 @@ export const articles: Article[] = [
           {
             heading: "PR1 с Павлом",
             paragraphs: [
-              "На туре «Пику-ду-Арейру — Пику-Руйву» Павел забирает вас из отеля, привозит на старт к вашему слоту и ждёт в Ашада-ду-Тейшейра — правило движения в одну сторону перестаёт быть проблемой. Около 8 часов, 240 € за машину до 4 гостей; билет на тропу каждый гость покупает сам на SIMplifica, Павел подскажет, какой слот брать. Если хотите только рассвет на смотровой площадке без долгого похода, выбирайте тур «Рассвет на Пику-ду-Арейру».",
+              "На туре «Пику-ду-Арейру — Пику-Руйву» Павел забирает вас из отеля, привозит на старт к вашему слоту и ждёт в Ашада-ду-Тейшейра — правило движения в одну сторону перестаёт быть проблемой. Около 8 часов, 320 € за машину до 4 гостей; билет на тропу каждый гость покупает сам на SIMplifica, Павел подскажет, какой слот брать. Если хотите только рассвет на смотровой площадке без долгого похода, выбирайте тур «Рассвет на Пику-ду-Арейру».",
             ],
           },
         ],
@@ -4164,7 +4164,7 @@ export const articles: Article[] = [
             list: [
               "Group bus tour: 4 × €36–60 = €144–240, plus pick-up of €10–20 per person outside Funchal — up to about €320",
               "Rental car: the daily rate plus full insurance and fuel, a deposit blocked on the card, and the risk of an excess if something happens",
-              "Pavel’s private tour to Porto Moniz and Seixal: €240 per car for up to 4 guests, hotel pick-up included, no prepayment",
+              "Pavel’s private tour to Porto Moniz and Seixal: €320 per car for up to 4 guests, hotel pick-up included, no prepayment",
             ],
           },
           {
@@ -4249,7 +4249,7 @@ export const articles: Article[] = [
             list: [
               "Gruppen-Busausflug: 4 × 36–60 € = 144–240 €, plus Abholung außerhalb von Funchal für 10–20 € pro Person – bis etwa 320 €",
               "Mietwagen: Tagespreis plus Vollkasko und Benzin, eine auf der Karte blockierte Kaution und das Risiko der Selbstbeteiligung, falls etwas passiert",
-              "Pavels private Tour nach Porto Moniz und Seixal: 240 € pro Auto für bis zu 4 Gäste, Abholung am Hotel inklusive, keine Vorauszahlung",
+              "Pavels private Tour nach Porto Moniz und Seixal: 320 € pro Auto für bis zu 4 Gäste, Abholung am Hotel inklusive, keine Vorauszahlung",
             ],
           },
           {
@@ -4335,7 +4335,7 @@ export const articles: Article[] = [
             list: [
               "Excursion en bus : 4 × 36–60 € = 144–240 €, plus 10–20 € par personne de prise en charge hors de Funchal — jusqu’à environ 320 €",
               "Voiture de location : le tarif du jour plus l’assurance tous risques et l’essence, une caution bloquée sur la carte et le risque de franchise en cas de problème",
-              "Excursion privée de Pavel à Porto Moniz et Seixal : 240 € par voiture jusqu’à 4 personnes, prise en charge à l’hôtel incluse, sans prépaiement",
+              "Excursion privée de Pavel à Porto Moniz et Seixal : 320 € par voiture jusqu’à 4 personnes, prise en charge à l’hôtel incluse, sans prépaiement",
             ],
           },
           {
@@ -4421,7 +4421,7 @@ export const articles: Article[] = [
             list: [
               "Аўтобусная экскурсія: 4 × 36–60 € = 144–240 €, плюс збор па-за Фуншалам па 10–20 € з чалавека — да прыкладна 320 €",
               "Арэнда машыны: цана дня плюс поўная страхоўка і паліва, заблакаваны на картцы дэпазіт і рызыка франшызы, калі нешта здарыцца",
-              "Асабісты тур Паўла ў Порту-Моніш і Сейшал: 240 € за машыну да 4 гасцей, забор з гатэля ўключаны, без перадаплаты",
+              "Асабісты тур Паўла ў Порту-Моніш і Сейшал: 320 € за машыну да 4 гасцей, забор з гатэля ўключаны, без перадаплаты",
             ],
           },
           {
@@ -4506,7 +4506,7 @@ export const articles: Article[] = [
             list: [
               "Автобусна екскурсія: 4 × 36–60 € = 144–240 €, плюс збір за межами Фуншала по 10–20 € з людини — до приблизно 320 €",
               "Оренда авто: ціна дня плюс повна страховка й пальне, заблокований на картці депозит і ризик франшизи, якщо щось станеться",
-              "Персональний тур Павла в Порту-Моніш і Сейшал: 240 € за машину до 4 гостей, забір з готелю включено, без передоплати",
+              "Персональний тур Павла в Порту-Моніш і Сейшал: 320 € за машину до 4 гостей, забір з готелю включено, без передоплати",
             ],
           },
           {
@@ -4591,7 +4591,7 @@ export const articles: Article[] = [
             list: [
               "Автобусная экскурсия: 4 × 36–60 € = 144–240 €, плюс сбор за пределами Фуншала по 10–20 € с человека — до примерно 320 €",
               "Аренда машины: цена дня плюс полная страховка и бензин, заблокированный на карте депозит и риск франшизы, если что-то случится",
-              "Личный тур Павла в Порту-Мониш и Сейшал: 240 € за машину до 4 гостей, забор из отеля включён, без предоплаты",
+              "Личный тур Павла в Порту-Мониш и Сейшал: 320 € за машину до 4 гостей, забор из отеля включён, без предоплаты",
             ],
           },
           {
@@ -4709,7 +4709,7 @@ export const articles: Article[] = [
           {
             heading: "When a day with a driver is the better deal",
             paragraphs: [
-              "If you want to see two to four places in one day — for example Cabo Girão, Fanal, Porto Moniz and Seixal — buses cannot connect them in time, and with taxis you pay for every leg, for waiting and for the empty return from remote places. Pavel’s day to Porto Moniz and Seixal costs €240 per car for up to 4 guests, with hotel pick-up, waiting at every stop and a route adjusted to the weather. For three or four people this is usually comparable to or cheaper than a string of taxi rides, and calmer.",
+              "If you want to see two to four places in one day — for example Cabo Girão, Fanal, Porto Moniz and Seixal — buses cannot connect them in time, and with taxis you pay for every leg, for waiting and for the empty return from remote places. Pavel’s day to Porto Moniz and Seixal costs €320 per car for up to 4 guests, with hotel pick-up, waiting at every stop and a route adjusted to the weather. For three or four people this is usually comparable to or cheaper than a string of taxi rides, and calmer.",
             ],
           },
         ],
@@ -4781,7 +4781,7 @@ export const articles: Article[] = [
           {
             heading: "Wann ein Tag mit Fahrer günstiger ist",
             paragraphs: [
-              "Wenn Sie an einem Tag zwei bis vier Orte sehen möchten – etwa Cabo Girão, Fanal, Porto Moniz und Seixal –, können Busse sie nicht rechtzeitig verbinden, und beim Taxi zahlen Sie jede Etappe, die Wartezeit und die leere Rückfahrt aus abgelegenen Orten. Pavels Tag nach Porto Moniz und Seixal kostet 240 € pro Auto für bis zu 4 Gäste, mit Abholung am Hotel, Warten an jedem Halt und einer Route passend zum Wetter; die Tour findet auf Englisch statt. Für drei oder vier Personen ist das meist vergleichbar mit oder günstiger als eine Kette von Taxifahrten – und entspannter.",
+              "Wenn Sie an einem Tag zwei bis vier Orte sehen möchten – etwa Cabo Girão, Fanal, Porto Moniz und Seixal –, können Busse sie nicht rechtzeitig verbinden, und beim Taxi zahlen Sie jede Etappe, die Wartezeit und die leere Rückfahrt aus abgelegenen Orten. Pavels Tag nach Porto Moniz und Seixal kostet 320 € pro Auto für bis zu 4 Gäste, mit Abholung am Hotel, Warten an jedem Halt und einer Route passend zum Wetter; die Tour findet auf Englisch statt. Für drei oder vier Personen ist das meist vergleichbar mit oder günstiger als eine Kette von Taxifahrten – und entspannter.",
             ],
           },
         ],
@@ -4853,7 +4853,7 @@ export const articles: Article[] = [
           {
             heading: "Quand une journée avec chauffeur est plus avantageuse",
             paragraphs: [
-              "Si vous voulez voir deux à quatre lieux en une journée — par exemple Cabo Girão, Fanal, Porto Moniz et Seixal —, les bus ne peuvent pas les relier à temps, et en taxi vous payez chaque trajet, l’attente et le retour à vide depuis les endroits isolés. La journée de Pavel à Porto Moniz et Seixal coûte 240 € par voiture jusqu’à 4 personnes, avec prise en charge à l’hôtel, attente à chaque arrêt et itinéraire adapté à la météo ; l’excursion se déroule en anglais. Pour trois ou quatre personnes, c’est en général comparable ou moins cher qu’une série de taxis — et plus serein.",
+              "Si vous voulez voir deux à quatre lieux en une journée — par exemple Cabo Girão, Fanal, Porto Moniz et Seixal —, les bus ne peuvent pas les relier à temps, et en taxi vous payez chaque trajet, l’attente et le retour à vide depuis les endroits isolés. La journée de Pavel à Porto Moniz et Seixal coûte 320 € par voiture jusqu’à 4 personnes, avec prise en charge à l’hôtel, attente à chaque arrêt et itinéraire adapté à la météo ; l’excursion se déroule en anglais. Pour trois ou quatre personnes, c’est en général comparable ou moins cher qu’une série de taxis — et plus serein.",
             ],
           },
         ],
@@ -4925,7 +4925,7 @@ export const articles: Article[] = [
           {
             heading: "Калі дзень з вадзіцелем выгадней",
             paragraphs: [
-              "Калі за дзень хочаце ўбачыць два-чатыры месцы — напрыклад, Кабу-Жыран, Фанал, Порту-Моніш і Сейшал, — аўтобусы не звяжуць іх своечасова, а ў таксі вы плаціце за кожны адрэзак, чаканне і пусты зваротны шлях з аддаленых месцаў. Дзень з Паўлам у Порту-Моніш і Сейшал каштуе 240 € за машыну да 4 гасцей, з заборам з гатэля, чаканнем на кожнай кропцы і маршрутам пад надвор’е. Для траіх-чатырох чалавек гэта звычайна параўнальна з ланцужком таксі або танней — і спакайней.",
+              "Калі за дзень хочаце ўбачыць два-чатыры месцы — напрыклад, Кабу-Жыран, Фанал, Порту-Моніш і Сейшал, — аўтобусы не звяжуць іх своечасова, а ў таксі вы плаціце за кожны адрэзак, чаканне і пусты зваротны шлях з аддаленых месцаў. Дзень з Паўлам у Порту-Моніш і Сейшал каштуе 320 € за машыну да 4 гасцей, з заборам з гатэля, чаканнем на кожнай кропцы і маршрутам пад надвор’е. Для траіх-чатырох чалавек гэта звычайна параўнальна з ланцужком таксі або танней — і спакайней.",
             ],
           },
         ],
@@ -4997,7 +4997,7 @@ export const articles: Article[] = [
           {
             heading: "Коли день з водієм вигідніший",
             paragraphs: [
-              "Якщо за день хочете побачити два-чотири місця — наприклад, Кабу-Жиран, Фанал, Порту-Моніш і Сейшал, — автобуси не з’єднають їх вчасно, а в таксі ви платите за кожен відрізок, очікування й порожню дорогу назад із віддалених місць. День з Павлом у Порту-Моніш і Сейшал коштує 240 € за машину до 4 гостей, із забором з готелю, очікуванням на кожній точці й маршрутом під погоду. Для трьох-чотирьох людей це зазвичай порівнянно з ланцюжком таксі або дешевше — і спокійніше.",
+              "Якщо за день хочете побачити два-чотири місця — наприклад, Кабу-Жиран, Фанал, Порту-Моніш і Сейшал, — автобуси не з’єднають їх вчасно, а в таксі ви платите за кожен відрізок, очікування й порожню дорогу назад із віддалених місць. День з Павлом у Порту-Моніш і Сейшал коштує 320 € за машину до 4 гостей, із забором з готелю, очікуванням на кожній точці й маршрутом під погоду. Для трьох-чотирьох людей це зазвичай порівнянно з ланцюжком таксі або дешевше — і спокійніше.",
             ],
           },
         ],
@@ -5069,7 +5069,7 @@ export const articles: Article[] = [
           {
             heading: "Когда день с водителем выгоднее",
             paragraphs: [
-              "Если за день хотите увидеть два-четыре места — например, Кабу-Жиран, Фанал, Порту-Мониш и Сейшал, — автобусы не свяжут их вовремя, а в такси вы платите за каждый отрезок, ожидание и пустой обратный путь из удалённых мест. День с Павлом в Порту-Мониш и Сейшал стоит 240 € за машину до 4 гостей, с забором из отеля, ожиданием на каждой точке и маршрутом под погоду. Для троих-четверых это обычно сравнимо с цепочкой такси или дешевле — и спокойнее.",
+              "Если за день хотите увидеть два-четыре места — например, Кабу-Жиран, Фанал, Порту-Мониш и Сейшал, — автобусы не свяжут их вовремя, а в такси вы платите за каждый отрезок, ожидание и пустой обратный путь из удалённых мест. День с Павлом в Порту-Мониш и Сейшал стоит 320 € за машину до 4 гостей, с забором из отеля, ожиданием на каждой точке и маршрутом под погоду. Для троих-четверых это обычно сравнимо с цепочкой такси или дешевле — и спокойнее.",
             ],
           },
         ],
