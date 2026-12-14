@@ -45,7 +45,7 @@ export const categoryKeys: Category[] = [
 
 export const socialLinks = {
   linkedin: "https://www.linkedin.com/in/sergeevhrg/",
-  instagram: "https://www.instagram.com/paterpavel/",
+  instagram: "https://www.instagram.com/madeira.mosaic.tours/",
 };
 
 type TourText = {
