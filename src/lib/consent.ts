@@ -53,6 +53,40 @@ export function saveConsent(
     version: 3,
   };
   window.localStorage.setItem(CONSENT_STORAGE_KEY, JSON.stringify(consent));
+  clearDeclinedCookies(consent);
   window.dispatchEvent(new CustomEvent("madeira-consent-change", { detail: consent }));
   return consent;
+}
+
+const ANALYTICS_COOKIE = /^(_ga|_ga_.+|_gid|_gat.*|_ym_.+|_ym\d+.*|_ym_uid|_ym_d)$/;
+const MARKETING_COOKIE = /^(_gcl_.+|_gac_.+|_fbp|_fbc)$/;
+
+/** Names of first-party tracking cookies that must go when consent for their category is withdrawn. */
+export function cookiesToClear(
+  names: string[],
+  consent: { analytics: boolean; marketing: boolean },
+): string[] {
+  return names.filter(
+    (n) =>
+      (!consent.analytics && ANALYTICS_COOKIE.test(n)) ||
+      (!consent.marketing && MARKETING_COOKIE.test(n)),
+  );
+}
+
+/** Deletes Google Analytics / Ads (and Metrica) cookies set earlier, once their consent is withdrawn. */
+export function clearDeclinedCookies(consent: { analytics: boolean; marketing: boolean }) {
+  if (typeof document === "undefined") return;
+  const names = document.cookie
+    .split(";")
+    .map((c) => c.split("=")[0]?.trim() ?? "")
+    .filter(Boolean);
+  const host = window.location.hostname;
+  const parts = host.split(".");
+  const domains = ["", host, "." + host];
+  if (parts.length > 2) domains.push("." + parts.slice(-2).join("."));
+  for (const name of cookiesToClear(names, consent)) {
+    for (const d of domains) {
+      document.cookie = `${name}=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/${d ? `; domain=${d}` : ""}`;
+    }
+  }
 }

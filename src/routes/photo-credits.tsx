@@ -30,56 +30,46 @@ const copy = {
   en: {
     title: "Photo credits",
     intro:
-      "The photographs used in this prototype are stored locally and credited to their original creators.",
+      "Photographs on this site that were not taken by Pavel, with their authors, sources and licences.",
     back: "Back to home",
     source: "Source",
     license: "License",
-    file: "Local file",
   },
   de: {
     title: "Bildnachweise",
     intro:
-      "Die in diesem Prototyp verwendeten Fotos sind lokal gespeichert und ihren ursprünglichen Urhebern zugeordnet.",
+      "Fotos auf dieser Website, die nicht von Pavel stammen, mit Urhebern, Quellen und Lizenzen.",
     back: "Zurück zur Startseite",
     source: "Quelle",
     license: "Lizenz",
-    file: "Lokale Datei",
   },
   fr: {
     title: "Crédits photo",
-    intro:
-      "Les photographies utilisées dans ce prototype sont stockées localement et créditées à leurs auteurs d’origine.",
+    intro: "Photos de ce site qui ne sont pas de Pavel, avec leurs auteurs, sources et licences.",
     back: "Retour à l’accueil",
     source: "Source",
     license: "Licence",
-    file: "Fichier local",
   },
   be: {
     title: "Аўтары фотаздымкаў",
-    intro:
-      "Фотаздымкі ў гэтым прататыпе захоўваюцца лакальна і маюць указанне іх арыгінальных аўтараў.",
+    intro: "Фотаздымкі на сайце, зробленыя не Паўлам, з аўтарамі, крыніцамі і ліцэнзіямі.",
     back: "На галоўную",
     source: "Крыніца",
     license: "Ліцэнзія",
-    file: "Лакальны файл",
   },
   uk: {
     title: "Автори фотографій",
-    intro:
-      "Фотографії в цьому прототипі зберігаються локально та мають посилання на їхніх оригінальних авторів.",
+    intro: "Фотографії на сайті, зроблені не Павлом, з авторами, джерелами та ліцензіями.",
     back: "На головну",
     source: "Джерело",
     license: "Ліцензія",
-    file: "Локальний файл",
   },
   ru: {
     title: "Фотографии",
-    intro:
-      "Фотографии в этом прототипе хранятся локально и сопровождаются указанием их оригинальных авторов.",
+    intro: "Фотографии на сайте, снятые не Павлом, с авторами, источниками и лицензиями.",
     back: "На главную",
     source: "Источник",
     license: "Лицензия",
-    file: "Локальный файл",
   },
 } as const;
 
@@ -136,9 +126,6 @@ function PhotoCreditsPage() {
                       {t.license}: {credit.license}
                     </a>
                   </div>
-                  <p className="mt-3 break-all text-xs text-muted-foreground">
-                    {t.file}: {credit.localPath}
-                  </p>
                 </div>
               </article>
             ))}

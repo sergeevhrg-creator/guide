@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import { CONSENT_STORAGE_KEY, readConsent, saveConsent } from "./consent.ts";
+import { CONSENT_STORAGE_KEY, readConsent, saveConsent, cookiesToClear } from "./consent.ts";
 
 function withWindow(run: () => void) {
   const values = new Map<string, string>();
@@ -45,4 +45,32 @@ test("consent records analytics and marketing choices separately", () => {
       { analytics: true, marketing: false },
     );
   });
+});
+
+const all = [
+  "_ga",
+  "_ga_ABC123",
+  "_gid",
+  "_gcl_au",
+  "_ym_uid",
+  "lang",
+  "madeira-mosaic-consent-v3",
+];
+
+test("withdrawing everything clears Google and Metrica cookies, keeps own ones", () => {
+  assert.deepEqual(cookiesToClear(all, { analytics: false, marketing: false }), [
+    "_ga",
+    "_ga_ABC123",
+    "_gid",
+    "_gcl_au",
+    "_ym_uid",
+  ]);
+});
+
+test("keeping analytics only clears advertising cookies", () => {
+  assert.deepEqual(cookiesToClear(all, { analytics: true, marketing: false }), ["_gcl_au"]);
+});
+
+test("full consent clears nothing", () => {
+  assert.deepEqual(cookiesToClear(all, { analytics: true, marketing: true }), []);
 });
