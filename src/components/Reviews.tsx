@@ -1,8 +1,11 @@
 import { useEffect, useState } from "react";
 import { Quote } from "lucide-react";
+import { track } from "@/lib/tracking";
 import type { Lang } from "@/lib/i18n/lang";
 import {
   REVIEWS,
+  VIDEO_REVIEWS,
+  type VideoReview,
   initials,
   localizeReview,
   reviewsCopy,
@@ -101,15 +104,51 @@ function Card({
   );
 }
 
+const videoLabel: Record<Lang, string> = {
+  ru: "Видеоотзыв",
+  uk: "Відеовідгук",
+  be: "Відэаводгук",
+  en: "Video review",
+  de: "Video-Bewertung",
+  fr: "Avis vidéo",
+};
+
+function VideoCard({ review, lang }: { review: VideoReview; lang: Lang }) {
+  const pick = (v: Partial<Record<Lang, string>>) => v[lang] ?? v.en ?? v.ru ?? "";
+  return (
+    <figure className="flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card">
+      <video
+        src={review.src}
+        poster={review.poster}
+        controls
+        playsInline
+        preload="none"
+        className="aspect-[9/16] max-h-[560px] w-full bg-black object-cover"
+        aria-label={`${videoLabel[lang]}: ${pick(review.who)}`}
+        onPlay={() => track("cta_click", { cta_location: "video_review", lang })}
+      />
+      <figcaption className="p-5">
+        <p className="text-xs font-bold uppercase tracking-wide text-mosaic-ocean">
+          {videoLabel[lang]}
+        </p>
+        <p className="mt-2 leading-7 text-foreground">{pick(review.quote)}</p>
+        <p className="mt-3 font-bold text-mosaic-deep">{pick(review.who)}</p>
+        <p className="text-sm text-muted-foreground">{pick(review.trip)}</p>
+      </figcaption>
+    </figure>
+  );
+}
+
 /** Guest reviews; renders nothing until real reviews are added to src/lib/reviews.ts. */
 export function Reviews({ lang }: { lang: Lang }) {
   const demo = useDemo();
   const t = reviewsCopy[lang];
   const real = reviewsForLang(REVIEWS, lang);
-  if (real.length === 0 && !demo) return null;
+  const videos = VIDEO_REVIEWS;
+  if (real.length === 0 && videos.length === 0 && !demo) return null;
 
   const sample: Review = { name: t.demoName, text: t.demoText, lang };
-  const cards = real.length > 0 ? real : [sample, sample, sample];
+  const cards = real.length > 0 ? real : demo ? [sample, sample, sample] : [];
 
   return (
     <section id="reviews" className="scroll-mt-40 bg-background py-16 sm:py-20" data-reviews>
@@ -117,6 +156,9 @@ export function Reviews({ lang }: { lang: Lang }) {
         <h2 className="font-display text-3xl font-extrabold text-mosaic-deep">{t.title}</h2>
         <p className="mt-3 max-w-2xl leading-7 text-muted-foreground">{t.lead}</p>
         <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+          {videos.map((v) => (
+            <VideoCard key={v.src} review={v} lang={lang} />
+          ))}
           {cards.map((review, i) => (
             <Card
               key={`${review.name}-${i}`}

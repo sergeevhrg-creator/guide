@@ -251,3 +251,46 @@ export function initials(name: string): string {
 export function reviewsForLang(reviews: Review[], lang: Lang): Review[] {
   return [...reviews.filter((r) => r.lang === lang), ...reviews.filter((r) => r.lang !== lang)];
 }
+
+/** Real video reviews, recorded with the guests and published with their permission. */
+export type VideoReview = {
+  src: string;
+  poster: string;
+  /** Who is in the video, per site language. */
+  who: Localized;
+  /** Tour and date, per site language. */
+  trip: Localized;
+  /** What the guests say, per site language (the video has burned-in Russian subtitles). */
+  quote: Localized;
+};
+
+export const VIDEO_REVIEWS: VideoReview[] = [
+  {
+    src: "/assets/reviews/video/yana-msc-fantasia-2026-12.mp4",
+    poster: "/assets/reviews/video/yana-msc-fantasia-2026-12.webp",
+    who: {
+      ru: "Яна и её группа",
+      uk: "Яна та її група",
+      be: "Яна і яе група",
+      en: "Yana and her group",
+      de: "Yana und ihre Gruppe",
+      fr: "Yana et son groupe",
+    },
+    trip: {
+      ru: "С лайнера MSC Fantasia, 4 часа по острову · декабрь 2026",
+      uk: "З лайнера MSC Fantasia, 4 години островом · грудень 2026",
+      be: "З лайнера MSC Fantasia, 4 гадзіны па востраве · снежань 2026",
+      en: "Shore excursion from MSC Fantasia, 4 hours · December 2026",
+      de: "Landausflug von der MSC Fantasia, 4 Stunden · Dezember 2026",
+      fr: "Escale depuis le MSC Fantasia, 4 heures · décembre 2026",
+    },
+    quote: {
+      ru: "«Супер экскурсия! Всё было супер. Супер день рождения! Спасибо большое!»",
+      uk: "«Супер екскурсія! Усе було супер. Супер день народження! Дякуємо!» (переклад з російської)",
+      be: "«Супер экскурсія! Усё было супер. Супер дзень нараджэння! Дзякуй вялікі!» (пераклад з рускай)",
+      en: "“Super tour! Everything was super. A super birthday! Thank you so much!” (translated from Russian)",
+      de: "„Super Ausflug! Alles war super. Ein super Geburtstag! Vielen Dank!“ (aus dem Russischen übersetzt)",
+      fr: "« Super excursion ! Tout était super. Un super anniversaire ! Merci beaucoup ! » (traduit du russe)",
+    },
+  },
+];
