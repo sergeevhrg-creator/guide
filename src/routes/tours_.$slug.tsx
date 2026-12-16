@@ -37,7 +37,7 @@ import {
 } from "@/lib/tour-pricing";
 import { TourPrice } from "@/components/TourPrice";
 import { trailFeeNote } from "@/lib/trail-fees";
-import { Reviews } from "@/components/Reviews";
+import { Reviews, VideoReviews } from "@/components/Reviews";
 import {
   BookingSteps,
   CruiseGuarantee,
@@ -745,6 +745,7 @@ function TourPage() {
           </div>
         </section>
 
+        <VideoReviews lang={lang} />
         <Reviews lang={lang} />
         <section className="bg-mosaic-mist py-14 sm:py-20">
           <BookingSteps lang={lang} island={isIsland} />

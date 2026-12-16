@@ -123,7 +123,7 @@ function VideoCard({ review, lang }: { review: VideoReview; lang: Lang }) {
         controls
         playsInline
         preload="none"
-        className="aspect-[9/16] max-h-[560px] w-full bg-black object-cover"
+        className="aspect-[9/16] w-full bg-black object-cover"
         aria-label={`${videoLabel[lang]}: ${pick(review.who)}`}
         onPlay={() => track("cta_click", { cta_location: "video_review", lang })}
       />
@@ -139,26 +139,60 @@ function VideoCard({ review, lang }: { review: VideoReview; lang: Lang }) {
   );
 }
 
+const videoCopy: Record<Lang, { title: string; lead: string }> = {
+  ru: { title: "Видеоотзывы", lead: "Гости записали сами, прямо на экскурсии." },
+  uk: { title: "Відеовідгуки", lead: "Гості записали самі, просто на екскурсії." },
+  be: { title: "Відэаводгукі", lead: "Госці запісалі самі, проста на экскурсіі." },
+  en: { title: "Video reviews", lead: "Recorded by guests themselves, right on the tour." },
+  de: {
+    title: "Video-Bewertungen",
+    lead: "Von den Gästen selbst aufgenommen, direkt auf der Tour.",
+  },
+  fr: {
+    title: "Avis vidéo",
+    lead: "Enregistrés par les voyageurs eux-mêmes, pendant l’excursion.",
+  },
+};
+
+/** Video reviews block, shown above the text reviews; renders nothing while the list is empty. */
+export function VideoReviews({ lang }: { lang: Lang }) {
+  if (VIDEO_REVIEWS.length === 0) return null;
+  const t = videoCopy[lang];
+  return (
+    <section id="video-reviews" className="scroll-mt-40 bg-background pt-16 sm:pt-20">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <h2 className="font-display text-3xl font-extrabold text-mosaic-deep">{t.title}</h2>
+        <p className="mt-3 max-w-2xl leading-7 text-muted-foreground">{t.lead}</p>
+        <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          {VIDEO_REVIEWS.map((v) => (
+            <VideoCard key={v.src} review={v} lang={lang} />
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 /** Guest reviews; renders nothing until real reviews are added to src/lib/reviews.ts. */
 export function Reviews({ lang }: { lang: Lang }) {
   const demo = useDemo();
   const t = reviewsCopy[lang];
   const real = reviewsForLang(REVIEWS, lang);
-  const videos = VIDEO_REVIEWS;
-  if (real.length === 0 && videos.length === 0 && !demo) return null;
+  if (real.length === 0 && !demo) return null;
 
   const sample: Review = { name: t.demoName, text: t.demoText, lang };
   const cards = real.length > 0 ? real : demo ? [sample, sample, sample] : [];
 
   return (
-    <section id="reviews" className="scroll-mt-40 bg-background py-16 sm:py-20" data-reviews>
+    <section
+      id="reviews"
+      className="scroll-mt-40 bg-background pb-16 pt-8 sm:pb-20 sm:pt-10"
+      data-reviews
+    >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <h2 className="font-display text-3xl font-extrabold text-mosaic-deep">{t.title}</h2>
         <p className="mt-3 max-w-2xl leading-7 text-muted-foreground">{t.lead}</p>
         <div className="mt-8 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-          {videos.map((v) => (
-            <VideoCard key={v.src} review={v} lang={lang} />
-          ))}
           {cards.map((review, i) => (
             <Card
               key={`${review.name}-${i}`}
