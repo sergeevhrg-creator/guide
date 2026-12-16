@@ -10,7 +10,7 @@ import { PhotoCreditsLink } from "@/components/PhotoCreditsLink";
 import { InstagramLink } from "@/components/InstagramLink";
 import { LanguageSwitcher, useLang } from "@/lib/i18n/lang";
 import { heroPriceLine, replyPromise } from "@/lib/trust-content";
-import { Reviews } from "@/components/Reviews";
+import { Reviews, VideoReviews } from "@/components/Reviews";
 import { BookingSteps, Faq, PriceIncludes, CarBlock } from "@/components/TrustBlocks";
 import { CONTACTS, contactUrl, QUICK_INQUIRY } from "@/lib/contacts";
 import { pavelImages } from "@/lib/poster-assets";
@@ -723,6 +723,7 @@ function HomePage() {
             </div>
           </div>
         </section>
+        <VideoReviews lang={lang} />
         <Reviews lang={lang} />
         <section id="booking" className="scroll-mt-40 bg-mosaic-mist py-16 sm:py-20">
           <BookingSteps lang={lang} />
