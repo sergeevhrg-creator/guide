@@ -2,12 +2,42 @@ import { Link } from "@tanstack/react-router";
 import { useLang } from "@/lib/i18n/lang";
 
 const copy = {
-  ru: { privacy: "Конфиденциальность", cookies: "Cookies", settings: "Настройки cookies" },
-  en: { privacy: "Privacy", cookies: "Cookies", settings: "Cookie settings" },
-  de: { privacy: "Datenschutz", cookies: "Cookies", settings: "Cookie-Einstellungen" },
-  fr: { privacy: "Confidentialité", cookies: "Cookies", settings: "Réglages des cookies" },
-  be: { privacy: "Канфідэнцыяльнасць", cookies: "Cookies", settings: "Налады cookies" },
-  uk: { privacy: "Конфіденційність", cookies: "Cookies", settings: "Налаштування cookies" },
+  ru: {
+    privacy: "Конфиденциальность",
+    cookies: "Cookies",
+    settings: "Настройки cookies",
+    complaints: "Книга жалоб (Livro de Reclamações)",
+  },
+  en: {
+    privacy: "Privacy",
+    cookies: "Cookies",
+    settings: "Cookie settings",
+    complaints: "Complaints book (Livro de Reclamações)",
+  },
+  de: {
+    privacy: "Datenschutz",
+    cookies: "Cookies",
+    settings: "Cookie-Einstellungen",
+    complaints: "Beschwerdebuch (Livro de Reclamações)",
+  },
+  fr: {
+    privacy: "Confidentialité",
+    cookies: "Cookies",
+    settings: "Réglages des cookies",
+    complaints: "Livre de réclamations (Livro de Reclamações)",
+  },
+  be: {
+    privacy: "Канфідэнцыяльнасць",
+    cookies: "Cookies",
+    settings: "Налады cookies",
+    complaints: "Кніга скаргаў (Livro de Reclamações)",
+  },
+  uk: {
+    privacy: "Конфіденційність",
+    cookies: "Cookies",
+    settings: "Налаштування cookies",
+    complaints: "Книга скарг (Livro de Reclamações)",
+  },
 };
 
 export function LegalFooter() {
@@ -32,6 +62,14 @@ export function LegalFooter() {
         >
           {t.settings}
         </button>
+        <a
+          href="https://www.livroreclamacoes.pt/Inicio/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="underline-offset-4 hover:underline"
+        >
+          {t.complaints}
+        </a>
       </nav>
     </div>
   );

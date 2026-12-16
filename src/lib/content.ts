@@ -127,8 +127,7 @@ export const content = {
       submit: "Send an inquiry",
       note: "This is an inquiry, not an automatic booking. Nothing is confirmed until Pavel replies and the details are agreed. Accommodation, flights, meals and entrance tickets are not included unless explicitly stated.",
       successTitle: "Thank you — your inquiry is noted",
-      successBody:
-        "This is a visual prototype, so nothing has been sent. In the finished site, Pavel would reply personally within a day or two.",
+      successBody: "Pavel replies personally via WhatsApp or Telegram.",
       successReset: "Write another inquiry",
     },
     footer: {
@@ -137,7 +136,7 @@ export const content = {
       languagesLabel: "Languages",
       languages: "English · Russian · Belarusian",
       byInquiry: "By inquiry only",
-      rights: "Prototype site. All imagery is illustrative.",
+      rights: "Madeira Mosaic.",
     },
   },
   de: {
@@ -269,8 +268,7 @@ export const content = {
       submit: "Anfrage senden",
       note: "Dies ist eine Anfrage, keine automatische Buchung. Nichts ist bestätigt, bevor Pavel antwortet und die Details abgestimmt sind. Unterkunft, Flüge, Mahlzeiten und Eintritte sind nicht enthalten, sofern nicht ausdrücklich angegeben.",
       successTitle: "Vielen Dank — Ihre Anfrage ist notiert",
-      successBody:
-        "Dies ist ein visueller Prototyp, es wurde also nichts gesendet. Auf der fertigen Website würde Pavel innerhalb von ein, zwei Tagen persönlich antworten.",
+      successBody: "Pavel replies personally via WhatsApp or Telegram.",
       successReset: "Weitere Anfrage schreiben",
     },
     footer: {
@@ -279,7 +277,7 @@ export const content = {
       languagesLabel: "Sprachen",
       languages: "Englisch · Russisch · Belarussisch",
       byInquiry: "Nur auf Anfrage",
-      rights: "Prototyp-Website. Alle Bilder dienen der Illustration.",
+      rights: "Madeira Mosaic.",
     },
   },
   fr: {
@@ -416,8 +414,7 @@ export const content = {
       submit: "Envoyer une demande",
       note: "Il s’agit d’une demande, pas d’une réservation automatique. Rien n’est confirmé tant que Pavel n’a pas répondu et que les détails ne sont pas convenus. Hébergement, vols, repas et entrées ne sont pas inclus sauf mention expresse.",
       successTitle: "Merci — votre demande est notée",
-      successBody:
-        "Ceci est un prototype visuel, rien n’a donc été envoyé. Sur le site final, Pavel répondrait personnellement sous un ou deux jours.",
+      successBody: "Pavel replies personally via WhatsApp or Telegram.",
       successReset: "Écrire une autre demande",
     },
     footer: {
@@ -426,7 +423,7 @@ export const content = {
       languagesLabel: "Langues",
       languages: "Anglais · Russe · Biélorusse",
       byInquiry: "Uniquement sur demande",
-      rights: "Site prototype. Toutes les images sont illustratives.",
+      rights: "Madeira Mosaic.",
     },
   },
   ru: {
@@ -557,8 +554,7 @@ export const content = {
       submit: "Отправить запрос",
       note: "Это запрос, а не автоматическое бронирование. Ничего не подтверждено, пока Павел не ответит и детали не согласованы. Проживание, перелёты, питание и входные билеты не включены, если не указано иное.",
       successTitle: "Спасибо — ваш запрос принят",
-      successBody:
-        "Это визуальный прототип, поэтому ничего не отправлено. В готовом сайте Павел ответил бы лично в течение одного-двух дней.",
+      successBody: "Pavel replies personally via WhatsApp or Telegram.",
       successReset: "Написать ещё один запрос",
     },
     footer: {

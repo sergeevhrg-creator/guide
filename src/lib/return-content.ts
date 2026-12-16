@@ -191,8 +191,7 @@ export const returnContent = {
       },
       submit: "Send an inquiry",
       successTitle: "Your inquiry is noted",
-      successBody:
-        "This is a visual prototype, so nothing has been sent. The final site will let Pavel reply personally.",
+      successBody: "Pavel replies personally via WhatsApp or Telegram.",
       reset: "Write another inquiry",
     },
     footer: "Madeira Mosaic · Private tours and journeys across Madeira",
@@ -385,8 +384,7 @@ export const returnContent = {
       },
       submit: "Anfrage senden",
       successTitle: "Ihre Anfrage ist notiert",
-      successBody:
-        "Dies ist ein visueller Prototyp, es wurde also nichts gesendet. Auf der fertigen Website antwortet Pavel persönlich.",
+      successBody: "Pavel replies personally via WhatsApp or Telegram.",
       reset: "Weitere Anfrage schreiben",
     },
     footer: "Madeira Mosaic · Private Touren und Reisen auf Madeira",
@@ -580,8 +578,7 @@ export const returnContent = {
       },
       submit: "Envoyer une demande",
       successTitle: "Votre demande est notée",
-      successBody:
-        "Ceci est un prototype visuel, rien n’a donc été envoyé. Sur le site final, Pavel répondra personnellement.",
+      successBody: "Pavel replies personally via WhatsApp or Telegram.",
       reset: "Écrire une autre demande",
     },
     footer: "Madeira Mosaic · Excursions et voyages privés à Madère",
@@ -775,8 +772,7 @@ export const returnContent = {
       },
       submit: "Отправить запрос",
       successTitle: "Ваш запрос принят",
-      successBody:
-        "Это визуальный прототип, поэтому ничего не отправлено. На готовом сайте Павел ответит лично.",
+      successBody: "Pavel replies personally via WhatsApp or Telegram.",
       reset: "Написать ещё один запрос",
     },
     footer: "Madeira Mosaic · Приватные экскурсии и путешествия по Мадейре",
@@ -970,8 +966,7 @@ export const returnContent = {
       },
       submit: "Адправіць запыт",
       successTitle: "Ваш запыт прыняты",
-      successBody:
-        "Гэта візуальны прататып, таму нічога не адпраўлена. На гатовым сайце Павел адкажа асабіста.",
+      successBody: "Pavel replies personally via WhatsApp or Telegram.",
       reset: "Напісаць яшчэ адзін запыт",
     },
     footer: "Madeira Mosaic · Прыватныя экскурсіі і падарожжы па Мадэйры",
@@ -1165,8 +1160,7 @@ export const returnContent = {
       },
       submit: "Надіслати запит",
       successTitle: "Ваш запит прийнято",
-      successBody:
-        "Це візуальний прототип, тому нічого не надіслано. На готовому сайті Павло відповість особисто.",
+      successBody: "Pavel replies personally via WhatsApp or Telegram.",
       reset: "Написати ще один запит",
     },
     footer: "Madeira Mosaic · Приватні екскурсії та подорожі Мадейрою",
