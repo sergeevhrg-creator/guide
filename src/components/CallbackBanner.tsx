@@ -13,7 +13,7 @@ import {
   callbackDismissed,
   normalizePhone,
 } from "@/lib/callback";
-import { readAttribution, sourceLine, track, trackThen } from "@/lib/tracking";
+import { leadSourceParams, readAttribution, sourceLine, track, trackThen } from "@/lib/tracking";
 
 const copy = {
   ru: {
@@ -195,7 +195,7 @@ export function CallbackBanner() {
     }
     trackThen(
       "generate_lead",
-      { form_location: "callback_banner", channel: "callback", lang },
+      { form_location: "callback_banner", channel: "callback", lang, ...leadSourceParams() },
       () => window.setTimeout(() => setShown(false), 5_000),
     );
   }

@@ -6,10 +6,9 @@ import { CONTACTS, contactUrl, QUICK_INQUIRY } from "@/lib/contacts";
 import { useLang, type Lang } from "@/lib/i18n/lang";
 import { normalizePhone } from "@/lib/callback";
 import {
-  readAttribution,
   rememberLead,
   sourceLine,
-  sourceSummary,
+  leadSourceParams,
   track,
   trackThen,
 } from "@/lib/tracking";
@@ -181,7 +180,7 @@ export function SalesInquiryForm({
       form_location: location,
       lang,
       product,
-      lead_source: sourceSummary(readAttribution()) || "direct",
+      ...leadSourceParams(),
     };
 
     if (!leadEmailEnabled()) {

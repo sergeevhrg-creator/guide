@@ -102,6 +102,7 @@ const PARAMS = [
   "gbraid",
   "wbraid",
   "fbclid",
+  "yclid",
 ] as const;
 export type Attribution = Partial<Record<(typeof PARAMS)[number] | "referrer" | "landing", string>>;
 
@@ -159,15 +160,58 @@ export function readAttribution(): Attribution | null {
   }
 }
 
-/** Short human-readable source, e.g. "google / cpc / shrines-ru" or "Google Ads". */
+const SEARCH_ENGINES: [RegExp, string][] = [
+  [/(^|\.)google\.[a-z.]+$|googlequicksearchbox/, "Google"],
+  [/(^|\.)bing\.com$/, "Bing"],
+  [/(^|\.)yandex\.[a-z.]+$|(^|\.)ya\.ru$/, "Yandex"],
+  [/(^|\.)duckduckgo\.com$/, "DuckDuckGo"],
+  [/(^|\.)ecosia\.org$/, "Ecosia"],
+  [/(^|\.)yahoo\.[a-z.]+$/, "Yahoo"],
+  [/(^|\.)search\.brave\.com$/, "Brave"],
+];
+const SOCIAL_SITES: [RegExp, string][] = [
+  [/(^|\.)instagram\.com$/, "Instagram"],
+  [/(^|\.)facebook\.com$|(^|\.)fb\.(com|me)$/, "Facebook"],
+  [/(^|\.)t\.me$|telegram/, "Telegram"],
+  [/whatsapp/, "WhatsApp"],
+  [/(^|\.)linkedin\.com$|(^|\.)lnkd\.in$/, "LinkedIn"],
+  [/(^|\.)vk\.(com|ru)$/, "VK"],
+  [/(^|\.)t\.co$|(^|\.)x\.com$|(^|\.)twitter\.com$/, "X"],
+  [/(^|\.)youtube\.com$/, "YouTube"],
+  [/(^|\.)tiktok\.com$/, "TikTok"],
+];
+
+export type LeadChannel = "ads" | "campaign" | "search" | "social" | "referral" | "direct";
+
+/** Which kind of channel brought the visitor: paid click, tagged link, organic search, social, other site, or none. */
+export function leadChannel(a: Attribution | null): LeadChannel {
+  if (!a) return "direct";
+  if (a.gclid || a.gbraid || a.wbraid || a.yclid) return "ads";
+  if (a.utm_source || a.utm_medium || a.utm_campaign) {
+    return /cpc|ppc|paid/i.test(a.utm_medium ?? "") ? "ads" : "campaign";
+  }
+  if (a.fbclid) return "social";
+  const host = a.referrer ?? "";
+  if (SEARCH_ENGINES.some(([re]) => re.test(host))) return "search";
+  if (SOCIAL_SITES.some(([re]) => re.test(host))) return "social";
+  return host ? "referral" : "direct";
+}
+
+/** Short, language-neutral source, e.g. "Google Ads", "Google organic search", "Instagram", "direct". */
 export function sourceSummary(a: Attribution | null): string {
   if (!a) return "";
   if (a.utm_source || a.utm_medium || a.utm_campaign) {
     return [a.utm_source, a.utm_medium, a.utm_campaign].filter(Boolean).join(" / ");
   }
   if (a.gclid || a.gbraid || a.wbraid) return "Google Ads";
+  if (a.yclid) return "Yandex Direct";
   if (a.fbclid) return "Facebook / Instagram";
-  return a.referrer ?? "";
+  const host = a.referrer ?? "";
+  const engine = SEARCH_ENGINES.find(([re]) => re.test(host));
+  if (engine) return `${engine[1]} organic search`;
+  const social = SOCIAL_SITES.find(([re]) => re.test(host));
+  if (social) return social[1];
+  return host;
 }
 
 const sourceLabel: Record<Lang, string> = {
@@ -179,9 +223,24 @@ const sourceLabel: Record<Lang, string> = {
   uk: "Джерело",
 };
 
+const directLabel: Record<Lang, string> = {
+  ru: "прямой заход (адрес набран вручную, закладка или источник скрыт)",
+  en: "direct (typed address, bookmark or hidden source)",
+  de: "direkt (Adresse eingegeben, Lesezeichen oder verborgene Quelle)",
+  fr: "direct (adresse saisie, favori ou source masquée)",
+  be: "прамы заход (адрас набраны ўручную, закладка або крыніца схаваная)",
+  uk: "прямий захід (адресу введено вручну, закладка або джерело приховане)",
+};
+
+/** "Источник: …" line for lead messages; always present, so a missing label means "direct", not "unknown". */
 export function sourceLine(lang: Lang, a: Attribution | null = readAttribution()): string {
-  const summary = sourceSummary(a);
-  return summary ? `${sourceLabel[lang]}: ${summary}` : "";
+  const summary = sourceSummary(a) || directLabel[lang];
+  return `${sourceLabel[lang]}: ${summary}`;
+}
+
+/** Event parameters that let GA4 and Ads split leads by channel. */
+export function leadSourceParams(a: Attribution | null = readAttribution()) {
+  return { lead_source: sourceSummary(a) || "direct", lead_channel: leadChannel(a) };
 }
 
 /* ---------- Thank-you page hand-off ---------- */

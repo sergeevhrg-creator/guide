@@ -9,6 +9,7 @@ import {
   GTM_IDS,
   sourceLine,
   sourceSummary,
+  leadChannel,
   trackingBootstrapScript,
 } from "./tracking.ts";
 
@@ -31,7 +32,7 @@ test("internal and direct visits add no source line", () => {
   assert.equal(attributionFromUrl("", "", "/"), null);
   assert.equal(attributionFromUrl("", "https://privateguidemadeira.com/tours", "/request"), null);
   assert.equal(attributionFromUrl("", "https://guide.orthodoxmadeira.com/tours", "/request"), null);
-  assert.equal(sourceLine("ru", null), "");
+  assert.match(sourceLine("ru", null), /^Источник: прямой заход/);
 });
 
 test("contact links are classified by channel", () => {
@@ -61,4 +62,25 @@ test("messengers open in the same tab only on touch-only devices", async () => {
   assert.equal(sameTabForMessengers(media(false, true)), false); // computer
   assert.equal(sameTabForMessengers(media(true, true)), false); // touch laptop with trackpad
   assert.equal(sameTabForMessengers(undefined), false); // server render
+});
+
+test("organic search, social and paid clicks get distinct channels", () => {
+  const google = attributionFromUrl("", "https://www.google.com/", "/");
+  assert.equal(sourceSummary(google), "Google organic search");
+  assert.equal(leadChannel(google), "search");
+  assert.equal(leadChannel(attributionFromUrl("?gclid=1", "https://www.google.com/", "/")), "ads");
+  assert.equal(sourceSummary(attributionFromUrl("?yclid=5", "", "/")), "Yandex Direct");
+  const ig = attributionFromUrl("", "https://l.instagram.com/", "/");
+  assert.equal(sourceSummary(ig), "Instagram");
+  assert.equal(leadChannel(ig), "social");
+  assert.equal(leadChannel(attributionFromUrl("", "https://some-blog.pt/post", "/")), "referral");
+  assert.equal(leadChannel(null), "direct");
+  assert.equal(
+    leadChannel(attributionFromUrl("?utm_source=google&utm_medium=cpc", "", "/")),
+    "ads",
+  );
+  assert.equal(
+    leadChannel(attributionFromUrl("?utm_source=nikita&utm_medium=whatsapp", "", "/")),
+    "campaign",
+  );
 });
