@@ -7,7 +7,7 @@ import { useLang } from "@/lib/i18n/lang";
 import type { ImageId } from "@/lib/image-credits";
 import { imageCredits } from "@/lib/image-credits";
 import { openMessenger } from "@/lib/messenger";
-import { readAttribution, sourceSummary } from "@/lib/tracking";
+import { leadSourceParams, sourceLine } from "@/lib/tracking";
 import { sendLeadEmail } from "@/lib/lead-email";
 
 type Selection = {
@@ -150,7 +150,7 @@ export function TourInquiryDialog({
       contact: contact.trim(),
       channel: channel === "telegram" ? "Telegram" : "WhatsApp",
       product: selection?.title ?? t.empty,
-      message,
+      message: `${message}\n${sourceLine(lang)}`,
       lang,
     });
     openMessenger(contactUrl(channel, message), "generate_lead", {
@@ -158,7 +158,7 @@ export function TourInquiryDialog({
       lang,
       product: selection?.title ?? t.empty,
       channel,
-      lead_source: sourceSummary(readAttribution()) || "direct",
+      ...leadSourceParams(),
     });
   }
 

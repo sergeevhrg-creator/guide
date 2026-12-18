@@ -12,7 +12,7 @@ import {
   validEmail,
   validWhatsApp,
 } from "@/lib/guide-download";
-import { readAttribution, sourceLine, track } from "@/lib/tracking";
+import { leadSourceParams, readAttribution, sourceLine, track } from "@/lib/tracking";
 
 type State = "idle" | "invalid" | "sending" | "failed" | "done";
 
@@ -87,7 +87,7 @@ export function GuideDownload({ location }: { location: string }) {
     }
     saveContact(contact);
     setLink(url);
-    track("guide_signup", { form_location: location, lang });
+    track("guide_signup", { form_location: location, lang, ...leadSourceParams() });
     setState("done");
   }
 
