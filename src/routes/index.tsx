@@ -110,7 +110,11 @@ export const Route = createFileRoute("/")({
         { property: "og:url", content: canonical },
         { name: "twitter:card", content: "summary_large_image" },
       ],
-      links: localizedSeoLinks("/", lang),
+      links: [
+        // Hero photo is the largest element on phones: fetch it before scripts and styles finish.
+        { rel: "preload", as: "image", href: "/assets/pico-arieiro.webp", fetchPriority: "high" },
+        ...localizedSeoLinks("/", lang),
+      ],
     };
   },
   component: HomePage,
