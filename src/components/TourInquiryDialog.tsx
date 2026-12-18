@@ -27,7 +27,8 @@ const copy = {
     children: "Children",
     ages: "Children’s ages, if any",
     wishes: "What would you love to see?",
-    consent: "I agree to share these details with Pavel via the messenger I choose.",
+    consent: "By tapping a button you send these details to Pavel in the messenger you choose.",
+    more: "Details: guests, children, wishes (optional)",
     wa: "Write on WhatsApp",
     tg: "Write on Telegram",
     note: "A ready-to-send message to Pavel will open in your chosen messenger. Tap Send, and Pavel will reply personally to plan the details.",
@@ -43,7 +44,8 @@ const copy = {
     ages: "Alter der Kinder, falls vorhanden",
     wishes: "Was möchten Sie gern sehen?",
     consent:
-      "Ich bin einverstanden, diese Angaben über den gewählten Messenger mit Pavel zu teilen.",
+      "Mit dem Tippen auf eine Schaltfläche senden Sie diese Angaben über den gewählten Messenger an Pavel.",
+    more: "Details: Personen, Kinder, Wünsche (optional)",
     wa: "Per WhatsApp schreiben",
     tg: "Per Telegram schreiben",
     note: "In Ihrem gewählten Messenger öffnet sich eine fertige Nachricht an Pavel. Tippen Sie auf Senden, und Pavel antwortet persönlich, um die Details zu planen.",
@@ -58,7 +60,9 @@ const copy = {
     children: "Enfants",
     ages: "Âge des enfants, le cas échéant",
     wishes: "Qu’aimeriez-vous voir ?",
-    consent: "J’accepte de transmettre ces informations à Pavel via la messagerie de mon choix.",
+    consent:
+      "En appuyant sur un bouton, vous envoyez ces informations à Pavel via la messagerie choisie.",
+    more: "Détails : personnes, enfants, souhaits (facultatif)",
     wa: "Écrire sur WhatsApp",
     tg: "Écrire sur Telegram",
     note: "Un message prêt à envoyer à Pavel s’ouvrira dans la messagerie choisie. Appuyez sur Envoyer, et Pavel vous répondra personnellement pour préparer les détails.",
@@ -73,7 +77,8 @@ const copy = {
     children: "Дзяцей",
     ages: "Узрост дзяцей, калі ёсць",
     wishes: "Што хацелі б убачыць?",
-    consent: "Згаджаюся перадаць гэтыя звесткі Паўлу праз абраны мэсенджар.",
+    consent: "Націскаючы кнопку, вы перадаяце гэтыя звесткі Паўлу праз абраны мэсенджар.",
+    more: "Дэталі: колькасць гасцей, дзеці, пажаданні (неабавязкова)",
     wa: "Напісаць у WhatsApp",
     tg: "Напісаць ў Telegram",
     note: "У абраным мэсенджары адкрыецца гатовае паведамленне Паўлу. Націсніце «Адправіць» — Павел адкажа асабіста і дапаможа ўзгадніць дэталі.",
@@ -88,7 +93,8 @@ const copy = {
     children: "Дітей",
     ages: "Вік дітей, якщо є",
     wishes: "Що хотіли б побачити?",
-    consent: "Погоджуюся поділитися цими даними з Павлом через обраний месенджер.",
+    consent: "Натискаючи кнопку, ви передаєте ці дані Павлу через обраний месенджер.",
+    more: "Деталі: гості, діти, побажання (необов’язково)",
     wa: "Написати у WhatsApp",
     tg: "Написати в Telegram",
     note: "У вибраному месенджері відкриється готове повідомлення Павлу. Натисніть «Надіслати» — Павло відповість особисто й допоможе узгодити деталі.",
@@ -103,7 +109,8 @@ const copy = {
     children: "Детей",
     ages: "Возраст детей, если есть",
     wishes: "Что хотелось бы увидеть?",
-    consent: "Согласен(на) передать эти сведения Павлу через выбранный мессенджер.",
+    consent: "Нажимая кнопку, вы передаёте эти сведения Павлу через выбранный мессенджер.",
+    more: "Подробности: гости, дети, пожелания (необязательно)",
     wa: "Написать в WhatsApp",
     tg: "Написать в Telegram",
     note: "В выбранном мессенджере откроется готовое сообщение Павлу. Нажмите «Отправить» — Павел ответит лично и поможет согласовать детали поездки.",
@@ -129,15 +136,14 @@ export function TourInquiryDialog({
   const [children, setChildren] = useState(0);
   const [ages, setAges] = useState("");
   const [wishes, setWishes] = useState("");
-  const [consent, setConsent] = useState(false);
   const formRef = useRef<HTMLFormElement>(null);
 
   function continueTo(channel: "whatsapp" | "telegram") {
-    if (!consent || !formRef.current?.reportValidity()) return;
+    if (!formRef.current?.reportValidity()) return;
     const cleanUrl = `${window.location.origin}${window.location.pathname}`;
     const message = [
       `Hello Pavel! / Здравствуйте, Павел! ${name.trim()} would like to discuss Madeira Mosaic: ${selection?.title ?? t.empty}.`,
-      `Dates / Даты: ${dates.trim()}`,
+      `Dates / Даты: ${dates.trim() || "—"}`,
       `Guests / Гости: ${adults} adults, ${children} children${ages.trim() ? ` (${ages.trim()})` : ""}`,
       `Language / Язык: ${lang.toUpperCase()}`,
       `Wishes / Пожелания: ${wishes.trim() || "—"}`,
@@ -203,6 +209,7 @@ export function TourInquiryDialog({
               {t.name}
               <input
                 required
+                autoComplete="name"
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 className="mt-1 h-11 w-full rounded border border-input bg-background px-3 text-sm"
@@ -211,76 +218,69 @@ export function TourInquiryDialog({
             <label className="text-xs font-bold text-foreground">
               {t.dates}
               <input
-                required
                 value={dates}
                 onChange={(e) => setDates(e.target.value)}
                 className="mt-1 h-11 w-full rounded border border-input bg-background px-3 text-sm"
               />
             </label>
-            <label className="text-xs font-bold text-foreground">
-              {t.adults}
-              <input
-                required
-                type="number"
-                min="1"
-                max="20"
-                value={adults}
-                onChange={(e) => setAdults(Number(e.target.value))}
-                className="mt-1 h-11 w-full rounded border border-input bg-background px-3 text-sm"
-              />
-            </label>
-            <label className="text-xs font-bold text-foreground">
-              {t.children}
-              <input
-                required
-                type="number"
-                min="0"
-                max="20"
-                value={children}
-                onChange={(e) => setChildren(Number(e.target.value))}
-                className="mt-1 h-11 w-full rounded border border-input bg-background px-3 text-sm"
-              />
-            </label>
           </div>
-          <label className="text-xs font-bold text-foreground">
-            {t.contact}
-            <input
-              value={contact}
-              maxLength={150}
-              onChange={(e) => setContact(e.target.value)}
-              className="mt-1 h-11 w-full rounded border border-input bg-background px-3 text-sm"
-            />
-          </label>
-          {children > 0 && (
-            <label className="text-xs font-bold text-foreground">
-              {t.ages}
-              <input
-                required
-                value={ages}
-                onChange={(e) => setAges(e.target.value)}
-                className="mt-1 h-11 w-full rounded border border-input bg-background px-3 text-sm"
-              />
-            </label>
-          )}
-          <label className="text-xs font-bold text-foreground">
-            {t.wishes}
-            <textarea
-              value={wishes}
-              onChange={(e) => setWishes(e.target.value)}
-              rows={2}
-              className="mt-1 w-full rounded border border-input bg-background p-3 text-sm"
-            />
-          </label>
-          <label className="flex items-start gap-2 text-xs leading-5 text-foreground">
-            <input
-              type="checkbox"
-              required
-              checked={consent}
-              onChange={(e) => setConsent(e.target.checked)}
-              className="mt-1 accent-mosaic-ocean"
-            />
-            {t.consent}
-          </label>
+          <details className="rounded border border-border px-3 py-2 text-xs">
+            <summary className="cursor-pointer font-bold text-mosaic-ocean">{t.more}</summary>
+            <div className="mt-3 grid gap-3">
+              <div className="grid grid-cols-2 gap-3">
+                <label className="font-bold text-foreground">
+                  {t.adults}
+                  <input
+                    type="number"
+                    min="1"
+                    max="20"
+                    value={adults}
+                    onChange={(e) => setAdults(Number(e.target.value))}
+                    className="mt-1 h-11 w-full rounded border border-input bg-background px-3 text-sm"
+                  />
+                </label>
+                <label className="font-bold text-foreground">
+                  {t.children}
+                  <input
+                    type="number"
+                    min="0"
+                    max="20"
+                    value={children}
+                    onChange={(e) => setChildren(Number(e.target.value))}
+                    className="mt-1 h-11 w-full rounded border border-input bg-background px-3 text-sm"
+                  />
+                </label>
+              </div>
+              {children > 0 && (
+                <label className="font-bold text-foreground">
+                  {t.ages}
+                  <input
+                    value={ages}
+                    onChange={(e) => setAges(e.target.value)}
+                    className="mt-1 h-11 w-full rounded border border-input bg-background px-3 text-sm"
+                  />
+                </label>
+              )}
+              <label className="font-bold text-foreground">
+                {t.contact}
+                <input
+                  value={contact}
+                  maxLength={150}
+                  onChange={(e) => setContact(e.target.value)}
+                  className="mt-1 h-11 w-full rounded border border-input bg-background px-3 text-sm"
+                />
+              </label>
+              <label className="font-bold text-foreground">
+                {t.wishes}
+                <textarea
+                  value={wishes}
+                  onChange={(e) => setWishes(e.target.value)}
+                  rows={2}
+                  className="mt-1 w-full rounded border border-input bg-background p-3 text-sm"
+                />
+              </label>
+            </div>
+          </details>
           <div className="grid gap-2 sm:grid-cols-2">
             <Button type="submit" className="bg-mosaic-leaf font-bold hover:bg-mosaic-deep">
               <MessageCircle />
@@ -296,6 +296,7 @@ export function TourInquiryDialog({
               {t.tg}
             </Button>
           </div>
+          <p className="text-[11px] leading-4 text-muted-foreground">{t.consent}</p>
         </form>
       </DialogContent>
     </Dialog>
