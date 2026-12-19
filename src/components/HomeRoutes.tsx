@@ -119,7 +119,7 @@ export function TopRoutesStrip({ onDiscuss }: { onDiscuss: (title: string) => vo
   return (
     <section
       id="top-routes"
-      className="relative z-10 -mt-10 scroll-mt-20 px-4 sm:-mt-16 sm:px-6 lg:px-8"
+      className="relative z-20 -mt-10 scroll-mt-20 px-4 sm:-mt-16 sm:px-6 lg:px-8"
     >
       <div className="mx-auto max-w-7xl rounded-2xl bg-background p-4 shadow-xl sm:p-6">
         <h2 className="font-display text-2xl font-extrabold text-mosaic-deep sm:text-3xl">
@@ -136,7 +136,7 @@ export function TopRoutesStrip({ onDiscuss }: { onDiscuss: (title: string) => vo
                 data-top-route={id}
                 className="flex min-w-0 flex-col overflow-hidden rounded-xl border border-border"
               >
-                <div className="relative max-h-48 overflow-hidden">
+                <div className="relative h-44 overflow-hidden [&>div]:!aspect-auto [&>div]:h-full [&>div>div:last-child]:hidden [&>img]:!aspect-auto [&>img]:h-full">
                   <TourArt tour={tour} />
                   <span className="absolute left-3 top-3 rounded-full bg-mosaic-deep/85 px-3 py-1 text-xs font-extrabold uppercase text-white">
                     {area[lang]}
@@ -148,10 +148,10 @@ export function TopRoutesStrip({ onDiscuss }: { onDiscuss: (title: string) => vo
                   </h3>
                   <p className="mt-2 flex items-center gap-2 text-sm font-bold">
                     <Clock3 className="h-4 w-4 text-mosaic-ocean" />
-                    {tourDuration(tour, lang)} ·{" "}
-                    <span className="text-mosaic-deep">
-                      <TourPrice id={tour.id} lang={lang} />
-                    </span>
+                    {tourDuration(tour, lang)}
+                  </p>
+                  <p className="mt-1 text-mosaic-deep">
+                    <TourPrice id={tour.id} lang={lang} />
                   </p>
                   <div className="mt-auto flex flex-wrap gap-2 pt-4">
                     {slug && (
