@@ -289,7 +289,7 @@ export function tourTitle(tour: SalesTour, lang: Lang) {
       ? (salesEditorialEn[tour.id]?.title ?? tour.title.en)
       : tour.title[lang];
 }
-function tourDuration(tour: SalesTour, lang: Lang) {
+export function tourDuration(tour: SalesTour, lang: Lang) {
   if (tour.id === "cruise-one")
     return {
       ru: "5–8 часов",
@@ -346,7 +346,7 @@ function firstPersonDetail(tour: SalesTour, lang: Lang) {
     .filter(Boolean)
     .join("\n\n");
 }
-function TourArt({ tour }: { tour: SalesTour }) {
+export function TourArt({ tour }: { tour: SalesTour }) {
   const { lang } = useLang();
   const photo = imageCredits[neutralPhotos[tour.id] ?? "home-coast"];
   const generatedCover = generatedTourCovers[tour.id];
