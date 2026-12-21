@@ -7304,6 +7304,432 @@ export const articles: Article[] = [
       },
     },
   },
+  {
+    slug: "madeira-flower-festival-2027",
+    updated: "2026-12-21",
+    imageId: "flower-festival",
+    relatedTours: ["funchal", "sunrise", "east-north", "family-west"],
+    sources: [
+      {
+        label: "Visit Madeira — Festa da Flor 2027 (29 April – 30 May)",
+        url: "https://www.visitmadeira.com/es/que-esta-pasando/eventos/fiesta-de-la-flor",
+      },
+      {
+        label: "Visit Madeira — official tourist events calendar 2026–2029 (PDF)",
+        url: "https://visitmadeira.com/media/fijbypwi/calend%C3%A1rio-de-anima%C3%A7%C3%A3o-turistica_2026-2029_es.pdf",
+      },
+      {
+        label: "Visit Portugal — Festa da Flor: Wall of Hope, flower carpets, parade",
+        url: "https://www.visitportugal.com/pt-pt/node/155972",
+      },
+      {
+        label: "idealista — Festa da Flor 2026: parade times, grandstand prices",
+        url: "https://www.idealista.pt/news/node/75182",
+      },
+      {
+        label: "Governo da Madeira — grandstand map, Flower Parade 2026 (PDF)",
+        url: "https://www.madeira.gov.pt//Portals/55/Documentos/Cartazes%20Eventos%20SRTC/MAPA%20BANCADAS%20FLOR%202026.pdf",
+      },
+    ],
+    copy: {
+      ru: {
+        title: "Праздник цветов на Мадейре 2027: даты, цветочный парад, билеты и советы",
+        seoTitle: "Праздник цветов на Мадейре 2027: даты парадов",
+        description:
+          "Когда Праздник цветов на Мадейре в 2027 году: с 29 апреля по 30 мая, цветочные парады 2 и 16 мая, Стена надежды 1 мая. Билеты на трибуны, где встать, что ещё посмотреть в мае.",
+        lead: "Праздник цветов (Festa da Flor) — главный весенний праздник Мадейры. В 2027 году он идёт с 29 апреля по 30 мая, а большой цветочный парад проходит два воскресенья: 2 и 16 мая. Ниже — программа, советы по билетам и о том, как совместить праздник с поездками по острову.",
+        sections: [
+          {
+            heading: "Даты Праздника цветов 2027",
+            paragraphs: [
+              "Даты — по официальному календарю событий Мадейры. Время начала публикуют в программе ближе к празднику.",
+            ],
+            list: [
+              "29 апреля — 30 мая — цветочные инсталляции и праздничная программа в центре Фуншала.",
+              "1 мая, суббота — Стена надежды (Muro da Esperança): дети складывают стену из цветов.",
+              "2 и 16 мая, воскресенья — Большой цветочный парад (Cortejo Alegórico da Flor).",
+              "7 мая — Стена солидарности (Muro da Solidariedade).",
+              "8 и 22 мая — выступления цветочных групп (Grupos da Flor).",
+              "9 мая — парад классических автомобилей, украшенных цветами (Madeira Flower Classic Auto Parade).",
+              "13–16 мая — Цветочные концерты.",
+            ],
+          },
+          {
+            heading: "Цветочный парад",
+            paragraphs: [
+              "Парад проводят с 1979 года. По Avenida do Mar идут платформы, украшенные живыми цветами острова, и около 1500 участников, в основном дети, в костюмах из цветов. В 2026 году парад тоже прошёл в два воскресенья и начинался в 16:30.",
+              "Программа обоих парадов одинаковая, поэтому можно выбрать удобную дату. Парад проходит днём, так что его удобно совместить с ужином в центре.",
+            ],
+          },
+          {
+            heading: "Билеты на трибуны",
+            paragraphs: [
+              "Стоя вдоль маршрута смотреть бесплатно. На набережной ставят платные трибуны с сидячими местами, в последние годы билет стоил около 30 €. Трибуны, как и на карнавале, распределены между местными объединениями — схему трибун и места продажи публикуют вместе с программой.",
+            ],
+            list: [
+              "Покупайте билеты заранее: в мае на острове много туристов, и лучшие места разбирают первыми.",
+              "Берите первый ряд — участники идут по земле, и сзади их закрывают головы.",
+              "Выбирайте трибуну ближе к началу шествия: парад дойдёт до вас раньше.",
+            ],
+          },
+          {
+            heading: "Стена надежды, цветочные ковры и витрины",
+            paragraphs: [
+              "Праздник открывается в субботу Стеной надежды: тысячи школьников приносят цветы на площадь Praça do Município и складывают из них общую стену. Это символ мира и надежды.",
+              "Весь месяц по центру Фуншала выкладывают цветочные ковры и инсталляции, а магазины соревнуются за лучшую цветочную витрину. Их удобно смотреть во время прогулки по старому городу.",
+            ],
+          },
+          {
+            heading: "Практические советы",
+            paragraphs: [],
+            list: [
+              "Бронируйте жильё в Фуншале заранее — в майские выходные свободных номеров мало.",
+              "Приходите на парад за час-полтора, если смотрите стоя.",
+              "Днём в мае около 22 °C и солнечно — возьмите головной убор и воду.",
+              "В день парада центр перекрывают, машину лучше оставить вне центра.",
+            ],
+          },
+          {
+            heading: "Что ещё посмотреть на Мадейре в мае",
+            paragraphs: [
+              "Май — одно из лучших времён для поездок по острову: тепло, но не жарко, дождей мало, всё цветёт. Хорошо подходят рассвет на Пику-ду-Арейру, восток с мысом Сан-Лоренсу и Сантаной, запад с бассейнами Порту-Мониша. Парады проходят по воскресеньям, поэтому дни на неделе удобно отдать под поездки.",
+            ],
+          },
+        ],
+        cta: "Едете на Праздник цветов? Напишите даты — Павел подскажет, в какие дни лучше поехать по острову, чтобы ничего не пропустить в Фуншале.",
+      },
+      en: {
+        title: "Madeira Flower Festival 2027: dates, the flower parade, tickets and tips",
+        seoTitle: "Madeira Flower Festival 2027: Parade Dates",
+        description:
+          "When is the Madeira Flower Festival 2027: 29 April to 30 May, flower parades on 2 and 16 May, the Wall of Hope on 1 May. Grandstand tickets, where to watch and what else to see in May.",
+        lead: "The Flower Festival (Festa da Flor) is Madeira's big spring celebration. In 2027 it runs from 29 April to 30 May, and the grand flower parade takes place on two Sundays: 2 and 16 May. Below are the programme, ticket tips and how to combine the festival with days out on the island.",
+        sections: [
+          {
+            heading: "Flower Festival dates 2027",
+            paragraphs: [
+              "Dates are from Madeira's official events calendar. Start times are published in the programme closer to the festival.",
+            ],
+            list: [
+              "29 April – 30 May — flower installations and a festive programme in central Funchal.",
+              "Saturday 1 May — the Wall of Hope (Muro da Esperança): children build a wall of flowers.",
+              "Sundays 2 and 16 May — the Grand Flower Parade (Cortejo Alegórico da Flor).",
+              "7 May — the Wall of Solidarity (Muro da Solidariedade).",
+              "8 and 22 May — performances by the flower groups (Grupos da Flor).",
+              "9 May — parade of classic cars decorated with flowers (Madeira Flower Classic Auto Parade).",
+              "13–16 May — Flower Concerts.",
+            ],
+          },
+          {
+            heading: "The flower parade",
+            paragraphs: [
+              "The parade has been held since 1979. Floats decorated with the island's fresh flowers and about 1,500 participants, mostly children in flower costumes, move along Avenida do Mar. In 2026 the parade also took place on two Sundays and started at 4.30 pm.",
+              "Both parades have the same programme, so you can choose the date that suits you. It runs in the afternoon, so it is easy to combine with dinner in the centre.",
+            ],
+          },
+          {
+            heading: "Grandstand tickets",
+            paragraphs: [
+              "Watching standing along the route is free. Paid grandstands with seats are set up on the seafront; in recent years a ticket cost around €30. As at carnival, the stands are allocated to local associations — the stand map and where to buy are published with the programme.",
+            ],
+            list: [
+              "Buy tickets in advance: May is busy on the island and the best seats go first.",
+              "Take the front row — the performers walk at street level and the heads in front block them.",
+              "Choose a stand near the start of the parade: it will reach you sooner.",
+            ],
+          },
+          {
+            heading: "The Wall of Hope, flower carpets and shop windows",
+            paragraphs: [
+              "The festival opens on Saturday with the Wall of Hope: thousands of schoolchildren bring flowers to Praça do Município and build a shared wall from them, a symbol of peace and hope.",
+              "All month long, flower carpets and installations appear around central Funchal, and shops compete for the best flower window. They are easy to see on a walk through the old town.",
+            ],
+          },
+          {
+            heading: "Practical tips",
+            paragraphs: [],
+            list: [
+              "Book accommodation in Funchal early — rooms are scarce on May weekends.",
+              "Arrive an hour to an hour and a half before the parade if you watch standing.",
+              "May afternoons are around 22 °C and sunny — bring a hat and water.",
+              "The centre is closed to traffic on parade day, so leave the car outside it.",
+            ],
+          },
+          {
+            heading: "What else to see on Madeira in May",
+            paragraphs: [
+              "May is one of the best times to explore the island: warm but not hot, little rain and everything in bloom. Good choices are sunrise on Pico do Areeiro, the east with Ponta de São Lourenço and Santana, and the west with the Porto Moniz pools. The parades are on Sundays, so weekdays are free for days out.",
+            ],
+          },
+        ],
+        cta: "Coming for the Flower Festival? Send your dates — Pavel will suggest which days to tour the island so you miss nothing in Funchal.",
+      },
+      de: {
+        title: "Blumenfest auf Madeira 2027: Termine, Blumenkorso, Tickets und Tipps",
+        seoTitle: "Blumenfest Madeira 2027: Termine des Blumenkorsos",
+        description:
+          "Wann ist das Blumenfest auf Madeira 2027: 29. April bis 30. Mai, Blumenkorsos am 2. und 16. Mai, Mauer der Hoffnung am 1. Mai. Tribünentickets, beste Plätze und was man im Mai noch sehen kann.",
+        lead: "Das Blumenfest (Festa da Flor) ist Madeiras großes Frühlingsfest. 2027 dauert es vom 29. April bis 30. Mai, der große Blumenkorso findet an zwei Sonntagen statt: am 2. und 16. Mai. Hier finden Sie das Programm, Tipps zu Tickets und wie Sie das Fest mit Ausflügen auf der Insel verbinden.",
+        sections: [
+          {
+            heading: "Termine des Blumenfests 2027",
+            paragraphs: [
+              "Die Termine stammen aus dem offiziellen Veranstaltungskalender Madeiras. Die Uhrzeiten erscheinen im Programm kurz vor dem Fest.",
+            ],
+            list: [
+              "29. April – 30. Mai — Blumeninstallationen und Festprogramm im Zentrum von Funchal.",
+              "Samstag, 1. Mai — Mauer der Hoffnung (Muro da Esperança): Kinder bauen eine Mauer aus Blumen.",
+              "Sonntag, 2. und 16. Mai — der große Blumenkorso (Cortejo Alegórico da Flor).",
+              "7. Mai — Mauer der Solidarität (Muro da Solidariedade).",
+              "8. und 22. Mai — Auftritte der Blumengruppen (Grupos da Flor).",
+              "9. Mai — Korso blumengeschmückter Oldtimer (Madeira Flower Classic Auto Parade).",
+              "13.–16. Mai — Blumenkonzerte.",
+            ],
+          },
+          {
+            heading: "Der Blumenkorso",
+            paragraphs: [
+              "Den Korso gibt es seit 1979. Wagen, geschmückt mit frischen Blumen der Insel, und rund 1.500 Teilnehmer, überwiegend Kinder in Blumenkostümen, ziehen über die Avenida do Mar. 2026 fand der Korso ebenfalls an zwei Sonntagen statt und begann um 16:30 Uhr.",
+              "Beide Korsos haben dasselbe Programm, Sie können also den passenden Termin wählen. Er findet am Nachmittag statt und lässt sich gut mit einem Abendessen im Zentrum verbinden.",
+            ],
+          },
+          {
+            heading: "Tribünentickets",
+            paragraphs: [
+              "Stehend an der Strecke zuzuschauen ist kostenlos. An der Promenade stehen kostenpflichtige Tribünen mit Sitzplätzen; in den letzten Jahren kostete ein Ticket rund 30 €. Wie beim Karneval sind die Tribünen auf örtliche Vereine verteilt — Tribünenplan und Verkaufsstellen werden mit dem Programm veröffentlicht.",
+            ],
+            list: [
+              "Kaufen Sie Tickets im Voraus: Im Mai ist viel los auf der Insel, und die besten Plätze sind zuerst weg.",
+              "Nehmen Sie die erste Reihe — die Teilnehmer laufen auf Straßenhöhe, und die Köpfe vor Ihnen verdecken sie.",
+              "Wählen Sie eine Tribüne nahe am Start des Korsos: Er erreicht Sie früher.",
+            ],
+          },
+          {
+            heading: "Mauer der Hoffnung, Blumenteppiche und Schaufenster",
+            paragraphs: [
+              "Das Fest beginnt am Samstag mit der Mauer der Hoffnung: Tausende Schulkinder bringen Blumen zur Praça do Município und bauen daraus eine gemeinsame Mauer — ein Symbol für Frieden und Hoffnung.",
+              "Den ganzen Monat über entstehen im Zentrum von Funchal Blumenteppiche und Installationen, und die Geschäfte wetteifern um das schönste Blumenschaufenster. Man sieht sie gut bei einem Spaziergang durch die Altstadt.",
+            ],
+          },
+          {
+            heading: "Praktische Tipps",
+            paragraphs: [],
+            list: [
+              "Buchen Sie die Unterkunft in Funchal früh — an Mai-Wochenenden sind Zimmer knapp.",
+              "Kommen Sie eine bis anderthalb Stunden vor dem Korso, wenn Sie stehend zuschauen.",
+              "Im Mai sind es nachmittags etwa 22 °C und sonnig — Hut und Wasser mitnehmen.",
+              "Am Korsotag ist das Zentrum gesperrt; lassen Sie das Auto außerhalb stehen.",
+            ],
+          },
+          {
+            heading: "Was man im Mai auf Madeira noch sehen kann",
+            paragraphs: [
+              "Der Mai ist eine der besten Zeiten für Inselausflüge: warm, aber nicht heiß, wenig Regen und alles in Blüte. Gut passen der Sonnenaufgang am Pico do Areeiro, der Osten mit Ponta de São Lourenço und Santana sowie der Westen mit den Becken von Porto Moniz. Die Korsos sind sonntags, die Wochentage bleiben also frei für Ausflüge.",
+            ],
+          },
+        ],
+        cta: "Kommen Sie zum Blumenfest? Schreiben Sie Ihre Daten — Pavel schlägt vor, an welchen Tagen Sie die Insel erkunden, ohne in Funchal etwas zu verpassen.",
+      },
+      fr: {
+        title: "Fête de la Fleur à Madère 2027 : dates, défilé fleuri, billets et conseils",
+        seoTitle: "Fête de la Fleur Madère 2027 : dates des défilés",
+        description:
+          "Quand a lieu la Fête de la Fleur à Madère en 2027 : du 29 avril au 30 mai, défilés fleuris les 2 et 16 mai, Mur de l'Espoir le 1er mai. Billets de tribune, où se placer et que voir d'autre en mai.",
+        lead: "La Fête de la Fleur (Festa da Flor) est la grande fête du printemps à Madère. En 2027 elle se tient du 29 avril au 30 mai, et le grand défilé fleuri a lieu deux dimanches : les 2 et 16 mai. Voici le programme, des conseils pour les billets et comment combiner la fête avec des sorties sur l'île.",
+        sections: [
+          {
+            heading: "Dates de la Fête de la Fleur 2027",
+            paragraphs: [
+              "Les dates proviennent du calendrier officiel des événements de Madère. Les horaires sont publiés dans le programme à l'approche de la fête.",
+            ],
+            list: [
+              "Du 29 avril au 30 mai — installations florales et programme festif dans le centre de Funchal.",
+              "Samedi 1er mai — le Mur de l'Espoir (Muro da Esperança) : des enfants construisent un mur de fleurs.",
+              "Dimanches 2 et 16 mai — le grand défilé fleuri (Cortejo Alegórico da Flor).",
+              "7 mai — le Mur de la Solidarité (Muro da Solidariedade).",
+              "8 et 22 mai — spectacles des groupes de la fleur (Grupos da Flor).",
+              "9 mai — défilé de voitures anciennes fleuries (Madeira Flower Classic Auto Parade).",
+              "Du 13 au 16 mai — Concerts de la Fleur.",
+            ],
+          },
+          {
+            heading: "Le défilé fleuri",
+            paragraphs: [
+              "Le défilé existe depuis 1979. Des chars décorés de fleurs fraîches de l'île et environ 1 500 participants, surtout des enfants en costumes fleuris, remontent l'Avenida do Mar. En 2026, le défilé a aussi eu lieu deux dimanches et commençait à 16 h 30.",
+              "Les deux défilés ont le même programme : choisissez la date qui vous convient. Il a lieu l'après-midi, ce qui permet de dîner ensuite dans le centre.",
+            ],
+          },
+          {
+            heading: "Billets de tribune",
+            paragraphs: [
+              "Regarder debout le long du parcours est gratuit. Des tribunes payantes avec places assises sont installées sur le front de mer ; ces dernières années, le billet coûtait environ 30 €. Comme au carnaval, les tribunes sont réparties entre des associations locales : le plan des tribunes et les points de vente sont publiés avec le programme.",
+            ],
+            list: [
+              "Achetez vos billets à l'avance : mai est une période chargée sur l'île et les meilleures places partent en premier.",
+              "Prenez le premier rang — les participants défilent au niveau de la rue et les têtes devant vous les cachent.",
+              "Choisissez une tribune près du début du défilé : il arrivera plus tôt devant vous.",
+            ],
+          },
+          {
+            heading: "Le Mur de l'Espoir, les tapis de fleurs et les vitrines",
+            paragraphs: [
+              "La fête s'ouvre le samedi avec le Mur de l'Espoir : des milliers d'écoliers apportent des fleurs sur la Praça do Município et en font un mur commun, symbole de paix et d'espoir.",
+              "Tout le mois, des tapis de fleurs et des installations apparaissent dans le centre de Funchal, et les commerces rivalisent pour la plus belle vitrine fleurie. On les découvre facilement en se promenant dans la vieille ville.",
+            ],
+          },
+          {
+            heading: "Conseils pratiques",
+            paragraphs: [],
+            list: [
+              "Réservez tôt votre hébergement à Funchal — les chambres se font rares les week-ends de mai.",
+              "Arrivez une heure à une heure et demie avant le défilé si vous regardez debout.",
+              "En mai, il fait environ 22 °C l'après-midi et il y a du soleil — prenez un chapeau et de l'eau.",
+              "Le centre est fermé à la circulation le jour du défilé : laissez la voiture en dehors.",
+            ],
+          },
+          {
+            heading: "Que voir d'autre à Madère en mai",
+            paragraphs: [
+              "Mai est l'une des meilleures périodes pour parcourir l'île : il fait chaud sans excès, il pleut peu et tout est en fleurs. Le lever du soleil au Pico do Areeiro, l'est avec la Ponta de São Lourenço et Santana, l'ouest avec les piscines de Porto Moniz sont de bons choix. Les défilés ont lieu le dimanche : les jours de semaine restent libres pour les excursions.",
+            ],
+          },
+        ],
+        cta: "Vous venez pour la Fête de la Fleur ? Envoyez vos dates — Pavel vous dira quels jours partir à la découverte de l'île sans rien manquer à Funchal.",
+      },
+      uk: {
+        title: "Свято квітів на Мадейрі 2027: дати, квітковий парад, квитки й поради",
+        seoTitle: "Свято квітів на Мадейрі 2027: дати парадів",
+        description:
+          "Коли Свято квітів на Мадейрі у 2027 році: з 29 квітня по 30 травня, квіткові паради 2 і 16 травня, Стіна надії 1 травня. Квитки на трибуни, де стати, що ще подивитися в травні.",
+        lead: "Свято квітів (Festa da Flor) — головне весняне свято Мадейри. У 2027 році воно триває з 29 квітня по 30 травня, а великий квітковий парад проходить дві неділі: 2 і 16 травня. Нижче — програма, поради щодо квитків і як поєднати свято з поїздками островом.",
+        sections: [
+          {
+            heading: "Дати Свята квітів 2027",
+            paragraphs: [
+              "Дати — за офіційним календарем подій Мадейри. Час початку публікують у програмі ближче до свята.",
+            ],
+            list: [
+              "29 квітня — 30 травня — квіткові інсталяції та святкова програма в центрі Фуншала.",
+              "1 травня, субота — Стіна надії (Muro da Esperança): діти складають стіну з квітів.",
+              "2 і 16 травня, неділі — Великий квітковий парад (Cortejo Alegórico da Flor).",
+              "7 травня — Стіна солідарності (Muro da Solidariedade).",
+              "8 і 22 травня — виступи квіткових груп (Grupos da Flor).",
+              "9 травня — парад класичних автомобілів, прикрашених квітами (Madeira Flower Classic Auto Parade).",
+              "13–16 травня — Квіткові концерти.",
+            ],
+          },
+          {
+            heading: "Квітковий парад",
+            paragraphs: [
+              "Парад проводять з 1979 року. Avenida do Mar ідуть платформи, прикрашені живими квітами острова, і близько 1500 учасників, переважно діти, у костюмах із квітів. У 2026 році парад теж пройшов у дві неділі й починався о 16:30.",
+              "Програма обох парадів однакова, тож можна обрати зручну дату. Парад проходить удень, тому його зручно поєднати з вечерею в центрі.",
+            ],
+          },
+          {
+            heading: "Квитки на трибуни",
+            paragraphs: [
+              "Стоячи вздовж маршруту дивитися безкоштовно. На набережній ставлять платні трибуни із сидячими місцями, останніми роками квиток коштував близько 30 €. Трибуни, як і на карнавалі, розподілені між місцевими об’єднаннями — схему трибун і місця продажу публікують разом із програмою.",
+            ],
+            list: [
+              "Купуйте квитки заздалегідь: у травні на острові багато туристів, і найкращі місця розбирають першими.",
+              "Беріть перший ряд — учасники йдуть по землі, і ззаду їх закривають голови.",
+              "Обирайте трибуну ближче до початку ходи: парад дійде до вас раніше.",
+            ],
+          },
+          {
+            heading: "Стіна надії, квіткові килими та вітрини",
+            paragraphs: [
+              "Свято відкривається в суботу Стіною надії: тисячі школярів приносять квіти на площу Praça do Município і складають із них спільну стіну. Це символ миру й надії.",
+              "Увесь місяць центром Фуншала викладають квіткові килими та інсталяції, а магазини змагаються за найкращу квіткову вітрину. Їх зручно дивитися під час прогулянки старим містом.",
+            ],
+          },
+          {
+            heading: "Практичні поради",
+            paragraphs: [],
+            list: [
+              "Бронюйте житло у Фуншалі заздалегідь — у травневі вихідні вільних номерів мало.",
+              "Приходьте на парад за годину-півтори, якщо дивитеся стоячи.",
+              "Удень у травні близько 22 °C і сонячно — візьміть головний убір і воду.",
+              "У день параду центр перекривають, машину краще залишити поза центром.",
+            ],
+          },
+          {
+            heading: "Що ще подивитися на Мадейрі в травні",
+            paragraphs: [
+              "Травень — один із найкращих часів для поїздок островом: тепло, але не спекотно, дощів мало, усе квітне. Добре підходять світанок на Піку-ду-Арейру, схід із мисом Сан-Лоренсу та Сантаною, захід із басейнами Порту-Моніша. Паради проходять у неділю, тож будні зручно віддати під поїздки.",
+            ],
+          },
+        ],
+        cta: "Їдете на Свято квітів? Напишіть дати — Павло підкаже, в які дні краще поїхати островом, щоб нічого не пропустити у Фуншалі.",
+      },
+      be: {
+        title: "Свята кветак на Мадэйры 2027: даты, кветкавы парад, білеты і падказкі",
+        seoTitle: "Свята кветак на Мадэйры 2027: даты парадаў",
+        description:
+          "Калі Свята кветак на Мадэйры ў 2027 годзе: з 29 красавіка па 30 мая, кветкавыя парады 2 і 16 мая, Сцяна надзеі 1 мая. Білеты на трыбуны, дзе стаць, што яшчэ паглядзець у маі.",
+        lead: "Свята кветак (Festa da Flor) — галоўнае веснавое свята Мадэйры. У 2027 годзе яно ідзе з 29 красавіка па 30 мая, а вялікі кветкавы парад праходзіць дзве нядзелі: 2 і 16 мая. Ніжэй — праграма, парады наконт білетаў і пра тое, як спалучыць свята з паездкамі па востраве.",
+        sections: [
+          {
+            heading: "Даты Свята кветак 2027",
+            paragraphs: [
+              "Даты — паводле афіцыйнага календара падзей Мадэйры. Час пачатку публікуюць у праграме бліжэй да свята.",
+            ],
+            list: [
+              "29 красавіка — 30 мая — кветкавыя інсталяцыі і святочная праграма ў цэнтры Фуншала.",
+              "1 мая, субота — Сцяна надзеі (Muro da Esperança): дзеці складаюць сцяну з кветак.",
+              "2 і 16 мая, нядзелі — Вялікі кветкавы парад (Cortejo Alegórico da Flor).",
+              "7 мая — Сцяна салідарнасці (Muro da Solidariedade).",
+              "8 і 22 мая — выступы кветкавых груп (Grupos da Flor).",
+              "9 мая — парад класічных аўтамабіляў, упрыгожаных кветкамі (Madeira Flower Classic Auto Parade).",
+              "13–16 мая — Кветкавыя канцэрты.",
+            ],
+          },
+          {
+            heading: "Кветкавы парад",
+            paragraphs: [
+              "Парад праводзяць з 1979 года. Па Avenida do Mar ідуць платформы, упрыгожаныя жывымі кветкамі вострава, і каля 1500 удзельнікаў, у асноўным дзеці, у касцюмах з кветак. У 2026 годзе парад таксама прайшоў у дзве нядзелі і пачынаўся а 16:30.",
+              "Праграма абодвух парадаў аднолькавая, таму можна выбраць зручную дату. Парад праходзіць удзень, так што яго зручна спалучыць з вячэрай у цэнтры.",
+            ],
+          },
+          {
+            heading: "Білеты на трыбуны",
+            paragraphs: [
+              "Стоячы ўздоўж маршруту глядзець бясплатна. На набярэжнай ставяць платныя трыбуны з сядзячымі месцамі, апошнімі гадамі білет каштаваў каля 30 €. Трыбуны, як і на карнавале, размеркаваныя паміж мясцовымі аб’яднаннямі — схему трыбун і месцы продажу публікуюць разам з праграмай.",
+            ],
+            list: [
+              "Купляйце білеты загадзя: у маі на востраве шмат турыстаў, і лепшыя месцы разбіраюць першымі.",
+              "Бярыце першы рад — удзельнікі ідуць па зямлі, і ззаду іх закрываюць галовы.",
+              "Выбірайце трыбуну бліжэй да пачатку шэсця: парад дойдзе да вас раней.",
+            ],
+          },
+          {
+            heading: "Сцяна надзеі, кветкавыя дываны і вітрыны",
+            paragraphs: [
+              "Свята адкрываецца ў суботу Сцяной надзеі: тысячы школьнікаў прыносяць кветкі на плошчу Praça do Município і складаюць з іх агульную сцяну. Гэта сімвал міру і надзеі.",
+              "Увесь месяц па цэнтры Фуншала выкладаюць кветкавыя дываны і інсталяцыі, а крамы спаборнічаюць за лепшую кветкавую вітрыну. Іх зручна глядзець падчас прагулкі па старым горадзе.",
+            ],
+          },
+          {
+            heading: "Практычныя парады",
+            paragraphs: [],
+            list: [
+              "Браніруйце жыллё ў Фуншале загадзя — у майскія выхадныя вольных нумароў мала.",
+              "Прыходзьце на парад за гадзіну-паўтары, калі глядзіце стоячы.",
+              "Удзень у маі каля 22 °C і сонечна — вазьміце галаўны ўбор і ваду.",
+              "У дзень парада цэнтр перакрываюць, машыну лепш пакінуць па-за цэнтрам.",
+            ],
+          },
+          {
+            heading: "Што яшчэ паглядзець на Мадэйры ў маі",
+            paragraphs: [
+              "Май — адзін з лепшых часоў для паездак па востраве: цёпла, але не горача, дажджоў мала, усё квітнее. Добра пасуюць світанак на Піку-ду-Арэйру, усход з мысам Сан-Ларэнсу і Сантанай, захад з басейнамі Порту-Моніша. Парады праходзяць па нядзелях, таму будні зручна аддаць пад паездкі.",
+            ],
+          },
+        ],
+        cta: "Едзеце на Свята кветак? Напішыце даты — Павел падкажа, у якія дні лепш паехаць па востраве, каб нічога не прапусціць у Фуншале.",
+      },
+    },
+  },
 ];
 
 export function getArticle(slug: string) {

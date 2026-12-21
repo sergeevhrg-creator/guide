@@ -29,6 +29,7 @@ import blandysWineLodgeAsset from "@/assets/images/blandys-wine-lodge.webp.asset
 import caboGiraoAsset from "@/assets/images/cabo-girao.webp.asset.json";
 import guindasteAsset from "@/assets/images/guindaste.webp.asset.json";
 import carnivalFunchalAsset from "@/assets/images/carnival-funchal.webp.asset.json";
+import flowerFestivalAsset from "@/assets/images/flower-festival.webp.asset.json";
 
 export type ImageId =
   | "home-coast"
@@ -61,6 +62,7 @@ export type ImageId =
   | "cabo-girao"
   | "guindaste"
   | "carnival-funchal"
+  | "flower-festival"
   | "vw-t-cross"
   | "church-santo-da-serra"
   | "church-bom-jesus"
@@ -823,6 +825,32 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       be: "Карнавальная платформа з танцорамі ў залатых касцюмах на набярэжнай Фуншала, гледачы за агароджамі",
       uk: "Карнавальна платформа з танцюристами в золотих костюмах на набережній Фуншала, глядачі за огорожами",
       ru: "Карнавальная платформа с танцорами в золотых костюмах на набережной Фуншала, зрители за ограждениями",
+    },
+  },
+  "flower-festival": {
+    id: "flower-festival",
+    slot: {
+      en: "Flower carpet of yellow and orange petals on a Funchal pavement during the Flower Festival",
+      de: "Blumenteppich aus gelben und orangefarbenen Blüten auf einem Pflaster in Funchal beim Blumenfest",
+      fr: "Tapis de fleurs jaunes et orange sur un pavé de Funchal pendant la Fête de la Fleur",
+      be: "Кветкавы дыван з жоўтых і аранжавых пялёсткаў на брукаванцы Фуншала падчас Свята кветак",
+      uk: "Квітковий килим із жовтих і помаранчевих пелюсток на бруківці Фуншала під час Свята квітів",
+      ru: "Цветочный ковёр из жёлтых и оранжевых лепестков на мостовой Фуншала во время Праздника цветов",
+    },
+    localPath: "src/assets/images/flower-festival.webp.asset.json",
+    src: flowerFestivalAsset.url,
+    author: "Paul Mannix",
+    license: "CC BY 2.0",
+    licenseUrl: "https://creativecommons.org/licenses/by/2.0",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Flower_decorations_during_the_Flower_Festival,_Funchal,_Maderia,_Portugal.jpg",
+    alt: {
+      en: "Flower carpet of yellow and orange petals on a Funchal pavement during the Flower Festival",
+      de: "Blumenteppich aus gelben und orangefarbenen Blüten auf einem Pflaster in Funchal beim Blumenfest",
+      fr: "Tapis de fleurs jaunes et orange sur un pavé de Funchal pendant la Fête de la Fleur",
+      be: "Кветкавы дыван з жоўтых і аранжавых пялёсткаў на брукаванцы Фуншала падчас Свята кветак",
+      uk: "Квітковий килим із жовтих і помаранчевих пелюсток на бруківці Фуншала під час Свята квітів",
+      ru: "Цветочный ковёр из жёлтых и оранжевых лепестков на мостовой Фуншала во время Праздника цветов",
     },
   },
   guindaste: {
