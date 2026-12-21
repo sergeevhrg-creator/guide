@@ -1,9 +1,4 @@
-import {
-  RouteCollections,
-  TopRoutesCards,
-  TopRoutesStrip,
-  useHomeLayout,
-} from "@/components/HomeRoutes";
+import { RouteCollections, TopRoutes } from "@/components/HomeRoutes";
 import { GuideDownload } from "@/components/GuideDownload";
 import { localizedSeoLinks } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
@@ -181,7 +176,6 @@ function HomePage() {
       document.removeEventListener("pointerdown", closeOnPointerDown);
     };
   }, [mobileNavOpen]);
-  const layout = useHomeLayout();
   const programs = [t.products[2], t.products[1]].filter((p) => p !== undefined);
   const openRequest = useOpenRequest("home");
   function openOrder(title?: string, from = "home") {
@@ -477,11 +471,7 @@ function HomePage() {
           </div>
         </section>
 
-        {layout === "b" ? (
-          <TopRoutesStrip onDiscuss={(title) => openOrder(title, "home_top_routes")} />
-        ) : (
-          <TopRoutesCards onDiscuss={(title) => openOrder(title, "home_top_routes")} />
-        )}
+        <TopRoutes onDiscuss={(title) => openOrder(title, "home_top_routes")} />
 
         <section id="pavel" className="scroll-mt-20 bg-background py-16 sm:py-24">
           <div className="mx-auto grid max-w-6xl items-start gap-8 px-4 sm:px-6 lg:grid-cols-12 lg:gap-10 lg:px-8">

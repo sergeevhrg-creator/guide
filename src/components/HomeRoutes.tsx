@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { ChevronRight, Clock3, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { TourPrice } from "@/components/TourPrice";
@@ -61,59 +61,13 @@ const topTitle: Text = {
   de: "Die drei beliebtesten Routen",
   fr: "Les trois itinéraires les plus demandés",
 };
-const topLead: Text = {
-  ru: "С них начинают почти все, кто впервые на Мадейре.",
-  uk: "З них починають майже всі, хто вперше на Мадейрі.",
-  be: "З іх пачынаюць амаль усе, хто ўпершыню на Мадэйры.",
-  en: "Almost everyone on Madeira for the first time starts with one of these.",
-  de: "Fast alle, die zum ersten Mal auf Madeira sind, beginnen mit einer dieser Routen.",
-  fr: "Presque tous ceux qui découvrent Madère commencent par l’un d’eux.",
-};
 
 function findTour(id: string): SalesTour | undefined {
   return salesTours.find((tour) => tour.id === id);
 }
 
-/** Prototype switch for choosing the layout on a preview: ?layout=b shows the compact strip. */
-export function useHomeLayout(): "a" | "b" {
-  const [layout, setLayout] = useState<"a" | "b">("a");
-  useEffect(() => {
-    if (new URLSearchParams(window.location.search).get("layout") === "b") setLayout("b");
-  }, []);
-  return layout;
-}
-
-/** Variant A: a section of three full tour cards right after the hero. */
-export function TopRoutesCards({ onDiscuss }: { onDiscuss: (title: string) => void }) {
-  const { lang } = useLang();
-  return (
-    <section id="top-routes" className="scroll-mt-20 bg-mosaic-mist py-14 sm:py-20">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <h2 className="font-display text-3xl font-extrabold text-mosaic-deep sm:text-4xl">
-          {topTitle[lang]}
-        </h2>
-        <p className="mt-3 max-w-3xl leading-7 text-muted-foreground">{topLead[lang]}</p>
-        <div className="mt-8 grid grid-cols-1 items-stretch gap-6 md:grid-cols-3">
-          {topRoutes.map(({ id, area }) => {
-            const tour = findTour(id);
-            if (!tour) return null;
-            return (
-              <div key={id} className="flex flex-col">
-                <span className="mb-2 text-sm font-extrabold uppercase tracking-wide text-mosaic-roof">
-                  {area[lang]}
-                </span>
-                <SalesTourCard tour={tour} onDetails={() => {}} onDiscuss={onDiscuss} />
-              </div>
-            );
-          })}
-        </div>
-      </div>
-    </section>
-  );
-}
-
-/** Variant B: three compact tiles that overlap the bottom of the hero. */
-export function TopRoutesStrip({ onDiscuss }: { onDiscuss: (title: string) => void }) {
+/** Three compact tiles that overlap the bottom of the hero. */
+export function TopRoutes({ onDiscuss }: { onDiscuss: (title: string) => void }) {
   const { lang } = useLang();
   const t = mosaicContent[lang];
   return (
