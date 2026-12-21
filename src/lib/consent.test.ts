@@ -74,3 +74,23 @@ test("keeping analytics only clears advertising cookies", () => {
 test("full consent clears nothing", () => {
   assert.deepEqual(cookiesToClear(all, { analytics: true, marketing: true }), []);
 });
+
+test("a v3 visitor who declined analytics is not asked again; one who allowed it is", () => {
+  withWindow(() => {
+    window.localStorage.setItem(
+      "madeira-mosaic-consent-v3",
+      JSON.stringify({ necessary: true, analytics: false, marketing: true, version: 3 }),
+    );
+    const migrated = readConsent();
+    assert.equal(migrated?.analytics, false);
+    assert.equal(migrated?.marketing, true);
+    assert.equal(migrated?.version, 4);
+  });
+  withWindow(() => {
+    window.localStorage.setItem(
+      "madeira-mosaic-consent-v3",
+      JSON.stringify({ necessary: true, analytics: true, marketing: true, version: 3 }),
+    );
+    assert.equal(readConsent(), null);
+  });
+});
