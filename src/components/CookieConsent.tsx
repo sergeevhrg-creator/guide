@@ -21,7 +21,7 @@ const copy = {
       "Выбранный язык и решение об этом уведомлении; отметки текущей сессии; источник перехода на время сессии, чтобы указать его в вашем сообщении Павлу; закрытые подсказки — до 7 дней.",
     analytics: "Аналитика",
     analyticsHelp:
-      "Google Analytics и Яндекс Метрика: просмотры страниц, нажатия кнопок и отправка формы, а в Метрике — ещё запись действий на странице (Вебвизор), чтобы улучшать сайт. Данные Метрики обрабатывает ООО «Яндекс» (Россия). Без согласия cookies аналитики не ставятся.",
+      "Google Analytics и Яндекс Метрика: просмотры страниц, нажатия кнопок и отправка формы, а в Метрике — ещё запись действий на странице (Вебвизор), чтобы улучшать сайт. Без согласия cookies аналитики не ставятся.",
     marketing: "Реклама",
     marketingHelp:
       "Google Ads: измерение заявок с рекламы и подбор аудитории. Без согласия рекламные cookies не ставятся и данные для персонализации не передаются.",
@@ -41,7 +41,7 @@ const copy = {
       "Your selected language and this notice decision; current-session markers; the visit source for this session so it can be added to your message to Pavel; dismissed prompts for up to 7 days.",
     analytics: "Analytics",
     analyticsHelp:
-      "Google Analytics and Yandex Metrica: page views, button clicks and form submissions, plus in Metrica a recording of actions on the page (Session Replay), to improve the site. Metrica data is processed by Yandex LLC (Russia). No analytics cookies are set without consent.",
+      "Google Analytics and Yandex Metrica: page views, button clicks and form submissions, plus in Metrica a recording of actions on the page (Session Replay), to improve the site. No analytics cookies are set without consent.",
     marketing: "Advertising",
     marketingHelp:
       "Google Ads: measuring enquiries from ads and audience matching. Without consent no advertising cookies are set and no data is shared for personalisation.",
@@ -61,7 +61,7 @@ const copy = {
       "Ihre gewählte Sprache und Ihre Entscheidung zu diesem Hinweis; Markierungen der aktuellen Sitzung; die Herkunft des Besuchs für diese Sitzung, damit sie Ihrer Nachricht an Pavel hinzugefügt werden kann; geschlossene Hinweise für bis zu 7 Tage.",
     analytics: "Analyse",
     analyticsHelp:
-      "Google Analytics und Yandex Metrica: Seitenaufrufe, Klicks auf Schaltflächen und Formularübermittlungen, in Metrica zusätzlich eine Aufzeichnung der Aktionen auf der Seite (Webvisor), um die Website zu verbessern. Metrica-Daten verarbeitet Yandex LLC (Russland). Ohne Zustimmung werden keine Analyse-Cookies gesetzt.",
+      "Google Analytics und Yandex Metrica: Seitenaufrufe, Klicks auf Schaltflächen und Formularübermittlungen, in Metrica zusätzlich eine Aufzeichnung der Aktionen auf der Seite (Webvisor), um die Website zu verbessern. Ohne Zustimmung werden keine Analyse-Cookies gesetzt.",
     marketing: "Werbung",
     marketingHelp:
       "Google Ads: Messung von Anfragen aus Anzeigen und Zielgruppenabgleich. Ohne Zustimmung werden keine Werbe-Cookies gesetzt und keine Daten zur Personalisierung weitergegeben.",
@@ -81,7 +81,7 @@ const copy = {
       "Votre langue et votre choix concernant cet avis ; des marqueurs de la session en cours ; la provenance de la visite pour cette session, afin de l’ajouter à votre message à Pavel ; les suggestions fermées pendant 7 jours maximum.",
     analytics: "Mesure d’audience",
     analyticsHelp:
-      "Google Analytics et Yandex Metrica : pages vues, clics sur les boutons et envois de formulaire, et dans Metrica un enregistrement des actions sur la page (Webvisor), pour améliorer le site. Les données de Metrica sont traitées par Yandex LLC (Russie). Aucun cookie de mesure n’est déposé sans accord.",
+      "Google Analytics et Yandex Metrica : pages vues, clics sur les boutons et envois de formulaire, et dans Metrica un enregistrement des actions sur la page (Webvisor), pour améliorer le site. Aucun cookie de mesure n’est déposé sans accord.",
     marketing: "Publicité",
     marketingHelp:
       "Google Ads : mesure des demandes issues des annonces et ciblage d’audience. Sans accord, aucun cookie publicitaire n’est déposé et aucune donnée n’est partagée pour la personnalisation.",
@@ -101,7 +101,7 @@ const copy = {
       "Выбраная мова і рашэнне пра гэтае паведамленне; адзнакі бягучай сесіі; крыніца пераходу на час сесіі, каб пазначыць яе ў вашым паведамленні Паўлу; закрытыя падказкі — да 7 дзён.",
     analytics: "Аналітыка",
     analyticsHelp:
-      "Google Analytics і Яндекс Метрыка: прагляды старонак, націсканні кнопак і адпраўка формы, а ў Метрыцы — яшчэ запіс дзеянняў на старонцы (Вэбвізар), каб паляпшаць сайт. Даныя Метрыкі апрацоўвае ТАА «Яндэкс» (Расія). Без згоды cookies аналітыкі не ставяцца.",
+      "Google Analytics і Яндекс Метрыка: прагляды старонак, націсканні кнопак і адпраўка формы, а ў Метрыцы — яшчэ запіс дзеянняў на старонцы (Вэбвізар), каб паляпшаць сайт. Без згоды cookies аналітыкі не ставяцца.",
     marketing: "Рэклама",
     marketingHelp:
       "Google Ads: вымярэнне заявак з рэкламы і падбор аўдыторыі. Без згоды рэкламныя cookies не ставяцца і даныя для персаналізацыі не перадаюцца.",
@@ -121,7 +121,7 @@ const copy = {
       "Вибрана мова й рішення щодо цього повідомлення; позначки поточної сесії; джерело переходу на час сесії, щоб зазначити його у вашому повідомленні Павлу; закриті підказки — до 7 днів.",
     analytics: "Аналітика",
     analyticsHelp:
-      "Google Analytics і Яндекс Метрика: перегляди сторінок, натискання кнопок і надсилання форми, а в Метриці — ще запис дій на сторінці (Вебвізор), щоб покращувати сайт. Дані Метрики обробляє ТОВ «Яндекс» (Росія). Без згоди cookies аналітики не встановлюються.",
+      "Google Analytics і Яндекс Метрика: перегляди сторінок, натискання кнопок і надсилання форми, а в Метриці — ще запис дій на сторінці (Вебвізор), щоб покращувати сайт. Без згоди cookies аналітики не встановлюються.",
     marketing: "Реклама",
     marketingHelp:
       "Google Ads: вимірювання заявок із реклами та підбір аудиторії. Без згоди рекламні cookies не встановлюються й дані для персоналізації не передаються.",

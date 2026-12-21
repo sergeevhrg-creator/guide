@@ -17,7 +17,7 @@ export function readConsent(): ConsentChoice | null {
   if (typeof window === "undefined") return null;
   try {
     const raw = window.localStorage.getItem(CONSENT_STORAGE_KEY);
-    if (!raw) return null;
+    if (!raw) return migrateDeclinedAnalytics();
     const parsed = JSON.parse(raw) as Partial<ConsentChoice>;
     if (parsed.version !== 4 || parsed.necessary !== true) return null;
     const analytics = parsed.analytics === true;
@@ -29,6 +29,30 @@ export function readConsent(): ConsentChoice | null {
       decision: decisionFor(analytics, marketing),
       version: 4,
     };
+  } catch {
+    return null;
+  }
+}
+
+const PREVIOUS_CONSENT_KEY = "madeira-mosaic-consent-v3";
+
+/**
+ * v4 only added Yandex Metrica to analytics. A visitor who declined analytics in v3 has nothing new
+ * to decide, so their answer is carried over instead of showing the banner again; only those who
+ * had allowed analytics are asked once more.
+ */
+export function migrateDeclinedAnalytics(): ConsentChoice | null {
+  try {
+    const raw = window.localStorage.getItem(PREVIOUS_CONSENT_KEY);
+    if (!raw) return null;
+    const old = JSON.parse(raw) as {
+      version?: number;
+      necessary?: boolean;
+      analytics?: boolean;
+      marketing?: boolean;
+    };
+    if (old.version !== 3 || old.necessary !== true || old.analytics === true) return null;
+    return saveConsent({ analytics: false, marketing: old.marketing === true });
   } catch {
     return null;
   }
