@@ -1,4 +1,5 @@
 import { GuideStrip } from "@/components/GuideStrip";
+import { metricaHit } from "@/lib/yandex-metrica";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import {
   Outlet,
@@ -210,6 +211,7 @@ function RootComponent() {
   useEffect(() => installContactClickTracking(), []);
   useEffect(() => {
     captureAttribution();
+    metricaHit(window.location.href);
   }, [href]);
 
   return (

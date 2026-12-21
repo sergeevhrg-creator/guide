@@ -31,7 +31,7 @@ test("consent defaults to necessary only", () => {
       { analytics: saved.analytics, marketing: saved.marketing, decision: saved.decision },
       { analytics: false, marketing: false, decision: "necessary" },
     );
-    assert.equal(CONSENT_STORAGE_KEY, "madeira-mosaic-consent-v3");
+    assert.equal(CONSENT_STORAGE_KEY, "madeira-mosaic-consent-v4");
     assert.deepEqual(readConsent(), saved);
   });
 });
@@ -54,7 +54,7 @@ const all = [
   "_gcl_au",
   "_ym_uid",
   "lang",
-  "madeira-mosaic-consent-v3",
+  "madeira-mosaic-consent-v4",
 ];
 
 test("withdrawing everything clears Google and Metrica cookies, keeps own ones", () => {

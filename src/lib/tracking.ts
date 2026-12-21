@@ -1,8 +1,9 @@
 import type { Lang } from "@/lib/i18n/lang";
+import { disableYandexMetrica, loadYandexMetrica, metricaGoal } from "./yandex-metrica.ts";
 import type { ConsentChoice } from "@/lib/consent";
 
 // Mirrors CONSENT_STORAGE_KEY in consent.ts (kept as a literal so this module stays dependency-free; a test checks they match).
-export const CONSENT_KEY_FOR_BOOTSTRAP = "madeira-mosaic-consent-v3";
+export const CONSENT_KEY_FOR_BOOTSTRAP = "madeira-mosaic-consent-v4";
 
 /** Single Google Tag Manager container (account "Mosaic Guide"); GA4 and Google Ads tags live inside it. */
 export const GTM_IDS = ["GTM-TFQC4VTX"] as const;
@@ -15,7 +16,7 @@ export const GTM_IDS = ["GTM-TFQC4VTX"] as const;
 export const trackingBootstrapScript = `window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',functionality_storage:'granted',security_storage:'granted',wait_for_update:500});
 gtag('set','ads_data_redaction',true);gtag('set','url_passthrough',true);
-try{var c=JSON.parse(localStorage.getItem('${CONSENT_KEY_FOR_BOOTSTRAP}')||'null');if(c&&c.version===3){gtag('consent','update',{analytics_storage:c.analytics?'granted':'denied',ad_storage:c.marketing?'granted':'denied',ad_user_data:c.marketing?'granted':'denied',ad_personalization:c.marketing?'granted':'denied'});}}catch(e){}
+try{var c=JSON.parse(localStorage.getItem('${CONSENT_KEY_FOR_BOOTSTRAP}')||'null');if(c&&c.version===4){gtag('consent','update',{analytics_storage:c.analytics?'granted':'denied',ad_storage:c.marketing?'granted':'denied',ad_user_data:c.marketing?'granted':'denied',ad_personalization:c.marketing?'granted':'denied'});}}catch(e){}
 gtag('js',new Date());
 dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});
 ${JSON.stringify(GTM_IDS)}.forEach(function(i){var j=document.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;document.head.appendChild(j);});`;
@@ -43,6 +44,8 @@ export function applyConsent(consent: Pick<ConsentChoice, "analytics" | "marketi
     ad_user_data: ads,
     ad_personalization: ads,
   });
+  if (consent.analytics) loadYandexMetrica();
+  else disableYandexMetrica();
   track("consent_update", {
     consent_analytics: consent.analytics,
     consent_marketing: consent.marketing,
@@ -64,6 +67,7 @@ export type TrackEvent =
 
 export function track(event: TrackEvent, params: Record<string, string | number | boolean> = {}) {
   dataLayer()?.push({ event, ...params });
+  metricaGoal(event, params);
 }
 
 /**
@@ -85,6 +89,7 @@ export function trackThen(
   };
   const layer = dataLayer();
   if (!layer) return finish();
+  metricaGoal(event, params);
   layer.push({ event, ...params, eventCallback: finish, eventTimeout: timeoutMs });
   window.setTimeout(finish, timeoutMs + 50);
 }

@@ -8,9 +8,9 @@ import { applyConsent } from "@/lib/tracking";
 const copy = {
   ru: {
     short:
-      "Cookies Google Analytics и Google Ads — только с вашего согласия. Сайт работает одинаково при любом выборе.",
+      "Cookies Google Analytics, Google Ads и Яндекс Метрики — только с вашего согласия. Сайт работает одинаково при любом выборе.",
     title: "Cookies и аналитика",
-    text: "Сайт хранит язык и настройки интерфейса. С вашего согласия мы также используем Google Analytics и Google Ads через Google Tag Manager, чтобы понимать, какие страницы и реклама полезны. Вы можете согласиться или отказаться — сайт работает одинаково.",
+    text: "Сайт хранит язык и настройки интерфейса. С вашего согласия мы также используем Google Analytics, Google Ads и Яндекс Метрику, чтобы понимать, какие страницы и реклама полезны. Вы можете согласиться или отказаться — сайт работает одинаково.",
     acceptAll: "Принять все",
     necessaryOnly: "Только необходимые",
     customise: "Настроить",
@@ -21,16 +21,16 @@ const copy = {
       "Выбранный язык и решение об этом уведомлении; отметки текущей сессии; источник перехода на время сессии, чтобы указать его в вашем сообщении Павлу; закрытые подсказки — до 7 дней.",
     analytics: "Аналитика",
     analyticsHelp:
-      "Google Analytics: просмотры страниц, нажатия кнопок и отправка формы, чтобы улучшать сайт. Без согласия cookies аналитики не ставятся.",
+      "Google Analytics и Яндекс Метрика: просмотры страниц, нажатия кнопок и отправка формы, а в Метрике — ещё запись действий на странице (Вебвизор), чтобы улучшать сайт. Данные Метрики обрабатывает ООО «Яндекс» (Россия). Без согласия cookies аналитики не ставятся.",
     marketing: "Реклама",
     marketingHelp:
       "Google Ads: измерение заявок с рекламы и подбор аудитории. Без согласия рекламные cookies не ставятся и данные для персонализации не передаются.",
   },
   en: {
     short:
-      "Google Analytics and Google Ads cookies only with your consent. The site works the same either way.",
+      "Google Analytics, Google Ads and Yandex Metrica cookies only with your consent. The site works the same either way.",
     title: "Cookies and analytics",
-    text: "The site stores your language and interface settings. With your consent we also use Google Analytics and Google Ads via Google Tag Manager to understand which pages and ads are useful. You can accept or decline — the site works the same either way.",
+    text: "The site stores your language and interface settings. With your consent we also use Google Analytics, Google Ads and Yandex Metrica to understand which pages and ads are useful. You can accept or decline — the site works the same either way.",
     acceptAll: "Accept all",
     necessaryOnly: "Necessary only",
     customise: "Customise",
@@ -41,16 +41,16 @@ const copy = {
       "Your selected language and this notice decision; current-session markers; the visit source for this session so it can be added to your message to Pavel; dismissed prompts for up to 7 days.",
     analytics: "Analytics",
     analyticsHelp:
-      "Google Analytics: page views, button clicks and form submissions to improve the site. No analytics cookies are set without consent.",
+      "Google Analytics and Yandex Metrica: page views, button clicks and form submissions, plus in Metrica a recording of actions on the page (Session Replay), to improve the site. Metrica data is processed by Yandex LLC (Russia). No analytics cookies are set without consent.",
     marketing: "Advertising",
     marketingHelp:
       "Google Ads: measuring enquiries from ads and audience matching. Without consent no advertising cookies are set and no data is shared for personalisation.",
   },
   de: {
     short:
-      "Cookies von Google Analytics und Google Ads nur mit Ihrer Zustimmung. Die Website funktioniert in jedem Fall gleich.",
+      "Cookies von Google Analytics, Google Ads und Yandex Metrica nur mit Ihrer Zustimmung. Die Website funktioniert in jedem Fall gleich.",
     title: "Cookies und Analyse",
-    text: "Die Website speichert Ihre Sprache und Oberflächeneinstellungen. Mit Ihrer Zustimmung nutzen wir außerdem Google Analytics und Google Ads über den Google Tag Manager, um zu verstehen, welche Seiten und Anzeigen nützlich sind. Sie können zustimmen oder ablehnen — die Website funktioniert in jedem Fall gleich.",
+    text: "Die Website speichert Ihre Sprache und Oberflächeneinstellungen. Mit Ihrer Zustimmung nutzen wir außerdem Google Analytics, Google Ads und Yandex Metrica, um zu verstehen, welche Seiten und Anzeigen nützlich sind. Sie können zustimmen oder ablehnen — die Website funktioniert in jedem Fall gleich.",
     acceptAll: "Alle akzeptieren",
     necessaryOnly: "Nur notwendige",
     customise: "Anpassen",
@@ -61,16 +61,16 @@ const copy = {
       "Ihre gewählte Sprache und Ihre Entscheidung zu diesem Hinweis; Markierungen der aktuellen Sitzung; die Herkunft des Besuchs für diese Sitzung, damit sie Ihrer Nachricht an Pavel hinzugefügt werden kann; geschlossene Hinweise für bis zu 7 Tage.",
     analytics: "Analyse",
     analyticsHelp:
-      "Google Analytics: Seitenaufrufe, Klicks auf Schaltflächen und Formularübermittlungen, um die Website zu verbessern. Ohne Zustimmung werden keine Analyse-Cookies gesetzt.",
+      "Google Analytics und Yandex Metrica: Seitenaufrufe, Klicks auf Schaltflächen und Formularübermittlungen, in Metrica zusätzlich eine Aufzeichnung der Aktionen auf der Seite (Webvisor), um die Website zu verbessern. Metrica-Daten verarbeitet Yandex LLC (Russland). Ohne Zustimmung werden keine Analyse-Cookies gesetzt.",
     marketing: "Werbung",
     marketingHelp:
       "Google Ads: Messung von Anfragen aus Anzeigen und Zielgruppenabgleich. Ohne Zustimmung werden keine Werbe-Cookies gesetzt und keine Daten zur Personalisierung weitergegeben.",
   },
   fr: {
     short:
-      "Cookies Google Analytics et Google Ads uniquement avec votre accord. Le site fonctionne de la même façon dans tous les cas.",
+      "Cookies Google Analytics, Google Ads et Yandex Metrica uniquement avec votre accord. Le site fonctionne de la même façon dans tous les cas.",
     title: "Cookies et mesure d’audience",
-    text: "Le site enregistre votre langue et vos réglages d’interface. Avec votre accord, nous utilisons aussi Google Analytics et Google Ads via Google Tag Manager pour comprendre quelles pages et quelles annonces sont utiles. Vous pouvez accepter ou refuser — le site fonctionne de la même façon dans tous les cas.",
+    text: "Le site enregistre votre langue et vos réglages d’interface. Avec votre accord, nous utilisons aussi Google Analytics, Google Ads et Yandex Metrica pour comprendre quelles pages et quelles annonces sont utiles. Vous pouvez accepter ou refuser — le site fonctionne de la même façon dans tous les cas.",
     acceptAll: "Tout accepter",
     necessaryOnly: "Uniquement nécessaires",
     customise: "Personnaliser",
@@ -81,16 +81,16 @@ const copy = {
       "Votre langue et votre choix concernant cet avis ; des marqueurs de la session en cours ; la provenance de la visite pour cette session, afin de l’ajouter à votre message à Pavel ; les suggestions fermées pendant 7 jours maximum.",
     analytics: "Mesure d’audience",
     analyticsHelp:
-      "Google Analytics : pages vues, clics sur les boutons et envois de formulaire, pour améliorer le site. Aucun cookie de mesure n’est déposé sans accord.",
+      "Google Analytics et Yandex Metrica : pages vues, clics sur les boutons et envois de formulaire, et dans Metrica un enregistrement des actions sur la page (Webvisor), pour améliorer le site. Les données de Metrica sont traitées par Yandex LLC (Russie). Aucun cookie de mesure n’est déposé sans accord.",
     marketing: "Publicité",
     marketingHelp:
       "Google Ads : mesure des demandes issues des annonces et ciblage d’audience. Sans accord, aucun cookie publicitaire n’est déposé et aucune donnée n’est partagée pour la personnalisation.",
   },
   be: {
     short:
-      "Cookies Google Analytics і Google Ads — толькі з вашай згоды. Сайт працуе аднолькава пры любым выбары.",
+      "Cookies Google Analytics, Google Ads і Яндекс Метрыкі — толькі з вашай згоды. Сайт працуе аднолькава пры любым выбары.",
     title: "Cookies і аналітыка",
-    text: "Сайт захоўвае мову і налады інтэрфейсу. З вашай згоды мы таксама выкарыстоўваем Google Analytics і Google Ads праз Google Tag Manager, каб разумець, якія старонкі і рэклама карысныя. Вы можаце пагадзіцца або адмовіцца — сайт працуе аднолькава.",
+    text: "Сайт захоўвае мову і налады інтэрфейсу. З вашай згоды мы таксама выкарыстоўваем Google Analytics, Google Ads і Яндекс Метрыку, каб разумець, якія старонкі і рэклама карысныя. Вы можаце пагадзіцца або адмовіцца — сайт працуе аднолькава.",
     acceptAll: "Прыняць усе",
     necessaryOnly: "Толькі неабходныя",
     customise: "Наладзіць",
@@ -101,16 +101,16 @@ const copy = {
       "Выбраная мова і рашэнне пра гэтае паведамленне; адзнакі бягучай сесіі; крыніца пераходу на час сесіі, каб пазначыць яе ў вашым паведамленні Паўлу; закрытыя падказкі — да 7 дзён.",
     analytics: "Аналітыка",
     analyticsHelp:
-      "Google Analytics: прагляды старонак, націсканні кнопак і адпраўка формы, каб паляпшаць сайт. Без згоды cookies аналітыкі не ставяцца.",
+      "Google Analytics і Яндекс Метрыка: прагляды старонак, націсканні кнопак і адпраўка формы, а ў Метрыцы — яшчэ запіс дзеянняў на старонцы (Вэбвізар), каб паляпшаць сайт. Даныя Метрыкі апрацоўвае ТАА «Яндэкс» (Расія). Без згоды cookies аналітыкі не ставяцца.",
     marketing: "Рэклама",
     marketingHelp:
       "Google Ads: вымярэнне заявак з рэкламы і падбор аўдыторыі. Без згоды рэкламныя cookies не ставяцца і даныя для персаналізацыі не перадаюцца.",
   },
   uk: {
     short:
-      "Cookies Google Analytics і Google Ads — лише за вашою згодою. Сайт працює однаково за будь-якого вибору.",
+      "Cookies Google Analytics, Google Ads і Яндекс Метрики — лише за вашою згодою. Сайт працює однаково за будь-якого вибору.",
     title: "Cookies і аналітика",
-    text: "Сайт зберігає мову й налаштування інтерфейсу. За вашою згодою ми також використовуємо Google Analytics і Google Ads через Google Tag Manager, щоб розуміти, які сторінки й реклама корисні. Ви можете погодитися або відмовитися — сайт працює однаково.",
+    text: "Сайт зберігає мову й налаштування інтерфейсу. За вашою згодою ми також використовуємо Google Analytics, Google Ads і Яндекс Метрику, щоб розуміти, які сторінки й реклама корисні. Ви можете погодитися або відмовитися — сайт працює однаково.",
     acceptAll: "Прийняти всі",
     necessaryOnly: "Лише необхідні",
     customise: "Налаштувати",
@@ -121,7 +121,7 @@ const copy = {
       "Вибрана мова й рішення щодо цього повідомлення; позначки поточної сесії; джерело переходу на час сесії, щоб зазначити його у вашому повідомленні Павлу; закриті підказки — до 7 днів.",
     analytics: "Аналітика",
     analyticsHelp:
-      "Google Analytics: перегляди сторінок, натискання кнопок і надсилання форми, щоб покращувати сайт. Без згоди cookies аналітики не встановлюються.",
+      "Google Analytics і Яндекс Метрика: перегляди сторінок, натискання кнопок і надсилання форми, а в Метриці — ще запис дій на сторінці (Вебвізор), щоб покращувати сайт. Дані Метрики обробляє ТОВ «Яндекс» (Росія). Без згоди cookies аналітики не встановлюються.",
     marketing: "Реклама",
     marketingHelp:
       "Google Ads: вимірювання заявок із реклами та підбір аудиторії. Без згоди рекламні cookies не встановлюються й дані для персоналізації не передаються.",
