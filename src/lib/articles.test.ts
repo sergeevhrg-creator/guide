@@ -49,7 +49,14 @@ test("carnival article uses the official 2027 dates and links to day tours", () 
   assert.ok(carnival);
   assert.ok(carnival.relatedTours.includes("funchal"));
   const ru = JSON.stringify(carnival.copy.ru);
-  for (const value of ["3 по 14 февраля", "5 и 6 февраля", "9 февраля", "4 февраля"]) {
+  for (const value of [
+    "3 по 14 февраля",
+    "5 и 6 февраля",
+    "9 февраля",
+    "4 февраля",
+    "Avenida Arriaga",
+    "первый ряд",
+  ]) {
     assert.ok(ru.includes(value), value);
   }
 });

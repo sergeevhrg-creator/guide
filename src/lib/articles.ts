@@ -5847,6 +5847,18 @@ export const articles: Article[] = [
         url: "https://www.dnoticias.pt/2026/2/17/481713-cortejo-trapalhao-anima-o-carnaval-no-funchal/",
       },
       {
+        label: "Madeira Island Magazine — Carnaval 2025: where to buy grandstand tickets",
+        url: "https://madeiraislandmagazine.pt/eventos/mim/2904-carnaval-da-madeira-2025",
+      },
+      {
+        label: "JM Madeira — about 6,000 grandstand seats along the avenue (2026)",
+        url: "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/19664420/milhares-de-pessoas-aguardam-desfile-alegorico-com-fotos.html",
+      },
+      {
+        label: "idealista — Carnaval da Madeira 2026: grandstand prices",
+        url: "https://www.idealista.pt/news/node/73820",
+      },
+      {
         label: "Câmara Municipal do Funchal — road closures for the carnival parades",
         url: "https://www.funchal.pt/?p=37124",
       },
@@ -5881,7 +5893,19 @@ export const articles: Article[] = [
             paragraphs: [
               "Парад идёт по набережной: старт на Avenida Francisco Sá Carneiro у порта, дальше через кольцо на Avenida do Mar e das Comunidades Madeirenses и до площади Praça da Autonomia. В 2026 году в нём участвовало около 1700 человек и больше десятка платформ, начало было в 20:00, шествие шло около трёх часов.",
               "В 2027 году парад впервые проходит два вечера. Программа одинаковая, поэтому можно выбрать вечер, который удобнее, а в пятницу людей обычно меньше, чем в субботу.",
-              "Смотреть можно бесплатно вдоль всего маршрута. На набережной ставят платные трибуны с сидячими местами — цены и продажу объявляют вместе с программой.",
+              "Смотреть можно бесплатно стоя вдоль всего маршрута или сидя на платных трибунах — о билетах ниже.",
+            ],
+          },
+          {
+            heading: "Билеты на трибуны: где купить и какие места выбрать",
+            paragraphs: [
+              "Вдоль набережной ставят около 6000 сидячих мест на трибунах. В 2026 году билет стоил около 20 €. Стоя у ограждения смотреть бесплатно, но за спинами других видно плохо, поэтому, чтобы спокойно увидеть весь парад, лучше взять место на трибуне.",
+              "Билеты продают карнавальные объединения, которые участвуют в параде, и туристический информационный пункт на Avenida Arriaga. В 2025 году он работал по будням с 9:00 до 19:00, по выходным с 9:00 до 15:30. Список объединений публикуют в официальной программе карнавала за две-три недели до праздника.",
+            ],
+            list: [
+              "Покупайте билеты заранее, как только начнётся продажа: лучшие места разбирают первыми, а в день парада билетов может уже не быть — особенно в субботу и когда в порту стоят лайнеры.",
+              "Берите первый ряд: танцоры идут по земле, и со второго-третьего ряда их закрывают головы впереди сидящих.",
+              "Выбирайте трибуну ближе к началу шествия, у Avenida Francisco Sá Carneiro: парад доходит туда раньше, и вы раньше освободитесь вечером.",
             ],
           },
           {
@@ -5901,11 +5925,11 @@ export const articles: Article[] = [
             heading: "Как смотреть парад: практические советы",
             paragraphs: [],
             list: [
-              "Приходите за час-полтора до начала: первые ряды вдоль Avenida do Mar занимают рано.",
+              "Если смотрите стоя, приходите за час-полтора до начала: места у ограждения вдоль Avenida do Mar занимают рано.",
               "С середины дня в центре перекрывают дороги. Машину лучше оставить вне центра и дойти пешком или доехать на такси.",
               "Вечером в феврале у моря около 14–16 °C и бывает ветрено — возьмите кофту или лёгкую куртку.",
               "Рестораны у набережной в вечер парада заполнены — столик лучше забронировать заранее.",
-              "С детьми удобнее встать ближе к концу маршрута, у Praça da Autonomia: там свободнее и проще уйти раньше.",
+              "С детьми удобнее сидеть на трибуне: ребёнку всё видно, не нужно стоять три часа в толпе.",
             ],
           },
           {
@@ -5949,7 +5973,19 @@ export const articles: Article[] = [
             paragraphs: [
               "The parade follows the seafront: it starts on Avenida Francisco Sá Carneiro by the port, goes through the roundabout onto Avenida do Mar e das Comunidades Madeirenses and ends at Praça da Autonomia. In 2026 about 1,700 people and more than ten floats took part; it started at 8 pm and lasted about three hours.",
               "In 2027 the parade runs on two nights for the first time. The programme is the same, so you can pick the evening that suits you; Friday is usually less crowded than Saturday.",
-              "Watching is free anywhere along the route. Paid grandstands with seats are set up on the seafront; prices and sales are announced with the programme.",
+              "You can watch for free standing anywhere along the route, or sit in the paid grandstands — tickets are covered below.",
+            ],
+          },
+          {
+            heading: "Grandstand tickets: where to buy and which seats to choose",
+            paragraphs: [
+              "About 6,000 grandstand seats are set up along the seafront. In 2026 a ticket cost around €20. Standing at the barriers is free, but it is hard to see past other people, so if you want to watch the whole parade comfortably, take a grandstand seat.",
+              "Tickets are sold by the carnival associations taking part in the parade and by the tourist information office on Avenida Arriaga. In 2025 it was open on weekdays from 9:00 to 19:00 and at weekends from 9:00 to 15:30. The list of associations is published in the official carnival programme two to three weeks before the event.",
+            ],
+            list: [
+              "Buy tickets in advance, as soon as sales open: the best seats go first, and on parade day there may be none left — especially on Saturday and when cruise ships are in port.",
+              "Take the front row: the dancers walk at street level, and from the second or third row the heads in front block them.",
+              "Choose a grandstand near the start of the parade, by Avenida Francisco Sá Carneiro: the parade reaches it earlier, so your evening ends earlier too.",
             ],
           },
           {
@@ -5969,11 +6005,11 @@ export const articles: Article[] = [
             heading: "How to watch the parade: practical tips",
             paragraphs: [],
             list: [
-              "Arrive an hour to an hour and a half before the start: the front rows along Avenida do Mar fill up early.",
+              "If you watch standing, arrive an hour to an hour and a half before the start: spots by the barriers along Avenida do Mar fill up early.",
               "Roads in the centre close from mid-afternoon. Leave the car outside the centre and walk in or take a taxi.",
               "February evenings by the sea are around 14–16 °C and can be windy — bring a sweater or a light jacket.",
               "Seafront restaurants are full on parade nights — book a table in advance.",
-              "With children, stand near the end of the route at Praça da Autonomia: it is less crowded and easier to leave early.",
+              "With children, a grandstand seat is easier: they can see everything and do not have to stand in the crowd for three hours.",
             ],
           },
           {
@@ -6017,7 +6053,19 @@ export const articles: Article[] = [
             paragraphs: [
               "Der Umzug folgt der Uferpromenade: Start an der Avenida Francisco Sá Carneiro am Hafen, dann über den Kreisverkehr auf die Avenida do Mar e das Comunidades Madeirenses bis zur Praça da Autonomia. 2026 nahmen rund 1.700 Menschen und mehr als zehn Wagen teil; Beginn war um 20 Uhr, der Umzug dauerte etwa drei Stunden.",
               "2027 findet der Umzug erstmals an zwei Abenden statt. Das Programm ist gleich, Sie können also den passenden Abend wählen; am Freitag ist es meist weniger voll als am Samstag.",
-              "Zuschauen ist entlang der ganzen Strecke kostenlos. An der Promenade gibt es kostenpflichtige Tribünen mit Sitzplätzen; Preise und Verkauf werden mit dem Programm bekanntgegeben.",
+              "Stehend können Sie entlang der ganzen Strecke kostenlos zuschauen oder auf den kostenpflichtigen Tribünen sitzen — mehr zu den Tickets unten.",
+            ],
+          },
+          {
+            heading: "Tribünentickets: wo kaufen und welche Plätze wählen",
+            paragraphs: [
+              "Entlang der Promenade stehen rund 6.000 Tribünenplätze. 2026 kostete ein Ticket etwa 20 €. An den Absperrungen ist Zuschauen kostenlos, aber hinter anderen sieht man schlecht — wer den ganzen Umzug in Ruhe sehen will, nimmt besser einen Tribünenplatz.",
+              "Tickets verkaufen die am Umzug beteiligten Karnevalsvereine und die Touristeninformation an der Avenida Arriaga. 2025 war sie werktags von 9 bis 19 Uhr und am Wochenende von 9 bis 15:30 Uhr geöffnet. Die Liste der Vereine erscheint im offiziellen Karnevalsprogramm zwei bis drei Wochen vorher.",
+            ],
+            list: [
+              "Kaufen Sie die Tickets im Voraus, sobald der Verkauf beginnt: Die besten Plätze sind zuerst weg, und am Umzugstag gibt es oft keine mehr — besonders samstags und wenn Kreuzfahrtschiffe im Hafen liegen.",
+              "Nehmen Sie die erste Reihe: Die Tänzer laufen auf Straßenhöhe, und ab der zweiten oder dritten Reihe verdecken die Köpfe vor Ihnen die Sicht.",
+              "Wählen Sie eine Tribüne nahe am Start des Umzugs, an der Avenida Francisco Sá Carneiro: Der Umzug erreicht sie früher, und Ihr Abend endet auch früher.",
             ],
           },
           {
@@ -6037,11 +6085,11 @@ export const articles: Article[] = [
             heading: "Den Umzug ansehen: praktische Tipps",
             paragraphs: [],
             list: [
-              "Kommen Sie eine bis anderthalb Stunden vor Beginn: Die ersten Reihen an der Avenida do Mar sind früh besetzt.",
+              "Wenn Sie stehend zuschauen, kommen Sie eine bis anderthalb Stunden vor Beginn: Die Plätze an den Absperrungen der Avenida do Mar sind früh besetzt.",
               "Ab dem Nachmittag sind die Straßen im Zentrum gesperrt. Parken Sie außerhalb und gehen Sie zu Fuß oder nehmen Sie ein Taxi.",
               "Februarabende am Meer haben etwa 14–16 °C und oft Wind — nehmen Sie einen Pullover oder eine leichte Jacke mit.",
               "Restaurants an der Promenade sind an Umzugsabenden voll — reservieren Sie vorher.",
-              "Mit Kindern stellen Sie sich am besten ans Ende der Strecke an der Praça da Autonomia: Dort ist weniger los und man kommt leichter früher weg.",
+              "Mit Kindern ist ein Tribünenplatz bequemer: Sie sehen alles und müssen nicht drei Stunden in der Menge stehen.",
             ],
           },
           {
@@ -6085,7 +6133,19 @@ export const articles: Article[] = [
             paragraphs: [
               "Le défilé longe le front de mer : départ avenue Francisco Sá Carneiro près du port, puis par le rond-point sur l'Avenida do Mar e das Comunidades Madeirenses jusqu'à la Praça da Autonomia. En 2026, environ 1 700 personnes et plus de dix chars y ont participé ; il a commencé à 20 h et a duré environ trois heures.",
               "En 2027, le défilé a lieu pour la première fois sur deux soirs. Le programme est identique, vous pouvez donc choisir le soir qui vous convient ; le vendredi est en général moins bondé que le samedi.",
-              "On peut regarder gratuitement tout au long du parcours. Des tribunes payantes avec places assises sont installées sur le front de mer ; les prix et la vente sont annoncés avec le programme.",
+              "On peut regarder gratuitement debout tout au long du parcours, ou assis dans les tribunes payantes — les billets sont détaillés plus bas.",
+            ],
+          },
+          {
+            heading: "Billets pour les tribunes : où les acheter et quelles places choisir",
+            paragraphs: [
+              "Environ 6 000 places assises en tribune sont installées le long du front de mer. En 2026, un billet coûtait environ 20 €. Debout le long des barrières, c'est gratuit, mais on voit mal derrière les autres : pour profiter de tout le défilé, mieux vaut une place en tribune.",
+              "Les billets sont vendus par les associations de carnaval qui participent au défilé et par l'office de tourisme de l'Avenida Arriaga. En 2025, il était ouvert en semaine de 9 h à 19 h et le week-end de 9 h à 15 h 30. La liste des associations est publiée dans le programme officiel deux à trois semaines avant la fête.",
+            ],
+            list: [
+              "Achetez vos billets à l'avance, dès l'ouverture des ventes : les meilleures places partent en premier, et le jour du défilé il peut ne plus en rester — surtout le samedi et quand des paquebots sont au port.",
+              "Prenez le premier rang : les danseurs défilent au niveau de la rue, et dès le deuxième ou troisième rang les têtes devant vous les cachent.",
+              "Choisissez une tribune près du début du défilé, côté Avenida Francisco Sá Carneiro : le cortège y arrive plus tôt, et votre soirée se termine plus tôt aussi.",
             ],
           },
           {
@@ -6105,11 +6165,11 @@ export const articles: Article[] = [
             heading: "Assister au défilé : conseils pratiques",
             paragraphs: [],
             list: [
-              "Arrivez une heure à une heure et demie avant le début : les premiers rangs le long de l'Avenida do Mar se remplissent tôt.",
+              "Si vous regardez debout, arrivez une heure à une heure et demie avant le début : les places le long des barrières de l'Avenida do Mar partent tôt.",
               "Les rues du centre sont fermées dès l'après-midi. Laissez la voiture hors du centre et venez à pied ou en taxi.",
               "En février, les soirées au bord de la mer tournent autour de 14–16 °C et il peut y avoir du vent : prenez un pull ou une veste légère.",
               "Les restaurants du front de mer sont pleins les soirs de défilé : réservez une table à l'avance.",
-              "Avec des enfants, placez-vous vers la fin du parcours, à la Praça da Autonomia : il y a moins de monde et il est plus facile de partir tôt.",
+              "Avec des enfants, une place en tribune est plus pratique : ils voient tout et n'ont pas à rester debout trois heures dans la foule.",
             ],
           },
           {
@@ -6153,7 +6213,19 @@ export const articles: Article[] = [
             paragraphs: [
               "Парад іде набережною: старт на Avenida Francisco Sá Carneiro біля порту, далі через кільце на Avenida do Mar e das Comunidades Madeirenses і до площі Praça da Autonomia. У 2026 році в ньому брали участь близько 1700 людей і понад десяток платформ, початок був о 20:00, хода тривала близько трьох годин.",
               "У 2027 році парад уперше проходить два вечори. Програма однакова, тож можна обрати зручніший вечір, а в п’ятницю людей зазвичай менше, ніж у суботу.",
-              "Дивитися можна безкоштовно вздовж усього маршруту. На набережній ставлять платні трибуни із сидячими місцями — ціни й продаж оголошують разом із програмою.",
+              "Дивитися можна безкоштовно стоячи вздовж усього маршруту або сидячи на платних трибунах — про квитки нижче.",
+            ],
+          },
+          {
+            heading: "Квитки на трибуни: де купити і які місця обрати",
+            paragraphs: [
+              "Уздовж набережної ставлять близько 6000 сидячих місць на трибунах. У 2026 році квиток коштував близько 20 €. Стоячи біля огорожі дивитися безкоштовно, але з-за спин інших видно погано, тож, щоб спокійно побачити весь парад, краще взяти місце на трибуні.",
+              "Квитки продають карнавальні об’єднання, які беруть участь у параді, і туристичний інформаційний пункт на Avenida Arriaga. У 2025 році він працював у будні з 9:00 до 19:00, у вихідні з 9:00 до 15:30. Список об’єднань публікують в офіційній програмі карнавалу за два-три тижні до свята.",
+            ],
+            list: [
+              "Купуйте квитки заздалегідь, щойно почнеться продаж: найкращі місця розбирають першими, а в день параду квитків може вже не бути — особливо в суботу і коли в порту стоять лайнери.",
+              "Беріть перший ряд: танцюристи йдуть по землі, і з другого-третього ряду їх закривають голови тих, хто сидить попереду.",
+              "Обирайте трибуну ближче до початку ходи, біля Avenida Francisco Sá Carneiro: парад доходить туди раніше, і ви раніше звільнитеся ввечері.",
             ],
           },
           {
@@ -6173,11 +6245,11 @@ export const articles: Article[] = [
             heading: "Як дивитися парад: практичні поради",
             paragraphs: [],
             list: [
-              "Приходьте за годину-півтори до початку: перші ряди вздовж Avenida do Mar займають рано.",
+              "Якщо дивитеся стоячи, приходьте за годину-півтори до початку: місця біля огорожі вздовж Avenida do Mar займають рано.",
               "Із середини дня в центрі перекривають дороги. Машину краще залишити поза центром і дійти пішки або доїхати на таксі.",
               "Увечері в лютому біля моря близько 14–16 °C і буває вітряно — візьміть светр або легку куртку.",
               "Ресторани біля набережної у вечір параду заповнені — столик краще забронювати заздалегідь.",
-              "Із дітьми зручніше стати ближче до кінця маршруту, біля Praça da Autonomia: там вільніше і простіше піти раніше.",
+              "Із дітьми зручніше сидіти на трибуні: дитині все видно, і не треба стояти три години в натовпі.",
             ],
           },
           {
@@ -6221,7 +6293,19 @@ export const articles: Article[] = [
             paragraphs: [
               "Парад ідзе па набярэжнай: старт на Avenida Francisco Sá Carneiro каля порта, далей праз кальцо на Avenida do Mar e das Comunidades Madeirenses і да плошчы Praça da Autonomia. У 2026 годзе ў ім удзельнічала каля 1700 чалавек і больш за дзясятак платформаў, пачатак быў а 20:00, шэсце ішло каля трох гадзін.",
               "У 2027 годзе парад упершыню праходзіць два вечары. Праграма аднолькавая, таму можна выбраць зручны вечар, а ў пятніцу людзей звычайна менш, чым у суботу.",
-              "Глядзець можна бясплатна ўздоўж усяго маршруту. На набярэжнай ставяць платныя трыбуны з сядзячымі месцамі — цэны і продаж абвяшчаюць разам з праграмай.",
+              "Глядзець можна бясплатна стоячы ўздоўж усяго маршруту або седзячы на платных трыбунах — пра білеты ніжэй.",
+            ],
+          },
+          {
+            heading: "Білеты на трыбуны: дзе купіць і якія месцы выбраць",
+            paragraphs: [
+              "Уздоўж набярэжнай ставяць каля 6000 сядзячых месцаў на трыбунах. У 2026 годзе білет каштаваў каля 20 €. Стоячы ля агароджы глядзець бясплатна, але з-за спін іншых відаць дрэнна, таму, каб спакойна ўбачыць увесь парад, лепш узяць месца на трыбуне.",
+              "Білеты прадаюць карнавальныя аб’яднанні, якія ўдзельнічаюць у парадзе, і турыстычны інфармацыйны пункт на Avenida Arriaga. У 2025 годзе ён працаваў у будні з 9:00 да 19:00, у выхадныя з 9:00 да 15:30. Спіс аб’яднанняў публікуюць у афіцыйнай праграме карнавалу за два-тры тыдні да свята.",
+            ],
+            list: [
+              "Купляйце білеты загадзя, як толькі пачнецца продаж: лепшыя месцы разбіраюць першымі, а ў дзень парада білетаў можа ўжо не быць — асабліва ў суботу і калі ў порце стаяць лайнеры.",
+              "Бярыце першы рад: танцоры ідуць па зямлі, і з другога-трэцяга рада іх закрываюць галовы тых, хто сядзіць наперадзе.",
+              "Выбірайце трыбуну бліжэй да пачатку шэсця, ля Avenida Francisco Sá Carneiro: парад даходзіць туды раней, і вы раней вызваліцеся ўвечары.",
             ],
           },
           {
@@ -6241,11 +6325,11 @@ export const articles: Article[] = [
             heading: "Як глядзець парад: практычныя парады",
             paragraphs: [],
             list: [
-              "Прыходзьце за гадзіну-паўтары да пачатку: першыя рады ўздоўж Avenida do Mar займаюць рана.",
+              "Калі глядзіце стоячы, прыходзьце за гадзіну-паўтары да пачатку: месцы ля агароджы ўздоўж Avenida do Mar займаюць рана.",
               "З сярэдзіны дня ў цэнтры перакрываюць дарогі. Машыну лепш пакінуць па-за цэнтрам і дайсці пешшу або даехаць на таксі.",
               "Увечары ў лютым ля мора каля 14–16 °C і бывае ветрана — вазьміце світэр або лёгкую куртку.",
               "Рэстараны ля набярэжнай у вечар парада запоўненыя — столік лепш забраніраваць загадзя.",
-              "З дзецьмі зручней стаць бліжэй да канца маршруту, каля Praça da Autonomia: там вальней і прасцей сысці раней.",
+              "З дзецьмі зручней сядзець на трыбуне: дзіцяці ўсё відаць, і не трэба стаяць тры гадзіны ў натоўпе.",
             ],
           },
           {
