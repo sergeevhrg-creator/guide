@@ -6,7 +6,7 @@ import { articles } from "./articles.ts";
 const languages = ["en", "de", "fr", "be", "uk", "ru"] as const;
 
 test("every article is complete in all six languages with matching structure", () => {
-  assert.equal(articles.length, 13);
+  assert.equal(articles.length, 14);
   for (const article of articles) {
     const sectionCount = article.copy.ru.sections.length;
     for (const lang of languages) {
@@ -40,6 +40,16 @@ test("PR1 article states the one-way rule, the fee and links to the hike tour", 
   assert.equal(pr1.relatedTours[0], "pico-ruivo");
   const ru = JSON.stringify(pr1.copy.ru);
   for (const value of ["10,50 €", "18 €", "Ашада-ду-Тейшейра", "одну сторону"]) {
+    assert.ok(ru.includes(value), value);
+  }
+});
+
+test("carnival article uses the official 2027 dates and links to day tours", () => {
+  const carnival = articles.find((a) => a.slug === "madeira-carnival-2027");
+  assert.ok(carnival);
+  assert.ok(carnival.relatedTours.includes("funchal"));
+  const ru = JSON.stringify(carnival.copy.ru);
+  for (const value of ["3 по 14 февраля", "5 и 6 февраля", "9 февраля", "4 февраля"]) {
     assert.ok(ru.includes(value), value);
   }
 });
