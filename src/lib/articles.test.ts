@@ -6,7 +6,7 @@ import { articles } from "./articles.ts";
 const languages = ["en", "de", "fr", "be", "uk", "ru"] as const;
 
 test("every article is complete in all six languages with matching structure", () => {
-  assert.equal(articles.length, 16);
+  assert.equal(articles.length, 17);
   for (const article of articles) {
     const sectionCount = article.copy.ru.sections.length;
     for (const lang of languages) {
@@ -76,6 +76,23 @@ test("levada guide matches the trail fee rules and links to levada tours", () =>
   assert.ok(levadas.relatedTours.includes("levada-25-fontes"));
   const ru = JSON.stringify(levadas.copy.ru);
   for (const value of ["4,50 €", "7,50 €", "15 €", "18 €", "SIMplifica", "IFCN", "PR11", "PR9"]) {
+    assert.ok(ru.includes(value), value);
+  }
+});
+
+test("drinks article covers wine styles, rum and poncha and links to the wine tour", () => {
+  const drinks = articles.find((a) => a.slug === "madeira-wine-rum-poncha");
+  assert.ok(drinks);
+  assert.equal(drinks.relatedTours[0], "wine");
+  const ru = JSON.stringify(drinks.copy.ru);
+  for (const value of [
+    "Sercial",
+    "Malvasia",
+    "Frasqueira",
+    "37,5",
+    "Engenhos do Norte",
+    "Taberna da Poncha",
+  ]) {
     assert.ok(ru.includes(value), value);
   }
 });

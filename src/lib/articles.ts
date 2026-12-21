@@ -7308,6 +7308,448 @@ export const articles: Article[] = [
       },
     },
   },
+  {
+    slug: "madeira-wine-rum-poncha",
+    updated: "2026-12-21",
+    imageId: "blandys-wine-lodge",
+    relatedTours: ["wine", "rum-surf", "food", "east-north"],
+    sources: [
+      {
+        label: "Visit Madeira — Madeira wine",
+        url: "https://www.visitmadeira.com/pt/o-que-fazer/apreciadores-de-gastronomia-e-vinho/vinho-madeira",
+      },
+      {
+        label: "JORAM — Madeira DO rules: age indications and grape varieties (2015)",
+        url: "https://joram.madeira.gov.pt/joram/1serie/Ano%20de%202015/ISerie-028-2015-02-13sup2.pdf",
+      },
+      {
+        label: "Universidade da Madeira — Madeira wine today: grapes and styles",
+        url: "https://vinhomadeira.web.uma.pt/en/?p=129",
+      },
+      {
+        label: "Visit Madeira — Rum da Madeira",
+        url: "https://visitmadeira.com/pt/o-que-fazer/apreciadores-de-gastronomia-e-vinho/rum-da-madeira/",
+      },
+      {
+        label: "DNOTICIAS — Engenhos do Norte, Porto da Cruz, founded 1927",
+        url: "https://www.dnoticias.pt/2019/3/30/189314-rum-da-engenhos-do-norte-matura-em-profundidade-no-mar-da-madeira/",
+      },
+      {
+        label: "Visit Madeira — Poncha",
+        url: "https://www.visitmadeira.com/en/what-to-do/food-and-wine-enthusiasts/traditional-madeira-food/poncha/",
+      },
+      {
+        label: "DNOTICIAS — Taberna da Poncha, Serra de Água",
+        url: "https://www.dnoticias.pt/2019/9/5/68401-taberna-da-poncha-um-marco-na-freguesia-da-serra-dagua/",
+      },
+    ],
+    copy: {
+      ru: {
+        title: "Мадера, ром и пунша: что пить на Мадейре и где попробовать",
+        seoTitle: "Вино мадера, ром и пунша: что попробовать на Мадейре",
+        description:
+          "Чем мадера отличается от обычного вина, какие бывают сорта и как читать этикетку, что такое ром Мадейры и пунша, где их пробовать в Фуншале, Порту-да-Круш и Серра-де-Агуа.",
+        lead: "На Мадейре три напитка, ради которых стоит выделить время: крепкое вино мадера, ром из сока сахарного тростника и пунша — местный коктейль с мёдом и лимоном. Рассказываем, чем они отличаются, как выбрать бутылку домой и где попробовать каждый.",
+        sections: [
+          {
+            heading: "Мадера: чем она отличается от обычного вина",
+            paragraphs: [
+              "Мадера — креплёное вино крепостью от 17 до 22 градусов. В молодое вино добавляют виноградный спирт, а потом долго выдерживают в тепле. Это и делает его особенным: у мадеры ноты карамели, сухофруктов и орехов, а открытая бутылка хранится месяцами.",
+              "Выдерживают двумя способами. Кантейру (canteiro) — бочки годами стоят под крышей винных погребов, где летом жарко. Эштуфажень (estufagem) — вино несколько месяцев прогревают в баках, так получают более простые и доступные мадеры. Лучшие вина выдерживают способом кантейру десятилетиями.",
+            ],
+          },
+          {
+            heading: "Сорта мадеры: от сухой к сладкой",
+            paragraphs: [
+              "На этикетке часто указан сорт винограда — по нему можно понять, насколько вино сладкое.",
+            ],
+            list: [
+              "Серсиал (Sercial) — сухая, с высокой кислотностью; хороша как аперитив.",
+              "Вердельо (Verdelho) — полусухая, подходит к закускам и супам.",
+              "Боал (Boal или Bual) — полусладкая, к сырам и десертам.",
+              "Мальвазия (Malvasia, по-английски Malmsey) — сладкая, к десертам и кофе.",
+              "Тинта-Негра (Tinta Negra) — самый распространённый сорт на острове, из него делают мадеру любой сладости; на этикетке тогда пишут «сухая», «полусладкая» и так далее.",
+            ],
+          },
+          {
+            heading: "Как читать этикетку",
+            paragraphs: [],
+            list: [
+              "Возраст 5, 10, 15, 20 лет и больше — средний возраст вин в купаже. Чем старше, тем сложнее вкус и выше цена.",
+              "Colheita — вино урожая одного года.",
+              "Frasqueira — винтажная мадера одного сорта и одного года, не меньше 20 лет в бочке. Это вершина мадеры.",
+              "Если на бутылке указан один из классических сортов, вино сделано только из него.",
+            ],
+          },
+          {
+            heading: "Где попробовать мадеру",
+            paragraphs: [
+              "В центре Фуншала работают винные погреба старых домов, например Blandy's Wine Lodge на Avenida Arriaga: там проводят экскурсии по погребам и дегустации, в том числе старых вин. Дегустационные бары есть и у других производителей в старом городе.",
+              "Виноградники на террасах видно по дороге в Камару-ди-Лобуш и Эштрейту-ди-Камара-ди-Лобуш, а на севере — у Сан-Висенти. В конце августа — начале сентября проходит Праздник вина со сбором винограда и дегустациями.",
+            ],
+          },
+          {
+            heading: "Ром Мадейры",
+            paragraphs: [
+              "Ром Мадейры — это ром агриколь: его делают только из свежего сока сахарного тростника, а не из патоки, как большинство ромов в мире. Название «Rum da Madeira» защищено географическим указанием, крепость — не меньше 37,5 градуса.",
+              "Самый известный производитель — Engenhos do Norte в Порту-да-Круш на северо-востоке. Завод работает с 1927 года, и это единственная винокурня на острове с паровыми машинами. Тростник давят весной, во время сбора урожая, а в магазине при заводе можно попробовать ром, пуншу и мёд из тростника (mel de cana).",
+            ],
+          },
+          {
+            heading: "Пунша",
+            paragraphs: [
+              "Пунша — главный местный коктейль. Классика — тростниковая водка (aguardente de cana), мёд и лимонный сок. Вариант «по-рыбацки» (à pescador) делают с сахаром и лимоном, «региональный» — с апельсином. Всё взбивают деревянной палочкой-мешалкой — это обязательная часть рецепта. Сейчас есть пунша с маракуйей, мандарином и другими фруктами.",
+              "Самое известное место — Taberna da Poncha в Серра-де-Агуа, по дороге на север: здесь наливают пуншу больше 60 лет, к ней дают арахис, а скорлупу бросают на пол. Пуншу также делают в барах Камара-ди-Лобуш и на рынке Лаврадориш в Фуншале.",
+              "Пунша сладкая, и алкоголь почти не чувствуется, но она крепкая — одного-двух стаканчиков достаточно.",
+            ],
+          },
+          {
+            heading: "Как попробовать всё за один день",
+            paragraphs: [
+              "Если вы за рулём, дегустации придётся пропустить: в Португалии допустимо не больше 0,5 промилле. На экскурсии с Павлом за рулём он, поэтому можно спокойно попробовать пуншу в Серра-де-Агуа, ром в Порту-да-Круш и мадеру в Фуншале в один день.",
+            ],
+          },
+        ],
+        cta: "Хотите вкусный день на Мадейре — с пуншей, ромом и мадерой? Напишите, что вам интересно, — Павел составит маршрут.",
+      },
+      en: {
+        title: "Madeira wine, rum and poncha: what to drink on Madeira and where to try it",
+        seoTitle: "Madeira Wine, Rum and Poncha: What to Try and Where",
+        description:
+          "How Madeira wine differs from ordinary wine, its grape styles and how to read the label, what Madeira rum and poncha are, and where to try them in Funchal, Porto da Cruz and Serra de Água.",
+        lead: "Madeira has three drinks worth making time for: fortified Madeira wine, rum made from fresh sugarcane juice, and poncha — the local cocktail with honey and lemon. Here is how they differ, how to choose a bottle to take home and where to try each one.",
+        sections: [
+          {
+            heading: "Madeira wine: how it differs from ordinary wine",
+            paragraphs: [
+              "Madeira is a fortified wine of 17 to 22% alcohol. Grape spirit is added to young wine, which is then aged in warmth for a long time. That is what makes it special: notes of caramel, dried fruit and nuts, and an open bottle keeps for months.",
+              "There are two ways of ageing it. Canteiro: casks spend years under the roofs of wine lodges, where it is hot in summer. Estufagem: the wine is heated in tanks for a few months, giving simpler, more affordable Madeiras. The finest wines are aged by the canteiro method for decades.",
+            ],
+          },
+          {
+            heading: "Madeira styles: from dry to sweet",
+            paragraphs: ["The label often names the grape, which tells you how sweet the wine is."],
+            list: [
+              "Sercial — dry, with high acidity; good as an aperitif.",
+              "Verdelho — medium dry, good with starters and soups.",
+              "Boal (or Bual) — medium sweet, with cheese and desserts.",
+              "Malvasia (Malmsey in English) — sweet, with desserts and coffee.",
+              "Tinta Negra — the most widely planted grape on the island, used for Madeira of any sweetness; the label then says 'dry', 'medium sweet' and so on.",
+            ],
+          },
+          {
+            heading: "How to read the label",
+            paragraphs: [],
+            list: [
+              "5, 10, 15, 20 years and older — the average age of the wines in the blend. The older, the more complex and the more expensive.",
+              "Colheita — wine from a single harvest year.",
+              "Frasqueira — vintage Madeira from one grape and one year, at least 20 years in cask. The top of the range.",
+              "If one of the classic grapes is named on the bottle, the wine is made only from that grape.",
+            ],
+          },
+          {
+            heading: "Where to try Madeira wine",
+            paragraphs: [
+              "Central Funchal has the lodges of the old houses, such as Blandy's Wine Lodge on Avenida Arriaga, with cellar tours and tastings that include old wines. Other producers also have tasting rooms in the old town.",
+              "You can see terraced vineyards on the way to Câmara de Lobos and Estreito de Câmara de Lobos, and in the north around São Vicente. At the end of August and in early September the Wine Festival brings grape picking and tastings.",
+            ],
+          },
+          {
+            heading: "Madeira rum",
+            paragraphs: [
+              "Madeira rum is rhum agricole: it is made only from fresh sugarcane juice, not from molasses like most of the world's rum. The name 'Rum da Madeira' is a protected geographical indication, with at least 37.5% alcohol.",
+              "The best-known producer is Engenhos do Norte in Porto da Cruz, in the north-east. The mill has been running since 1927 and is the only distillery on the island with steam machinery. The cane is crushed in spring at harvest time, and the shop at the mill sells rum, poncha and sugarcane honey (mel de cana) to taste.",
+            ],
+          },
+          {
+            heading: "Poncha",
+            paragraphs: [
+              "Poncha is the island's signature cocktail. The classic version is sugarcane spirit (aguardente de cana), honey and lemon juice. The 'fisherman's' version (à pescador) uses sugar and lemon, the 'regional' one adds orange. Everything is whisked with a wooden stick — an essential part of the recipe. Today you will also find poncha with passion fruit, tangerine and other fruit.",
+              "The most famous spot is Taberna da Poncha in Serra de Água, on the road north: it has served poncha for more than 60 years, with peanuts whose shells go on the floor. Poncha is also made in the bars of Câmara de Lobos and at the Mercado dos Lavradores in Funchal.",
+              "Poncha is sweet and you hardly taste the alcohol, but it is strong — one or two small glasses are enough.",
+            ],
+          },
+          {
+            heading: "How to try them all in one day",
+            paragraphs: [
+              "If you are driving, you will have to skip the tastings: the limit in Portugal is 0.5 g/l. On a tour with Pavel he does the driving, so you can try poncha in Serra de Água, rum in Porto da Cruz and Madeira wine in Funchal on the same day.",
+            ],
+          },
+        ],
+        cta: "Fancy a day of poncha, rum and Madeira wine? Tell us what interests you — Pavel will plan the route.",
+      },
+      de: {
+        title: "Madeirawein, Rum und Poncha: was man auf Madeira trinkt und wo man es probiert",
+        seoTitle: "Madeirawein, Rum und Poncha: was probieren und wo",
+        description:
+          "Wie sich Madeirawein von normalem Wein unterscheidet, welche Rebsorten und Stile es gibt und wie man das Etikett liest, was Madeira-Rum und Poncha sind und wo man sie in Funchal, Porto da Cruz und Serra de Água probiert.",
+        lead: "Madeira hat drei Getränke, für die man sich Zeit nehmen sollte: den gespriteten Madeirawein, Rum aus frischem Zuckerrohrsaft und Poncha — den einheimischen Cocktail mit Honig und Zitrone. Hier erfahren Sie, wie sie sich unterscheiden, wie man eine Flasche für zu Hause auswählt und wo man sie probiert.",
+        sections: [
+          {
+            heading: "Madeirawein: was ihn von normalem Wein unterscheidet",
+            paragraphs: [
+              "Madeira ist ein gespriteter Wein mit 17 bis 22 % Alkohol. Dem jungen Wein wird Weinbrand zugesetzt, danach reift er lange in der Wärme. Das macht ihn besonders: Noten von Karamell, Trockenfrüchten und Nüssen, und eine geöffnete Flasche hält sich monatelang.",
+              "Es gibt zwei Reifeverfahren. Canteiro: Die Fässer lagern jahrelang unter den Dächern der Weinkellereien, wo es im Sommer heiß ist. Estufagem: Der Wein wird einige Monate in Tanks erwärmt — so entstehen einfachere, günstigere Madeiras. Die besten Weine reifen im Canteiro-Verfahren über Jahrzehnte.",
+            ],
+          },
+          {
+            heading: "Madeira-Stile: von trocken bis süß",
+            paragraphs: ["Auf dem Etikett steht oft die Rebsorte — daran erkennt man die Süße."],
+            list: [
+              "Sercial — trocken, mit hoher Säure; gut als Aperitif.",
+              "Verdelho — halbtrocken, passt zu Vorspeisen und Suppen.",
+              "Boal (oder Bual) — halbsüß, zu Käse und Desserts.",
+              "Malvasia (englisch Malmsey) — süß, zu Desserts und Kaffee.",
+              "Tinta Negra — die meistangebaute Sorte der Insel, für Madeira jeder Süße; auf dem Etikett steht dann „trocken“, „halbsüß“ und so weiter.",
+            ],
+          },
+          {
+            heading: "So liest man das Etikett",
+            paragraphs: [],
+            list: [
+              "5, 10, 15, 20 Jahre und älter — das Durchschnittsalter der Weine im Verschnitt. Je älter, desto komplexer und teurer.",
+              "Colheita — Wein aus einem einzigen Erntejahr.",
+              "Frasqueira — Jahrgangs-Madeira aus einer Rebsorte und einem Jahr, mindestens 20 Jahre im Fass. Die Spitze des Madeiras.",
+              "Steht eine der klassischen Rebsorten auf der Flasche, ist der Wein nur aus ihr gemacht.",
+            ],
+          },
+          {
+            heading: "Wo man Madeirawein probiert",
+            paragraphs: [
+              "Im Zentrum von Funchal liegen die Kellereien der alten Häuser, etwa Blandy's Wine Lodge an der Avenida Arriaga, mit Kellerführungen und Verkostungen, auch alter Weine. Auch andere Erzeuger haben Probierstuben in der Altstadt.",
+              "Terrassenweinberge sieht man auf dem Weg nach Câmara de Lobos und Estreito de Câmara de Lobos, im Norden bei São Vicente. Ende August und Anfang September gibt es beim Weinfest Weinlese und Verkostungen.",
+            ],
+          },
+          {
+            heading: "Madeira-Rum",
+            paragraphs: [
+              "Madeira-Rum ist Rhum agricole: Er wird nur aus frischem Zuckerrohrsaft hergestellt, nicht aus Melasse wie die meisten Rums der Welt. Der Name „Rum da Madeira“ ist eine geschützte geografische Angabe, mit mindestens 37,5 % Alkohol.",
+              "Der bekannteste Erzeuger ist Engenhos do Norte in Porto da Cruz im Nordosten. Die Fabrik arbeitet seit 1927 und ist die einzige Brennerei der Insel mit Dampfmaschinen. Das Rohr wird im Frühjahr zur Erntezeit gepresst; im Laden an der Fabrik kann man Rum, Poncha und Zuckerrohrhonig (mel de cana) probieren.",
+            ],
+          },
+          {
+            heading: "Poncha",
+            paragraphs: [
+              "Poncha ist der Cocktail der Insel. Klassisch: Zuckerrohrschnaps (aguardente de cana), Honig und Zitronensaft. Die „Fischer“-Variante (à pescador) wird mit Zucker und Zitrone gemacht, die „regionale“ mit Orange. Alles wird mit einem Holzstab verquirlt — ein fester Teil des Rezepts. Heute gibt es Poncha auch mit Maracuja, Mandarine und anderen Früchten.",
+              "Der bekannteste Ort ist die Taberna da Poncha in Serra de Água, an der Straße nach Norden: Seit über 60 Jahren gibt es hier Poncha, dazu Erdnüsse, deren Schalen auf den Boden fallen. Poncha gibt es auch in den Bars von Câmara de Lobos und in der Markthalle Mercado dos Lavradores in Funchal.",
+              "Poncha ist süß und man schmeckt den Alkohol kaum, aber sie ist stark — ein oder zwei Gläschen genügen.",
+            ],
+          },
+          {
+            heading: "Alles an einem Tag probieren",
+            paragraphs: [
+              "Wer selbst fährt, muss auf Verkostungen verzichten: In Portugal liegt die Grenze bei 0,5 Promille. Bei einer Tour mit Pavel fährt er, sodass Sie an einem Tag Poncha in Serra de Água, Rum in Porto da Cruz und Madeirawein in Funchal probieren können.",
+            ],
+          },
+        ],
+        cta: "Lust auf einen Tag mit Poncha, Rum und Madeirawein? Schreiben Sie, was Sie interessiert — Pavel plant die Route.",
+      },
+      fr: {
+        title: "Vin de Madère, rhum et poncha : que boire à Madère et où goûter",
+        seoTitle: "Vin de Madère, rhum et poncha : que goûter et où",
+        description:
+          "Ce qui distingue le vin de Madère d'un vin ordinaire, ses cépages et styles et comment lire l'étiquette, ce que sont le rhum de Madère et la poncha, et où les goûter à Funchal, Porto da Cruz et Serra de Água.",
+        lead: "Madère a trois boissons qui méritent qu'on leur consacre du temps : le vin de Madère, un vin muté, le rhum issu du jus frais de canne à sucre et la poncha, le cocktail local au miel et au citron. Voici ce qui les distingue, comment choisir une bouteille à rapporter et où goûter chacune.",
+        sections: [
+          {
+            heading: "Le vin de Madère : ce qui le distingue",
+            paragraphs: [
+              "Le madère est un vin muté titrant 17 à 22 %. On ajoute de l'eau-de-vie de raisin au vin jeune, puis on le laisse longuement vieillir au chaud. C'est ce qui le rend unique : des notes de caramel, de fruits secs et de noix, et une bouteille ouverte se garde des mois.",
+              "Il existe deux méthodes de vieillissement. Le canteiro : les fûts passent des années sous les toits des chais, où il fait chaud l'été. L'estufagem : le vin est chauffé quelques mois en cuve, ce qui donne des madères plus simples et plus abordables. Les meilleurs vins vieillissent en canteiro pendant des décennies.",
+            ],
+          },
+          {
+            heading: "Les styles de madère : du sec au doux",
+            paragraphs: [
+              "L'étiquette indique souvent le cépage, qui renseigne sur le degré de douceur.",
+            ],
+            list: [
+              "Sercial — sec, avec une acidité élevée ; parfait en apéritif.",
+              "Verdelho — demi-sec, avec les entrées et les soupes.",
+              "Boal (ou Bual) — demi-doux, avec les fromages et les desserts.",
+              "Malvasia (Malmsey en anglais) — doux, avec les desserts et le café.",
+              "Tinta Negra — le cépage le plus planté de l'île, utilisé pour des madères de toute douceur ; l'étiquette indique alors « sec », « demi-doux », etc.",
+            ],
+          },
+          {
+            heading: "Lire l'étiquette",
+            paragraphs: [],
+            list: [
+              "5, 10, 15, 20 ans et plus — l'âge moyen des vins de l'assemblage. Plus il est vieux, plus il est complexe et cher.",
+              "Colheita — vin d'une seule année de récolte.",
+              "Frasqueira — madère millésimé d'un seul cépage et d'une seule année, au moins 20 ans en fût. Le sommet du madère.",
+              "Si l'un des cépages classiques figure sur la bouteille, le vin est fait uniquement de ce cépage.",
+            ],
+          },
+          {
+            heading: "Où goûter le madère",
+            paragraphs: [
+              "Le centre de Funchal abrite les chais des vieilles maisons, comme Blandy's Wine Lodge sur l'Avenida Arriaga, avec visites des caves et dégustations, y compris de vins anciens. D'autres producteurs ont aussi des salles de dégustation dans la vieille ville.",
+              "On voit des vignes en terrasses en allant à Câmara de Lobos et Estreito de Câmara de Lobos, et au nord autour de São Vicente. Fin août et début septembre, la Fête du vin propose vendanges et dégustations.",
+            ],
+          },
+          {
+            heading: "Le rhum de Madère",
+            paragraphs: [
+              "Le rhum de Madère est un rhum agricole : il est fait uniquement de jus frais de canne à sucre, et non de mélasse comme la plupart des rhums du monde. Le nom « Rum da Madeira » est une indication géographique protégée, avec au moins 37,5 % d'alcool.",
+              "Le producteur le plus connu est Engenhos do Norte à Porto da Cruz, au nord-est. L'usine fonctionne depuis 1927 et c'est la seule distillerie de l'île équipée de machines à vapeur. La canne est pressée au printemps, à la récolte, et la boutique de l'usine permet de goûter rhum, poncha et miel de canne (mel de cana).",
+            ],
+          },
+          {
+            heading: "La poncha",
+            paragraphs: [
+              "La poncha est le cocktail emblématique de l'île. La version classique : eau-de-vie de canne (aguardente de cana), miel et jus de citron. La version « du pêcheur » (à pescador) se fait avec du sucre et du citron, la « régionale » avec de l'orange. Le tout est fouetté avec un bâton en bois — partie indispensable de la recette. On trouve aujourd'hui aussi de la poncha au fruit de la passion, à la mandarine et à d'autres fruits.",
+              "L'adresse la plus célèbre est la Taberna da Poncha à Serra de Água, sur la route du nord : on y sert la poncha depuis plus de 60 ans, avec des cacahuètes dont les coques finissent par terre. On en boit aussi dans les bars de Câmara de Lobos et au Mercado dos Lavradores à Funchal.",
+              "La poncha est sucrée et l'alcool se sent à peine, mais elle est forte : un ou deux petits verres suffisent.",
+            ],
+          },
+          {
+            heading: "Tout goûter en une journée",
+            paragraphs: [
+              "Si vous conduisez, il faudra renoncer aux dégustations : la limite au Portugal est de 0,5 g/l. Lors d'une excursion avec Pavel, c'est lui qui conduit : vous pouvez goûter la poncha à Serra de Água, le rhum à Porto da Cruz et le madère à Funchal le même jour.",
+            ],
+          },
+        ],
+        cta: "Envie d'une journée poncha, rhum et madère ? Dites-nous ce qui vous intéresse — Pavel préparera l'itinéraire.",
+      },
+      uk: {
+        title: "Мадера, ром і пунша: що пити на Мадейрі та де скуштувати",
+        seoTitle: "Вино мадера, ром і пунша: що скуштувати на Мадейрі",
+        description:
+          "Чим мадера відрізняється від звичайного вина, які бувають сорти й як читати етикетку, що таке ром Мадейри й пунша, де їх куштувати у Фуншалі, Порту-да-Круш і Серра-де-Агуа.",
+        lead: "На Мадейрі є три напої, заради яких варто виділити час: міцне вино мадера, ром із соку цукрової тростини і пунша — місцевий коктейль із медом і лимоном. Розповідаємо, чим вони відрізняються, як обрати пляшку додому і де скуштувати кожен.",
+        sections: [
+          {
+            heading: "Мадера: чим вона відрізняється від звичайного вина",
+            paragraphs: [
+              "Мадера — кріплене вино міцністю від 17 до 22 градусів. До молодого вина додають виноградний спирт, а потім довго витримують у теплі. Саме це робить його особливим: у мадери ноти карамелі, сухофруктів і горіхів, а відкрита пляшка зберігається місяцями.",
+              "Витримують двома способами. Кантейру (canteiro) — бочки роками стоять під дахом винних льохів, де влітку спекотно. Ештуфажень (estufagem) — вино кілька місяців прогрівають у баках, так отримують простіші й доступніші мадери. Найкращі вина витримують способом кантейру десятиліттями.",
+            ],
+          },
+          {
+            heading: "Сорти мадери: від сухої до солодкої",
+            paragraphs: [
+              "На етикетці часто вказано сорт винограду — за ним можна зрозуміти, наскільки вино солодке.",
+            ],
+            list: [
+              "Серсіал (Sercial) — суха, з високою кислотністю; добра як аперитив.",
+              "Вердельо (Verdelho) — напівсуха, пасує до закусок і супів.",
+              "Боал (Boal або Bual) — напівсолодка, до сирів і десертів.",
+              "Мальвазія (Malvasia, англійською Malmsey) — солодка, до десертів і кави.",
+              "Тінта-Негра (Tinta Negra) — найпоширеніший сорт на острові, з нього роблять мадеру будь-якої солодкості; на етикетці тоді пишуть «суха», «напівсолодка» тощо.",
+            ],
+          },
+          {
+            heading: "Як читати етикетку",
+            paragraphs: [],
+            list: [
+              "Вік 5, 10, 15, 20 років і більше — середній вік вин у купажі. Що старше, то складніший смак і вища ціна.",
+              "Colheita — вино врожаю одного року.",
+              "Frasqueira — вінтажна мадера одного сорту й одного року, щонайменше 20 років у бочці. Це вершина мадери.",
+              "Якщо на пляшці вказано один із класичних сортів, вино зроблене тільки з нього.",
+            ],
+          },
+          {
+            heading: "Де скуштувати мадеру",
+            paragraphs: [
+              "У центрі Фуншала працюють винні льохи старих домів, наприклад Blandy's Wine Lodge на Avenida Arriaga: там проводять екскурсії льохами й дегустації, зокрема старих вин. Дегустаційні бари є й в інших виробників у старому місті.",
+              "Виноградники на терасах видно дорогою до Камари-ді-Лобуш та Ештрейту-ді-Камара-ді-Лобуш, а на півночі — біля Сан-Вісенті. Наприкінці серпня — на початку вересня проходить Свято вина зі збором винограду й дегустаціями.",
+            ],
+          },
+          {
+            heading: "Ром Мадейри",
+            paragraphs: [
+              "Ром Мадейри — це ром агріколь: його роблять тільки зі свіжого соку цукрової тростини, а не з патоки, як більшість ромів у світі. Назва «Rum da Madeira» захищена географічним зазначенням, міцність — не менше 37,5 градуса.",
+              "Найвідоміший виробник — Engenhos do Norte у Порту-да-Круш на північному сході. Завод працює з 1927 року, і це єдина винокурня на острові з паровими машинами. Тростину давлять навесні, під час збору врожаю, а в магазині при заводі можна скуштувати ром, пуншу й мед із тростини (mel de cana).",
+            ],
+          },
+          {
+            heading: "Пунша",
+            paragraphs: [
+              "Пунша — головний місцевий коктейль. Класика — тростинна горілка (aguardente de cana), мед і лимонний сік. Варіант «по-рибальськи» (à pescador) роблять із цукром і лимоном, «регіональний» — з апельсином. Усе збивають дерев’яною паличкою-мішалкою — це обов’язкова частина рецепта. Зараз є пунша з маракуєю, мандарином та іншими фруктами.",
+              "Найвідоміше місце — Taberna da Poncha у Серра-де-Агуа, дорогою на північ: тут наливають пуншу понад 60 років, до неї дають арахіс, а шкаралупу кидають на підлогу. Пуншу також роблять у барах Камара-ді-Лобуш і на ринку Лаврадоріш у Фуншалі.",
+              "Пунша солодка, і алкоголь майже не відчувається, але вона міцна — однієї-двох склянок достатньо.",
+            ],
+          },
+          {
+            heading: "Як скуштувати все за один день",
+            paragraphs: [
+              "Якщо ви за кермом, дегустації доведеться пропустити: у Португалії допустимо не більше 0,5 проміле. На екскурсії з Павлом за кермом він, тож можна спокійно скуштувати пуншу в Серра-де-Агуа, ром у Порту-да-Круш і мадеру у Фуншалі за один день.",
+            ],
+          },
+        ],
+        cta: "Хочете смачний день на Мадейрі — з пуншею, ромом і мадерою? Напишіть, що вам цікаво, — Павло складе маршрут.",
+      },
+      be: {
+        title: "Мадэра, ром і пунша: што піць на Мадэйры і дзе пакаштаваць",
+        seoTitle: "Віно мадэра, ром і пунша: што пакаштаваць на Мадэйры",
+        description:
+          "Чым мадэра адрозніваецца ад звычайнага віна, якія бываюць гатункі і як чытаць этыкетку, што такое ром Мадэйры і пунша, дзе іх каштаваць у Фуншале, Порту-да-Круш і Сера-дэ-Агуа.",
+        lead: "На Мадэйры тры напоі, дзеля якіх варта знайсці час: моцнае віно мадэра, ром з соку цукровага трыснягу і пунша — мясцовы кактэйль з мёдам і лімонам. Расказваем, чым яны адрозніваюцца, як выбраць бутэльку дадому і дзе пакаштаваць кожны.",
+        sections: [
+          {
+            heading: "Мадэра: чым яна адрозніваецца ад звычайнага віна",
+            paragraphs: [
+              "Мадэра — крэпленае віно моцнасцю ад 17 да 22 градусаў. У маладое віно дадаюць вінаградны спірт, а потым доўга вытрымліваюць у цяпле. Гэта і робіць яго асаблівым: у мадэры ноты карамелі, сухафруктаў і арэхаў, а адкрытая бутэлька захоўваецца месяцамі.",
+              "Вытрымліваюць двума спосабамі. Кантэйру (canteiro) — бочкі гадамі стаяць пад дахам вінных скляпоў, дзе летам горача. Эштуфажэнь (estufagem) — віно некалькі месяцаў награваюць у баках, так атрымліваюць больш простыя і даступныя мадэры. Лепшыя віны вытрымліваюць спосабам кантэйру дзесяцігоддзямі.",
+            ],
+          },
+          {
+            heading: "Гатункі мадэры: ад сухой да салодкай",
+            paragraphs: [
+              "На этыкетцы часта пазначаны гатунак вінаграду — па ім можна зразумець, наколькі віно салодкае.",
+            ],
+            list: [
+              "Сэрсіял (Sercial) — сухая, з высокай кіслотнасцю; добрая як апэрытыў.",
+              "Вердэльё (Verdelho) — паўсухая, пасуе да закусак і супаў.",
+              "Боал (Boal або Bual) — паўсалодкая, да сыроў і дэсертаў.",
+              "Мальвазія (Malvasia, па-англійску Malmsey) — салодкая, да дэсертаў і кавы.",
+              "Тынта-Негра (Tinta Negra) — самы распаўсюджаны гатунак на востраве, з яго робяць мадэру любой саладосці; на этыкетцы тады пішуць «сухая», «паўсалодкая» і гэтак далей.",
+            ],
+          },
+          {
+            heading: "Як чытаць этыкетку",
+            paragraphs: [],
+            list: [
+              "Узрост 5, 10, 15, 20 гадоў і больш — сярэдні ўзрост він у купажы. Чым старэйшае, тым складанейшы смак і вышэйшая цана.",
+              "Colheita — віно ўраджаю аднаго года.",
+              "Frasqueira — вінтажная мадэра аднаго гатунку і аднаго года, не менш за 20 гадоў у бочцы. Гэта вяршыня мадэры.",
+              "Калі на бутэльцы пазначаны адзін з класічных гатункаў, віно зроблена толькі з яго.",
+            ],
+          },
+          {
+            heading: "Дзе пакаштаваць мадэру",
+            paragraphs: [
+              "У цэнтры Фуншала працуюць вінныя склепы старых дамоў, напрыклад Blandy's Wine Lodge на Avenida Arriaga: там праводзяць экскурсіі па скляпах і дэгустацыі, у тым ліку старых він. Дэгустацыйныя бары ёсць і ў іншых вытворцаў у старым горадзе.",
+              "Вінаграднікі на тэрасах відаць па дарозе ў Камару-дзі-Лобуш і Эштрэйту-дзі-Камара-дзі-Лобуш, а на поўначы — каля Сан-Вісэнці. У канцы жніўня — пачатку верасня праходзіць Свята віна са зборам вінаграду і дэгустацыямі.",
+            ],
+          },
+          {
+            heading: "Ром Мадэйры",
+            paragraphs: [
+              "Ром Мадэйры — гэта ром агрыколь: яго робяць толькі са свежага соку цукровага трыснягу, а не з патакі, як большасць ромаў у свеце. Назва «Rum da Madeira» абароненая геаграфічным указаннем, моцнасць — не менш за 37,5 градуса.",
+              "Самы вядомы вытворца — Engenhos do Norte у Порту-да-Круш на паўночным усходзе. Завод працуе з 1927 года, і гэта адзіная вінакурня на востраве з паравымі машынамі. Трыснёг ціснуць увесну, падчас збору ўраджаю, а ў краме пры заводзе можна пакаштаваць ром, пуншу і мёд з трыснягу (mel de cana).",
+            ],
+          },
+          {
+            heading: "Пунша",
+            paragraphs: [
+              "Пунша — галоўны мясцовы кактэйль. Класіка — трыснёгавая гарэлка (aguardente de cana), мёд і лімонавы сок. Варыянт «па-рыбацку» (à pescador) робяць з цукрам і лімонам, «рэгіянальны» — з апельсінам. Усё ўзбіваюць драўлянай палачкай-мешалкай — гэта абавязковая частка рэцэпта. Цяпер ёсць пунша з маракуйяй, мандарынам і іншай садавінай.",
+              "Самае вядомае месца — Taberna da Poncha у Сера-дэ-Агуа, па дарозе на поўнач: тут наліваюць пуншу больш за 60 гадоў, да яе даюць арахіс, а шкарлупінне кідаюць на падлогу. Пуншу таксама робяць у барах Камара-дзі-Лобуш і на рынку Лаўрадорыш у Фуншале.",
+              "Пунша салодкая, і алкаголь амаль не адчуваецца, але яна моцная — аднаго-двух шкляначак дастаткова.",
+            ],
+          },
+          {
+            heading: "Як пакаштаваць усё за адзін дзень",
+            paragraphs: [
+              "Калі вы за рулём, дэгустацыі давядзецца прапусціць: у Партугаліі дапушчальна не больш за 0,5 праміле. На экскурсіі з Паўлам за рулём ён, таму можна спакойна пакаштаваць пуншу ў Сера-дэ-Агуа, ром у Порту-да-Круш і мадэру ў Фуншале за адзін дзень.",
+            ],
+          },
+        ],
+        cta: "Хочаце смачны дзень на Мадэйры — з пуншай, ромам і мадэрай? Напішыце, што вам цікава, — Павел складзе маршрут.",
+      },
+    },
+  },
 ];
 
 export function getArticle(slug: string) {
