@@ -6862,6 +6862,452 @@ export const articles: Article[] = [
       },
     },
   },
+  {
+    slug: "madeira-levada-walks-guide",
+    updated: "2026-12-21",
+    imageId: "levada",
+    relatedTours: ["balcoes", "levada-25-fontes", "caldeirao-verde", "east-north"],
+    sources: [
+      {
+        label: "UNESCO World Heritage Centre — Levadas of Madeira Island (Tentative List)",
+        url: "https://whc.unesco.org/fr/listesindicatives/6230/",
+      },
+      {
+        label: "Visit Portugal — Madeira's levadas",
+        url: "https://www.visitportugal.com/en/content/madeira-levadas",
+      },
+      {
+        label: "IFCN — Institute of Forests and Nature Conservation: trail status",
+        url: "https://ifcn.madeira.gov.pt/",
+      },
+      {
+        label: "SIMplifica — trail access booking",
+        url: "https://simplifica.madeira.gov.pt/",
+      },
+      {
+        label: "JM Madeira — Portaria n.º 662/2026, trail fees from April 2027",
+        url: "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/30010174/novas-taxas-dos-percursos-pedestres-ja-foram-publicadas.html",
+      },
+    ],
+    copy: {
+      ru: {
+        title: "Левады Мадейры: что это, лучшие маршруты, сборы и как выбрать прогулку",
+        seoTitle: "Левады Мадейры: лучшие маршруты и советы",
+        description:
+          "Что такое левады Мадейры, какие маршруты самые популярные — Балкойнш, 25 источников, Калдейран-Верде, Левада-ду-Рей, — какой уровень сложности выбрать, как оплатить вход и вернуться к машине.",
+        lead: "Левады — узкие каналы, которые веками несут воду с влажного севера Мадейры на сухой юг. Вдоль них идут служебные тропинки, и сегодня это главные пешие маршруты острова: через лавровый лес, к водопадам, по краю ущелий. Разберём, что выбрать, сколько это стоит и как не попасть на закрытую или слишком сложную тропу.",
+        sections: [
+          {
+            heading: "Что такое левада",
+            paragraphs: [
+              "Первые левады начали строить вскоре после заселения острова в XV веке — вода нужна была для полей сахарного тростника на юге. Каналы вырублены в скалах, проходят через тоннели и тянутся на сотни километров: по разным оценкам, их общая длина — от 2 до 3 тысяч километров. Левады до сих пор работают — дают воду для полей, питьевую воду и электроэнергию. Система левад внесена в предварительный список Всемирного наследия ЮНЕСКО.",
+              "Вдоль канала идёт тропинка для смотрителей, по которой и гуляют туристы. Большинство маршрутов почти без перепада высоты — левада течёт с небольшим уклоном, — но местами тропа узкая и идёт над обрывом.",
+            ],
+          },
+          {
+            heading: "Левада, вереда и код PR",
+            paragraphs: [
+              "Вереда — это горная тропа, а не канал: по такой идут, например, на Пику-Руйву. Официальные пешие маршруты острова обозначены кодом PR (например, PR6 или PR11). Их обслуживает природоохранный институт IFCN, и на его сайте видно, какие тропы сейчас открыты, а какие закрыты после ливней или обвалов.",
+              "Ходить по закрытой тропе запрещено и опасно. Проверяйте статус маршрута накануне и в день прогулки.",
+            ],
+          },
+          {
+            heading: "Самые популярные левады",
+            paragraphs: [
+              "Расстояния указаны по официальным данным, у линейных маршрутов — в одну сторону, поэтому обратный путь нужно добавить.",
+            ],
+            list: [
+              "Балкойнш (PR11), Рибейру-Фриу: 1,5 км в одну сторону, лёгкий. Лес и смотровая площадка с видом на центральные горы — подходит детям.",
+              "25 источников и водопад Риску (PR6 и PR6.1), Рабасал: 4,3 км и 3 км в одну сторону, средний. Озерцо с десятками ручьёв по скале. На маршруте действует одностороннее движение, схему нужно смотреть заранее.",
+              "Калдейран-Верде (PR9), Кеймадаш у Сантаны: 8,7 км в одну сторону, сложный. Тоннели, мокрые участки и водопад высотой около 100 метров в конце — нужен фонарик.",
+              "Левада-ду-Рей (PR18), Сан-Жорже: 5,3 км в одну сторону, средний. Тихий лавровый лес на севере, людей меньше, чем на популярных тропах.",
+              "Левада-ду-Фураду (PR10), Рибейру-Фриу — Портела: 11 км, средний-сложный. Длинная лесная прогулка, нужен транспорт с другого конца.",
+              "Левада-да-Азенья (PR23), Канису: 1,3 км, лёгкий. Короткая прогулка недалеко от Фуншала.",
+            ],
+          },
+          {
+            heading: "Как выбрать маршрут по силам",
+            paragraphs: [
+              "Если вы гуляете с детьми или редко ходите пешком, начните с Балкойнш или коротких маршрутов Рабасала. Для 25 источников нужно часа три-четыре на ногах и спуск-подъём от парковки. Калдейран-Верде — целый день, тоннели и участки над обрывом, туда стоит идти, если вы уверенно ходите по тропам и не боитесь высоты.",
+              "Смотрите не только на километры: короткая тропа может быть крутой, а длинная левада — ровной. Если сомневаетесь, напишите Павлу свой опыт и возраст участников — он подберёт маршрут.",
+            ],
+          },
+          {
+            heading: "Вход на тропы: сборы и бронирование",
+            paragraphs: [
+              "За вход на маршруты PR взимается сбор, его оплачивают заранее онлайн на портале SIMplifica. В 2026 году — 4,50 € с человека. С 1 апреля 2027 года — 7,50 €, 15 € или 18 € в зависимости от маршрута. Жители Мадейры не платят. Подробно о ценах и оплате — в отдельной статье о сборах на тропах.",
+            ],
+          },
+          {
+            heading: "Безопасность на левадах",
+            paragraphs: [],
+            list: [
+              "Проверяйте статус тропы на сайте IFCN и прогноз погоды по району — после сильных дождей маршруты закрывают.",
+              "Выходите утром: к обеду в горах чаще собираются облака, а парковки у популярных маршрутов заполняются.",
+              "Берите воду, перекус, фонарик для тоннелей и непромокаемую куртку.",
+              "Не сходите с тропы и не заходите за ограждения ради фото.",
+              "В экстренной ситуации звоните 112 и сообщите код маршрута.",
+            ],
+          },
+          {
+            heading: "Как добраться и вернуться",
+            paragraphs: [
+              "Многие левады линейные: начинаются в одном месте, а заканчиваются в другом. Автобусы к началу троп ходят редко, такси в горах найти трудно. Обычно выбирают маршрут туда и обратно или договариваются, чтобы машина ждала у выхода с тропы.",
+              "На экскурсии с Павлом машина привозит к началу маршрута и забирает там, где вы закончили, а сам маршрут он выбирает в день прогулки — там, где сухо и тропа открыта.",
+            ],
+          },
+        ],
+        cta: "Хотите пройти леваду без забот о дороге и погоде? Напишите, сколько вас и какой у вас опыт, — Павел предложит маршрут и время.",
+      },
+      en: {
+        title: "Madeira levada walks: what they are, the best routes, fees and how to choose",
+        seoTitle: "Madeira Levada Walks: Best Routes and Tips",
+        description:
+          "What Madeira's levadas are, the most popular routes — Balcões, 25 Fontes, Caldeirão Verde, Levada do Rei — how to pick the right level, how to pay the trail fee and get back to the car.",
+        lead: "Levadas are narrow channels that have carried water from Madeira's wet north to its dry south for centuries. Maintenance paths run alongside them, and today they are the island's main walking routes: through laurel forest, to waterfalls, along the edge of gorges. Here is what to choose, what it costs and how to avoid a closed or overly hard trail.",
+        sections: [
+          {
+            heading: "What a levada is",
+            paragraphs: [
+              "The first levadas were built soon after the island was settled in the 15th century, to water the sugarcane fields in the south. The channels are cut into rock, run through tunnels and stretch for hundreds of kilometres: estimates of their total length range from 2,000 to 3,000 km. They still work today, supplying water for farming, drinking water and electricity. The levada system is on UNESCO's World Heritage Tentative List.",
+              "A path for the channel keepers runs alongside, and that is what walkers use. Most routes are almost level — the water flows on a gentle gradient — but in places the path is narrow and runs above a drop.",
+            ],
+          },
+          {
+            heading: "Levada, vereda and PR codes",
+            paragraphs: [
+              "A vereda is a mountain footpath rather than a channel — the route up Pico Ruivo is one. The island's official walking routes carry a PR code (for example PR6 or PR11). They are maintained by IFCN, the nature conservation institute, whose website shows which trails are open and which are closed after heavy rain or rockfalls.",
+              "Walking a closed trail is forbidden and dangerous. Check the status the day before and on the day.",
+            ],
+          },
+          {
+            heading: "The most popular levadas",
+            paragraphs: [
+              "Distances are official figures; for linear routes they are one way, so add the return.",
+            ],
+            list: [
+              "Balcões (PR11), Ribeiro Frio: 1.5 km one way, easy. Forest and a viewpoint over the central mountains — good for children.",
+              "25 Fontes and Risco waterfall (PR6 and PR6.1), Rabaçal: 4.3 km and 3 km one way, moderate. A pool fed by dozens of streams down the rock. A one-way walking scheme applies; check it in advance.",
+              "Caldeirão Verde (PR9), Queimadas near Santana: 8.7 km one way, demanding. Tunnels, wet sections and a waterfall about 100 metres high at the end — bring a torch.",
+              "Levada do Rei (PR18), São Jorge: 5.3 km one way, moderate. Quiet laurel forest in the north, fewer people than on the famous trails.",
+              "Levada do Furado (PR10), Ribeiro Frio to Portela: 11 km, moderate to demanding. A long forest walk; you need transport from the far end.",
+              "Levada da Azenha (PR23), Caniço: 1.3 km, easy. A short walk not far from Funchal.",
+            ],
+          },
+          {
+            heading: "How to choose a route you can manage",
+            paragraphs: [
+              "If you are walking with children or rarely hike, start with Balcões or the short Rabaçal routes. 25 Fontes takes three to four hours on your feet, with a descent and climb from the car park. Caldeirão Verde is a full day with tunnels and exposed sections — go if you are steady on trails and comfortable with heights.",
+              "Look beyond the kilometres: a short trail can be steep and a long levada can be flat. If in doubt, tell Pavel your experience and the ages of your group, and he will suggest a route.",
+            ],
+          },
+          {
+            heading: "Trail access: fees and booking",
+            paragraphs: [
+              "PR routes carry an access fee, paid online in advance on the SIMplifica portal. In 2026 it is €4.50 per person. From 1 April 2027 it is €7.50, €15 or €18 depending on the route. Madeira residents do not pay. Details on prices and payment are in our separate article on trail fees.",
+            ],
+          },
+          {
+            heading: "Staying safe on the levadas",
+            paragraphs: [],
+            list: [
+              "Check the trail status on the IFCN website and the forecast for the area — routes close after heavy rain.",
+              "Start in the morning: clouds often build in the mountains by midday, and car parks at popular trails fill up.",
+              "Bring water, a snack, a torch for tunnels and a waterproof jacket.",
+              "Stay on the path and do not climb over barriers for photos.",
+              "In an emergency call 112 and give the trail code.",
+            ],
+          },
+          {
+            heading: "Getting there and back",
+            paragraphs: [
+              "Many levadas are linear: they start in one place and end in another. Buses to trailheads are rare and taxis are hard to find in the mountains. People usually walk out and back or arrange for a car to wait at the end of the trail.",
+              "On a tour with Pavel the car drops you at the start and picks you up where you finish, and he picks the route on the day — where it is dry and the trail is open.",
+            ],
+          },
+        ],
+        cta: "Want to walk a levada without worrying about transport and weather? Tell us how many you are and your experience — Pavel will suggest a route and a time.",
+      },
+      de: {
+        title:
+          "Levada-Wanderungen auf Madeira: was sie sind, die besten Routen, Gebühren und Auswahl",
+        seoTitle: "Levada-Wanderungen Madeira: beste Routen und Tipps",
+        description:
+          "Was die Levadas auf Madeira sind, die beliebtesten Routen — Balcões, 25 Fontes, Caldeirão Verde, Levada do Rei —, welcher Schwierigkeitsgrad passt, wie man die Wegegebühr zahlt und zum Auto zurückkommt.",
+        lead: "Levadas sind schmale Kanäle, die seit Jahrhunderten Wasser vom feuchten Norden Madeiras in den trockenen Süden leiten. Daneben verlaufen Wartungspfade, und heute sind sie die wichtigsten Wanderwege der Insel: durch Lorbeerwald, zu Wasserfällen, entlang von Schluchten. Hier erfahren Sie, was Sie wählen sollten, was es kostet und wie Sie gesperrte oder zu schwere Wege vermeiden.",
+        sections: [
+          {
+            heading: "Was eine Levada ist",
+            paragraphs: [
+              "Die ersten Levadas entstanden bald nach der Besiedlung der Insel im 15. Jahrhundert, um die Zuckerrohrfelder im Süden zu bewässern. Die Kanäle sind in den Fels gehauen, führen durch Tunnel und ziehen sich über Hunderte Kilometer: Schätzungen zur Gesamtlänge reichen von 2.000 bis 3.000 km. Sie sind bis heute in Betrieb und liefern Wasser für die Landwirtschaft, Trinkwasser und Strom. Das Levada-System steht auf der Tentativliste des UNESCO-Welterbes.",
+              "Daneben verläuft ein Pfad für die Kanalwärter, den Wanderer nutzen. Die meisten Routen sind fast eben — das Wasser fließt mit geringem Gefälle —, doch stellenweise ist der Pfad schmal und führt über Abgründe.",
+            ],
+          },
+          {
+            heading: "Levada, Vereda und PR-Codes",
+            paragraphs: [
+              "Eine Vereda ist ein Bergpfad statt eines Kanals — etwa der Weg auf den Pico Ruivo. Die offiziellen Wanderwege der Insel tragen einen PR-Code (zum Beispiel PR6 oder PR11). Sie werden vom Naturschutzinstitut IFCN betreut; auf dessen Website steht, welche Wege offen und welche nach Starkregen oder Steinschlag gesperrt sind.",
+              "Gesperrte Wege zu begehen ist verboten und gefährlich. Prüfen Sie den Status am Vortag und am Tag selbst.",
+            ],
+          },
+          {
+            heading: "Die beliebtesten Levadas",
+            paragraphs: [
+              "Die Entfernungen sind offizielle Angaben; bei Streckenwanderungen gelten sie für eine Richtung, der Rückweg kommt hinzu.",
+            ],
+            list: [
+              "Balcões (PR11), Ribeiro Frio: 1,5 km pro Richtung, leicht. Wald und ein Aussichtspunkt auf das Zentralgebirge — gut für Kinder.",
+              "25 Fontes und Risco-Wasserfall (PR6 und PR6.1), Rabaçal: 4,3 km und 3 km pro Richtung, mittel. Ein Becken, gespeist von Dutzenden Rinnsalen am Fels. Es gilt eine Einbahnregelung; prüfen Sie sie vorab.",
+              "Caldeirão Verde (PR9), Queimadas bei Santana: 8,7 km pro Richtung, anspruchsvoll. Tunnel, nasse Abschnitte und am Ende ein etwa 100 Meter hoher Wasserfall — Taschenlampe mitnehmen.",
+              "Levada do Rei (PR18), São Jorge: 5,3 km pro Richtung, mittel. Stiller Lorbeerwald im Norden, weniger Menschen als auf den bekannten Wegen.",
+              "Levada do Furado (PR10), Ribeiro Frio bis Portela: 11 km, mittel bis anspruchsvoll. Lange Waldwanderung; Transport vom anderen Ende nötig.",
+              "Levada da Azenha (PR23), Caniço: 1,3 km, leicht. Kurzer Spaziergang nicht weit von Funchal.",
+            ],
+          },
+          {
+            heading: "Eine passende Route wählen",
+            paragraphs: [
+              "Wenn Sie mit Kindern wandern oder selten wandern, beginnen Sie mit Balcões oder den kurzen Routen in Rabaçal. Für 25 Fontes braucht man drei bis vier Stunden, mit Ab- und Aufstieg vom Parkplatz. Caldeirão Verde ist ein ganzer Tag mit Tunneln und ausgesetzten Stellen — nur wenn Sie trittsicher und schwindelfrei sind.",
+              "Achten Sie nicht nur auf Kilometer: Ein kurzer Weg kann steil und eine lange Levada eben sein. Im Zweifel schreiben Sie Pavel Ihre Erfahrung und das Alter der Gruppe — er schlägt eine Route vor.",
+            ],
+          },
+          {
+            heading: "Zugang zu den Wegen: Gebühren und Buchung",
+            paragraphs: [
+              "Für PR-Routen fällt eine Zugangsgebühr an, die vorab online auf dem Portal SIMplifica bezahlt wird. 2026 sind es 4,50 € pro Person. Ab dem 1. April 2027 sind es je nach Route 7,50 €, 15 € oder 18 €. Einwohner Madeiras zahlen nichts. Details zu Preisen und Bezahlung finden Sie in unserem eigenen Artikel über die Wandergebühren.",
+            ],
+          },
+          {
+            heading: "Sicher auf den Levadas",
+            paragraphs: [],
+            list: [
+              "Prüfen Sie den Wegstatus auf der IFCN-Website und die Vorhersage für die Region — nach Starkregen werden Routen gesperrt.",
+              "Starten Sie morgens: Mittags ziehen in den Bergen oft Wolken auf, und Parkplätze an beliebten Wegen sind voll.",
+              "Nehmen Sie Wasser, einen Snack, eine Taschenlampe für Tunnel und eine Regenjacke mit.",
+              "Bleiben Sie auf dem Weg und klettern Sie nicht für Fotos über Absperrungen.",
+              "Im Notfall 112 anrufen und den Wegcode nennen.",
+            ],
+          },
+          {
+            heading: "Hin- und Rückweg",
+            paragraphs: [
+              "Viele Levadas sind Streckenwanderungen: Sie beginnen an einem Ort und enden an einem anderen. Busse zu den Startpunkten fahren selten, Taxis sind in den Bergen schwer zu finden. Meist geht man hin und zurück oder lässt ein Auto am Ende warten.",
+              "Bei einer Tour mit Pavel bringt Sie das Auto zum Start und holt Sie dort ab, wo Sie ankommen; die Route wählt er am Tag selbst — dort, wo es trocken und der Weg offen ist.",
+            ],
+          },
+        ],
+        cta: "Möchten Sie eine Levada gehen, ohne sich um Transport und Wetter zu kümmern? Schreiben Sie, wie viele Sie sind und welche Erfahrung Sie haben — Pavel schlägt Route und Zeit vor.",
+      },
+      fr: {
+        title:
+          "Les levadas de Madère : ce que c'est, les meilleurs itinéraires, les droits d'accès et comment choisir",
+        seoTitle: "Levadas de Madère : meilleures randonnées et conseils",
+        description:
+          "Ce que sont les levadas de Madère, les itinéraires les plus populaires — Balcões, 25 Fontes, Caldeirão Verde, Levada do Rei —, quel niveau choisir, comment payer l'accès et revenir à la voiture.",
+        lead: "Les levadas sont d'étroits canaux qui acheminent depuis des siècles l'eau du nord humide de Madère vers le sud sec. Des sentiers d'entretien les longent, et ce sont aujourd'hui les principales randonnées de l'île : à travers la forêt de lauriers, vers des cascades, au bord des gorges. Voici quoi choisir, combien cela coûte et comment éviter un sentier fermé ou trop difficile.",
+        sections: [
+          {
+            heading: "Qu'est-ce qu'une levada",
+            paragraphs: [
+              "Les premières levadas ont été construites peu après le peuplement de l'île au XVe siècle, pour irriguer les champs de canne à sucre du sud. Les canaux sont taillés dans la roche, traversent des tunnels et s'étendent sur des centaines de kilomètres : selon les estimations, leur longueur totale va de 2 000 à 3 000 km. Ils fonctionnent toujours et fournissent de l'eau pour l'agriculture, l'eau potable et l'électricité. Le réseau des levadas figure sur la liste indicative du patrimoine mondial de l'UNESCO.",
+              "Un sentier pour les gardiens du canal le longe : c'est celui qu'empruntent les randonneurs. La plupart des itinéraires sont presque plats — l'eau suit une faible pente —, mais par endroits le sentier est étroit et longe un à-pic.",
+            ],
+          },
+          {
+            heading: "Levada, vereda et codes PR",
+            paragraphs: [
+              "Une vereda est un sentier de montagne et non un canal — la montée au Pico Ruivo en est une. Les itinéraires officiels de l'île portent un code PR (par exemple PR6 ou PR11). Ils sont entretenus par l'IFCN, l'institut de conservation de la nature, dont le site indique quels sentiers sont ouverts et lesquels sont fermés après de fortes pluies ou des éboulements.",
+              "Emprunter un sentier fermé est interdit et dangereux. Vérifiez son statut la veille et le jour même.",
+            ],
+          },
+          {
+            heading: "Les levadas les plus populaires",
+            paragraphs: [
+              "Distances officielles ; pour les itinéraires linéaires, elles sont données pour un aller, ajoutez le retour.",
+            ],
+            list: [
+              "Balcões (PR11), Ribeiro Frio : 1,5 km aller, facile. Forêt et belvédère sur les montagnes centrales — idéal avec des enfants.",
+              "25 Fontes et cascade du Risco (PR6 et PR6.1), Rabaçal : 4,3 km et 3 km aller, moyen. Un bassin alimenté par des dizaines de filets d'eau sur la roche. Un sens de circulation unique s'applique : vérifiez-le à l'avance.",
+              "Caldeirão Verde (PR9), Queimadas près de Santana : 8,7 km aller, difficile. Tunnels, passages humides et une cascade d'environ 100 mètres au bout — prenez une lampe.",
+              "Levada do Rei (PR18), São Jorge : 5,3 km aller, moyen. Forêt de lauriers paisible au nord, moins fréquentée que les sentiers célèbres.",
+              "Levada do Furado (PR10), de Ribeiro Frio à Portela : 11 km, moyen à difficile. Longue marche en forêt ; il faut un transport depuis l'autre extrémité.",
+              "Levada da Azenha (PR23), Caniço : 1,3 km, facile. Courte balade non loin de Funchal.",
+            ],
+          },
+          {
+            heading: "Choisir un itinéraire à sa mesure",
+            paragraphs: [
+              "Si vous marchez avec des enfants ou randonnez rarement, commencez par Balcões ou les courts itinéraires de Rabaçal. Les 25 Fontes demandent trois à quatre heures de marche, avec une descente et une remontée depuis le parking. Le Caldeirão Verde est une journée entière avec tunnels et passages exposés — à faire si vous avez le pied sûr et pas le vertige.",
+              "Ne regardez pas que les kilomètres : un sentier court peut être raide et une longue levada plate. En cas de doute, indiquez à Pavel votre expérience et l'âge des participants : il vous proposera un itinéraire.",
+            ],
+          },
+          {
+            heading: "Accès aux sentiers : droits et réservation",
+            paragraphs: [
+              "Les itinéraires PR sont soumis à un droit d'accès, payé à l'avance en ligne sur le portail SIMplifica. En 2026, il est de 4,50 € par personne. À partir du 1er avril 2027, il sera de 7,50 €, 15 € ou 18 € selon l'itinéraire. Les résidents de Madère ne paient pas. Tous les détails sur les prix et le paiement figurent dans notre article dédié aux droits d'accès.",
+            ],
+          },
+          {
+            heading: "Sécurité sur les levadas",
+            paragraphs: [],
+            list: [
+              "Vérifiez le statut du sentier sur le site de l'IFCN et la météo de la zone — les itinéraires ferment après de fortes pluies.",
+              "Partez le matin : en montagne, les nuages montent souvent vers midi, et les parkings des sentiers populaires se remplissent.",
+              "Prenez de l'eau, un en-cas, une lampe pour les tunnels et une veste imperméable.",
+              "Restez sur le sentier et ne franchissez pas les barrières pour une photo.",
+              "En cas d'urgence, appelez le 112 et indiquez le code du sentier.",
+            ],
+          },
+          {
+            heading: "Aller et revenir",
+            paragraphs: [
+              "Beaucoup de levadas sont linéaires : elles commencent à un endroit et finissent à un autre. Les bus vers les départs sont rares et les taxis difficiles à trouver en montagne. On fait donc souvent un aller-retour ou l'on prévoit une voiture à l'arrivée.",
+              "Lors d'une excursion avec Pavel, la voiture vous dépose au départ et vous reprend à l'arrivée, et il choisit l'itinéraire le jour même — là où il fait sec et où le sentier est ouvert.",
+            ],
+          },
+        ],
+        cta: "Envie de marcher le long d'une levada sans vous soucier du transport ni de la météo ? Dites-nous combien vous êtes et votre expérience — Pavel vous proposera un itinéraire et un horaire.",
+      },
+      uk: {
+        title: "Левади Мадейри: що це, найкращі маршрути, збори і як обрати прогулянку",
+        seoTitle: "Левади Мадейри: найкращі маршрути й поради",
+        description:
+          "Що таке левади Мадейри, які маршрути найпопулярніші — Балкойнш, 25 джерел, Калдейран-Верде, Левада-ду-Рей, — який рівень складності обрати, як оплатити вхід і повернутися до машини.",
+        lead: "Левади — вузькі канали, які століттями несуть воду з вологої півночі Мадейри на сухий південь. Уздовж них ідуть службові стежки, і сьогодні це головні піші маршрути острова: крізь лавровий ліс, до водоспадів, краєм ущелин. Розберемо, що обрати, скільки це коштує і як не потрапити на закриту чи надто складну стежку.",
+        sections: [
+          {
+            heading: "Що таке левада",
+            paragraphs: [
+              "Перші левади почали будувати невдовзі після заселення острова в XV столітті — вода була потрібна для полів цукрової тростини на півдні. Канали вирубані у скелях, проходять крізь тунелі й тягнуться на сотні кілометрів: за різними оцінками, їхня загальна довжина — від 2 до 3 тисяч кілометрів. Левади досі працюють — дають воду для полів, питну воду й електроенергію. Систему левад внесено до попереднього списку Світової спадщини ЮНЕСКО.",
+              "Уздовж каналу йде стежка для доглядачів, якою й гуляють туристи. Більшість маршрутів майже без перепаду висоти — левада тече з невеликим ухилом, — але подекуди стежка вузька й іде над урвищем.",
+            ],
+          },
+          {
+            heading: "Левада, вереда і код PR",
+            paragraphs: [
+              "Вереда — це гірська стежка, а не канал: такою йдуть, наприклад, на Піку-Руйву. Офіційні піші маршрути острова позначені кодом PR (наприклад, PR6 чи PR11). Їх обслуговує природоохоронний інститут IFCN, і на його сайті видно, які стежки зараз відкриті, а які закриті після злив чи обвалів.",
+              "Ходити закритою стежкою заборонено й небезпечно. Перевіряйте статус маршруту напередодні й у день прогулянки.",
+            ],
+          },
+          {
+            heading: "Найпопулярніші левади",
+            paragraphs: [
+              "Відстані вказано за офіційними даними, для лінійних маршрутів — в один бік, тож зворотний шлях треба додати.",
+            ],
+            list: [
+              "Балкойнш (PR11), Рібейру-Фріу: 1,5 км в один бік, легкий. Ліс і оглядовий майданчик із видом на центральні гори — підходить дітям.",
+              "25 джерел і водоспад Ріску (PR6 і PR6.1), Рабасал: 4,3 км і 3 км в один бік, середній. Озерце з десятками струмків по скелі. На маршруті діє односторонній рух, схему треба дивитися заздалегідь.",
+              "Калдейран-Верде (PR9), Кеймадаш біля Сантани: 8,7 км в один бік, складний. Тунелі, мокрі ділянки й водоспад заввишки близько 100 метрів наприкінці — потрібен ліхтарик.",
+              "Левада-ду-Рей (PR18), Сан-Жорже: 5,3 км в один бік, середній. Тихий лавровий ліс на півночі, людей менше, ніж на популярних стежках.",
+              "Левада-ду-Фураду (PR10), Рібейру-Фріу — Портела: 11 км, середній-складний. Довга лісова прогулянка, потрібен транспорт з іншого кінця.",
+              "Левада-да-Азенья (PR23), Канісу: 1,3 км, легкий. Коротка прогулянка неподалік від Фуншала.",
+            ],
+          },
+          {
+            heading: "Як обрати маршрут до снаги",
+            paragraphs: [
+              "Якщо ви гуляєте з дітьми або рідко ходите пішки, почніть із Балкойнш або коротких маршрутів Рабасала. Для 25 джерел потрібно години три-чотири на ногах і спуск-підйом від парковки. Калдейран-Верде — цілий день, тунелі й ділянки над урвищем, туди варто йти, якщо ви впевнено ходите стежками й не боїтеся висоти.",
+              "Дивіться не лише на кілометри: коротка стежка може бути крутою, а довга левада — рівною. Якщо сумніваєтеся, напишіть Павлу свій досвід і вік учасників — він підбере маршрут.",
+            ],
+          },
+          {
+            heading: "Вхід на стежки: збори та бронювання",
+            paragraphs: [
+              "За вхід на маршрути PR стягується збір, його оплачують заздалегідь онлайн на порталі SIMplifica. У 2026 році — 4,50 € з особи. З 1 квітня 2027 року — 7,50 €, 15 € або 18 € залежно від маршруту. Мешканці Мадейри не платять. Докладно про ціни й оплату — в окремій статті про збори на стежках.",
+            ],
+          },
+          {
+            heading: "Безпека на левадах",
+            paragraphs: [],
+            list: [
+              "Перевіряйте статус стежки на сайті IFCN і прогноз погоди по району — після сильних дощів маршрути закривають.",
+              "Виходьте зранку: до обіду в горах частіше збираються хмари, а парковки біля популярних маршрутів заповнюються.",
+              "Беріть воду, перекус, ліхтарик для тунелів і непромокальну куртку.",
+              "Не сходьте зі стежки й не заходьте за огорожі заради фото.",
+              "У надзвичайній ситуації телефонуйте 112 і повідомте код маршруту.",
+            ],
+          },
+          {
+            heading: "Як дістатися й повернутися",
+            paragraphs: [
+              "Багато левад лінійні: починаються в одному місці, а закінчуються в іншому. Автобуси до початку стежок ходять рідко, таксі в горах знайти важко. Зазвичай обирають маршрут туди й назад або домовляються, щоб машина чекала на виході зі стежки.",
+              "На екскурсії з Павлом машина привозить до початку маршруту й забирає там, де ви закінчили, а сам маршрут він обирає в день прогулянки — там, де сухо і стежка відкрита.",
+            ],
+          },
+        ],
+        cta: "Хочете пройти леваду без клопоту з дорогою та погодою? Напишіть, скільки вас і який у вас досвід, — Павло запропонує маршрут і час.",
+      },
+      be: {
+        title: "Левады Мадэйры: што гэта, лепшыя маршруты, зборы і як выбраць прагулку",
+        seoTitle: "Левады Мадэйры: лепшыя маршруты і парады",
+        description:
+          "Што такое левады Мадэйры, якія маршруты самыя папулярныя — Балкойнш, 25 крыніц, Калдэйран-Вердэ, Левада-ду-Рэй, — які ўзровень складанасці выбраць, як аплаціць уваход і вярнуцца да машыны.",
+        lead: "Левады — вузкія каналы, якія стагоддзямі нясуць ваду з вільготнай поўначы Мадэйры на сухі поўдзень. Уздоўж іх ідуць службовыя сцежкі, і сёння гэта галоўныя пешыя маршруты вострава: праз лаўровы лес, да вадаспадаў, па краі цяснін. Разбяромся, што выбраць, колькі гэта каштуе і як не трапіць на зачыненую ці занадта складаную сцежку.",
+        sections: [
+          {
+            heading: "Што такое левада",
+            paragraphs: [
+              "Першыя левады пачалі будаваць неўзабаве пасля засялення вострава ў XV стагоддзі — вада была патрэбная для палёў цукровага трыснягу на поўдні. Каналы высечаныя ў скалах, праходзяць праз тунэлі і цягнуцца на сотні кіламетраў: па розных ацэнках, іх агульная даўжыня — ад 2 да 3 тысяч кіламетраў. Левады дагэтуль працуюць — даюць ваду для палёў, пітную ваду і электраэнергію. Сістэма левад унесена ў папярэдні спіс Сусветнай спадчыны ЮНЕСКА.",
+              "Уздоўж канала ідзе сцежка для даглядчыкаў, па якой і гуляюць турысты. Большасць маршрутаў амаль без перападу вышыні — левада цячэ з невялікім ухілам, — але месцамі сцежка вузкая і ідзе над абрывам.",
+            ],
+          },
+          {
+            heading: "Левада, верэда і код PR",
+            paragraphs: [
+              "Верэда — гэта горная сцежка, а не канал: па такой ідуць, напрыклад, на Піку-Руйву. Афіцыйныя пешыя маршруты вострава пазначаныя кодам PR (напрыклад, PR6 ці PR11). Іх абслугоўвае прыродаахоўны інстытут IFCN, і на яго сайце відаць, якія сцежкі зараз адкрытыя, а якія зачыненыя пасля залеваў ці абвалаў.",
+              "Хадзіць па зачыненай сцежцы забаронена і небяспечна. Правярайце статус маршруту напярэдадні і ў дзень прагулкі.",
+            ],
+          },
+          {
+            heading: "Самыя папулярныя левады",
+            paragraphs: [
+              "Адлегласці пазначаныя паводле афіцыйных даных, у лінейных маршрутаў — у адзін бок, таму зваротны шлях трэба дадаць.",
+            ],
+            list: [
+              "Балкойнш (PR11), Рыбейру-Фрыу: 1,5 км у адзін бок, лёгкі. Лес і аглядная пляцоўка з відам на цэнтральныя горы — падыходзіць дзецям.",
+              "25 крыніц і вадаспад Рыску (PR6 і PR6.1), Рабасал: 4,3 км і 3 км у адзін бок, сярэдні. Азярцо з дзясяткамі ручаёў па скале. На маршруце дзейнічае аднабаковы рух, схему трэба глядзець загадзя.",
+              "Калдэйран-Вердэ (PR9), Кеймадаш каля Сантаны: 8,7 км у адзін бок, складаны. Тунэлі, мокрыя ўчасткі і вадаспад вышынёй каля 100 метраў у канцы — патрэбны ліхтарык.",
+              "Левада-ду-Рэй (PR18), Сан-Жоржы: 5,3 км у адзін бок, сярэдні. Ціхі лаўровы лес на поўначы, людзей менш, чым на папулярных сцежках.",
+              "Левада-ду-Фураду (PR10), Рыбейру-Фрыу — Портэла: 11 км, сярэдні-складаны. Доўгая лясная прагулка, патрэбны транспарт з другога канца.",
+              "Левада-да-Азэнья (PR23), Канісу: 1,3 км, лёгкі. Кароткая прагулка непадалёк ад Фуншала.",
+            ],
+          },
+          {
+            heading: "Як выбраць маршрут па сілах",
+            paragraphs: [
+              "Калі вы гуляеце з дзецьмі або рэдка ходзіце пешшу, пачніце з Балкойнш або кароткіх маршрутаў Рабасала. Для 25 крыніц трэба гадзіны тры-чатыры на нагах і спуск-уздым ад паркоўкі. Калдэйран-Вердэ — цэлы дзень, тунэлі і ўчасткі над абрывам, туды варта ісці, калі вы ўпэўнена ходзіце па сцежках і не баіцеся вышыні.",
+              "Глядзіце не толькі на кіламетры: кароткая сцежка можа быць крутой, а доўгая левада — роўнай. Калі сумняваецеся, напішыце Паўлу свой досвед і ўзрост удзельнікаў — ён падбярэ маршрут.",
+            ],
+          },
+          {
+            heading: "Уваход на сцежкі: зборы і браніраванне",
+            paragraphs: [
+              "За ўваход на маршруты PR спаганяецца збор, яго аплачваюць загадзя анлайн на партале SIMplifica. У 2026 годзе — 4,50 € з чалавека. З 1 красавіка 2027 года — 7,50 €, 15 € або 18 € у залежнасці ад маршруту. Жыхары Мадэйры не плацяць. Падрабязна пра цэны і аплату — у асобным артыкуле пра зборы на сцежках.",
+            ],
+          },
+          {
+            heading: "Бяспека на левадах",
+            paragraphs: [],
+            list: [
+              "Правярайце статус сцежкі на сайце IFCN і прагноз надвор’я па раёне — пасля моцных дажджоў маршруты зачыняюць.",
+              "Выходзьце раніцай: да абеду ў гарах часцей збіраюцца аблокі, а паркоўкі каля папулярных маршрутаў запаўняюцца.",
+              "Бярыце ваду, перакус, ліхтарык для тунэляў і непрамакальную куртку.",
+              "Не сыходзьце са сцежкі і не заходзьце за агароджы дзеля фота.",
+              "У экстранай сітуацыі тэлефануйце 112 і паведаміце код маршруту.",
+            ],
+          },
+          {
+            heading: "Як дабрацца і вярнуцца",
+            paragraphs: [
+              "Шмат левад лінейныя: пачынаюцца ў адным месцы, а заканчваюцца ў іншым. Аўтобусы да пачатку сцежак ходзяць рэдка, таксі ў гарах знайсці цяжка. Звычайна выбіраюць маршрут туды і назад або дамаўляюцца, каб машына чакала на выхадзе са сцежкі.",
+              "На экскурсіі з Паўлам машына прывозіць да пачатку маршруту і забірае там, дзе вы скончылі, а сам маршрут ён выбірае ў дзень прагулкі — там, дзе суха і сцежка адкрытая.",
+            ],
+          },
+        ],
+        cta: "Хочаце прайсці леваду без клопату пра дарогу і надвор’е? Напішыце, колькі вас і які ў вас досвед, — Павел прапануе маршрут і час.",
+      },
+    },
+  },
 ];
 
 export function getArticle(slug: string) {

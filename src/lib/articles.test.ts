@@ -6,7 +6,7 @@ import { articles } from "./articles.ts";
 const languages = ["en", "de", "fr", "be", "uk", "ru"] as const;
 
 test("every article is complete in all six languages with matching structure", () => {
-  assert.equal(articles.length, 15);
+  assert.equal(articles.length, 16);
   for (const article of articles) {
     const sectionCount = article.copy.ru.sections.length;
     for (const lang of languages) {
@@ -68,4 +68,14 @@ test("weather article matches IPMA Funchal normals", () => {
   assert.equal(months.length, 12);
   assert.ok(months[0]?.includes("20 °C") && months[0]?.includes("14 °C"));
   assert.ok(months[7]?.includes("27 °C") && months[7]?.includes("21 °C"));
+});
+
+test("levada guide matches the trail fee rules and links to levada tours", () => {
+  const levadas = articles.find((a) => a.slug === "madeira-levada-walks-guide");
+  assert.ok(levadas);
+  assert.ok(levadas.relatedTours.includes("levada-25-fontes"));
+  const ru = JSON.stringify(levadas.copy.ru);
+  for (const value of ["4,50 €", "7,50 €", "15 €", "18 €", "SIMplifica", "IFCN", "PR11", "PR9"]) {
+    assert.ok(ru.includes(value), value);
+  }
 });
