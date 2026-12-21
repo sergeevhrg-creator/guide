@@ -1,3 +1,4 @@
+import { RouteCollections, TopRoutes } from "@/components/HomeRoutes";
 import { GuideDownload } from "@/components/GuideDownload";
 import { localizedSeoLinks } from "@/lib/seo";
 import { createFileRoute, Link } from "@tanstack/react-router";
@@ -16,13 +17,12 @@ import { CONTACTS, contactUrl, QUICK_INQUIRY } from "@/lib/contacts";
 import { pavelImages } from "@/lib/poster-assets";
 import { imageCredits } from "@/lib/image-credits";
 import { mosaicContent } from "@/lib/mosaic-content";
-import { salesTours, type SalesTour } from "@/lib/sales";
+import type { SalesTour } from "@/lib/sales";
 import { salesCopy } from "@/lib/sales-copy";
 import { pavelIntroductionRu } from "@/lib/sales-editorial";
 import {
   SalesTourCard,
   TourDetailsDialog,
-  featuredTourIds,
   transportNote,
   introduction,
   introductionTitle,
@@ -176,9 +176,6 @@ function HomePage() {
       document.removeEventListener("pointerdown", closeOnPointerDown);
     };
   }, [mobileNavOpen]);
-  const featured = featuredTourIds
-    .map((id) => salesTours.find((x) => x.id === id))
-    .filter((x): x is SalesTour => x !== undefined);
   const programs = [t.products[2], t.products[1]].filter((p) => p !== undefined);
   const openRequest = useOpenRequest("home");
   function openOrder(title?: string, from = "home") {
@@ -474,6 +471,8 @@ function HomePage() {
           </div>
         </section>
 
+        <TopRoutes onDiscuss={(title) => openOrder(title, "home_top_routes")} />
+
         <section id="pavel" className="scroll-mt-20 bg-background py-16 sm:py-24">
           <div className="mx-auto grid max-w-6xl items-start gap-8 px-4 sm:px-6 lg:grid-cols-12 lg:gap-10 lg:px-8">
             <div className="grid gap-3 lg:col-span-5">
@@ -609,18 +608,11 @@ function HomePage() {
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <SectionHeading label={t.catalogLabel} title={t.catalogTitle} />
             <p className="mt-5 max-w-3xl leading-7 text-muted-foreground">{t.catalogIntro}</p>
-            <div
-              data-sales-grid
-              className="mt-10 grid grid-cols-1 items-stretch gap-6 md:grid-cols-2 auto-rows-fr"
-            >
-              {featured.map((tour) => (
-                <SalesTourCard
-                  key={tour.id}
-                  tour={tour}
-                  onDetails={() => setSelectedTour(tour)}
-                  onDiscuss={(title) => openOrder(title, "home_catalog")}
-                />
-              ))}
+            <div className="mt-10">
+              <RouteCollections
+                onDiscuss={(title) => openOrder(title, "home_catalog")}
+                onDetails={(tour) => setSelectedTour(tour)}
+              />
             </div>
             <CustomRouteOffer
               className="mt-6"
