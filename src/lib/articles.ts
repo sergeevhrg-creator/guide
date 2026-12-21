@@ -6350,6 +6350,518 @@ export const articles: Article[] = [
       },
     },
   },
+  {
+    slug: "madeira-weather-by-month",
+    updated: "2026-12-21",
+    imageId: "own-pico-arieiro",
+    relatedTours: ["sunrise", "east-north", "family-west", "whole-island"],
+    sources: [
+      {
+        label: "IPMA — Climate normals 1991–2020, Funchal station (PDF)",
+        url: "https://www.ipma.pt/bin/file.data/climate-normal/cn_91-20_FUNCHAL.pdf",
+      },
+      {
+        label: "IPMA — Climate bulletin, Madeira, February 2026 (PDF)",
+        url: "https://www.ipma.pt/resources.www/docs/im.publicacoes/edicoes.online/20260317/kmcCogIZSlckPMvCGHJD/cli_20260201_20260228_pcl_mm_md_pt.pdf",
+      },
+      {
+        label: "IPMA — Climate bulletin summary, Madeira, March 2026 (PDF)",
+        url: "https://www.ipma.pt/pt/media/noticias/documentos/2026/Resumo_RAMadeira_marco_2026.pdf",
+      },
+      {
+        label: "weather2travel — Sea temperature in Funchal by month",
+        url: "https://weather2travel.com/madeira/climate/?Units=0",
+      },
+    ],
+    copy: {
+      ru: {
+        title: "Погода на Мадейре по месяцам: температура, вода, дожди и что взять с собой",
+        seoTitle: "Погода на Мадейре по месяцам: температура воздуха и воды",
+        description:
+          "Какая погода на Мадейре в каждом месяце: температура днём и ночью, вода, дождливые дни. Чем отличаются юг, север и горы, какая Мадейра зимой, когда лучше ехать и что взять с собой.",
+        lead: "На Мадейре нет резкой смены сезонов: в Фуншале зимой днём около 20 °C, летом — около 26 °C. Но остров гористый, и погода в один и тот же день сильно отличается на юге, на севере и на вершинах. Здесь — средние данные по месяцам от португальской метеослужбы IPMA и практические советы, как планировать поездки.",
+        sections: [
+          {
+            heading: "Климат Мадейры коротко",
+            paragraphs: [
+              "Средняя температура в Фуншале за год — 20 °C. Самый прохладный месяц — февраль, самый тёплый — август, разница между ними всего около 7 градусов. Почти все дожди приходятся на период с октября по март, а с июня по август их почти нет.",
+              "Важнее сезона — где вы находитесь. Южный берег с Фуншалом закрыт горами от северных ветров и самый сухой и тёплый. Север прохладнее и влажнее, а на высоте 1500–1800 метров даже летом бывает холодно.",
+            ],
+          },
+          {
+            heading: "Погода в Фуншале по месяцам",
+            paragraphs: [
+              "Температура воздуха и осадки — средние значения IPMA за 1991–2020 годы, температура воды — средняя по многолетним наблюдениям.",
+            ],
+            list: [
+              "Январь: днём 20 °C, ночью 14 °C, вода около 18 °C, дождь примерно 6 дней в месяц.",
+              "Февраль: днём 20 °C, ночью 14 °C, вода около 18 °C, дождь около 6 дней.",
+              "Март: днём 21 °C, ночью 14 °C, вода около 18 °C, дождь около 6 дней.",
+              "Апрель: днём 21 °C, ночью 15 °C, вода около 18 °C, дождь около 5 дней.",
+              "Май: днём 22 °C, ночью 16 °C, вода около 19 °C, дождь около 3 дней.",
+              "Июнь: днём 24 °C, ночью 18 °C, вода около 21 °C, дождь около 1 дня.",
+              "Июль: днём 25 °C, ночью 20 °C, вода около 22 °C, дождей почти нет.",
+              "Август: днём 27 °C, ночью 21 °C, вода около 23 °C, дождей почти нет.",
+              "Сентябрь: днём 27 °C, ночью 20 °C, вода около 24 °C, дождь около 3 дней.",
+              "Октябрь: днём 25 °C, ночью 19 °C, вода около 23 °C, дождь около 7 дней.",
+              "Ноябрь: днём 23 °C, ночью 17 °C, вода около 21 °C, дождь около 7 дней.",
+              "Декабрь: днём 21 °C, ночью 16 °C, вода около 20 °C, дождь около 9 дней — самый дождливый месяц.",
+            ],
+          },
+          {
+            heading: "Юг, север и горы: три разные погоды",
+            paragraphs: [
+              "На севере, в Сантане или Порту-Монише, обычно на 3–4 градуса прохладнее, чем в Фуншале, и дожди идут чаще. Зато там самые зелёные леса и водопады.",
+              "В горах у Пику-ду-Арейру средняя ночная температура в феврале — около 2–3 °C, зимой бывает иней и даже снег. Часто вершины поднимаются над облаками: внизу пасмурно, а наверху солнце. Бывает и наоборот — на перевалах туман, хотя на побережье ясно.",
+              "Поэтому прогноз «дождь на Мадейре» мало что значит: почти всегда на острове есть место, где сухо. Важно смотреть погоду по районам и выбирать маршрут под неё в день поездки.",
+            ],
+          },
+          {
+            heading: "Мадейра зимой",
+            paragraphs: [
+              "С декабря по февраль в Фуншале днём 20–21 °C, ночью около 14–16 °C. Дождь идёт примерно 6–9 дней в месяц, обычно это ливни на несколько часов, а не затяжная непогода. Зимой проходят Рождество с огнями по всему Фуншалу, новогодний фейерверк и карнавал.",
+              "Купаться в океане зимой можно, если вы привыкли к прохладной воде: около 18 °C. Удобнее всего — в природных и городских бассейнах с морской водой.",
+              "Зимой чаще дуют сильные ветра, и в такие дни самолёты в аэропорту Мадейры иногда не могут сесть и уходят на запасной аэродром. Оставляйте запас в день вылета и не планируйте пересадки впритык.",
+            ],
+          },
+          {
+            heading: "Когда лучше ехать",
+            paragraphs: [],
+            list: [
+              "Для пеших маршрутов и левад — апрель–июнь и сентябрь–октябрь: тепло, но не жарко, и дождей меньше, чем зимой.",
+              "Для купания — с июля по октябрь, когда вода прогревается до 22–24 °C.",
+              "Для цветов — апрель и май, в это время проходит Праздник цветов.",
+              "Чтобы было меньше туристов — январь (после праздников) и ноябрь.",
+            ],
+          },
+          {
+            heading: "Что взять с собой",
+            paragraphs: [],
+            list: [
+              "Одежду слоями: утром на побережье тепло, а через час в горах может быть на 10 градусов холоднее.",
+              "Лёгкую непромокаемую куртку в любой сезон — на севере и в горах она пригодится даже летом.",
+              "Тёплую куртку, шапку и перчатки, если едете встречать рассвет на Пику-ду-Арейру: до восхода там бывает около нуля.",
+              "Закрытую обувь с хорошей подошвой для левад: тропы бывают мокрыми и скользкими.",
+              "Солнцезащитный крем: солнце сильное круглый год, особенно на высоте.",
+            ],
+          },
+          {
+            heading: "Как подстроиться под погоду на месте",
+            paragraphs: [
+              "Утром смотрите прогноз IPMA по районам и веб-камеры на перевалах и вершинах — по ним видно, есть ли облака у Пику-ду-Арейру. Если на севере дождь, день лучше провести на юге или на западе, и наоборот.",
+              "На частной экскурсии маршрут можно поменять в то же утро: Павел смотрит погоду и камеры и предлагает, в какую сторону ехать, чтобы день прошёл под солнцем.",
+            ],
+          },
+        ],
+        cta: "Напишите даты поездки — Павел подскажет, какие маршруты лучше подходят под погоду в это время года, и поменяет программу в день поездки, если погода изменится.",
+      },
+      en: {
+        title: "Madeira weather by month: temperatures, sea, rain and what to pack",
+        seoTitle: "Madeira Weather by Month: Air and Sea Temperatures",
+        description:
+          "What the weather is like on Madeira each month: day and night temperatures, sea temperature, rainy days. How the south, north and mountains differ, Madeira in winter, the best time to go and what to pack.",
+        lead: "Madeira has no sharp seasons: Funchal sees about 20 °C during the day in winter and about 26 °C in summer. But the island is mountainous, and on the same day the weather on the south coast, the north coast and the peaks can be completely different. Here are the monthly averages from IPMA, Portugal's weather service, and practical tips for planning your days.",
+        sections: [
+          {
+            heading: "Madeira's climate in brief",
+            paragraphs: [
+              "The average annual temperature in Funchal is 20 °C. The coolest month is February and the warmest is August, only about 7 degrees apart. Almost all the rain falls between October and March, and June to August is nearly dry.",
+              "Where you are matters more than the season. The south coast around Funchal is sheltered from northern winds by the mountains and is the driest and warmest. The north is cooler and wetter, and at 1,500–1,800 metres it can be cold even in summer.",
+            ],
+          },
+          {
+            heading: "Funchal weather by month",
+            paragraphs: [
+              "Air temperatures and rainfall are IPMA averages for 1991–2020; sea temperatures are long-term averages.",
+            ],
+            list: [
+              "January: 20 °C by day, 14 °C at night, sea about 18 °C, rain on about 6 days a month.",
+              "February: 20 °C by day, 14 °C at night, sea about 18 °C, rain on about 6 days.",
+              "March: 21 °C by day, 14 °C at night, sea about 18 °C, rain on about 6 days.",
+              "April: 21 °C by day, 15 °C at night, sea about 18 °C, rain on about 5 days.",
+              "May: 22 °C by day, 16 °C at night, sea about 19 °C, rain on about 3 days.",
+              "June: 24 °C by day, 18 °C at night, sea about 21 °C, rain on about 1 day.",
+              "July: 25 °C by day, 20 °C at night, sea about 22 °C, almost no rain.",
+              "August: 27 °C by day, 21 °C at night, sea about 23 °C, almost no rain.",
+              "September: 27 °C by day, 20 °C at night, sea about 24 °C, rain on about 3 days.",
+              "October: 25 °C by day, 19 °C at night, sea about 23 °C, rain on about 7 days.",
+              "November: 23 °C by day, 17 °C at night, sea about 21 °C, rain on about 7 days.",
+              "December: 21 °C by day, 16 °C at night, sea about 20 °C, rain on about 9 days — the wettest month.",
+            ],
+          },
+          {
+            heading: "South, north and mountains: three kinds of weather",
+            paragraphs: [
+              "In the north, in Santana or Porto Moniz, it is usually 3–4 degrees cooler than in Funchal and it rains more often. That is also why the north has the greenest forests and the waterfalls.",
+              "In the mountains around Pico do Areeiro the average February night is about 2–3 °C, and in winter there can be frost and even snow. The peaks often rise above the clouds: grey below, sunshine on top. It also works the other way — fog on the passes while the coast is clear.",
+              "So a forecast of 'rain on Madeira' says little: there is almost always a dry part of the island. Check the forecast by area and choose the route on the day.",
+            ],
+          },
+          {
+            heading: "Madeira in winter",
+            paragraphs: [
+              "From December to February Funchal has 20–21 °C by day and about 14–16 °C at night. It rains on roughly 6–9 days a month, usually showers lasting a few hours rather than days of bad weather. Winter brings Christmas lights all over Funchal, the New Year fireworks and the carnival.",
+              "Swimming in the ocean in winter is possible if you are used to cool water: about 18 °C. Natural rock pools and seawater lidos are the most comfortable places.",
+              "Strong winds are more common in winter, and on those days planes sometimes cannot land at Madeira airport and divert. Leave some slack on your departure day and avoid tight connections.",
+            ],
+          },
+          {
+            heading: "When to go",
+            paragraphs: [],
+            list: [
+              "For hiking and levadas — April to June and September to October: warm but not hot, with less rain than in winter.",
+              "For swimming — July to October, when the sea warms to 22–24 °C.",
+              "For flowers — April and May, when the Flower Festival takes place.",
+              "For fewer tourists — January (after the holidays) and November.",
+            ],
+          },
+          {
+            heading: "What to pack",
+            paragraphs: [],
+            list: [
+              "Layers: it is warm on the coast in the morning, and an hour later in the mountains it can be 10 degrees colder.",
+              "A light waterproof jacket in any season — you will use it in the north and in the mountains even in summer.",
+              "A warm jacket, hat and gloves if you go for sunrise on Pico do Areeiro: before dawn it can be around zero.",
+              "Closed shoes with good soles for the levadas: the paths can be wet and slippery.",
+              "Sunscreen: the sun is strong all year, especially at altitude.",
+            ],
+          },
+          {
+            heading: "How to work around the weather on the island",
+            paragraphs: [
+              "In the morning, check the IPMA forecast by area and the webcams on the passes and peaks — they show whether Pico do Areeiro is in cloud. If it rains in the north, spend the day in the south or west, and the other way round.",
+              "On a private tour the route can change the same morning: Pavel checks the weather and the cameras and suggests which side of the island to head for so the day stays sunny.",
+            ],
+          },
+        ],
+        cta: "Send your travel dates — Pavel will suggest which routes suit the weather at that time of year and will adjust the plan on the day if the weather changes.",
+      },
+      de: {
+        title: "Wetter auf Madeira nach Monaten: Temperaturen, Wasser, Regen und Packliste",
+        seoTitle: "Madeira Wetter nach Monaten: Luft- und Wassertemperatur",
+        description:
+          "Wie das Wetter auf Madeira in jedem Monat ist: Temperaturen tags und nachts, Wassertemperatur, Regentage. Unterschiede zwischen Süden, Norden und Bergen, Madeira im Winter, beste Reisezeit und Packliste.",
+        lead: "Madeira hat keine ausgeprägten Jahreszeiten: In Funchal sind es im Winter tagsüber etwa 20 °C, im Sommer etwa 26 °C. Die Insel ist aber gebirgig, und am selben Tag kann das Wetter an der Südküste, an der Nordküste und auf den Gipfeln ganz verschieden sein. Hier die Monatsmittel des portugiesischen Wetterdienstes IPMA und praktische Tipps für die Tagesplanung.",
+        sections: [
+          {
+            heading: "Madeiras Klima in Kürze",
+            paragraphs: [
+              "Die Jahresmitteltemperatur in Funchal liegt bei 20 °C. Der kühlste Monat ist der Februar, der wärmste der August — nur etwa 7 Grad Unterschied. Fast der ganze Regen fällt zwischen Oktober und März, von Juni bis August ist es nahezu trocken.",
+              "Wichtiger als die Jahreszeit ist, wo man sich befindet. Die Südküste um Funchal ist durch die Berge vor Nordwinden geschützt und am trockensten und wärmsten. Der Norden ist kühler und feuchter, und auf 1.500–1.800 Metern kann es selbst im Sommer kalt sein.",
+            ],
+          },
+          {
+            heading: "Wetter in Funchal nach Monaten",
+            paragraphs: [
+              "Lufttemperatur und Niederschlag sind IPMA-Mittelwerte 1991–2020, die Wassertemperatur ist ein langjähriges Mittel.",
+            ],
+            list: [
+              "Januar: tagsüber 20 °C, nachts 14 °C, Wasser etwa 18 °C, an etwa 6 Tagen im Monat Regen.",
+              "Februar: tagsüber 20 °C, nachts 14 °C, Wasser etwa 18 °C, etwa 6 Regentage.",
+              "März: tagsüber 21 °C, nachts 14 °C, Wasser etwa 18 °C, etwa 6 Regentage.",
+              "April: tagsüber 21 °C, nachts 15 °C, Wasser etwa 18 °C, etwa 5 Regentage.",
+              "Mai: tagsüber 22 °C, nachts 16 °C, Wasser etwa 19 °C, etwa 3 Regentage.",
+              "Juni: tagsüber 24 °C, nachts 18 °C, Wasser etwa 21 °C, etwa 1 Regentag.",
+              "Juli: tagsüber 25 °C, nachts 20 °C, Wasser etwa 22 °C, fast kein Regen.",
+              "August: tagsüber 27 °C, nachts 21 °C, Wasser etwa 23 °C, fast kein Regen.",
+              "September: tagsüber 27 °C, nachts 20 °C, Wasser etwa 24 °C, etwa 3 Regentage.",
+              "Oktober: tagsüber 25 °C, nachts 19 °C, Wasser etwa 23 °C, etwa 7 Regentage.",
+              "November: tagsüber 23 °C, nachts 17 °C, Wasser etwa 21 °C, etwa 7 Regentage.",
+              "Dezember: tagsüber 21 °C, nachts 16 °C, Wasser etwa 20 °C, etwa 9 Regentage — der nasseste Monat.",
+            ],
+          },
+          {
+            heading: "Süden, Norden und Berge: drei Wetterzonen",
+            paragraphs: [
+              "Im Norden, in Santana oder Porto Moniz, ist es meist 3–4 Grad kühler als in Funchal, und es regnet öfter. Deshalb gibt es dort die grünsten Wälder und die Wasserfälle.",
+              "In den Bergen am Pico do Areeiro liegt die mittlere Nachttemperatur im Februar bei etwa 2–3 °C; im Winter gibt es Reif und sogar Schnee. Oft ragen die Gipfel über die Wolken: unten grau, oben Sonne. Es geht auch umgekehrt — Nebel auf den Pässen, während die Küste klar ist.",
+              "Eine Vorhersage „Regen auf Madeira“ sagt daher wenig: Fast immer gibt es einen trockenen Teil der Insel. Schauen Sie die Vorhersage nach Regionen an und wählen Sie die Route am Tag selbst.",
+            ],
+          },
+          {
+            heading: "Madeira im Winter",
+            paragraphs: [
+              "Von Dezember bis Februar hat Funchal tagsüber 20–21 °C und nachts etwa 14–16 °C. An etwa 6–9 Tagen im Monat regnet es, meist Schauer für ein paar Stunden statt tagelangem Schlechtwetter. Im Winter gibt es die Weihnachtsbeleuchtung in ganz Funchal, das Silvesterfeuerwerk und den Karneval.",
+              "Baden im Ozean ist im Winter möglich, wenn man kühles Wasser gewohnt ist: etwa 18 °C. Am angenehmsten sind die Naturschwimmbecken und Meerwasserbäder.",
+              "Im Winter weht öfter starker Wind; an solchen Tagen können Flugzeuge am Flughafen Madeira manchmal nicht landen und weichen aus. Planen Sie am Abreisetag Puffer ein und vermeiden Sie knappe Anschlüsse.",
+            ],
+          },
+          {
+            heading: "Beste Reisezeit",
+            paragraphs: [],
+            list: [
+              "Zum Wandern und für Levadas — April bis Juni und September bis Oktober: warm, aber nicht heiß, und weniger Regen als im Winter.",
+              "Zum Baden — Juli bis Oktober, wenn sich das Meer auf 22–24 °C erwärmt.",
+              "Für Blumen — April und Mai, wenn das Blumenfest stattfindet.",
+              "Für weniger Touristen — Januar (nach den Feiertagen) und November.",
+            ],
+          },
+          {
+            heading: "Was einpacken",
+            paragraphs: [],
+            list: [
+              "Kleidung im Zwiebellook: Morgens ist es an der Küste warm, eine Stunde später in den Bergen kann es 10 Grad kälter sein.",
+              "Eine leichte Regenjacke zu jeder Jahreszeit — im Norden und in den Bergen braucht man sie auch im Sommer.",
+              "Warme Jacke, Mütze und Handschuhe für den Sonnenaufgang am Pico do Areeiro: Vor Sonnenaufgang sind es dort oft um null Grad.",
+              "Feste geschlossene Schuhe für die Levadas: Die Wege können nass und rutschig sein.",
+              "Sonnencreme: Die Sonne ist das ganze Jahr stark, besonders in der Höhe.",
+            ],
+          },
+          {
+            heading: "So passen Sie sich vor Ort an das Wetter an",
+            paragraphs: [
+              "Schauen Sie morgens die IPMA-Vorhersage nach Regionen und die Webcams auf Pässen und Gipfeln an — dort sieht man, ob der Pico do Areeiro in Wolken liegt. Regnet es im Norden, verbringen Sie den Tag im Süden oder Westen, und umgekehrt.",
+              "Bei einer privaten Tour lässt sich die Route am selben Morgen ändern: Pavel prüft Wetter und Kameras und schlägt vor, in welche Richtung es geht, damit der Tag sonnig bleibt.",
+            ],
+          },
+        ],
+        cta: "Schreiben Sie Ihre Reisedaten — Pavel sagt Ihnen, welche Routen zur Jahreszeit passen, und ändert das Programm am Tag selbst, wenn das Wetter umschlägt.",
+      },
+      fr: {
+        title: "Météo à Madère mois par mois : températures, mer, pluie et quoi emporter",
+        seoTitle: "Météo à Madère par mois : température de l'air et de la mer",
+        description:
+          "Le temps à Madère chaque mois : températures de jour et de nuit, température de la mer, jours de pluie. Différences entre le sud, le nord et la montagne, Madère en hiver, meilleure période et quoi emporter.",
+        lead: "Madère n'a pas de saisons marquées : à Funchal il fait environ 20 °C le jour en hiver et environ 26 °C en été. Mais l'île est montagneuse, et le même jour le temps peut être très différent sur la côte sud, la côte nord et les sommets. Voici les moyennes mensuelles de l'IPMA, le service météo portugais, et des conseils pratiques pour organiser vos journées.",
+        sections: [
+          {
+            heading: "Le climat de Madère en bref",
+            paragraphs: [
+              "La température moyenne annuelle à Funchal est de 20 °C. Le mois le plus frais est février, le plus chaud août, avec seulement 7 degrés d'écart environ. Presque toute la pluie tombe d'octobre à mars, et de juin à août il ne pleut presque pas.",
+              "L'endroit compte plus que la saison. La côte sud autour de Funchal est protégée des vents du nord par les montagnes : c'est la plus sèche et la plus chaude. Le nord est plus frais et plus humide, et à 1 500–1 800 mètres il peut faire froid même en été.",
+            ],
+          },
+          {
+            heading: "La météo à Funchal mois par mois",
+            paragraphs: [
+              "Températures de l'air et pluie : moyennes IPMA 1991–2020 ; température de la mer : moyennes sur de nombreuses années.",
+            ],
+            list: [
+              "Janvier : 20 °C le jour, 14 °C la nuit, mer à environ 18 °C, pluie environ 6 jours par mois.",
+              "Février : 20 °C le jour, 14 °C la nuit, mer à environ 18 °C, environ 6 jours de pluie.",
+              "Mars : 21 °C le jour, 14 °C la nuit, mer à environ 18 °C, environ 6 jours de pluie.",
+              "Avril : 21 °C le jour, 15 °C la nuit, mer à environ 18 °C, environ 5 jours de pluie.",
+              "Mai : 22 °C le jour, 16 °C la nuit, mer à environ 19 °C, environ 3 jours de pluie.",
+              "Juin : 24 °C le jour, 18 °C la nuit, mer à environ 21 °C, environ 1 jour de pluie.",
+              "Juillet : 25 °C le jour, 20 °C la nuit, mer à environ 22 °C, presque pas de pluie.",
+              "Août : 27 °C le jour, 21 °C la nuit, mer à environ 23 °C, presque pas de pluie.",
+              "Septembre : 27 °C le jour, 20 °C la nuit, mer à environ 24 °C, environ 3 jours de pluie.",
+              "Octobre : 25 °C le jour, 19 °C la nuit, mer à environ 23 °C, environ 7 jours de pluie.",
+              "Novembre : 23 °C le jour, 17 °C la nuit, mer à environ 21 °C, environ 7 jours de pluie.",
+              "Décembre : 21 °C le jour, 16 °C la nuit, mer à environ 20 °C, environ 9 jours de pluie — le mois le plus pluvieux.",
+            ],
+          },
+          {
+            heading: "Sud, nord et montagne : trois météos différentes",
+            paragraphs: [
+              "Au nord, à Santana ou Porto Moniz, il fait en général 3 à 4 degrés de moins qu'à Funchal et il pleut plus souvent. C'est aussi pour cela que le nord a les forêts les plus vertes et les cascades.",
+              "En montagne, près du Pico do Areeiro, la nuit moyenne de février tourne autour de 2–3 °C, et en hiver il peut y avoir du givre et même de la neige. Les sommets dépassent souvent les nuages : gris en bas, soleil en haut. L'inverse arrive aussi — brouillard sur les cols alors que la côte est dégagée.",
+              "Une prévision « pluie sur Madère » ne dit donc pas grand-chose : il y a presque toujours une partie sèche de l'île. Regardez la prévision par zone et choisissez l'itinéraire le jour même.",
+            ],
+          },
+          {
+            heading: "Madère en hiver",
+            paragraphs: [
+              "De décembre à février, Funchal a 20–21 °C le jour et environ 14–16 °C la nuit. Il pleut environ 6 à 9 jours par mois, en général des averses de quelques heures plutôt que plusieurs jours de mauvais temps. L'hiver, ce sont les illuminations de Noël dans tout Funchal, le feu d'artifice du Nouvel An et le carnaval.",
+              "On peut se baigner dans l'océan en hiver si l'on aime l'eau fraîche : environ 18 °C. Les piscines naturelles et les bassins d'eau de mer sont les plus agréables.",
+              "Les vents forts sont plus fréquents en hiver, et ces jours-là les avions ne peuvent parfois pas atterrir à l'aéroport de Madère et sont déroutés. Gardez de la marge le jour du départ et évitez les correspondances serrées.",
+            ],
+          },
+          {
+            heading: "Quand partir",
+            paragraphs: [],
+            list: [
+              "Pour la randonnée et les levadas — d'avril à juin et de septembre à octobre : il fait chaud sans excès, et il pleut moins qu'en hiver.",
+              "Pour la baignade — de juillet à octobre, quand la mer atteint 22–24 °C.",
+              "Pour les fleurs — avril et mai, pendant la Fête de la Fleur.",
+              "Pour moins de touristes — janvier (après les fêtes) et novembre.",
+            ],
+          },
+          {
+            heading: "Quoi emporter",
+            paragraphs: [],
+            list: [
+              "Des vêtements en couches : il fait chaud le matin sur la côte, et une heure plus tard en montagne il peut faire 10 degrés de moins.",
+              "Une veste imperméable légère en toute saison — elle sert au nord et en montagne même en été.",
+              "Une veste chaude, un bonnet et des gants pour le lever du soleil au Pico do Areeiro : avant l'aube, il fait souvent autour de zéro.",
+              "Des chaussures fermées à bonne semelle pour les levadas : les sentiers peuvent être mouillés et glissants.",
+              "De la crème solaire : le soleil est fort toute l'année, surtout en altitude.",
+            ],
+          },
+          {
+            heading: "S'adapter à la météo sur place",
+            paragraphs: [
+              "Le matin, consultez la prévision IPMA par zone et les webcams des cols et des sommets — elles montrent si le Pico do Areeiro est dans les nuages. S'il pleut au nord, passez la journée au sud ou à l'ouest, et inversement.",
+              "Lors d'une excursion privée, l'itinéraire peut changer le matin même : Pavel regarde la météo et les caméras et propose de quel côté de l'île partir pour que la journée reste ensoleillée.",
+            ],
+          },
+        ],
+        cta: "Envoyez vos dates de voyage — Pavel vous dira quels itinéraires conviennent à la météo de la saison et adaptera le programme le jour même si le temps change.",
+      },
+      uk: {
+        title: "Погода на Мадейрі по місяцях: температура, вода, дощі й що взяти з собою",
+        seoTitle: "Погода на Мадейрі по місяцях: температура повітря і води",
+        description:
+          "Яка погода на Мадейрі щомісяця: температура вдень і вночі, вода, дощові дні. Чим відрізняються південь, північ і гори, яка Мадейра взимку, коли краще їхати і що взяти з собою.",
+        lead: "На Мадейрі немає різкої зміни сезонів: у Фуншалі взимку вдень близько 20 °C, влітку — близько 26 °C. Але острів гористий, і погода того самого дня сильно відрізняється на півдні, на півночі та на вершинах. Тут — середні дані по місяцях від португальської метеослужби IPMA і практичні поради, як планувати поїздки.",
+        sections: [
+          {
+            heading: "Клімат Мадейри коротко",
+            paragraphs: [
+              "Середня температура у Фуншалі за рік — 20 °C. Найпрохолодніший місяць — лютий, найтепліший — серпень, різниця між ними лише близько 7 градусів. Майже всі дощі припадають на жовтень–березень, а з червня по серпень їх майже немає.",
+              "Важливіше за сезон — де ви перебуваєте. Південне узбережжя з Фуншалом закрите горами від північних вітрів і найсухіше та найтепліше. Північ прохолодніша й вологіша, а на висоті 1500–1800 метрів навіть улітку буває холодно.",
+            ],
+          },
+          {
+            heading: "Погода у Фуншалі по місяцях",
+            paragraphs: [
+              "Температура повітря й опади — середні значення IPMA за 1991–2020 роки, температура води — середня за багаторічними спостереженнями.",
+            ],
+            list: [
+              "Січень: удень 20 °C, уночі 14 °C, вода близько 18 °C, дощ приблизно 6 днів на місяць.",
+              "Лютий: удень 20 °C, уночі 14 °C, вода близько 18 °C, дощ близько 6 днів.",
+              "Березень: удень 21 °C, уночі 14 °C, вода близько 18 °C, дощ близько 6 днів.",
+              "Квітень: удень 21 °C, уночі 15 °C, вода близько 18 °C, дощ близько 5 днів.",
+              "Травень: удень 22 °C, уночі 16 °C, вода близько 19 °C, дощ близько 3 днів.",
+              "Червень: удень 24 °C, уночі 18 °C, вода близько 21 °C, дощ близько 1 дня.",
+              "Липень: удень 25 °C, уночі 20 °C, вода близько 22 °C, дощів майже немає.",
+              "Серпень: удень 27 °C, уночі 21 °C, вода близько 23 °C, дощів майже немає.",
+              "Вересень: удень 27 °C, уночі 20 °C, вода близько 24 °C, дощ близько 3 днів.",
+              "Жовтень: удень 25 °C, уночі 19 °C, вода близько 23 °C, дощ близько 7 днів.",
+              "Листопад: удень 23 °C, уночі 17 °C, вода близько 21 °C, дощ близько 7 днів.",
+              "Грудень: удень 21 °C, уночі 16 °C, вода близько 20 °C, дощ близько 9 днів — найдощовіший місяць.",
+            ],
+          },
+          {
+            heading: "Південь, північ і гори: три різні погоди",
+            paragraphs: [
+              "На півночі, у Сантані чи Порту-Моніші, зазвичай на 3–4 градуси прохолодніше, ніж у Фуншалі, і дощі йдуть частіше. Зате там найзеленіші ліси та водоспади.",
+              "У горах біля Піку-ду-Арейру середня нічна температура в лютому — близько 2–3 °C, узимку буває іній і навіть сніг. Часто вершини піднімаються над хмарами: унизу похмуро, а нагорі сонце. Буває й навпаки — на перевалах туман, хоча на узбережжі ясно.",
+              "Тому прогноз «дощ на Мадейрі» мало що означає: майже завжди на острові є місце, де сухо. Важливо дивитися погоду по районах і обирати маршрут під неї в день поїздки.",
+            ],
+          },
+          {
+            heading: "Мадейра взимку",
+            paragraphs: [
+              "З грудня по лютий у Фуншалі вдень 20–21 °C, уночі близько 14–16 °C. Дощ іде приблизно 6–9 днів на місяць, зазвичай це зливи на кілька годин, а не затяжна негода. Узимку — Різдво з вогнями по всьому Фуншалу, новорічний феєрверк і карнавал.",
+              "Купатися в океані взимку можна, якщо ви звикли до прохолодної води: близько 18 °C. Найзручніше — у природних і міських басейнах із морською водою.",
+              "Узимку частіше дмуть сильні вітри, і в такі дні літаки в аеропорту Мадейри іноді не можуть сісти й ідуть на запасний аеродром. Залишайте запас у день вильоту й не плануйте пересадки впритул.",
+            ],
+          },
+          {
+            heading: "Коли краще їхати",
+            paragraphs: [],
+            list: [
+              "Для піших маршрутів і левад — квітень–червень і вересень–жовтень: тепло, але не спекотно, і дощів менше, ніж узимку.",
+              "Для купання — з липня по жовтень, коли вода прогрівається до 22–24 °C.",
+              "Для квітів — квітень і травень, у цей час проходить Свято квітів.",
+              "Щоб було менше туристів — січень (після свят) і листопад.",
+            ],
+          },
+          {
+            heading: "Що взяти з собою",
+            paragraphs: [],
+            list: [
+              "Одяг шарами: зранку на узбережжі тепло, а за годину в горах може бути на 10 градусів холодніше.",
+              "Легку непромокальну куртку в будь-який сезон — на півночі та в горах вона знадобиться навіть улітку.",
+              "Теплу куртку, шапку й рукавички, якщо їдете зустрічати світанок на Піку-ду-Арейру: до сходу сонця там буває близько нуля.",
+              "Закрите взуття з доброю підошвою для левад: стежки бувають мокрими й слизькими.",
+              "Сонцезахисний крем: сонце сильне цілий рік, особливо на висоті.",
+            ],
+          },
+          {
+            heading: "Як підлаштуватися під погоду на місці",
+            paragraphs: [
+              "Зранку дивіться прогноз IPMA по районах і вебкамери на перевалах та вершинах — по них видно, чи є хмари біля Піку-ду-Арейру. Якщо на півночі дощ, день краще провести на півдні чи заході, і навпаки.",
+              "На приватній екскурсії маршрут можна змінити того ж ранку: Павло дивиться погоду й камери і пропонує, у який бік їхати, щоб день пройшов під сонцем.",
+            ],
+          },
+        ],
+        cta: "Напишіть дати поїздки — Павло підкаже, які маршрути найкраще підходять під погоду в цю пору року, і змінить програму в день поїздки, якщо погода зміниться.",
+      },
+      be: {
+        title: "Надвор’е на Мадэйры па месяцах: тэмпература, вада, дажджы і што ўзяць з сабой",
+        seoTitle: "Надвор’е на Мадэйры па месяцах: тэмпература паветра і вады",
+        description:
+          "Якое надвор’е на Мадэйры ў кожным месяцы: тэмпература ўдзень і ўначы, вада, дажджлівыя дні. Чым адрозніваюцца поўдзень, поўнач і горы, якая Мадэйра зімой, калі лепш ехаць і што ўзяць з сабой.",
+        lead: "На Мадэйры няма рэзкай змены сезонаў: у Фуншале зімой удзень каля 20 °C, летам — каля 26 °C. Але востраў горысты, і надвор’е ў адзін і той жа дзень моцна адрозніваецца на поўдні, на поўначы і на вяршынях. Тут — сярэднія даныя па месяцах ад партугальскай метэаслужбы IPMA і практычныя парады, як планаваць паездкі.",
+        sections: [
+          {
+            heading: "Клімат Мадэйры коратка",
+            paragraphs: [
+              "Сярэдняя тэмпература ў Фуншале за год — 20 °C. Самы халаднаваты месяц — люты, самы цёплы — жнівень, розніца паміж імі ўсяго каля 7 градусаў. Амаль усе дажджы прыпадаюць на кастрычнік–сакавік, а з чэрвеня па жнівень іх амаль няма.",
+              "Важней за сезон — дзе вы знаходзіцеся. Паўднёвы бераг з Фуншалам закрыты гарамі ад паўночных вятроў і самы сухі і цёплы. Поўнач халаднейшая і вільготнейшая, а на вышыні 1500–1800 метраў нават летам бывае холадна.",
+            ],
+          },
+          {
+            heading: "Надвор’е ў Фуншале па месяцах",
+            paragraphs: [
+              "Тэмпература паветра і ападкі — сярэднія значэнні IPMA за 1991–2020 гады, тэмпература вады — сярэдняя па шматгадовых назіраннях.",
+            ],
+            list: [
+              "Студзень: удзень 20 °C, уначы 14 °C, вада каля 18 °C, дождж прыкладна 6 дзён у месяц.",
+              "Люты: удзень 20 °C, уначы 14 °C, вада каля 18 °C, дождж каля 6 дзён.",
+              "Сакавік: удзень 21 °C, уначы 14 °C, вада каля 18 °C, дождж каля 6 дзён.",
+              "Красавік: удзень 21 °C, уначы 15 °C, вада каля 18 °C, дождж каля 5 дзён.",
+              "Травень: удзень 22 °C, уначы 16 °C, вада каля 19 °C, дождж каля 3 дзён.",
+              "Чэрвень: удзень 24 °C, уначы 18 °C, вада каля 21 °C, дождж каля 1 дня.",
+              "Ліпень: удзень 25 °C, уначы 20 °C, вада каля 22 °C, дажджоў амаль няма.",
+              "Жнівень: удзень 27 °C, уначы 21 °C, вада каля 23 °C, дажджоў амаль няма.",
+              "Верасень: удзень 27 °C, уначы 20 °C, вада каля 24 °C, дождж каля 3 дзён.",
+              "Кастрычнік: удзень 25 °C, уначы 19 °C, вада каля 23 °C, дождж каля 7 дзён.",
+              "Лістапад: удзень 23 °C, уначы 17 °C, вада каля 21 °C, дождж каля 7 дзён.",
+              "Снежань: удзень 21 °C, уначы 16 °C, вада каля 20 °C, дождж каля 9 дзён — самы дажджлівы месяц.",
+            ],
+          },
+          {
+            heading: "Поўдзень, поўнач і горы: тры розныя надвор’і",
+            paragraphs: [
+              "На поўначы, у Сантане ці Порту-Монішы, звычайна на 3–4 градусы халадней, чым у Фуншале, і дажджы ідуць часцей. Затое там самыя зялёныя лясы і вадаспады.",
+              "У гарах каля Піку-ду-Арэйру сярэдняя начная тэмпература ў лютым — каля 2–3 °C, зімой бывае іней і нават снег. Часта вяршыні ўздымаюцца над аблокамі: унізе пахмурна, а наверсе сонца. Бывае і наадварот — на перавалах туман, хоць на ўзбярэжжы ясна.",
+              "Таму прагноз «дождж на Мадэйры» мала што значыць: амаль заўсёды на востраве ёсць месца, дзе суха. Важна глядзець надвор’е па раёнах і выбіраць маршрут пад яго ў дзень паездкі.",
+            ],
+          },
+          {
+            heading: "Мадэйра зімой",
+            paragraphs: [
+              "Са снежня па люты ў Фуншале ўдзень 20–21 °C, уначы каля 14–16 °C. Дождж ідзе прыкладна 6–9 дзён у месяц, звычайна гэта ліўні на некалькі гадзін, а не зацяжная непагадзь. Зімой — Каляды з агнямі па ўсім Фуншале, навагодні феерверк і карнавал.",
+              "Купацца ў акіяне зімой можна, калі вы прывыклі да халаднаватай вады: каля 18 °C. Найзручней — у прыродных і гарадскіх басейнах з марской вадой.",
+              "Зімой часцей дзьмуць моцныя вятры, і ў такія дні самалёты ў аэрапорце Мадэйры часам не могуць сесці і ідуць на запасны аэрадром. Пакідайце запас у дзень вылету і не планавайце перасадкі ўпрытык.",
+            ],
+          },
+          {
+            heading: "Калі лепш ехаць",
+            paragraphs: [],
+            list: [
+              "Для пешых маршрутаў і левад — красавік–чэрвень і верасень–кастрычнік: цёпла, але не горача, і дажджоў менш, чым зімой.",
+              "Для купання — з ліпеня па кастрычнік, калі вада праграваецца да 22–24 °C.",
+              "Для кветак — красавік і травень, у гэты час праходзіць Свята кветак.",
+              "Каб было менш турыстаў — студзень (пасля святаў) і лістапад.",
+            ],
+          },
+          {
+            heading: "Што ўзяць з сабой",
+            paragraphs: [],
+            list: [
+              "Вопратку слаямі: раніцай на ўзбярэжжы цёпла, а праз гадзіну ў гарах можа быць на 10 градусаў халадней.",
+              "Лёгкую непрамакальную куртку ў любы сезон — на поўначы і ў гарах яна спатрэбіцца нават летам.",
+              "Цёплую куртку, шапку і пальчаткі, калі едзеце сустракаць світанак на Піку-ду-Арэйру: да ўсходу там бывае каля нуля.",
+              "Закрыты абутак з добрай падэшвай для левад: сцежкі бываюць мокрымі і слізкімі.",
+              "Сонцаахоўны крэм: сонца моцнае круглы год, асабліва на вышыні.",
+            ],
+          },
+          {
+            heading: "Як падладзіцца пад надвор’е на месцы",
+            paragraphs: [
+              "Раніцай глядзіце прагноз IPMA па раёнах і вэб-камеры на перавалах і вяршынях — па іх відаць, ці ёсць аблокі каля Піку-ду-Арэйру. Калі на поўначы дождж, дзень лепш правесці на поўдні ці захадзе, і наадварот.",
+              "На прыватнай экскурсіі маршрут можна змяніць той жа раніцай: Павел глядзіць надвор’е і камеры і прапануе, у які бок ехаць, каб дзень прайшоў пад сонцам.",
+            ],
+          },
+        ],
+        cta: "Напішыце даты паездкі — Павел падкажа, якія маршруты лепш пасуюць пад надвор’е ў гэтую пару года, і зменіць праграму ў дзень паездкі, калі надвор’е зменіцца.",
+      },
+    },
+  },
 ];
 
 export function getArticle(slug: string) {

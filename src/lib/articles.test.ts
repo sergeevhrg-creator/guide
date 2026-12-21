@@ -6,7 +6,7 @@ import { articles } from "./articles.ts";
 const languages = ["en", "de", "fr", "be", "uk", "ru"] as const;
 
 test("every article is complete in all six languages with matching structure", () => {
-  assert.equal(articles.length, 14);
+  assert.equal(articles.length, 15);
   for (const article of articles) {
     const sectionCount = article.copy.ru.sections.length;
     for (const lang of languages) {
@@ -59,4 +59,13 @@ test("carnival article uses the official 2027 dates and links to day tours", () 
   ]) {
     assert.ok(ru.includes(value), value);
   }
+});
+
+test("weather article matches IPMA Funchal normals", () => {
+  const weather = articles.find((a) => a.slug === "madeira-weather-by-month");
+  assert.ok(weather);
+  const months = weather.copy.ru.sections[1]?.list ?? [];
+  assert.equal(months.length, 12);
+  assert.ok(months[0]?.includes("20 °C") && months[0]?.includes("14 °C"));
+  assert.ok(months[7]?.includes("27 °C") && months[7]?.includes("21 °C"));
 });
