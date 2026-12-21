@@ -1,6 +1,7 @@
 import type { Lang } from "@/lib/i18n/lang";
 import type { ImageId } from "@/lib/image-credits";
 import { churchesTab } from "./guide-churches.ts";
+import { levadasEssentials } from "./guide-levadas-essentials.ts";
 
 export type LocalizedText = Record<Lang, string>;
 export type GuideSource = { url: string; checkedOn: string };
@@ -17,10 +18,18 @@ export interface GuideCard {
   practical: LocalizedText;
   source: GuideSource;
 }
+export interface GuideEssential {
+  heading: LocalizedText;
+  paragraphs: LocalizedText[];
+  list?: LocalizedText[];
+  link?: { href: string; label: LocalizedText };
+}
 export interface GuideTab {
   id: string;
   title: LocalizedText;
   intro: LocalizedText;
+  /** Background blocks shown above the cards on the category page. */
+  essentials?: GuideEssential[];
   cards: GuideCard[];
   disclaimer?: LocalizedText;
 }
@@ -590,6 +599,7 @@ export const guideTabs: GuideTab[] = [
       uk: "Перед кожною прогулянкою перевіряйте актуальний статус стежки та правила бронювання на порталі IFCN / Visit Madeira. Погода може змінити доступ.",
       ru: "Перед каждой прогулкой проверяйте актуальный статус тропы и правила бронирования на портале IFCN / Visit Madeira. Погода может изменить доступ.",
     },
+    essentials: levadasEssentials,
     cards: [
       {
         id: "levadas-1",

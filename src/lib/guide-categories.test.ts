@@ -36,3 +36,21 @@ test("churches guide opens with Santa Catarina and every card is written in all 
     }
   }
 });
+
+test("levadas guide page has background blocks in all six languages", async () => {
+  const { getIndexableGuideCategory } = await import("./guide-categories.ts");
+  const tab = getIndexableGuideCategory("levadas");
+  const essentials = tab?.essentials ?? [];
+  assert.equal(essentials.length, 6);
+  for (const block of essentials) {
+    for (const lang of ["en", "de", "fr", "be", "uk", "ru"] as const) {
+      assert.ok(block.heading[lang].trim(), `heading ${lang}`);
+      for (const p of block.paragraphs) assert.ok(p[lang].trim(), `paragraph ${lang}`);
+      for (const item of block.list ?? []) assert.ok(item[lang].trim(), `list ${lang}`);
+    }
+  }
+  assert.ok(essentials.some((b) => b.link?.href === "/articles/madeira-trail-fees"));
+  const ru = JSON.stringify(essentials.map((b) => b.paragraphs.map((p) => p.ru)));
+  for (const value of ["4,50 €", "7,50 €", "18 €", "SIMplifica", "IFCN"])
+    assert.ok(ru.includes(value), value);
+});

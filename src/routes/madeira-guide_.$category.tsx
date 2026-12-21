@@ -86,6 +86,15 @@ const pageCopy = {
   },
 } as const;
 
+const essentialsHeading: Record<Lang, string> = {
+  en: "Before you walk: the essentials",
+  de: "Vor der Wanderung: das Wichtigste",
+  fr: "Avant de partir : l'essentiel",
+  be: "Перад прагулкай: галоўнае",
+  uk: "Перед прогулянкою: головне",
+  ru: "Перед прогулкой: главное",
+};
+
 const categorySeoTitles = {
   beaches: {
     en: "Madeira Beaches & Natural Swimming Pools",
@@ -260,6 +269,54 @@ function GuideCategoryPage() {
             </p>
           </div>
         </section>
+
+        {category.essentials && category.essentials.length > 0 && (
+          <section
+            aria-labelledby="guide-essentials"
+            className="bg-mosaic-mist px-4 py-12 sm:px-6 sm:py-16 lg:px-8"
+          >
+            <div className="mx-auto max-w-7xl">
+              <h2
+                id="guide-essentials"
+                className="font-display text-3xl font-extrabold text-mosaic-deep sm:text-4xl"
+              >
+                {essentialsHeading[lang]}
+              </h2>
+              <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                {category.essentials.map((block) => (
+                  <section
+                    key={block.heading.en}
+                    className="rounded-xl border border-border bg-card p-5 sm:p-6"
+                  >
+                    <h3 className="font-display text-xl font-extrabold text-mosaic-deep">
+                      {block.heading[lang]}
+                    </h3>
+                    {block.paragraphs.map((p) => (
+                      <p key={p.en} className="mt-3 text-sm leading-6 text-foreground/80">
+                        {p[lang]}
+                      </p>
+                    ))}
+                    {block.list && (
+                      <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-6 text-foreground/80">
+                        {block.list.map((item) => (
+                          <li key={item.en}>{item[lang]}</li>
+                        ))}
+                      </ul>
+                    )}
+                    {block.link && (
+                      <a
+                        href={`${block.link.href}?lang=${lang}`}
+                        className="mt-4 inline-flex min-h-11 items-center text-sm font-bold text-mosaic-ocean underline underline-offset-4"
+                      >
+                        {block.link.label[lang]}
+                      </a>
+                    )}
+                  </section>
+                ))}
+              </div>
+            </div>
+          </section>
+        )}
 
         <section className="px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
           <div className="mx-auto grid max-w-7xl gap-6 lg:grid-cols-2">
