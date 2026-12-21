@@ -5824,6 +5824,532 @@ export const articles: Article[] = [
       },
     },
   },
+  {
+    slug: "madeira-carnival-2027",
+    updated: "2026-12-21",
+    imageId: "carnival-funchal",
+    relatedTours: ["funchal", "east-north", "family-west", "cruise-one"],
+    sources: [
+      {
+        label: "Visit Madeira — Carnaval (event page)",
+        url: "https://visitmadeira.com/pt/a-acontecer/eventos/carnaval/",
+      },
+      {
+        label: "Visit Madeira — official tourist events calendar 2026–2028 (PDF)",
+        url: "https://visitmadeira.com/media/xxzmwfqk/061026-calendario-animacao-turistica_-srtc-drt_-pt_2026-2028.pdf",
+      },
+      {
+        label: "DNOTICIAS — 1,700 performers in the 2026 Funchal carnival parade, route",
+        url: "https://www.dnoticias.pt/2026/2/14/481377-1700-folioes-animam-cortejo-alegorico-no-funchal/",
+      },
+      {
+        label: "DNOTICIAS — Cortejo Trapalhão 2026 and parades in the eastern parishes",
+        url: "https://www.dnoticias.pt/2026/2/17/481713-cortejo-trapalhao-anima-o-carnaval-no-funchal/",
+      },
+      {
+        label: "Madeira Island Magazine — Carnaval 2025: where to buy grandstand tickets",
+        url: "https://madeiraislandmagazine.pt/eventos/mim/2904-carnaval-da-madeira-2025",
+      },
+      {
+        label: "JM Madeira — about 6,000 grandstand seats along the avenue (2026)",
+        url: "https://www.jm-madeira.pt/not%C3%ADcias/regi-o/19664420/milhares-de-pessoas-aguardam-desfile-alegorico-com-fotos.html",
+      },
+      {
+        label: "idealista — Carnaval da Madeira 2026: grandstand prices",
+        url: "https://www.idealista.pt/news/node/73820",
+      },
+      {
+        label: "Câmara Municipal do Funchal — road closures for the carnival parades",
+        url: "https://www.funchal.pt/?p=37124",
+      },
+      {
+        label: "Direção Regional da Cultura — Festa dos Compadres, Santana",
+        url: "https://cultura.madeira.gov.pt/en/cultural-agenda-ing/6779-festa-dos-compadres-2025.html",
+      },
+    ],
+    copy: {
+      ru: {
+        title: "Карнавал на Мадейре 2027: даты, парады в Фуншале и как их посмотреть",
+        seoTitle: "Карнавал на Мадейре 2027: даты парадов в Фуншале",
+        description:
+          "Когда карнавал на Мадейре в 2027 году: большой парад 5 и 6 февраля, Cortejo Trapalhão 9 февраля, детский карнавал, праздник в Сантане. Маршрут, время, где встать и что успеть днём.",
+        lead: "Карнавал на Мадейре в 2027 году пройдёт с 3 по 14 февраля, главные события — в центре Фуншала. Большой парад с платформами и костюмами впервые идёт два вечера подряд: в пятницу 5 и в субботу 6 февраля. Ниже — даты, маршрут, советы, где встать, и как совместить карнавал с поездкой по острову.",
+        sections: [
+          {
+            heading: "Даты карнавала 2027",
+            paragraphs: [
+              "Даты взяты из официального календаря туристических событий Мадейры. Точное время начала публикуют в программе примерно за две-три недели до праздника — проверьте его ближе к поездке.",
+            ],
+            list: [
+              "3–14 февраля — праздничная программа в нижнем городе Фуншала.",
+              "4 февраля, четверг — детский карнавал и благотворительный карнавал в центре.",
+              "5 и 6 февраля, пятница и суббота — большой карнавальный парад (Grande Cortejo Alegórico), вечером.",
+              "9 февраля, вторник — сатирическое шествие Cortejo Trapalhão, днём.",
+              "Праздник Compadres в Сантане — обычно открывает сезон, даты на 2027 год пока не объявлены.",
+            ],
+          },
+          {
+            heading: "Большой парад: маршрут и время",
+            paragraphs: [
+              "Парад идёт по набережной: старт на Avenida Francisco Sá Carneiro у порта, дальше через кольцо на Avenida do Mar e das Comunidades Madeirenses и до площади Praça da Autonomia. В 2026 году в нём участвовало около 1700 человек и больше десятка платформ, начало было в 20:00, шествие шло около трёх часов.",
+              "В 2027 году парад впервые проходит два вечера. Программа одинаковая, поэтому можно выбрать вечер, который удобнее, а в пятницу людей обычно меньше, чем в субботу.",
+              "Смотреть можно бесплатно стоя вдоль всего маршрута или сидя на платных трибунах — о билетах ниже.",
+            ],
+          },
+          {
+            heading: "Билеты на трибуны: где купить и какие места выбрать",
+            paragraphs: [
+              "Вдоль набережной ставят около 6000 сидячих мест на трибунах. В 2026 году билет стоил около 20 €. Стоя у ограждения смотреть бесплатно, но за спинами других видно плохо, поэтому, чтобы спокойно увидеть весь парад, лучше взять место на трибуне.",
+              "Билеты продают карнавальные объединения, которые участвуют в параде, и туристический информационный пункт на Avenida Arriaga. В 2025 году он работал по будням с 9:00 до 19:00, по выходным с 9:00 до 15:30. Список объединений публикуют в официальной программе карнавала за две-три недели до праздника.",
+            ],
+            list: [
+              "Покупайте билеты заранее, как только начнётся продажа: лучшие места разбирают первыми, а в день парада билетов может уже не быть — особенно в субботу и когда в порту стоят лайнеры.",
+              "Берите первый ряд: танцоры идут по земле, и со второго-третьего ряда их закрывают головы впереди сидящих.",
+              "Выбирайте трибуну ближе к началу шествия, у Avenida Francisco Sá Carneiro: парад доходит туда раньше, и вы раньше освободитесь вечером.",
+            ],
+          },
+          {
+            heading: "Cortejo Trapalhão — шествие, где участвует каждый",
+            paragraphs: [
+              "Во вторник, в последний день карнавала, по тому же маршруту идёт Cortejo Trapalhão. Это шуточное шествие с самодельными костюмами и сатирой на новости года. Записываться не нужно — можно просто нарядиться и пойти вместе со всеми. Начало обычно в 16:00, поэтому это хороший вариант для семей с детьми и для пассажиров круизных лайнеров, которые уходят из порта вечером.",
+            ],
+          },
+          {
+            heading: "Карнавал за пределами Фуншала",
+            paragraphs: [
+              "Свои шествия проходят почти во всех муниципалитетах острова, чаще всего во вторник днём. Например, в Канисале в 2026 году парад начался в 14:00 на набережной.",
+              "Самый необычный праздник — Festa dos Compadres в Сантане на севере. Ему больше 50 лет: по улицам несут огромные куклы «кумы» и «кума», потом устраивают шуточный суд с приговором на злобу дня. Обычно праздник открывает карнавальный сезон, но в 2026 году его переносили, поэтому даты 2027 года лучше проверить отдельно.",
+            ],
+          },
+          {
+            heading: "Как смотреть парад: практические советы",
+            paragraphs: [],
+            list: [
+              "Если смотрите стоя, приходите за час-полтора до начала: места у ограждения вдоль Avenida do Mar занимают рано.",
+              "С середины дня в центре перекрывают дороги. Машину лучше оставить вне центра и дойти пешком или доехать на такси.",
+              "Вечером в феврале у моря около 14–16 °C и бывает ветрено — возьмите кофту или лёгкую куртку.",
+              "Рестораны у набережной в вечер парада заполнены — столик лучше забронировать заранее.",
+              "С детьми удобнее сидеть на трибуне: ребёнку всё видно, не нужно стоять три часа в толпе.",
+            ],
+          },
+          {
+            heading: "Что успеть днём до вечернего парада",
+            paragraphs: [
+              "Парад начинается вечером, поэтому день свободен. Можно съездить на восток к мысу Понта-ди-Сан-Лоренсу и в Сантану или на запад к бассейнам Порту-Мониша и вернуться в Фуншал к 17–18 часам — останется время поужинать и занять место на набережной.",
+              "Пассажирам лайнеров важно проверить время отхода: большинство судов уходит до начала вечернего парада. Тогда лучше рассчитывать на дневные события — Cortejo Trapalhão во вторник или праздничный центр днём.",
+            ],
+          },
+          {
+            heading: "Карнавальная еда",
+            paragraphs: [
+              "Во вторник перед Великим постом на Мадейре жарят маласадас — пышные пончики из дрожжевого теста, их посыпают сахаром или поливают медовым сиропом из сахарного тростника. На карнавальной ярмарке в центре продают также сонюш (sonhos), болу ду каку и шоколад.",
+            ],
+          },
+        ],
+        cta: "Будете на Мадейре в карнавал? Напишите даты — Павел подскажет, какой день выбрать для поездки по острову, чтобы вернуться в Фуншал к началу парада.",
+      },
+      en: {
+        title: "Madeira Carnival 2027: dates, Funchal parades and how to watch them",
+        seoTitle: "Madeira Carnival 2027: Parade Dates in Funchal",
+        description:
+          "When is Madeira Carnival 2027: the grand parade on 5 and 6 February, Cortejo Trapalhão on 9 February, the children's carnival and Santana's festival. Route, times, where to stand and what to do during the day.",
+        lead: "Madeira Carnival 2027 runs from 3 to 14 February, with the main events in central Funchal. For the first time, the grand parade of floats and costumes takes place on two nights in a row: Friday 5 and Saturday 6 February. Below are the dates, the route, tips on where to stand, and how to combine the carnival with a day out on the island.",
+        sections: [
+          {
+            heading: "Carnival dates 2027",
+            paragraphs: [
+              "The dates come from Madeira's official tourist events calendar. Start times are published in the programme about two to three weeks before the carnival, so check them closer to your trip.",
+            ],
+            list: [
+              "3–14 February — festive programme in Funchal's lower town.",
+              "Thursday 4 February — children's carnival and charity carnival in the centre.",
+              "Friday 5 and Saturday 6 February — the grand carnival parade (Grande Cortejo Alegórico), in the evening.",
+              "Tuesday 9 February — the satirical Cortejo Trapalhão, in the afternoon.",
+              "Festa dos Compadres in Santana — usually opens the season; 2027 dates not announced yet.",
+            ],
+          },
+          {
+            heading: "The grand parade: route and times",
+            paragraphs: [
+              "The parade follows the seafront: it starts on Avenida Francisco Sá Carneiro by the port, goes through the roundabout onto Avenida do Mar e das Comunidades Madeirenses and ends at Praça da Autonomia. In 2026 about 1,700 people and more than ten floats took part; it started at 8 pm and lasted about three hours.",
+              "In 2027 the parade runs on two nights for the first time. The programme is the same, so you can pick the evening that suits you; Friday is usually less crowded than Saturday.",
+              "You can watch for free standing anywhere along the route, or sit in the paid grandstands — tickets are covered below.",
+            ],
+          },
+          {
+            heading: "Grandstand tickets: where to buy and which seats to choose",
+            paragraphs: [
+              "About 6,000 grandstand seats are set up along the seafront. In 2026 a ticket cost around €20. Standing at the barriers is free, but it is hard to see past other people, so if you want to watch the whole parade comfortably, take a grandstand seat.",
+              "Tickets are sold by the carnival associations taking part in the parade and by the tourist information office on Avenida Arriaga. In 2025 it was open on weekdays from 9:00 to 19:00 and at weekends from 9:00 to 15:30. The list of associations is published in the official carnival programme two to three weeks before the event.",
+            ],
+            list: [
+              "Buy tickets in advance, as soon as sales open: the best seats go first, and on parade day there may be none left — especially on Saturday and when cruise ships are in port.",
+              "Take the front row: the dancers walk at street level, and from the second or third row the heads in front block them.",
+              "Choose a grandstand near the start of the parade, by Avenida Francisco Sá Carneiro: the parade reaches it earlier, so your evening ends earlier too.",
+            ],
+          },
+          {
+            heading: "Cortejo Trapalhão — the parade anyone can join",
+            paragraphs: [
+              "On Tuesday, the last day of carnival, Cortejo Trapalhão follows the same route. It is a comic parade with home-made costumes and satire on the year's news. There is no sign-up: you can dress up and walk with everyone else. It usually starts at 4 pm, which makes it a good choice for families with children and for cruise passengers whose ship leaves in the evening.",
+            ],
+          },
+          {
+            heading: "Carnival outside Funchal",
+            paragraphs: [
+              "Almost every municipality on the island has its own parade, most often on Tuesday afternoon. In Caniçal, for example, the 2026 parade started at 2 pm on the seafront.",
+              "The most unusual celebration is Festa dos Compadres in Santana, on the north coast. It is more than 50 years old: giant figures of the 'compadre' and 'comadre' are carried through the streets, followed by a mock trial with a verdict on current affairs. It usually opens the carnival season, but in 2026 it was moved, so check the 2027 dates separately.",
+            ],
+          },
+          {
+            heading: "How to watch the parade: practical tips",
+            paragraphs: [],
+            list: [
+              "If you watch standing, arrive an hour to an hour and a half before the start: spots by the barriers along Avenida do Mar fill up early.",
+              "Roads in the centre close from mid-afternoon. Leave the car outside the centre and walk in or take a taxi.",
+              "February evenings by the sea are around 14–16 °C and can be windy — bring a sweater or a light jacket.",
+              "Seafront restaurants are full on parade nights — book a table in advance.",
+              "With children, a grandstand seat is easier: they can see everything and do not have to stand in the crowd for three hours.",
+            ],
+          },
+          {
+            heading: "What to do during the day before the evening parade",
+            paragraphs: [
+              "The parade starts in the evening, so the day is free. You can drive east to Ponta de São Lourenço and Santana, or west to the Porto Moniz pools, and be back in Funchal by 5–6 pm — with time for dinner and a spot on the seafront.",
+              "Cruise passengers should check the departure time: most ships leave before the evening parade starts. In that case plan around the daytime events — Cortejo Trapalhão on Tuesday or the festive centre during the day.",
+            ],
+          },
+          {
+            heading: "Carnival food",
+            paragraphs: [
+              "On Shrove Tuesday Madeirans fry malassadas — fluffy yeast doughnuts rolled in sugar or drizzled with sugarcane honey. The carnival market in the centre also sells sonhos, bolo do caco and chocolate.",
+            ],
+          },
+        ],
+        cta: "Visiting Madeira during carnival? Send your dates — Pavel will suggest which day to take a tour of the island so you are back in Funchal in time for the parade.",
+      },
+      de: {
+        title: "Karneval auf Madeira 2027: Termine, Umzüge in Funchal und Tipps zum Zuschauen",
+        seoTitle: "Karneval Madeira 2027: Termine der Umzüge in Funchal",
+        description:
+          "Wann ist Karneval auf Madeira 2027: großer Umzug am 5. und 6. Februar, Cortejo Trapalhão am 9. Februar, Kinderkarneval und das Fest in Santana. Route, Uhrzeiten, beste Plätze und was man tagsüber machen kann.",
+        lead: "Der Karneval auf Madeira 2027 dauert vom 3. bis 14. Februar, die wichtigsten Veranstaltungen finden im Zentrum von Funchal statt. Der große Umzug mit Motivwagen und Kostümen zieht zum ersten Mal an zwei Abenden hintereinander: Freitag, 5., und Samstag, 6. Februar. Hier finden Sie Termine, Route, Tipps zu den besten Plätzen und wie Sie den Karneval mit einem Ausflug auf der Insel verbinden.",
+        sections: [
+          {
+            heading: "Karnevalstermine 2027",
+            paragraphs: [
+              "Die Termine stammen aus dem offiziellen Veranstaltungskalender Madeiras. Die genauen Uhrzeiten erscheinen im Programm etwa zwei bis drei Wochen vorher — prüfen Sie sie kurz vor der Reise.",
+            ],
+            list: [
+              "3.–14. Februar — Festprogramm in der Unterstadt von Funchal.",
+              "Donnerstag, 4. Februar — Kinderkarneval und Wohltätigkeitskarneval im Zentrum.",
+              "Freitag, 5., und Samstag, 6. Februar — großer Karnevalsumzug (Grande Cortejo Alegórico), abends.",
+              "Dienstag, 9. Februar — satirischer Umzug Cortejo Trapalhão, nachmittags.",
+              "Festa dos Compadres in Santana — eröffnet meist die Saison, Termine für 2027 noch nicht bekannt.",
+            ],
+          },
+          {
+            heading: "Der große Umzug: Route und Uhrzeit",
+            paragraphs: [
+              "Der Umzug folgt der Uferpromenade: Start an der Avenida Francisco Sá Carneiro am Hafen, dann über den Kreisverkehr auf die Avenida do Mar e das Comunidades Madeirenses bis zur Praça da Autonomia. 2026 nahmen rund 1.700 Menschen und mehr als zehn Wagen teil; Beginn war um 20 Uhr, der Umzug dauerte etwa drei Stunden.",
+              "2027 findet der Umzug erstmals an zwei Abenden statt. Das Programm ist gleich, Sie können also den passenden Abend wählen; am Freitag ist es meist weniger voll als am Samstag.",
+              "Stehend können Sie entlang der ganzen Strecke kostenlos zuschauen oder auf den kostenpflichtigen Tribünen sitzen — mehr zu den Tickets unten.",
+            ],
+          },
+          {
+            heading: "Tribünentickets: wo kaufen und welche Plätze wählen",
+            paragraphs: [
+              "Entlang der Promenade stehen rund 6.000 Tribünenplätze. 2026 kostete ein Ticket etwa 20 €. An den Absperrungen ist Zuschauen kostenlos, aber hinter anderen sieht man schlecht — wer den ganzen Umzug in Ruhe sehen will, nimmt besser einen Tribünenplatz.",
+              "Tickets verkaufen die am Umzug beteiligten Karnevalsvereine und die Touristeninformation an der Avenida Arriaga. 2025 war sie werktags von 9 bis 19 Uhr und am Wochenende von 9 bis 15:30 Uhr geöffnet. Die Liste der Vereine erscheint im offiziellen Karnevalsprogramm zwei bis drei Wochen vorher.",
+            ],
+            list: [
+              "Kaufen Sie die Tickets im Voraus, sobald der Verkauf beginnt: Die besten Plätze sind zuerst weg, und am Umzugstag gibt es oft keine mehr — besonders samstags und wenn Kreuzfahrtschiffe im Hafen liegen.",
+              "Nehmen Sie die erste Reihe: Die Tänzer laufen auf Straßenhöhe, und ab der zweiten oder dritten Reihe verdecken die Köpfe vor Ihnen die Sicht.",
+              "Wählen Sie eine Tribüne nahe am Start des Umzugs, an der Avenida Francisco Sá Carneiro: Der Umzug erreicht sie früher, und Ihr Abend endet auch früher.",
+            ],
+          },
+          {
+            heading: "Cortejo Trapalhão — der Umzug für alle",
+            paragraphs: [
+              "Am Dienstag, dem letzten Karnevalstag, zieht der Cortejo Trapalhão über dieselbe Strecke. Ein lustiger Umzug mit selbstgemachten Kostümen und Satire auf die Nachrichten des Jahres. Anmelden muss man sich nicht — einfach verkleiden und mitlaufen. Beginn ist meist um 16 Uhr, ideal für Familien mit Kindern und für Kreuzfahrtgäste, deren Schiff abends ablegt.",
+            ],
+          },
+          {
+            heading: "Karneval außerhalb von Funchal",
+            paragraphs: [
+              "Fast jede Gemeinde der Insel hat ihren eigenen Umzug, meist am Dienstagnachmittag. In Caniçal begann der Umzug 2026 zum Beispiel um 14 Uhr an der Uferpromenade.",
+              "Das ungewöhnlichste Fest ist die Festa dos Compadres in Santana an der Nordküste. Es ist über 50 Jahre alt: Riesenfiguren von „Compadre“ und „Comadre“ werden durch die Straßen getragen, danach folgt ein Scheingericht mit einem Urteil zu aktuellen Themen. Meist eröffnet es die Karnevalssaison, 2026 wurde es jedoch verschoben — prüfen Sie die Termine für 2027 gesondert.",
+            ],
+          },
+          {
+            heading: "Den Umzug ansehen: praktische Tipps",
+            paragraphs: [],
+            list: [
+              "Wenn Sie stehend zuschauen, kommen Sie eine bis anderthalb Stunden vor Beginn: Die Plätze an den Absperrungen der Avenida do Mar sind früh besetzt.",
+              "Ab dem Nachmittag sind die Straßen im Zentrum gesperrt. Parken Sie außerhalb und gehen Sie zu Fuß oder nehmen Sie ein Taxi.",
+              "Februarabende am Meer haben etwa 14–16 °C und oft Wind — nehmen Sie einen Pullover oder eine leichte Jacke mit.",
+              "Restaurants an der Promenade sind an Umzugsabenden voll — reservieren Sie vorher.",
+              "Mit Kindern ist ein Tribünenplatz bequemer: Sie sehen alles und müssen nicht drei Stunden in der Menge stehen.",
+            ],
+          },
+          {
+            heading: "Was Sie tagsüber vor dem Abendumzug machen können",
+            paragraphs: [
+              "Der Umzug beginnt abends, der Tag ist also frei. Sie können nach Osten zur Ponta de São Lourenço und nach Santana oder nach Westen zu den Becken von Porto Moniz fahren und gegen 17–18 Uhr zurück in Funchal sein — mit Zeit fürs Abendessen und einen Platz an der Promenade.",
+              "Kreuzfahrtgäste sollten die Abfahrtszeit prüfen: Die meisten Schiffe legen vor Beginn des Abendumzugs ab. Dann planen Sie besser mit den Veranstaltungen am Tag — dem Cortejo Trapalhão am Dienstag oder dem festlichen Zentrum tagsüber.",
+            ],
+          },
+          {
+            heading: "Karnevalsgebäck",
+            paragraphs: [
+              "Am Faschingsdienstag backen die Madeirer Malassadas aus — lockere Hefekrapfen mit Zucker oder Zuckerrohrhonig. Auf dem Karnevalsmarkt im Zentrum gibt es außerdem Sonhos, Bolo do Caco und Schokolade.",
+            ],
+          },
+        ],
+        cta: "Sind Sie zum Karneval auf Madeira? Schreiben Sie Ihre Daten — Pavel schlägt vor, an welchem Tag sich eine Inselfahrt lohnt, damit Sie rechtzeitig zum Umzug zurück in Funchal sind.",
+      },
+      fr: {
+        title: "Carnaval de Madère 2027 : dates, défilés à Funchal et conseils pour y assister",
+        seoTitle: "Carnaval de Madère 2027 : dates des défilés à Funchal",
+        description:
+          "Quand a lieu le carnaval de Madère 2027 : grand défilé les 5 et 6 février, Cortejo Trapalhão le 9 février, carnaval des enfants et fête de Santana. Parcours, horaires, où se placer et que faire en journée.",
+        lead: "Le carnaval de Madère 2027 se tient du 3 au 14 février, avec les principaux événements dans le centre de Funchal. Pour la première fois, le grand défilé de chars et de costumes a lieu deux soirs de suite : vendredi 5 et samedi 6 février. Voici les dates, le parcours, des conseils pour bien se placer et comment combiner le carnaval avec une journée sur l'île.",
+        sections: [
+          {
+            heading: "Dates du carnaval 2027",
+            paragraphs: [
+              "Les dates proviennent du calendrier officiel des événements touristiques de Madère. Les horaires sont publiés dans le programme deux à trois semaines avant la fête : vérifiez-les peu avant votre voyage.",
+            ],
+            list: [
+              "Du 3 au 14 février — animations dans la ville basse de Funchal.",
+              "Jeudi 4 février — carnaval des enfants et carnaval solidaire dans le centre.",
+              "Vendredi 5 et samedi 6 février — grand défilé de carnaval (Grande Cortejo Alegórico), en soirée.",
+              "Mardi 9 février — défilé satirique Cortejo Trapalhão, l'après-midi.",
+              "Festa dos Compadres à Santana — ouvre en général la saison, dates 2027 pas encore annoncées.",
+            ],
+          },
+          {
+            heading: "Le grand défilé : parcours et horaires",
+            paragraphs: [
+              "Le défilé longe le front de mer : départ avenue Francisco Sá Carneiro près du port, puis par le rond-point sur l'Avenida do Mar e das Comunidades Madeirenses jusqu'à la Praça da Autonomia. En 2026, environ 1 700 personnes et plus de dix chars y ont participé ; il a commencé à 20 h et a duré environ trois heures.",
+              "En 2027, le défilé a lieu pour la première fois sur deux soirs. Le programme est identique, vous pouvez donc choisir le soir qui vous convient ; le vendredi est en général moins bondé que le samedi.",
+              "On peut regarder gratuitement debout tout au long du parcours, ou assis dans les tribunes payantes — les billets sont détaillés plus bas.",
+            ],
+          },
+          {
+            heading: "Billets pour les tribunes : où les acheter et quelles places choisir",
+            paragraphs: [
+              "Environ 6 000 places assises en tribune sont installées le long du front de mer. En 2026, un billet coûtait environ 20 €. Debout le long des barrières, c'est gratuit, mais on voit mal derrière les autres : pour profiter de tout le défilé, mieux vaut une place en tribune.",
+              "Les billets sont vendus par les associations de carnaval qui participent au défilé et par l'office de tourisme de l'Avenida Arriaga. En 2025, il était ouvert en semaine de 9 h à 19 h et le week-end de 9 h à 15 h 30. La liste des associations est publiée dans le programme officiel deux à trois semaines avant la fête.",
+            ],
+            list: [
+              "Achetez vos billets à l'avance, dès l'ouverture des ventes : les meilleures places partent en premier, et le jour du défilé il peut ne plus en rester — surtout le samedi et quand des paquebots sont au port.",
+              "Prenez le premier rang : les danseurs défilent au niveau de la rue, et dès le deuxième ou troisième rang les têtes devant vous les cachent.",
+              "Choisissez une tribune près du début du défilé, côté Avenida Francisco Sá Carneiro : le cortège y arrive plus tôt, et votre soirée se termine plus tôt aussi.",
+            ],
+          },
+          {
+            heading: "Cortejo Trapalhão — le défilé ouvert à tous",
+            paragraphs: [
+              "Le mardi, dernier jour du carnaval, le Cortejo Trapalhão emprunte le même parcours. C'est un défilé humoristique avec des costumes faits maison et de la satire sur l'actualité de l'année. Pas d'inscription : il suffit de se déguiser et de marcher avec les autres. Il commence en général à 16 h, idéal pour les familles avec enfants et pour les croisiéristes dont le navire part le soir.",
+            ],
+          },
+          {
+            heading: "Le carnaval hors de Funchal",
+            paragraphs: [
+              "Presque chaque commune de l'île a son propre défilé, le plus souvent le mardi après-midi. À Caniçal, par exemple, le défilé 2026 a commencé à 14 h sur le front de mer.",
+              "La fête la plus originale est la Festa dos Compadres à Santana, sur la côte nord. Elle a plus de 50 ans : des figures géantes du « compadre » et de la « comadre » sont portées dans les rues, puis un faux procès rend un verdict sur l'actualité. Elle ouvre en général la saison du carnaval, mais en 2026 elle a été déplacée : vérifiez les dates 2027 à part.",
+            ],
+          },
+          {
+            heading: "Assister au défilé : conseils pratiques",
+            paragraphs: [],
+            list: [
+              "Si vous regardez debout, arrivez une heure à une heure et demie avant le début : les places le long des barrières de l'Avenida do Mar partent tôt.",
+              "Les rues du centre sont fermées dès l'après-midi. Laissez la voiture hors du centre et venez à pied ou en taxi.",
+              "En février, les soirées au bord de la mer tournent autour de 14–16 °C et il peut y avoir du vent : prenez un pull ou une veste légère.",
+              "Les restaurants du front de mer sont pleins les soirs de défilé : réservez une table à l'avance.",
+              "Avec des enfants, une place en tribune est plus pratique : ils voient tout et n'ont pas à rester debout trois heures dans la foule.",
+            ],
+          },
+          {
+            heading: "Que faire en journée avant le défilé du soir",
+            paragraphs: [
+              "Le défilé commence le soir, la journée est donc libre. Vous pouvez aller à l'est vers la Ponta de São Lourenço et Santana, ou à l'ouest vers les piscines de Porto Moniz, et rentrer à Funchal vers 17–18 h — avec le temps de dîner et de trouver une place sur le front de mer.",
+              "Les croisiéristes doivent vérifier l'heure de départ : la plupart des navires partent avant le début du défilé du soir. Prévoyez alors les événements de jour — le Cortejo Trapalhão le mardi ou le centre en fête dans la journée.",
+            ],
+          },
+          {
+            heading: "Les douceurs du carnaval",
+            paragraphs: [
+              "Le mardi gras, les Madériens font frire des malassadas — des beignets moelleux à la levure, roulés dans le sucre ou nappés de miel de canne. Le marché du carnaval dans le centre propose aussi des sonhos, du bolo do caco et du chocolat.",
+            ],
+          },
+        ],
+        cta: "Vous serez à Madère pendant le carnaval ? Envoyez vos dates — Pavel vous dira quel jour choisir pour un tour de l'île afin d'être de retour à Funchal à temps pour le défilé.",
+      },
+      uk: {
+        title: "Карнавал на Мадейрі 2027: дати, паради у Фуншалі та як їх подивитися",
+        seoTitle: "Карнавал на Мадейрі 2027: дати парадів у Фуншалі",
+        description:
+          "Коли карнавал на Мадейрі у 2027 році: великий парад 5 і 6 лютого, Cortejo Trapalhão 9 лютого, дитячий карнавал, свято в Сантані. Маршрут, час, де стати і що встигнути вдень.",
+        lead: "Карнавал на Мадейрі у 2027 році триватиме з 3 по 14 лютого, головні події — у центрі Фуншала. Великий парад із платформами й костюмами вперше йде два вечори поспіль: у п’ятницю 5 і в суботу 6 лютого. Нижче — дати, маршрут, поради, де стати, і як поєднати карнавал із поїздкою островом.",
+        sections: [
+          {
+            heading: "Дати карнавалу 2027",
+            paragraphs: [
+              "Дати взято з офіційного календаря туристичних подій Мадейри. Точний час початку публікують у програмі приблизно за два-три тижні до свята — перевірте його ближче до поїздки.",
+            ],
+            list: [
+              "3–14 лютого — святкова програма в нижньому місті Фуншала.",
+              "4 лютого, четвер — дитячий карнавал і благодійний карнавал у центрі.",
+              "5 і 6 лютого, п’ятниця і субота — великий карнавальний парад (Grande Cortejo Alegórico), увечері.",
+              "9 лютого, вівторок — сатирична хода Cortejo Trapalhão, вдень.",
+              "Свято Compadres у Сантані — зазвичай відкриває сезон, дати на 2027 рік ще не оголошено.",
+            ],
+          },
+          {
+            heading: "Великий парад: маршрут і час",
+            paragraphs: [
+              "Парад іде набережною: старт на Avenida Francisco Sá Carneiro біля порту, далі через кільце на Avenida do Mar e das Comunidades Madeirenses і до площі Praça da Autonomia. У 2026 році в ньому брали участь близько 1700 людей і понад десяток платформ, початок був о 20:00, хода тривала близько трьох годин.",
+              "У 2027 році парад уперше проходить два вечори. Програма однакова, тож можна обрати зручніший вечір, а в п’ятницю людей зазвичай менше, ніж у суботу.",
+              "Дивитися можна безкоштовно стоячи вздовж усього маршруту або сидячи на платних трибунах — про квитки нижче.",
+            ],
+          },
+          {
+            heading: "Квитки на трибуни: де купити і які місця обрати",
+            paragraphs: [
+              "Уздовж набережної ставлять близько 6000 сидячих місць на трибунах. У 2026 році квиток коштував близько 20 €. Стоячи біля огорожі дивитися безкоштовно, але з-за спин інших видно погано, тож, щоб спокійно побачити весь парад, краще взяти місце на трибуні.",
+              "Квитки продають карнавальні об’єднання, які беруть участь у параді, і туристичний інформаційний пункт на Avenida Arriaga. У 2025 році він працював у будні з 9:00 до 19:00, у вихідні з 9:00 до 15:30. Список об’єднань публікують в офіційній програмі карнавалу за два-три тижні до свята.",
+            ],
+            list: [
+              "Купуйте квитки заздалегідь, щойно почнеться продаж: найкращі місця розбирають першими, а в день параду квитків може вже не бути — особливо в суботу і коли в порту стоять лайнери.",
+              "Беріть перший ряд: танцюристи йдуть по землі, і з другого-третього ряду їх закривають голови тих, хто сидить попереду.",
+              "Обирайте трибуну ближче до початку ходи, біля Avenida Francisco Sá Carneiro: парад доходить туди раніше, і ви раніше звільнитеся ввечері.",
+            ],
+          },
+          {
+            heading: "Cortejo Trapalhão — хода, де бере участь кожен",
+            paragraphs: [
+              "У вівторок, в останній день карнавалу, тим самим маршрутом іде Cortejo Trapalhão. Це жартівлива хода із саморобними костюмами та сатирою на новини року. Записуватися не треба — можна просто вбратися й піти разом з усіма. Початок зазвичай о 16:00, тому це гарний варіант для сімей із дітьми та для пасажирів круїзних лайнерів, які виходять із порту ввечері.",
+            ],
+          },
+          {
+            heading: "Карнавал за межами Фуншала",
+            paragraphs: [
+              "Свої ходи проходять майже в усіх муніципалітетах острова, найчастіше у вівторок удень. Наприклад, у Канісалі у 2026 році парад почався о 14:00 на набережній.",
+              "Найнезвичайніше свято — Festa dos Compadres у Сантані на півночі. Йому понад 50 років: вулицями несуть величезні ляльки «кума» й «куми», потім влаштовують жартівливий суд із вироком на злобу дня. Зазвичай свято відкриває карнавальний сезон, але у 2026 році його переносили, тож дати 2027 року краще перевірити окремо.",
+            ],
+          },
+          {
+            heading: "Як дивитися парад: практичні поради",
+            paragraphs: [],
+            list: [
+              "Якщо дивитеся стоячи, приходьте за годину-півтори до початку: місця біля огорожі вздовж Avenida do Mar займають рано.",
+              "Із середини дня в центрі перекривають дороги. Машину краще залишити поза центром і дійти пішки або доїхати на таксі.",
+              "Увечері в лютому біля моря близько 14–16 °C і буває вітряно — візьміть светр або легку куртку.",
+              "Ресторани біля набережної у вечір параду заповнені — столик краще забронювати заздалегідь.",
+              "Із дітьми зручніше сидіти на трибуні: дитині все видно, і не треба стояти три години в натовпі.",
+            ],
+          },
+          {
+            heading: "Що встигнути вдень до вечірнього параду",
+            paragraphs: [
+              "Парад починається ввечері, тож день вільний. Можна з’їздити на схід до мису Понта-ді-Сан-Лоренсу і в Сантану або на захід до басейнів Порту-Моніша і повернутися у Фуншал до 17–18 години — залишиться час повечеряти й зайняти місце на набережній.",
+              "Пасажирам лайнерів варто перевірити час відходу: більшість суден іде до початку вечірнього параду. Тоді краще розраховувати на денні події — Cortejo Trapalhão у вівторок або святковий центр удень.",
+            ],
+          },
+          {
+            heading: "Карнавальна їжа",
+            paragraphs: [
+              "У вівторок перед Великим постом на Мадейрі смажать маласадаш — пишні пончики з дріжджового тіста, їх посипають цукром або поливають медовим сиропом із цукрової тростини. На карнавальному ярмарку в центрі продають також сонюш (sonhos), болу ду каку і шоколад.",
+            ],
+          },
+        ],
+        cta: "Будете на Мадейрі під час карнавалу? Напишіть дати — Павло підкаже, який день обрати для поїздки островом, щоб повернутися у Фуншал до початку параду.",
+      },
+      be: {
+        title: "Карнавал на Мадэйры 2027: даты, парады ў Фуншале і як іх паглядзець",
+        seoTitle: "Карнавал на Мадэйры 2027: даты парадаў у Фуншале",
+        description:
+          "Калі карнавал на Мадэйры ў 2027 годзе: вялікі парад 5 і 6 лютага, Cortejo Trapalhão 9 лютага, дзіцячы карнавал, свята ў Сантане. Маршрут, час, дзе стаць і што паспець удзень.",
+        lead: "Карнавал на Мадэйры ў 2027 годзе пройдзе з 3 па 14 лютага, галоўныя падзеі — у цэнтры Фуншала. Вялікі парад з платформамі і касцюмамі ўпершыню ідзе два вечары запар: у пятніцу 5 і ў суботу 6 лютага. Ніжэй — даты, маршрут, парады, дзе стаць, і як спалучыць карнавал з паездкай па востраве.",
+        sections: [
+          {
+            heading: "Даты карнавалу 2027",
+            paragraphs: [
+              "Даты ўзятыя з афіцыйнага календара турыстычных падзей Мадэйры. Дакладны час пачатку публікуюць у праграме прыкладна за два-тры тыдні да свята — праверце яго бліжэй да паездкі.",
+            ],
+            list: [
+              "3–14 лютага — святочная праграма ў ніжнім горадзе Фуншала.",
+              "4 лютага, чацвер — дзіцячы карнавал і дабрачынны карнавал у цэнтры.",
+              "5 і 6 лютага, пятніца і субота — вялікі карнавальны парад (Grande Cortejo Alegórico), увечары.",
+              "9 лютага, аўторак — сатырычнае шэсце Cortejo Trapalhão, удзень.",
+              "Свята Compadres у Сантане — звычайна адкрывае сезон, даты на 2027 год пакуль не абвешчаныя.",
+            ],
+          },
+          {
+            heading: "Вялікі парад: маршрут і час",
+            paragraphs: [
+              "Парад ідзе па набярэжнай: старт на Avenida Francisco Sá Carneiro каля порта, далей праз кальцо на Avenida do Mar e das Comunidades Madeirenses і да плошчы Praça da Autonomia. У 2026 годзе ў ім удзельнічала каля 1700 чалавек і больш за дзясятак платформаў, пачатак быў а 20:00, шэсце ішло каля трох гадзін.",
+              "У 2027 годзе парад упершыню праходзіць два вечары. Праграма аднолькавая, таму можна выбраць зручны вечар, а ў пятніцу людзей звычайна менш, чым у суботу.",
+              "Глядзець можна бясплатна стоячы ўздоўж усяго маршруту або седзячы на платных трыбунах — пра білеты ніжэй.",
+            ],
+          },
+          {
+            heading: "Білеты на трыбуны: дзе купіць і якія месцы выбраць",
+            paragraphs: [
+              "Уздоўж набярэжнай ставяць каля 6000 сядзячых месцаў на трыбунах. У 2026 годзе білет каштаваў каля 20 €. Стоячы ля агароджы глядзець бясплатна, але з-за спін іншых відаць дрэнна, таму, каб спакойна ўбачыць увесь парад, лепш узяць месца на трыбуне.",
+              "Білеты прадаюць карнавальныя аб’яднанні, якія ўдзельнічаюць у парадзе, і турыстычны інфармацыйны пункт на Avenida Arriaga. У 2025 годзе ён працаваў у будні з 9:00 да 19:00, у выхадныя з 9:00 да 15:30. Спіс аб’яднанняў публікуюць у афіцыйнай праграме карнавалу за два-тры тыдні да свята.",
+            ],
+            list: [
+              "Купляйце білеты загадзя, як толькі пачнецца продаж: лепшыя месцы разбіраюць першымі, а ў дзень парада білетаў можа ўжо не быць — асабліва ў суботу і калі ў порце стаяць лайнеры.",
+              "Бярыце першы рад: танцоры ідуць па зямлі, і з другога-трэцяга рада іх закрываюць галовы тых, хто сядзіць наперадзе.",
+              "Выбірайце трыбуну бліжэй да пачатку шэсця, ля Avenida Francisco Sá Carneiro: парад даходзіць туды раней, і вы раней вызваліцеся ўвечары.",
+            ],
+          },
+          {
+            heading: "Cortejo Trapalhão — шэсце, дзе ўдзельнічае кожны",
+            paragraphs: [
+              "У аўторак, у апошні дзень карнавалу, па тым жа маршруце ідзе Cortejo Trapalhão. Гэта жартоўнае шэсце з самаробнымі касцюмамі і сатырай на навіны года. Запісвацца не трэба — можна проста перапрануцца і пайсці разам з усімі. Пачатак звычайна а 16:00, таму гэта добры варыянт для сем’яў з дзецьмі і для пасажыраў круізных лайнераў, якія выходзяць з порта ўвечары.",
+            ],
+          },
+          {
+            heading: "Карнавал за межамі Фуншала",
+            paragraphs: [
+              "Свае шэсці праходзяць амаль ва ўсіх муніцыпалітэтах вострава, часцей за ўсё ў аўторак удзень. Напрыклад, у Канісале ў 2026 годзе парад пачаўся а 14:00 на набярэжнай.",
+              "Самае незвычайнае свята — Festa dos Compadres у Сантане на поўначы. Яму больш за 50 гадоў: па вуліцах нясуць вялізныя лялькі «кума» і «кумы», потым ладзяць жартоўны суд з прысудам на тэму дня. Звычайна свята адкрывае карнавальны сезон, але ў 2026 годзе яго пераносілі, таму даты 2027 года лепш праверыць асобна.",
+            ],
+          },
+          {
+            heading: "Як глядзець парад: практычныя парады",
+            paragraphs: [],
+            list: [
+              "Калі глядзіце стоячы, прыходзьце за гадзіну-паўтары да пачатку: месцы ля агароджы ўздоўж Avenida do Mar займаюць рана.",
+              "З сярэдзіны дня ў цэнтры перакрываюць дарогі. Машыну лепш пакінуць па-за цэнтрам і дайсці пешшу або даехаць на таксі.",
+              "Увечары ў лютым ля мора каля 14–16 °C і бывае ветрана — вазьміце світэр або лёгкую куртку.",
+              "Рэстараны ля набярэжнай у вечар парада запоўненыя — столік лепш забраніраваць загадзя.",
+              "З дзецьмі зручней сядзець на трыбуне: дзіцяці ўсё відаць, і не трэба стаяць тры гадзіны ў натоўпе.",
+            ],
+          },
+          {
+            heading: "Што паспець удзень да вячэрняга парада",
+            paragraphs: [
+              "Парад пачынаецца ўвечары, таму дзень вольны. Можна з’ездзіць на ўсход да мыса Понта-дзі-Сан-Ларэнсу і ў Сантану або на захад да басейнаў Порту-Моніша і вярнуцца ў Фуншал да 17–18 гадзін — застанецца час павячэраць і заняць месца на набярэжнай.",
+              "Пасажырам лайнераў варта праверыць час адыходу: большасць суднаў сыходзіць да пачатку вячэрняга парада. Тады лепш разлічваць на дзённыя падзеі — Cortejo Trapalhão у аўторак або святочны цэнтр удзень.",
+            ],
+          },
+          {
+            heading: "Карнавальная ежа",
+            paragraphs: [
+              "У аўторак перад Вялікім постам на Мадэйры смажаць маласадаш — пышныя пончыкі з дражджавога цеста, іх пасыпаюць цукрам або паліваюць мядовым сіропам з цукровага трыснёгу. На карнавальным кірмашы ў цэнтры прадаюць таксама сонюш (sonhos), болу ду каку і шакалад.",
+            ],
+          },
+        ],
+        cta: "Будзеце на Мадэйры ў карнавал? Напішыце даты — Павел падкажа, які дзень выбраць для паездкі па востраве, каб вярнуцца ў Фуншал да пачатку парада.",
+      },
+    },
+  },
 ];
 
 export function getArticle(slug: string) {

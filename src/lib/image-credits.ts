@@ -28,6 +28,7 @@ import churchSaoJorgeAsset from "@/assets/images/church-sao-jorge.webp.asset.jso
 import blandysWineLodgeAsset from "@/assets/images/blandys-wine-lodge.webp.asset.json";
 import caboGiraoAsset from "@/assets/images/cabo-girao.webp.asset.json";
 import guindasteAsset from "@/assets/images/guindaste.webp.asset.json";
+import carnivalFunchalAsset from "@/assets/images/carnival-funchal.webp.asset.json";
 
 export type ImageId =
   | "home-coast"
@@ -59,6 +60,7 @@ export type ImageId =
   | "blandys-wine-lodge"
   | "cabo-girao"
   | "guindaste"
+  | "carnival-funchal"
   | "vw-t-cross"
   | "church-santo-da-serra"
   | "church-bom-jesus"
@@ -795,6 +797,32 @@ export const imageCredits: Record<ImageId, ImageCredit> = {
       be: "Унутраны дворык Blandy’s Wine Lodge у Фуншале з бочкамі мадэры і старым вінным прэсам",
       uk: "Внутрішній дворик Blandy’s Wine Lodge у Фуншалі з бочками мадери та старим винним пресом",
       ru: "Внутренний дворик Blandy’s Wine Lodge в Фуншале с бочками мадеры и старым винным прессом",
+    },
+  },
+  "carnival-funchal": {
+    id: "carnival-funchal",
+    slot: {
+      en: "Carnival float with dancers in gold costumes on Funchal's seafront avenue, spectators behind the barriers",
+      de: "Karnevalswagen mit Tänzern in goldenen Kostümen an der Uferstraße von Funchal, Zuschauer hinter den Absperrungen",
+      fr: "Char de carnaval avec des danseurs en costumes dorés sur l'avenue du front de mer de Funchal, spectateurs derrière les barrières",
+      be: "Карнавальная платформа з танцорамі ў залатых касцюмах на набярэжнай Фуншала, гледачы за агароджамі",
+      uk: "Карнавальна платформа з танцюристами в золотих костюмах на набережній Фуншала, глядачі за огорожами",
+      ru: "Карнавальная платформа с танцорами в золотых костюмах на набережной Фуншала, зрители за ограждениями",
+    },
+    localPath: "src/assets/images/carnival-funchal.webp.asset.json",
+    src: carnivalFunchalAsset.url,
+    author: "Dr. Thomas Liptak",
+    license: "CC BY-SA 4.0",
+    licenseUrl: "https://creativecommons.org/licenses/by-sa/4.0",
+    sourceUrl:
+      "https://commons.wikimedia.org/wiki/File:Funchal,_Cortejo_Aleg%C3%B3rico_de_Carnaval_(2026)_01.jpg",
+    alt: {
+      en: "Carnival float with dancers in gold costumes on Funchal's seafront avenue, spectators behind the barriers",
+      de: "Karnevalswagen mit Tänzern in goldenen Kostümen an der Uferstraße von Funchal, Zuschauer hinter den Absperrungen",
+      fr: "Char de carnaval avec des danseurs en costumes dorés sur l'avenue du front de mer de Funchal, spectateurs derrière les barrières",
+      be: "Карнавальная платформа з танцорамі ў залатых касцюмах на набярэжнай Фуншала, гледачы за агароджамі",
+      uk: "Карнавальна платформа з танцюристами в золотих костюмах на набережній Фуншала, глядачі за огорожами",
+      ru: "Карнавальная платформа с танцорами в золотых костюмах на набережной Фуншала, зрители за ограждениями",
     },
   },
   guindaste: {
