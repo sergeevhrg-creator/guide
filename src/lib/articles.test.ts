@@ -6,7 +6,7 @@ import { articles } from "./articles.ts";
 const languages = ["en", "de", "fr", "be", "uk", "ru"] as const;
 
 test("every article is complete in all six languages with matching structure", () => {
-  assert.equal(articles.length, 16);
+  assert.equal(articles.length, 17);
   for (const article of articles) {
     const sectionCount = article.copy.ru.sections.length;
     for (const lang of languages) {
@@ -83,6 +83,15 @@ test("drinks article covers wine styles, rum and poncha and links to the wine to
     "Engenhos do Norte",
     "Taberna da Poncha",
   ]) {
+    assert.ok(ru.includes(value), value);
+  }
+});
+
+test("flower festival article uses the official 2027 dates", () => {
+  const flor = articles.find((a) => a.slug === "madeira-flower-festival-2027");
+  assert.ok(flor);
+  const ru = JSON.stringify(flor.copy.ru);
+  for (const value of ["29 апреля", "30 мая", "2 и 16 мая", "1 мая", "первый ряд"]) {
     assert.ok(ru.includes(value), value);
   }
 });
