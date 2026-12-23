@@ -266,6 +266,34 @@ export type VideoReview = {
 
 export const VIDEO_REVIEWS: VideoReview[] = [
   {
+    src: "/assets/reviews/video/riga-guests-2026-12.mp4",
+    poster: "/assets/reviews/video/riga-guests-2026-12.webp",
+    who: {
+      ru: "Гости из Риги",
+      uk: "Гості з Риги",
+      be: "Госці з Рыгі",
+      en: "Guests from Riga",
+      de: "Gäste aus Riga",
+      fr: "Des voyageurs de Riga",
+    },
+    trip: {
+      ru: "Восток и север острова · декабрь 2026",
+      uk: "Схід і північ острова · грудень 2026",
+      be: "Усход і поўнач вострава · снежань 2026",
+      en: "East and north of the island · December 2026",
+      de: "Osten und Norden der Insel · Dezember 2026",
+      fr: "Est et nord de l’île · décembre 2026",
+    },
+    quote: {
+      ru: "«Очень понравилось. Мы увидели много того, до чего сами наверняка бы не доехали, того, чего нет в путеводителях»",
+      uk: "«Дуже сподобалося. Ми побачили багато того, куди самі напевно б не доїхали, того, чого немає в путівниках» (переклад з російської)",
+      be: "«Вельмі спадабалася. Мы ўбачылі шмат таго, куды самі напэўна б не даехалі, таго, чаго няма ў даведніках» (пераклад з рускай)",
+      en: "“We loved it. We saw a lot of places we would never have reached on our own — things that aren't in the guidebooks” (translated from Russian)",
+      de: "„Es hat uns sehr gefallen. Wir haben vieles gesehen, wohin wir allein sicher nicht gekommen wären — Dinge, die in keinem Reiseführer stehen“ (aus dem Russischen übersetzt)",
+      fr: "« Nous avons adoré. Nous avons vu beaucoup d'endroits où nous ne serions jamais allés seuls, des choses qui ne sont pas dans les guides » (traduit du russe)",
+    },
+  },
+  {
     src: "/assets/reviews/video/yana-msc-fantasia-2026-12.mp4",
     poster: "/assets/reviews/video/yana-msc-fantasia-2026-12.webp",
     who: {
