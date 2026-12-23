@@ -266,23 +266,23 @@ export type VideoReview = {
 
 export const VIDEO_REVIEWS: VideoReview[] = [
   {
-    src: "/assets/reviews/video/andrey-riga-2026-12.mp4",
-    poster: "/assets/reviews/video/andrey-riga-2026-12.webp",
+    src: "/assets/reviews/video/riga-guests-2026-12.mp4",
+    poster: "/assets/reviews/video/riga-guests-2026-12.webp",
     who: {
-      ru: "Андрей с семьёй из Риги",
-      uk: "Андрій з родиною з Риги",
-      be: "Андрэй з сям’ёй з Рыгі",
-      en: "Andrey and his family from Riga",
-      de: "Andrey mit Familie aus Riga",
-      fr: "Andrey et sa famille, de Riga",
+      ru: "Гости из Риги",
+      uk: "Гості з Риги",
+      be: "Госці з Рыгі",
+      en: "Guests from Riga",
+      de: "Gäste aus Riga",
+      fr: "Des voyageurs de Riga",
     },
     trip: {
-      ru: "Частный тур по Мадейре · декабрь 2026",
-      uk: "Приватний тур Мадейрою · грудень 2026",
-      be: "Прыватны тур па Мадэйры · снежань 2026",
-      en: "Private tour of Madeira · December 2026",
-      de: "Private Madeira-Tour · Dezember 2026",
-      fr: "Excursion privée à Madère · décembre 2026",
+      ru: "Восток и север острова · декабрь 2026",
+      uk: "Схід і північ острова · грудень 2026",
+      be: "Усход і поўнач вострава · снежань 2026",
+      en: "East and north of the island · December 2026",
+      de: "Osten und Norden der Insel · Dezember 2026",
+      fr: "Est et nord de l’île · décembre 2026",
     },
     quote: {
       ru: "«Очень понравилось. Мы увидели много того, до чего сами наверняка бы не доехали, того, чего нет в путеводителях»",
