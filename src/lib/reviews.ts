@@ -266,6 +266,34 @@ export type VideoReview = {
 
 export const VIDEO_REVIEWS: VideoReview[] = [
   {
+    src: "/assets/reviews/video/andrey-riga-2026-12.mp4",
+    poster: "/assets/reviews/video/andrey-riga-2026-12.webp",
+    who: {
+      ru: "Андрей с семьёй из Риги",
+      uk: "Андрій з родиною з Риги",
+      be: "Андрэй з сям’ёй з Рыгі",
+      en: "Andrey and his family from Riga",
+      de: "Andrey mit Familie aus Riga",
+      fr: "Andrey et sa famille, de Riga",
+    },
+    trip: {
+      ru: "Частный тур по Мадейре · декабрь 2026",
+      uk: "Приватний тур Мадейрою · грудень 2026",
+      be: "Прыватны тур па Мадэйры · снежань 2026",
+      en: "Private tour of Madeira · December 2026",
+      de: "Private Madeira-Tour · Dezember 2026",
+      fr: "Excursion privée à Madère · décembre 2026",
+    },
+    quote: {
+      ru: "«Очень понравилось. Мы увидели много того, до чего сами наверняка бы не доехали, того, чего нет в путеводителях»",
+      uk: "«Дуже сподобалося. Ми побачили багато того, куди самі напевно б не доїхали, того, чого немає в путівниках» (переклад з російської)",
+      be: "«Вельмі спадабалася. Мы ўбачылі шмат таго, куды самі напэўна б не даехалі, таго, чаго няма ў даведніках» (пераклад з рускай)",
+      en: "“We loved it. We saw a lot of places we would never have reached on our own — things that aren't in the guidebooks” (translated from Russian)",
+      de: "„Es hat uns sehr gefallen. Wir haben vieles gesehen, wohin wir allein sicher nicht gekommen wären — Dinge, die in keinem Reiseführer stehen“ (aus dem Russischen übersetzt)",
+      fr: "« Nous avons adoré. Nous avons vu beaucoup d'endroits où nous ne serions jamais allés seuls, des choses qui ne sont pas dans les guides » (traduit du russe)",
+    },
+  },
+  {
     src: "/assets/reviews/video/yana-msc-fantasia-2026-12.mp4",
     poster: "/assets/reviews/video/yana-msc-fantasia-2026-12.webp",
     who: {
