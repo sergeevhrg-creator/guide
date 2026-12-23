@@ -5,6 +5,7 @@ import { ArrowLeft, ExternalLink, Image, MapPin } from "lucide-react";
 import { LocationPhotoSlot } from "@/components/LocationPhotoSlot";
 import { MosaicLogo } from "@/components/MosaicLogo";
 import { PhotoCreditsLink } from "@/components/PhotoCreditsLink";
+import { PilgrimageLink } from "@/components/PilgrimageLink";
 import { InstagramLink } from "@/components/InstagramLink";
 import { Button } from "@/components/ui/button";
 import { getIndexableGuideCategory, indexableGuideCategoryIds } from "@/lib/guide-categories";
@@ -439,7 +440,7 @@ function GuideCategoryPage() {
           <p className="text-center text-sm text-primary-foreground/65 sm:text-right">
             Madeira Mosaic
             <br />
-            <InstagramLink /> · <PhotoCreditsLink />
+            <PilgrimageLink /> · <InstagramLink /> · <PhotoCreditsLink />
           </p>
         </div>
       </footer>

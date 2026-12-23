@@ -15,6 +15,7 @@ import {
 
 import { MosaicLogo } from "@/components/MosaicLogo";
 import { PhotoCreditsLink } from "@/components/PhotoCreditsLink";
+import { PilgrimageLink } from "@/components/PilgrimageLink";
 import { InstagramLink } from "@/components/InstagramLink";
 import { QuickContact } from "@/components/QuickContact";
 import { SalesInquiryForm } from "@/components/SalesInquiryForm";
@@ -778,7 +779,7 @@ function TourPage() {
           <p className="text-center text-sm leading-6 text-primary-foreground/75 sm:text-right">
             {t.footer}
             <br />
-            <InstagramLink /> · <PhotoCreditsLink />
+            <PilgrimageLink /> · <InstagramLink /> · <PhotoCreditsLink />
           </p>
         </div>
       </footer>

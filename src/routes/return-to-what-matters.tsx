@@ -20,6 +20,7 @@ import { MosaicLogo } from "@/components/MosaicLogo";
 import { MosaicCta } from "@/components/MosaicCta";
 import { LocationPhotoSlot } from "@/components/LocationPhotoSlot";
 import { PhotoCreditsLink } from "@/components/PhotoCreditsLink";
+import { PilgrimageLink } from "@/components/PilgrimageLink";
 import { InstagramLink } from "@/components/InstagramLink";
 import { returnImageIds } from "@/lib/image-credits";
 import { returnContent } from "@/lib/return-content";
@@ -425,7 +426,7 @@ function ReturnJourneyPage() {
       />
 
       <footer className="bg-mosaic-deep px-4 py-8 text-center text-sm text-primary-foreground/65">
-        {t.footer} · <InstagramLink /> · <PhotoCreditsLink />
+        {t.footer} · <PilgrimageLink /> · <InstagramLink /> · <PhotoCreditsLink />
       </footer>
     </div>
   );
