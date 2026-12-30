@@ -266,6 +266,34 @@ export type VideoReview = {
 
 export const VIDEO_REVIEWS: VideoReview[] = [
   {
+    src: "/assets/reviews/video/finland-estonia-guests-2026-12.mp4",
+    poster: "/assets/reviews/video/finland-estonia-guests-2026-12.webp",
+    who: {
+      ru: "Гости из Финляндии и Эстонии",
+      uk: "Гості з Фінляндії та Естонії",
+      be: "Госці з Фінляндыі і Эстоніі",
+      en: "Guests from Finland and Estonia",
+      de: "Gäste aus Finnland und Estland",
+      fr: "Des voyageurs de Finlande et d’Estonie",
+    },
+    trip: {
+      ru: "Весь остров за день · декабрь 2026",
+      uk: "Увесь острів за день · грудень 2026",
+      be: "Увесь востраў за дзень · снежань 2026",
+      en: "The whole island in one day · December 2026",
+      de: "Die ganze Insel an einem Tag · Dezember 2026",
+      fr: "Toute l’île en une journée · décembre 2026",
+    },
+    quote: {
+      ru: "«Посетили такие разные районы острова — сами бы никогда туда не добрались. Всё очень красиво, просто не передать словами»",
+      uk: "«Побували в таких різних куточках острова — самі б ніколи туди не дісталися. Усе дуже красиво, просто не передати словами» (переклад з російської)",
+      be: "«Пабывалі ў такіх розных кутках вострава — самі б ніколі туды не дабраліся. Усё вельмі прыгожа, проста не перадаць словамі» (пераклад з рускай)",
+      en: "“We saw so many different parts of the island — we would never have got there on our own. It's all so beautiful, words can't describe it” (translated from Russian)",
+      de: "„Wir haben so viele verschiedene Ecken der Insel gesehen — allein wären wir nie dorthin gekommen. Alles ist so schön, das kann man nicht in Worte fassen“ (aus dem Russischen übersetzt)",
+      fr: "« Nous avons découvert tant de coins différents de l’île — seuls, nous n’y serions jamais arrivés. Tout est si beau, impossible à décrire » (traduit du russe)",
+    },
+  },
+  {
     src: "/assets/reviews/video/riga-guests-2026-12.mp4",
     poster: "/assets/reviews/video/riga-guests-2026-12.webp",
     who: {
