@@ -6,6 +6,7 @@ import { ArrowLeft, Check, MessageCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { MosaicLogo } from "@/components/MosaicLogo";
 import { PhotoCreditsLink } from "@/components/PhotoCreditsLink";
+import { PilgrimageLink } from "@/components/PilgrimageLink";
 import { InstagramLink } from "@/components/InstagramLink";
 import { QuickContact } from "@/components/QuickContact";
 import { CustomRouteOffer } from "@/components/CustomRouteOffer";
@@ -277,7 +278,7 @@ function ToursPage() {
             <br />
             {t.footerNote}
             <br />
-            <InstagramLink /> · <PhotoCreditsLink />
+            <PilgrimageLink /> · <InstagramLink /> · <PhotoCreditsLink />
           </p>
         </div>
       </footer>

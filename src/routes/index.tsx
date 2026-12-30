@@ -8,6 +8,7 @@ import { Button } from "@/components/ui/button";
 import { MosaicLogo } from "@/components/MosaicLogo";
 import { MadeiraHeroMotion } from "@/components/MadeiraHeroMotion";
 import { PhotoCreditsLink } from "@/components/PhotoCreditsLink";
+import { PilgrimageLink, PilgrimageNote } from "@/components/PilgrimageLink";
 import { InstagramLink } from "@/components/InstagramLink";
 import { LanguageSwitcher, useLang } from "@/lib/i18n/lang";
 import { heroPriceLine, replyPromise } from "@/lib/trust-content";
@@ -600,6 +601,7 @@ function HomePage() {
               <p className="mt-4 border-l-2 border-mosaic-gold pl-3 text-sm leading-6 text-foreground/75">
                 {transportNote[lang]}
               </p>
+              <PilgrimageNote lang={lang} />
             </div>
           </div>
         </section>
@@ -745,7 +747,7 @@ function HomePage() {
             <br />
             {t.footerNote}
             <br />
-            <InstagramLink /> · <PhotoCreditsLink />
+            <PilgrimageLink /> · <InstagramLink /> · <PhotoCreditsLink />
           </p>
         </div>
       </footer>
