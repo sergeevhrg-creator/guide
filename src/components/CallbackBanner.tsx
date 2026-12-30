@@ -161,6 +161,7 @@ export function CallbackBanner() {
     if (state === "sending") return;
     const number = normalizePhone(phone);
     if (!number) {
+      track("form_error", { form_location: "callback_banner", lang, field: "phone" });
       setState("invalid");
       return;
     }

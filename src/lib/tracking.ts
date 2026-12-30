@@ -63,7 +63,8 @@ export type TrackEvent =
   | "callback_banner_show"
   | "callback_banner_close"
   | "guide_signup"
-  | "guide_download";
+  | "guide_download"
+  | "form_error";
 
 export function track(event: TrackEvent, params: Record<string, string | number | boolean> = {}) {
   dataLayer()?.push({ event, ...params });
