@@ -57,7 +57,7 @@ export const Route = createFileRoute("/tours")({
           "excursion privée Madère, excursions à la journée Madère, visite guidée Madère, excursion escale Funchal, lever du soleil Pico do Areeiro, Porto Moniz Seixal Fanal",
       },
       ru: {
-        title: "Все экскурсии по Мадейре на русском | Madeira Mosaic",
+        title: "Все экскурсии на Мадейре с гидом на русском | Madeira Mosaic",
         description:
           "16 индивидуальных экскурсий по Мадейре с русским гидом для 1–4 гостей: рассвет на Пику-ду-Арейру, левады, Порту-Мониш, Фуншал, вино, экскурсии из порта.",
         keywords:
@@ -71,9 +71,9 @@ export const Route = createFileRoute("/tours")({
           "індывідуальныя экскурсіі па Мадэйры, прыватныя туры па Мадэйры, світанак на Pico do Areeiro, экскурсія па Фуншале",
       },
       uk: {
-        title: "Усі екскурсії Мадейрою | Madeira Mosaic",
+        title: "Усі екскурсії на Мадейрі з гідом | Madeira Mosaic",
         description:
-          "Оберіть індивідуальну екскурсію Мадейрою для групи до 4 гостей: гори, океан, Фуншал, Фанал та інші маршрути.",
+          "Екскурсії на Мадейрі з гідом для групи до 4 гостей: світанок на Піку-ду-Арейру, левади, Порту-Моніш, Фанал, Фуншал, екскурсії з порту.",
         keywords:
           "індивідуальні екскурсії на Мадейрі, приватні тури Мадейрою, світанок на Pico do Areeiro, екскурсія Фуншалом",
       },

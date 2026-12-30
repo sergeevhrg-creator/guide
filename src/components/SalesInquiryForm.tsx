@@ -5,13 +5,7 @@ import { Button } from "@/components/ui/button";
 import { CONTACTS, contactUrl, QUICK_INQUIRY } from "@/lib/contacts";
 import { useLang, type Lang } from "@/lib/i18n/lang";
 import { normalizePhone } from "@/lib/callback";
-import {
-  rememberLead,
-  sourceLine,
-  leadSourceParams,
-  track,
-  trackThen,
-} from "@/lib/tracking";
+import { rememberLead, sourceLine, leadSourceParams, track, trackThen } from "@/lib/tracking";
 import { leadEmailEnabled, sendLeadEmail } from "@/lib/lead-email";
 import { replyPromise } from "@/lib/trust-content";
 import { openMessenger } from "@/lib/messenger";
@@ -161,8 +155,11 @@ export function SalesInquiryForm({
     const form = new FormData(event.currentTarget);
     const name = String(form.get("name") ?? "").trim();
     const phone = normalizePhone(String(form.get("phone") ?? ""));
-    if (!name) return setError("name");
-    if (!phone) return setError("phone");
+    if (!name || !phone) {
+      const field = !name ? "name" : "phone";
+      track("form_error", { form_location: location, lang, product, field });
+      return setError(field);
+    }
     setError(null);
 
     const source = sourceLine(lang);

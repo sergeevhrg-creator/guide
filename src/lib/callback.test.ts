@@ -11,6 +11,14 @@ test("phone needs a country code and 8–15 digits", () => {
   assert.equal(normalizePhone("+1234567890123456"), null);
 });
 
+test("phone without plus: 00 prefix and full international numbers pass", () => {
+  assert.equal(normalizePhone("00351 912 345 678"), "+351912345678");
+  assert.equal(normalizePhone("380 95 920 5174"), "+380959205174");
+  assert.equal(normalizePhone("351912345678"), "+351912345678");
+  assert.equal(normalizePhone("095 920 5174"), null);
+  assert.equal(normalizePhone("8 916 123 45 67"), null);
+});
+
 test("banner stays off request and legal pages", () => {
   assert.equal(callbackAllowedOnPath("/"), true);
   assert.equal(callbackAllowedOnPath("/tours/funchal-cruise-shore-excursion"), true);
